@@ -1,5 +1,9 @@
 # Transfer and inspect a surface
 
+## Locate an ink comparison on PHerc0009B
+
+Start with [the three validation areas](NINE.md) for the independent fine surface on volume `20261223152530`. [Download the grid or export one CT field](NINE_GRID.md), [review every field offline](NINE_VIEW.md) or [open the score TIFFs](NINE_MAPS.md). These coordinates belong to segment `20250919125754`. Use the level-2 canvas and keep the masks. The broader five-scroll collection below retains its original grids.
+
 ## Render a curved patch
 
 [Export a checked CT stack](RAYS.md) on the December physical-pitch canvas or [sample a March PHerc0814 field](RAY_FINE.md) at 2.399 µm. The two tools use different depth offsets and UV coordinates. Inspect the validity mask with the stack. A missing ray can be adjacent to a usable grid vertex.
@@ -30,7 +34,7 @@ Each ZIP contains TIFXYZ directories, a manifest of source paths and checksums, 
 
 ## Install
 
-For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.9.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.9.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
+For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.10.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.10.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
 
 ```sh
 uv venv --python 3.14 .venv

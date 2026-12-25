@@ -1,0 +1,201 @@
+{
+  "level2_bool_sha256": "5f392c7ac38c670b0737726c42c381b77893297a255d5044398a9b0a3d2f590c",
+  "level2_positive_rule": "uint8 > 0",
+  "level2_raw_sha256": "c0de222f9ac03a3831e6b4f0c65ac96a4b6a4abab1b66d0b1aef761c383404d5",
+  "levels": [
+    {
+      "level": 0,
+      "mismatches_by_stride_and_phase_rc": {
+        "2": {
+          "binary": [
+            [
+              0,
+              12864
+            ],
+            [
+              11848,
+              18387
+            ]
+          ],
+          "raw": [
+            [
+              0,
+              12864
+            ],
+            [
+              11848,
+              18387
+            ]
+          ]
+        },
+        "4": {
+          "binary": [
+            [
+              0,
+              3213,
+              6378,
+              9518
+            ],
+            [
+              3007,
+              4664,
+              7290,
+              10251
+            ],
+            [
+              5879,
+              7100,
+              9157,
+              11795
+            ],
+            [
+              8827,
+              9727,
+              11444,
+              13707
+            ]
+          ],
+          "raw": [
+            [
+              0,
+              3213,
+              6378,
+              9518
+            ],
+            [
+              3007,
+              4664,
+              7290,
+              10251
+            ],
+            [
+              5879,
+              7100,
+              9157,
+              11795
+            ],
+            [
+              8827,
+              9727,
+              11444,
+              13707
+            ]
+          ]
+        }
+      },
+      "n_positive": 9898417,
+      "n_positive_outside_supervision": 0,
+      "shape_rc": [
+        25360,
+        20520
+      ],
+      "support": {
+        "supervision": {
+          "n_negative": 34410739,
+          "n_pixels": 44309156,
+          "n_positive": 9898417
+        },
+        "validation": {
+          "n_negative": 9746063,
+          "n_pixels": 12588598,
+          "n_positive": 2842535
+        }
+      },
+      "value_counts": {
+        "0": 510488783,
+        "255": 9898417
+      }
+    },
+    {
+      "level": 1,
+      "mismatches_by_stride_and_phase_rc": {
+        "2": {
+          "binary": [
+            [
+              0,
+              6378
+            ],
+            [
+              5879,
+              9157
+            ]
+          ],
+          "raw": [
+            [
+              0,
+              6378
+            ],
+            [
+              5879,
+              9157
+            ]
+          ]
+        }
+      },
+      "n_positive": 2474656,
+      "n_positive_outside_supervision": 0,
+      "shape_rc": [
+        12680,
+        10260
+      ],
+      "support": {
+        "supervision": {
+          "n_negative": 8602528,
+          "n_pixels": 11077184,
+          "n_positive": 2474656
+        },
+        "validation": {
+          "n_negative": 2436522,
+          "n_pixels": 3147112,
+          "n_positive": 710590
+        }
+      },
+      "value_counts": {
+        "0": 127622144,
+        "255": 2474656
+      }
+    },
+    {
+      "level": 2,
+      "mismatches_by_stride_and_phase_rc": {},
+      "n_positive": 618632,
+      "n_positive_outside_supervision": 0,
+      "shape_rc": [
+        6340,
+        5130
+      ],
+      "support": {
+        "supervision": {
+          "n_negative": 2150679,
+          "n_pixels": 2769311,
+          "n_positive": 618632
+        },
+        "validation": {
+          "n_negative": 609174,
+          "n_pixels": 786840,
+          "n_positive": 177666
+        }
+      },
+      "value_counts": {
+        "0": 31905568,
+        "255": 618632
+      }
+    }
+  ],
+  "source_base": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/",
+  "sources": {
+    "PHerc0009B/segments/20250919125754-auto_grown_20250919055754487_inp_hr/ink-labels/2.401um-volume-20250820154339/20260918/inklabels.zarr/0/c/0/0": {
+      "bytes": 104546,
+      "sha256": "0cc10bdea158286650e69a49b012fea5d7ae1442bc0ba6567516fe8f2bd09b64"
+    },
+    "PHerc0009B/segments/20250919125754-auto_grown_20250919055754487_inp_hr/ink-labels/2.401um-volume-20250820154339/20260918/inklabels.zarr/1/c/0/0": {
+      "bytes": 42645,
+      "sha256": "0c65278dbcce7142407d76c22e8a8acbc75c70be3b568b57662f9fe16ab17658"
+    },
+    "PHerc0009B/segments/20250919125754-auto_grown_20250919055754487_inp_hr/ink-labels/2.401um-volume-20250820154339/20260918/inklabels.zarr/2/c/0/0": {
+      "bytes": 17784,
+      "sha256": "7d18e8e76dcd97710623bc7f1c0d496dc5215d819a86796485bd1393f8d11dfa"
+    }
+  },
+  "support_sha256": "107c2af50b89edd8f14fc9e16c5946ab77e6fe2ceafcf7edc99e3849ae0739fd"
+}

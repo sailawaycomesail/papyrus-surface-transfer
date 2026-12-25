@@ -1,8 +1,20 @@
 # Reuse traced papyrus surfaces on the December CT scans
 
-A surface traced in one reconstruction can miss its sheet by tens of voxels in another reconstruction of the same scan. This project moves the surface into the new volume while preserving its UV layout. Researchers can **load 94 existing surfaces on five scrolls**, convert another grid on any of **13 scan pairs**, or look up original ink coordinates on **PHerc0139 and PHerc0814**.
+A surface traced in one reconstruction can miss its sheet by tens of voxels in another reconstruction of the same scan. This project moves the surface into the new volume while preserving its UV layout. Researchers can **load 94 existing surfaces on five scrolls**, convert another grid on any of **13 scan pairs**, or follow published ink coordinates on **PHerc0139, PHerc0814 and PHerc0009B**.
 
 [Try PHerc0814](REPLICA.md) · [Match w016](CROSS.md) · [Get the grids](USAGE.md#download-a-scroll) · [Find a complete patch](INSPECTION.md) · [Render a TIFF](RENDER.md) · [Inspect 2,873 CT sites](PROSPECTIVE.md) · [Test an ink detector](INK_TRANSFER.md)
+
+## Follow published ink marks into a new reconstruction
+
+[Try a Villa field · 678 KiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.10.0/results/nine/example.zip) · [Compare TIFF maps](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.10.0/results/nine/maps.zip) · [Get the full grid · 9.95 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.10.0/results/nine/grid.zip) · [Save the offline viewer · 31.6 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.10.0/results/nine/view.html) · [Methods and results](NINE.md)
+
+A researcher tracing **PHerc0009B** can now reuse a fine surface on the December CT and keep its annotation coordinates. [Export a stack](NINE_GRID.md) with the surface positions, signed directions and masks, or compare the detector with known marks at the same locations. The 78 fields cover every validation pixel on this segment.
+
+![All three PHerc0009B validation areas showing published marks alongside detector scores at unchanged coordinates, with axial correction, with local guarding, and on the fine scan](results/nine/overlap.png)
+
+**Look at the third row, then the second.** With overlapping windows, an axial correction follows the loop more closely in area 3. Unchanged coordinates score higher in area 2. The maps show agreement with previously published marks. They provide no new transcription.
+
+In the [fixed comparison](results/nine/fixed.png), the registered guard raised pooled average precision from 0.676 to 0.695 versus unchanged coordinates. The simpler axial fit scored 0.701. Guarding restored 1,169 checked validation centers, including 404 marked as ink, but gave no ranking gain over unmasked registered sampling. In the **exploratory overlap replay** shown above, guard AP reached 0.793 and axial AP reached 0.802. [Inspect the failures, field weighting and spatial sensitivity](NINE.md) before choosing a method.
 
 ## Follow curved surfaces through depth
 

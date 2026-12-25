@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>PHerc0009B · Field comparator</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f8f7f2;--ink:#172e2c;--soft:#516562;--hair:#d0d7d1;--a:#006b65;--b:#99481e;--chip:#e2eeea;--card:#fffefa;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace;color-scheme:light}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1260px;margin:auto;padding:0 clamp(14px,2.6vw,36px) 32px}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+button,select,textarea{font:inherit;color:var(--ink);border:1px solid #afbbb4;border-radius:6px;background:var(--card);min-height:40px;max-width:100%;min-width:0}
+button,select,summary,input[type=checkbox]{cursor:pointer;touch-action:manipulation}
+button{padding:5px 11px;font-weight:600}
+button:hover,select:hover{border-color:var(--a);background:#edf4f1}
+button:disabled{opacity:.45;cursor:default}
+select{width:100%;padding:6px 7px;font-weight:550}
+:focus-visible{outline:3px solid #aa5a19;outline-offset:3px}
+::selection{background:#f1cc9e;color:#192e2c}
+.muted,small,footer{color:var(--soft)}
+.small,small{font-size:13px;line-height:1.45}
+.eyebrow{font-weight:700;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+header,.row,.toolbar,nav,.checks,.title,.label,.legend,.brand,.axis{display:flex;gap:9px;align-items:center}
+header,.row,.toolbar,.legend,.axis{justify-content:space-between}
+header{border-bottom:1px solid var(--hair);padding:22px 0 18px;gap:16px}
+.brand{gap:14px}
+.logo{width:45px;height:45px;color:var(--a);flex:none}
+h1{font:normal 29px/1.13 Georgia,serif;letter-spacing:-.02em}
+h1 span{color:var(--soft);font-size:.78em;white-space:nowrap;padding-left:5px}
+h1 span::before{content:"·  "}
+.brand .eyebrow{margin-bottom:4px}
+nav{gap:6px;width:355px;max-width:100%}
+nav select{min-width:0;flex:1;font-size:15px}
+nav button{min-width:42px;font-size:20px;line-height:1}
+#jump{display:none}
+.layout{display:grid;grid-template-columns:minmax(188px, .77fr) minmax(464px,2.28fr) minmax(247px,1fr);align-items:start;grid-template-areas:"aside pair stats";gap:clamp(16px,2vw,28px);padding:22px 0}
+aside,.detail,.viewer,.pair>*,figure,section,nav,div{min-width:0}
+aside{grid-area:aside}
+.viewer{grid-area:pair}
+.detail{grid-area:stats}
+h2,h3{font-size:16px;line-height:1.3;font-weight:660;letter-spacing:-.01em}
+aside h2,.detail h2{margin:2px 0 10px}
+.row h2{margin:0}
+aside section+section,.detail section+section{border-top:1px solid var(--hair);margin-top:18px;padding-top:16px}
+#map{display:block;width:100%;height:auto;max-width:285px;aspect-ratio:1;background:#efeee8;border:1px solid var(--hair);border-radius:6px;cursor:pointer;touch-action:manipulation;margin:10px 0}
+.axis{color:var(--soft);font-size:12px;gap:4px;margin-top:6px;flex-wrap:wrap}
+#location{color:var(--a);font:600 14px var(--mono)}
+#extent{font:12px/1.5 var(--mono);color:var(--soft)}
+#notice{margin:12px 0 0;padding:7px 12px;background:#ffc785;color:#362513;font-weight:600}
+#failure{padding:14px 0;color:#8a371b}
+.controls label,.control{display:block;font-size:13px;color:var(--soft);font-weight:550}
+.controls select,.control select{font-size:14px;margin:4px 0 10px}
+.controls .checks label{color:var(--ink);display:flex;align-items:center;font-size:14px;font-weight:450;gap:7px;min-height:35px}
+.checks{flex-wrap:wrap;gap:0 10px}
+input[type=checkbox]{margin:0;width:17px;height:17px;accent-color:var(--a);flex:none}
+#windowLabel{display:block;font:12px/1.5 var(--mono);color:var(--soft);margin:1px 0 6px}
+.names{display:grid;grid-template-columns:minmax(0,1fr) 38px minmax(0,1fr);gap:8px;align-items:center}
+.names select{font-size:15px;min-height:42px;font-weight:620}
+#swap{padding:0;height:38px;border-color:transparent;color:var(--soft);font-size:24px;background:none}
+#swap:hover{color:var(--ink);background:var(--chip)}
+.side{display:inline-flex;flex:none;justify-content:center;align-items:center;color:white;width:23px;height:23px;font-size:13px;font-weight:650;line-height:1;border-radius:5px}
+.a{background:var(--a)}.b{background:var(--b)}
+.inkA{color:var(--a)}.inkB{color:var(--b)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.title{justify-content:space-between;gap:12px;margin:14px 0 7px}
+.title h2{font-size:14px;font-weight:630}
+.title small{font-size:12px;text-align:right}
+.frame{position:relative;overflow:hidden;background:#121e1e;border-radius:5px}
+.tile{display:block;width:100%;height:auto;image-rendering:pixelated;cursor:crosshair;touch-action:manipulation;aspect-ratio:1}
+.tile:focus-visible{outline-offset:-3px}
+.mark{pointer-events:none;position:absolute;width:21px;height:21px;border-radius:50%;border:1.5px solid white;box-shadow:0 0 0 1px #0c151bbe,inset 0 0 0 1px #0c151bbe;transform:translate(-50%,-50%)}
+.key{display:inline-block;width:13px;height:13px;vertical-align:-2px;border-radius:2px;margin-right:4px;background:repeating-linear-gradient(135deg,#71304b 0 3px,#bd7283 3px 6px)}
+.legend{margin-top:9px;flex-wrap:wrap;gap:9px;font-size:12px;color:var(--soft)}
+.scale{display:flex;align-items:center;gap:6px}
+.ramp{display:inline-block;width:92px;height:9px;border-radius:3px;background:linear-gradient(90deg,#111d2c,#235860,#319b8b,#bcd67d,#fff3bb)}
+.block{background:var(--card);border:1px solid var(--hair);padding:15px;border-radius:8px}
+#position{font:600 14px/1.55 var(--mono)}
+#pixelState{font-size:12px;margin:4px 0 0;color:var(--soft)}
+table{border-spacing:0;width:100%;font-size:14px;text-align:right;table-layout:fixed}
+th{font-size:12px;font-weight:600;color:var(--soft)}
+th:first-child,td:first-child{text-align:left}
+th,td{padding:5px 0}
+td{font-family:var(--mono)}
+#readout tr:first-child>*{padding-top:10px}
+#readout tr> :first-child{width:24%}
+#readout th,#readout td{font-size:13px}
+.metric tr.section th{font-size:13px;padding:12px 0 4px;color:var(--ink);border-bottom:1px solid var(--hair)}
+.metric tr.section th:last-child{text-align:right;color:var(--soft);font:12px var(--mono)}
+.metric td{font-size:14px}
+#rankNote{display:block;margin-top:7px;font-size:12px}
+.presets{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+.presets button{font-size:13px;padding:5px}
+#restored{margin-top:6px;font-size:13px;color:var(--a);background:var(--chip);width:100%;padding:6px 5px;border-color:#aecac1}
+#restored:hover{background:#d4e9e2}
+#panel{font-size:14px}
+.button-quiet{font-size:13px;color:var(--a);border-color:var(--hair);padding:5px 9px;min-height:36px}
+details{margin-top:14px}
+summary{font-size:14px;font-weight:630;padding:4px 0;color:var(--a)}
+details p{margin:8px 0;max-width:85ch}
+#command{display:block;font:13px/1.4 var(--mono);resize:none;width:100%;background:#eeefe9;color:var(--ink);overflow-wrap:anywhere;padding:9px;margin:0 0 7px}
+#copyMsg{font-size:12px;color:var(--soft)}
+#guide{border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:8px 0;margin:0}
+#guide summary{font-size:15px}
+#guide div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 28px}
+footer{margin:14px 0 0;font-size:13px}
+pre{max-height:350px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.5 var(--mono)}
+@media(min-width:1080px){.layout{padding-top:24px}}
+@media(max-width:1000px){
+ .layout{grid-template-columns:minmax(0,2fr) minmax(235px,1fr);grid-template-areas:"pair stats" "aside aside";gap:20px}
+ aside{display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid var(--hair);padding-top:16px}
+ aside section+section{margin-top:0;padding-top:0;border:0}
+ #jump{display:inline-flex;align-items:center;justify-content:center;font-size:14px}
+ .logo{width:37px;height:37px}
+ h1 span{display:block;padding:3px 0 0;font:13px/1.1 var(--mono);letter-spacing:.04em}
+ h1 span::before{content:"Segment "}
+ h1{font-size:26px}
+ .brand .eyebrow{font-size:10px}
+ nav{width:360px}
+}
+@media(max-width:800px){
+ header{flex-direction:column;align-items:stretch;gap:14px;padding:15px 0}
+ nav{width:100%}
+}
+@media(max-width:690px){
+ .layout{grid-template-columns:minmax(0,1fr);grid-template-areas:"pair" "stats" "aside";gap:15px;padding-top:14px}
+ main{max-width:570px}
+ .detail{display:grid;grid-template-columns:1fr;gap:15px}
+ .detail section+section{padding-top:0;margin-top:0;border-top:0}
+ .block{padding:12px}
+ .names{gap:2px;grid-template-columns:minmax(0,1fr) 32px minmax(0,1fr)}
+ .names select{font-size:15px;padding:6px 4px}
+ .label{gap:5px}
+ .pair{gap:6px}
+ .title{margin:9px 0 5px;gap:4px}
+ .title small{font-size:11px}
+ .title h2{font-size:13px}
+ .legend{margin-top:6px;gap:4px 10px}
+ #readout tr:first-child>*{padding-top:5px}
+ #readout th,#readout td{font-size:14px;padding:3px 0}
+ #guide div{grid-template-columns:1fr}
+ .metric td{font-size:15px}
+ #map{margin:8px auto}
+ #jump{min-width:48px}
+ .controls .checks label{min-height:40px}
+}
+@media(max-width:510px){
+ aside{grid-template-columns:1fr;gap:12px}
+ aside .controls{grid-row:1}
+ nav select{font-size:14px}
+ .brand{gap:8px}
+ .names .side{width:19px;height:21px;font-size:12px}
+ .names select{font-size:14px}
+ .title small{max-width:57%}
+}
+@media(max-width:370px){
+ main{padding:0 10px 22px}
+ .logo{width:28px;height:32px}
+ .brand .eyebrow{font-size:9px;letter-spacing:.06em}
+ h1{font-size:23px}
+ nav{gap:3px}
+ nav button{min-width:36px;padding:4px 7px}
+ #jump{min-width:42px}
+ .names select{font-size:13px}
+ .names .side{width:17px;height:20px}
+ .label{gap:3px}
+}
+</style>
+</head>
+<body>
+<main>
+<header id="top">
+<div class="brand">
+<svg class="logo" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><path d="M4 14Q13 5 24 11T44 8M4 21Q13 12 24 18T44 15M4 28Q13 19 24 25T44 22M4 35Q13 26 24 32T44 29M4 42Q13 33 24 39T44 36"/><path d="M28 5V43" stroke="#99481e" stroke-dasharray="2 4"/></svg>
+<div><div class="eyebrow">Surface transfer &nbsp; / &nbsp; Field comparator</div><h1>PHerc0009B <span>20250919125754</span></h1></div>
+</div>
+<nav aria-label="Choose a field"><button id="prev" aria-label="Previous field" title="Previous field [">←</button><select id="field" aria-label="Field and upper-left row and column"></select><button id="next" aria-label="Next field" title="Next field ]">→</button><button id="jump">Map</button></nav>
+</header>
+<div id="notice" hidden>Synthetic test data · No study results</div>
+<noscript>Open the downloaded file in a browser with JavaScript enabled.</noscript>
+<p role="alert" id="failure">Loading the embedded fields…</p>
+<div class="layout">
+<aside>
+<section id="mapSection">
+<div class="row"><h2>Field map</h2><span class="eyebrow">UV</span></div>
+<canvas id="map" width="540" height="600" aria-label="Locations of selected fields. Use the field list above for keyboard access."></canvas>
+<div class="row"><small>Top left</small><output id="location"></output></div>
+<div class="axis" id="extent"></div>
+<p class="small muted" style="margin-top:7px">Select a square to compare its 128 × 128 pixels. Rows increase downward.</p>
+</section>
+<section class="controls">
+<h2>Display</h2>
+<label>Show pixels<select id="focus"><option value="all">All valid</option><option value="validation">Validation mask</option><option value="matched">Ranking mask</option></select></label>
+<div class="checks">
+<label><input type="checkbox" id="contrast" checked>Stretch CT contrast</label>
+</div>
+<output id="windowLabel"></output>
+<div class="checks">
+<label><input type="checkbox" id="cursor" checked>Linked cursor</label>
+</div>
+<p class="small muted">Mask options dim other pixels. Display changes leave the measurements fixed.</p>
+<details><summary>Navigation keys</summary><p class="small">Use [ and ] to change fields or S to swap methods. Focus an image and use the arrow keys to move one pixel. Hold Shift to move eight.</p></details>
+</section>
+</aside>
+<section class="viewer" aria-label="Matched fields">
+<div class="names">
+<label class="label"><span class="side a">A</span><select id="left" aria-label="Method A"></select></label>
+<button id="swap" aria-label="Swap methods" title="Swap sides · S">⇄</button>
+<label class="label"><span class="side b">B</span><select id="right" aria-label="Method B"></select></label>
+</div>
+<div class="title"><h2>CT intensity</h2><small>Plane 10 · +1.2005 µm</small></div>
+<div class="pair">
+<div class="frame"><canvas class="tile" id="ctA" width="128" height="128" tabindex="0" aria-label="CT intensity, method A"></canvas><span class="mark"></span></div>
+<div class="frame"><canvas class="tile" id="ctB" width="128" height="128" tabindex="0" aria-label="CT intensity, method B"></canvas><span class="mark"></span></div>
+</div>
+<div class="title"><h2>Ink prediction</h2><small>Score · rounded to 8 bits</small></div>
+<div class="pair">
+<div class="frame"><canvas class="tile" id="scoreA" width="128" height="128" tabindex="0" aria-label="Predicted score, method A"></canvas><span class="mark"></span></div>
+<div class="frame"><canvas class="tile" id="scoreB" width="128" height="128" tabindex="0" aria-label="Predicted score, method B"></canvas><span class="mark"></span></div>
+</div>
+<div class="legend"><span class="scale">0 <span class="ramp"></span> 1</span><span><span class="key"></span>Unavailable</span><span>Tap or point to inspect</span></div>
+</section>
+<div class="detail">
+<section class="block">
+<div class="row"><h2>Pixel</h2><output id="position"></output></div>
+<div id="pixelState"></div>
+<table id="readout" aria-label="Current pixel intensities and approximate probabilities">
+<thead><tr><th>Side</th><th>CT byte</th><th>Score ≈</th></tr></thead>
+<tbody><tr><th class="inkA">A</th><td id="ctValA"></td><td id="scoreValA"></td></tr>
+<tr><th class="inkB">B</th><td id="ctValB"></td><td id="scoreValB"></td></tr></tbody></table>
+</section>
+<section>
+<h2>Ranking</h2>
+<label class="control">Compare on<select id="panel" aria-label="Matched ranking support"></select></label>
+<table class="metric" aria-label="Field and pooled average precision and area under the ROC curve">
+<thead><tr><th>Metric</th><th class="inkA">A</th><th class="inkB">B</th></tr></thead>
+<tbody id="metrics"></tbody></table>
+<small id="rankNote"></small>
+<div class="presets"><button id="primary" class="button-quiet">Primary</button><button id="control" class="button-quiet">Raw control</button></div>
+<button type="button" id="restored" hidden>Next restored field →</button>
+</section>
+<section>
+<h2>Export a stack</h2>
+<label class="control">Published geometry<select id="export" aria-label="Geometry for the export command"></select></label>
+<textarea id="command" rows="4" readonly spellcheck="false" aria-label="Offline Python export command"></textarea>
+<div class="row"><button id="copy" class="button-quiet">Copy command</button><span id="copyMsg" role="status"></span></div>
+<p class="small muted" style="margin-top:7px">Run from the repository root into a new folder. Includes all 21 CT planes and validity. Reference and raw have no geometry export.</p>
+</section>
+</div>
+</div>
+<details id="guide"><summary>Methods and interpretation</summary>
+<div>
+<p><b>Study comparisons.</b> Primary pairs Unchanged with Guard where all eight main methods are valid. Raw control pairs Raw with Guard on Guard-accepted pixels with finite raw scores. Compare the B and A values within the chosen support.</p>
+<p><b>Opening field.</b> The page starts at the first field with the largest eight-way validation coverage. Selection uses the support masks alone. Each image covers the same global locations in the published annotation canvas.</p>
+<p><b>Acquisitions.</b> Reference uses published pooled layers from the fine scan. Previous uses the earlier 8.64 µm reconstruction. Unchanged applies those coordinates to the December scan. Axial uses the axial registration baseline.</p>
+<p><b>Registered grid.</b> Native uses one-pixel tangents, Wide uses a wider stencil, Smooth uses globally smoothed directions and Guard applies local corrections. Raw uses the native directions without local safety masking before inference.</p>
+<p><b>Coverage.</b> Validation marks annotation support only. The ranking mask keeps the selected comparison’s valid intersection. The eight-method intersection excludes raw as a gating method. Restored pixels pass Guard and fail Native. The restored-field shortcut steps through qualifying fields in roster order and selects a pixel near the center, independently of its score. Raw scores also need to be finite when compared.</p>
+<p><b>Ranks.</b> AP means average precision. AUC compares positive–negative pairs with half credit for ties. Both use full-precision probabilities. A dash indicates an undefined or unmatched result. Pooled rankings combine correlated fields on one segment. Predictions alone cannot establish a reading.</p>
+<p><b>Display.</b> CT plane 10 lies half a fine voxel above the zero offset in the signed sampling convention. The stretch uses a shared 1st–99th percentile window over all valid CT bytes in the current field. The pixel readout always shows the original byte.</p>
+<p><b>Controls.</b> Coordinates are global row and column, starting at zero. Arrow keys inspect focused images. Use [ and ] for fields and S to swap methods. On small screens, Map jumps to the field diagram. Selecting a square returns to the images.</p>
+</div></details>
+<footer>Independent research · Vesuvius Challenge data · CC BY-NC 4.0 · Local file, no external requests. This viewer contains validation support and aggregate metrics. Ink classes are omitted.
+<details><summary>Sources and attribution</summary><pre id="credits"></pre></details>
+</footer>
+</main>
+<script type="application/json" id="model">@@MODEL@@</script>
+<script type="application/octet-stream" id="payload">@@PAYLOAD@@</script>
+<script>@@APP@@</script>
+</body></html>

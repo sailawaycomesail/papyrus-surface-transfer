@@ -1,5 +1,11 @@
 # Release history
 
+## [2.10.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.10.0) · 25 December 2026
+
+- Transferred [an independent PHerc0009B fine surface](NINE_GRID.md) to December while preserving the annotation canvas. Added a complete TIFXYZ grid, a small Villa example and checked exports for all 78 study fields.
+- Compared the same fixed detector on [published ink marks](NINE.md). Recorded all predictions before reading the classes. Released the [fixed protocol and replay](NINE_METHODS.md), missing-pixel counts, spatial sensitivity, controls and [independent ranking checks](NINE_ORACLE.md).
+- Added an [offline CT and detector comparator](NINE_VIEW.md) and [TIFF mosaics](NINE_MAPS.md) of all three areas. Kept the subsequent 249-window overlap replay separate from the fixed comparison.
+
 ## [2.9.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.9.0) · 25 December 2026
 
 - Added [checked CT rendering](RAYS.md) and a [standalone local correction](RAY_GUARD.md) for depth rays, retaining the zero surface and masking unresolved cells.

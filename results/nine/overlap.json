@@ -1,0 +1,2012 @@
+{
+  "count": "08933ba1a78229f7680fcf3e69981f0d0e8da82747dd41e1b8aa3f710e53d27d",
+  "order": [
+    "reference",
+    "previous",
+    "unchanged",
+    "axial",
+    "native",
+    "wide",
+    "smooth",
+    "guard",
+    "raw"
+  ],
+  "scope": "Exploratory reuse of 64-stride Hann pooling after the primary study",
+  "scores": "4c6dcb28f2a093c531c3e04ae1c2bb44ddcc7749d5ff2ddf6a860fb03f78b233",
+  "stride": 64,
+  "taper": "4733c824a2daffd50af0cbcc91a203de0412f2335c49eb7191900b8c352e366f",
+  "windows": [
+    {
+      "origin": [
+        4480,
+        3840
+      ],
+      "reused": true,
+      "scores": "94ba2adafa96f1f41714f4e5ac778652b2b05c8ba55cf077db7eb129ce0f29ff"
+    },
+    {
+      "origin": [
+        4480,
+        3904
+      ],
+      "reused": false,
+      "scores": "06b84d5b6202bd7e6b858a4f91ac0291be4d54dbe5b5afe8c7e8487f17a46f09"
+    },
+    {
+      "origin": [
+        4480,
+        3968
+      ],
+      "reused": true,
+      "scores": "a7110c30a03861f14a3a79f3a79de87d6e6fc5d57fed807f8136ae96c4785c2d"
+    },
+    {
+      "origin": [
+        4544,
+        3840
+      ],
+      "reused": false,
+      "scores": "15fddeeaae53c5bec5cd475fba1e1db35e0f78ece7bf4321288cb7a61e26f438"
+    },
+    {
+      "origin": [
+        4544,
+        3904
+      ],
+      "reused": false,
+      "scores": "f8c9435b1ffc734650bd6221d772e8183166015d5f8d6408958cea63dfa0fd27"
+    },
+    {
+      "origin": [
+        4544,
+        3968
+      ],
+      "reused": false,
+      "scores": "3c6e4e9d9c552ffdf7b6c099b83db4c7a9f6abbaa2b8d622e041b2281fa0f33d"
+    },
+    {
+      "origin": [
+        4608,
+        3584
+      ],
+      "reused": true,
+      "scores": "c6e8f42d83139c9022ec37679ec4618a79be5286181663a31f9791ff202a9863"
+    },
+    {
+      "origin": [
+        4608,
+        3648
+      ],
+      "reused": false,
+      "scores": "2d7967870ee79dbc0301e92aea729254c4b122891be960c788366be75080f27c"
+    },
+    {
+      "origin": [
+        4608,
+        3712
+      ],
+      "reused": true,
+      "scores": "0fe314777a31d2c5b06dfe900c5c315a9c8e700bd41e088462d4f414f51a9079"
+    },
+    {
+      "origin": [
+        4608,
+        3776
+      ],
+      "reused": false,
+      "scores": "a593a8af0015b2ef3b3b297d47d1cbef965085bf3abef02ba3760be864672fcd"
+    },
+    {
+      "origin": [
+        4608,
+        3840
+      ],
+      "reused": true,
+      "scores": "c1216b4fc54c16fc426d9aa04ea9fa7649319a8c7b5ad7d9de93f49e0175690c"
+    },
+    {
+      "origin": [
+        4608,
+        3904
+      ],
+      "reused": false,
+      "scores": "b18c4269707d27df16dac134554a1dc54c3a381644ce313fa1b35d3924f81781"
+    },
+    {
+      "origin": [
+        4608,
+        3968
+      ],
+      "reused": true,
+      "scores": "1d8d469a269b4f0875cfd654a1c00732fa18043890714d03c878eb97c61b33b0"
+    },
+    {
+      "origin": [
+        4672,
+        3584
+      ],
+      "reused": false,
+      "scores": "c74c5c28b9ce2ca873880007be03695067833b710bec72b6b057252ea629e090"
+    },
+    {
+      "origin": [
+        4672,
+        3648
+      ],
+      "reused": false,
+      "scores": "a20941a1ae7156af3c400940be5eac54ca115297faf32fda401d4dfc84aa8bbe"
+    },
+    {
+      "origin": [
+        4672,
+        3712
+      ],
+      "reused": false,
+      "scores": "644a8fe630e2ef0b04005b429f324b6f215a3be004e88586bece96165391098c"
+    },
+    {
+      "origin": [
+        4672,
+        3776
+      ],
+      "reused": false,
+      "scores": "3a2117815b89a2370fdd1426bd776715026d4d6b58cfc0783a3f7f9cd45369b8"
+    },
+    {
+      "origin": [
+        4672,
+        3840
+      ],
+      "reused": false,
+      "scores": "5da82d01b6a138ddd37a8a960c2a3f0de3bf670679e8e69958903aff17043f97"
+    },
+    {
+      "origin": [
+        4672,
+        3904
+      ],
+      "reused": false,
+      "scores": "385f4f52eefc8b63c80d304b35e3ffb86280dc163d2d92520390817c9d69dd51"
+    },
+    {
+      "origin": [
+        4672,
+        3968
+      ],
+      "reused": false,
+      "scores": "3af784296526d579a1684c6105f660df8a9a78595a1d29bfe313b6bf8bc25fd0"
+    },
+    {
+      "origin": [
+        4736,
+        3584
+      ],
+      "reused": true,
+      "scores": "7a6e03c3ee642735722bee0cb4552ec1867df174ad834c22a7184da37b043963"
+    },
+    {
+      "origin": [
+        4736,
+        3648
+      ],
+      "reused": false,
+      "scores": "5a865705e58e9b090c7d42e22250d19580d223b42a78cefec8fee0de3e34fc54"
+    },
+    {
+      "origin": [
+        4736,
+        3712
+      ],
+      "reused": true,
+      "scores": "63b1f5a474efbc70dc43dbc2b21af95f6aaa8b2a10df9c68fa84f21ae2497333"
+    },
+    {
+      "origin": [
+        4736,
+        3776
+      ],
+      "reused": false,
+      "scores": "de854a19385e59fdeae48305887e0c1eb1ab9502316fd8de116b228c86406bf5"
+    },
+    {
+      "origin": [
+        4736,
+        3840
+      ],
+      "reused": true,
+      "scores": "ccf7d574b94fc3d4886e9ec50bf1db482bc73283398ce6bfaed0f71cda6f3830"
+    },
+    {
+      "origin": [
+        4736,
+        3904
+      ],
+      "reused": false,
+      "scores": "3c5f12556de6b812b35eada40e8d29cc4e82aed23e36d736bec7f89dc8b6ab7d"
+    },
+    {
+      "origin": [
+        4736,
+        3968
+      ],
+      "reused": true,
+      "scores": "54fc01a4fe8f57e9a08b0b11ca14768c88ac35052d1766b394b6422045078dc9"
+    },
+    {
+      "origin": [
+        4800,
+        3584
+      ],
+      "reused": false,
+      "scores": "e4e8a3fcd2d499b12c161360966aca175d0670974bed6eceeafc20bd768773e5"
+    },
+    {
+      "origin": [
+        4800,
+        3648
+      ],
+      "reused": false,
+      "scores": "b3d05881e743fae305a36ba1d3da83f191bbd2d43140b9238dd2a96cd552b710"
+    },
+    {
+      "origin": [
+        4800,
+        3712
+      ],
+      "reused": false,
+      "scores": "b5473220496d5c1701d319dba15011f0a01ff32556d3ebf3378d24ec4ca6da59"
+    },
+    {
+      "origin": [
+        4800,
+        3776
+      ],
+      "reused": false,
+      "scores": "52a3b7181b9de6b62b82a19a6e9a16f12c93d394f5e872b15c96d5131688af58"
+    },
+    {
+      "origin": [
+        4800,
+        3840
+      ],
+      "reused": false,
+      "scores": "930bd36bd5d20b75292f30174ad9ffb086f2d97bc35e0438acac1c7114ff66eb"
+    },
+    {
+      "origin": [
+        4800,
+        3904
+      ],
+      "reused": false,
+      "scores": "10bc1a476b6cfcb2cf3dc37533b1a38e2192cc5f9076b378dfc3c2902780de58"
+    },
+    {
+      "origin": [
+        4800,
+        3968
+      ],
+      "reused": false,
+      "scores": "fa3845ec6a4f62a0d5d0e9999215098257c4110b73624e63c6290fbacdbbe0d6"
+    },
+    {
+      "origin": [
+        4864,
+        3584
+      ],
+      "reused": true,
+      "scores": "6099f503fed78d29ec22092c31294a4650bd31ecbce0e39d94ec82ddf3a9b43c"
+    },
+    {
+      "origin": [
+        4864,
+        3648
+      ],
+      "reused": false,
+      "scores": "6e43c539bbeb4eb8cf60d44354113cc8e3fddaa213fc107073b0ed28f7095ad0"
+    },
+    {
+      "origin": [
+        4864,
+        3712
+      ],
+      "reused": true,
+      "scores": "75733ee2f102461e30dd2755081dc0a75c8b7b53165c52b104abc9398f1c8aa4"
+    },
+    {
+      "origin": [
+        4864,
+        3776
+      ],
+      "reused": false,
+      "scores": "6ce0195812384ede03d73eebf5f566a0ee974774b2d2539aeb8ee35fc53bf796"
+    },
+    {
+      "origin": [
+        4864,
+        3840
+      ],
+      "reused": true,
+      "scores": "1f2593977745178e84b26244882aba412e50f6f7165de5f66f7c470ca70fe35f"
+    },
+    {
+      "origin": [
+        4864,
+        3904
+      ],
+      "reused": false,
+      "scores": "a2383911992a23853da2773314946d097b7e346eb53daaed847f50aec92ad7ba"
+    },
+    {
+      "origin": [
+        4864,
+        3968
+      ],
+      "reused": true,
+      "scores": "bf4baab3963b6e8039f8a5d1a1f9b205f4e5bc0062cb2c39553e95555da9df12"
+    },
+    {
+      "origin": [
+        4864,
+        4032
+      ],
+      "reused": false,
+      "scores": "22588250c4c758c96620ddd587652738dffe81b9a5cc924fd7b0d32bf07f40b4"
+    },
+    {
+      "origin": [
+        4864,
+        4096
+      ],
+      "reused": true,
+      "scores": "aa6c1e5c6981279b8aea99ff8488329fc5c764786661bcba9919ae67008fcb59"
+    },
+    {
+      "origin": [
+        4928,
+        3584
+      ],
+      "reused": false,
+      "scores": "dca2c88ad73319fd72a783829eb82da6ba66aff1d0199d0a7943af9608c5463b"
+    },
+    {
+      "origin": [
+        4928,
+        3648
+      ],
+      "reused": false,
+      "scores": "80bf80f7523bc124474467b9cdd16274ff3d06074ad8f414826892ce977619f4"
+    },
+    {
+      "origin": [
+        4928,
+        3712
+      ],
+      "reused": false,
+      "scores": "6a40206bb09c14791bdd4653cb6e95c406276d25ee921bc9bf24be9114ccdff6"
+    },
+    {
+      "origin": [
+        4928,
+        3776
+      ],
+      "reused": false,
+      "scores": "51649f09ef3b1c7d6872c072f76edc99c52c8bc6d478cbcb91de72b6306edaab"
+    },
+    {
+      "origin": [
+        4928,
+        3840
+      ],
+      "reused": false,
+      "scores": "72b84be8c71668fadc8c8f553052c1b05503af45dba6af89ebe0bd336a14ad37"
+    },
+    {
+      "origin": [
+        4928,
+        3904
+      ],
+      "reused": false,
+      "scores": "0f59507698510a41e39fb779a2b7c20b487b891b4794f911da42e633c368611c"
+    },
+    {
+      "origin": [
+        4928,
+        3968
+      ],
+      "reused": false,
+      "scores": "226eb3bb16550cbb4c31af04c63474dfed2194561777ee71b23837414d164329"
+    },
+    {
+      "origin": [
+        4928,
+        4032
+      ],
+      "reused": false,
+      "scores": "5b14337c85165d733b7991ccd09d8e6b540f079bffa9cceccf09a747da3daa0f"
+    },
+    {
+      "origin": [
+        4928,
+        4096
+      ],
+      "reused": false,
+      "scores": "51f678f57cef23fb438c0c862b80bd2dcb04d4b8e8794a8a323f9ba7bc02cbec"
+    },
+    {
+      "origin": [
+        4992,
+        2176
+      ],
+      "reused": true,
+      "scores": "aacb7b11435db4f016d775dbc360b9bf55f26675d0a95b39d06098c3be59b034"
+    },
+    {
+      "origin": [
+        4992,
+        2240
+      ],
+      "reused": false,
+      "scores": "ae1f064374e53bfc64b2add8c8855372d1565d77c83f32f22873cce713773f8a"
+    },
+    {
+      "origin": [
+        4992,
+        2304
+      ],
+      "reused": true,
+      "scores": "cac2bf5b1ebc08b98e1e89bf98e1c5883955a89df0b7dd5c81e71fa2e7140b39"
+    },
+    {
+      "origin": [
+        4992,
+        2368
+      ],
+      "reused": false,
+      "scores": "997954595d6211e3774f1ca3ad2e9a1c83feeef61fd866e3e0183fed5d746e39"
+    },
+    {
+      "origin": [
+        4992,
+        2432
+      ],
+      "reused": true,
+      "scores": "1c0dd63d1f7b7dfdb7462cd204af72a4f8ee55728b8ba37199efd895522d21a2"
+    },
+    {
+      "origin": [
+        4992,
+        2496
+      ],
+      "reused": false,
+      "scores": "ba19db26c318149e82aef4cd1f1a7b6763e4b931ba6559745635b6ac5fed8031"
+    },
+    {
+      "origin": [
+        4992,
+        2560
+      ],
+      "reused": true,
+      "scores": "1537f2155ec121334b69f91db609067e8e1a609949982567bdaec7ff02571aac"
+    },
+    {
+      "origin": [
+        4992,
+        3584
+      ],
+      "reused": true,
+      "scores": "d6adf43520f4d670f06070acd254431c189f30e659c11aa4e640eaf351236886"
+    },
+    {
+      "origin": [
+        4992,
+        3648
+      ],
+      "reused": false,
+      "scores": "fa0d264f94122fd07551656eeeb7f97f84abef1941363bef4f7d7a5333a393ca"
+    },
+    {
+      "origin": [
+        4992,
+        3712
+      ],
+      "reused": true,
+      "scores": "efc7111b33bc6a4486437c64f8a1a21d1ca38b8b35fa99ca465737d12e48c41e"
+    },
+    {
+      "origin": [
+        4992,
+        3776
+      ],
+      "reused": false,
+      "scores": "dac8bc09d799daad8cb46354f8be0e276d29a522a395f0bd16521f08f7c9e29b"
+    },
+    {
+      "origin": [
+        4992,
+        3840
+      ],
+      "reused": true,
+      "scores": "101605515fd34b1fd3d7e1b27628a8a51b72f13d04d6920fd0eafcb9e9a0e793"
+    },
+    {
+      "origin": [
+        4992,
+        3904
+      ],
+      "reused": false,
+      "scores": "cfa9a500d3a7edbe7cd172c410148583a24c2a33d27788f8224096d839d94a82"
+    },
+    {
+      "origin": [
+        4992,
+        3968
+      ],
+      "reused": true,
+      "scores": "34ae350c26aa37630e5d348d433f61194810303dec6b55391030b52856bc56ec"
+    },
+    {
+      "origin": [
+        4992,
+        4032
+      ],
+      "reused": false,
+      "scores": "05d81cdeb5e7bf299a2630552c42136dc2e6fde3d13b60d29c4f0b3ae7fb99eb"
+    },
+    {
+      "origin": [
+        4992,
+        4096
+      ],
+      "reused": true,
+      "scores": "c1b4405641a23e87058cee42f93545603b3cbef2f248e34a0d8c1a94323b66f6"
+    },
+    {
+      "origin": [
+        5056,
+        2176
+      ],
+      "reused": false,
+      "scores": "ecb56a25b6caed7ebc58592aedc412e08c609a97a42f01f51b4eb37f6001d7ac"
+    },
+    {
+      "origin": [
+        5056,
+        2240
+      ],
+      "reused": false,
+      "scores": "ad892213a6a072ad8ee3b8f1136c553c936647b07f479371a831d3fd16f64e31"
+    },
+    {
+      "origin": [
+        5056,
+        2304
+      ],
+      "reused": false,
+      "scores": "311f3270963335c254ff901e55b9bd350dc5a4eea93f149b4ead01a44f6a0ba4"
+    },
+    {
+      "origin": [
+        5056,
+        2368
+      ],
+      "reused": false,
+      "scores": "c486209948b7836e20dc4810d790a9a0d2b2fecca72a59fc5e284ced212f040b"
+    },
+    {
+      "origin": [
+        5056,
+        2432
+      ],
+      "reused": false,
+      "scores": "e777e6207ae13ab7aa4043b656db749452322c40da7eae2d5ed4293098ad00c1"
+    },
+    {
+      "origin": [
+        5056,
+        2496
+      ],
+      "reused": false,
+      "scores": "18534b1529262fefbb5278bcac56e3da7317f797968c2d45dcc96cd2282ebca1"
+    },
+    {
+      "origin": [
+        5056,
+        2560
+      ],
+      "reused": false,
+      "scores": "be3a06c1143368dc411325cce0541616abb15c7ca2446fca63398275e6efd962"
+    },
+    {
+      "origin": [
+        5056,
+        3584
+      ],
+      "reused": false,
+      "scores": "bc539b5869a7d73f97ea952b35fd3ca50d408c9fcc2c58c77490a1af88723266"
+    },
+    {
+      "origin": [
+        5056,
+        3648
+      ],
+      "reused": false,
+      "scores": "f8e1718844a6161ebb66fcf0de3417d57405144bd5b52c6dd8d34e635caa44c0"
+    },
+    {
+      "origin": [
+        5056,
+        3712
+      ],
+      "reused": false,
+      "scores": "ddea42d71cf4cd09abae09867704b4f831c789f890628b8971b26548fb89d6ae"
+    },
+    {
+      "origin": [
+        5056,
+        3776
+      ],
+      "reused": false,
+      "scores": "0ac749afae691b5e91a6acd653a2375bc2524aeec25500632137e4a6778dc715"
+    },
+    {
+      "origin": [
+        5056,
+        3840
+      ],
+      "reused": false,
+      "scores": "a58491563a7c31c4789ff355c831aa1c5075b136d5188dc70744c2f741f762ce"
+    },
+    {
+      "origin": [
+        5056,
+        3904
+      ],
+      "reused": false,
+      "scores": "1e3a445be9310e810e4ce41a632a325de7f1466bc9c13b1b0c050aa4135e3690"
+    },
+    {
+      "origin": [
+        5056,
+        3968
+      ],
+      "reused": false,
+      "scores": "569ede3dd00aa1e9f8a58f0b6373007ea0305da3cbea945a7a55fce0b4ea2eca"
+    },
+    {
+      "origin": [
+        5120,
+        2176
+      ],
+      "reused": true,
+      "scores": "2ac4f115d74ebc71bf179dacffe6b15aea2070f358145d7b10b43823a422d6d7"
+    },
+    {
+      "origin": [
+        5120,
+        2240
+      ],
+      "reused": false,
+      "scores": "7eed75ac36baef4d3af6013042af3c462301f05c72dcf04e33fec05df4475a1c"
+    },
+    {
+      "origin": [
+        5120,
+        2304
+      ],
+      "reused": true,
+      "scores": "53316b42b4d173fe095a45c93ce50ee8170b489109e7639fbdba2031dcba5d13"
+    },
+    {
+      "origin": [
+        5120,
+        2368
+      ],
+      "reused": false,
+      "scores": "a93e5749154b0a201c563fa65cbacde6ac2cd9704086070b0464a186c9a35601"
+    },
+    {
+      "origin": [
+        5120,
+        2432
+      ],
+      "reused": true,
+      "scores": "f175e14536da84cf87a204338426e7b195c923ddee6f55dd1c2e1e017c599fd9"
+    },
+    {
+      "origin": [
+        5120,
+        2496
+      ],
+      "reused": false,
+      "scores": "a449910ba230657100e280fd720673acbbdd01962887af20733c1499ddc61232"
+    },
+    {
+      "origin": [
+        5120,
+        2560
+      ],
+      "reused": true,
+      "scores": "44910e188544d85d4df9d6f7b544eb61944ba3d4c61fbfc3887a8098ec9f0ab4"
+    },
+    {
+      "origin": [
+        5120,
+        2944
+      ],
+      "reused": true,
+      "scores": "b825dddd62ce91c5da00d1b009f5cc42748b04188e23c4035d2c62fda73a91a4"
+    },
+    {
+      "origin": [
+        5120,
+        3008
+      ],
+      "reused": false,
+      "scores": "9fd4f063e17d9d4d5305aafd61ff83906404c922f8319a119f0553b8a09d43d9"
+    },
+    {
+      "origin": [
+        5120,
+        3072
+      ],
+      "reused": true,
+      "scores": "24a6a9b8951644fdabd2c37840f6a3e398893fe0ae5c2ca1c8a6b1fca872dc3b"
+    },
+    {
+      "origin": [
+        5120,
+        3136
+      ],
+      "reused": false,
+      "scores": "299233f2a9d80c2f56053250a9752b11cfb43400fcb1032af7ad374e9ed4a474"
+    },
+    {
+      "origin": [
+        5120,
+        3200
+      ],
+      "reused": true,
+      "scores": "1b1b2f2841fcff616f62ab8c99da02e1e4e44021d3821fc6e2a272574f9a5f9b"
+    },
+    {
+      "origin": [
+        5120,
+        3264
+      ],
+      "reused": false,
+      "scores": "d7049fcf2c1de578c6e7dce7ced14457ca6b4d1f09d66381bcfa060e29acc90f"
+    },
+    {
+      "origin": [
+        5120,
+        3328
+      ],
+      "reused": true,
+      "scores": "de4d89391fbd88b935b984d1ee3ef9ea6fa7eed7a74a101c63e77b28b64f8df7"
+    },
+    {
+      "origin": [
+        5120,
+        3584
+      ],
+      "reused": true,
+      "scores": "3cc3a020763ae5ea9259953df7e47d4b2790bc2555aced3d358c597836dab0f9"
+    },
+    {
+      "origin": [
+        5120,
+        3648
+      ],
+      "reused": false,
+      "scores": "25a781e0a3ec9736d38c28ff36a4d66d55b6a9aae5224bca57b7b9540851e711"
+    },
+    {
+      "origin": [
+        5120,
+        3712
+      ],
+      "reused": true,
+      "scores": "238eda2a27111413fe3bb80cac2b56288a43bc2b808ded15d9538bf35e1d85d0"
+    },
+    {
+      "origin": [
+        5120,
+        3776
+      ],
+      "reused": false,
+      "scores": "966a920c46a0b1d83d8fb4b052151274803982b3b80f40daabb969a98ab25412"
+    },
+    {
+      "origin": [
+        5120,
+        3840
+      ],
+      "reused": true,
+      "scores": "f8435e4f89de2c9475d9ef1997dfbbc911216a67ba506288717b743dadcac729"
+    },
+    {
+      "origin": [
+        5120,
+        3904
+      ],
+      "reused": false,
+      "scores": "acdb5bb031f19c3dc306de43a206e09f5836d3fce874108bdb46d9714a96532f"
+    },
+    {
+      "origin": [
+        5120,
+        3968
+      ],
+      "reused": true,
+      "scores": "26a1e7245347a69316d9d64e922599a13fac82a4c62478ba9343816a50494fd5"
+    },
+    {
+      "origin": [
+        5184,
+        2176
+      ],
+      "reused": false,
+      "scores": "d371c5b8aab1506baba6baed97ef335d730a702a77d013682958a39207309876"
+    },
+    {
+      "origin": [
+        5184,
+        2240
+      ],
+      "reused": false,
+      "scores": "a325e53cfc162102880fe69d66e51c7d1e860f14e79ae56dbd7de505cca169c9"
+    },
+    {
+      "origin": [
+        5184,
+        2304
+      ],
+      "reused": false,
+      "scores": "86a7f0ea96ff22c5df20577ed7d5075e6a5167ebd9c372a6e3351fb1b522635c"
+    },
+    {
+      "origin": [
+        5184,
+        2368
+      ],
+      "reused": false,
+      "scores": "c39479a63c891dac1beece7ecf5f5af4a952c05d7f759f3b0cdf20b887bf04a5"
+    },
+    {
+      "origin": [
+        5184,
+        2432
+      ],
+      "reused": false,
+      "scores": "3cc3a60e3cd8c223b008303d457253e11f39cfa957bd93f365ae302ac2b9a06c"
+    },
+    {
+      "origin": [
+        5184,
+        2496
+      ],
+      "reused": false,
+      "scores": "7e0f736ad475329a35542f1d56944f08c0fd4c018a8efa9d850d7309680001cd"
+    },
+    {
+      "origin": [
+        5184,
+        2560
+      ],
+      "reused": false,
+      "scores": "152508ee748e1a2ef1fe69ac5a7d0aede3c243d69f2feaa202b151ebbaeb327a"
+    },
+    {
+      "origin": [
+        5184,
+        2944
+      ],
+      "reused": false,
+      "scores": "c2ac9e579980d269c6133741beb779f2d384331ff8d09337fcf724d29596a720"
+    },
+    {
+      "origin": [
+        5184,
+        3008
+      ],
+      "reused": false,
+      "scores": "6f13442fab8fff7e939625db4a89ff577081dc0a992aa261ee59e32a6f4500c5"
+    },
+    {
+      "origin": [
+        5184,
+        3072
+      ],
+      "reused": false,
+      "scores": "41a6944e76a646f36bdabc04c410b0b51de8fec6861a2951a58847889cd6e8af"
+    },
+    {
+      "origin": [
+        5184,
+        3136
+      ],
+      "reused": false,
+      "scores": "4c5545a88e2e85f7151aa702f5014930629a2c1695566e3d2cf21b0677283fd8"
+    },
+    {
+      "origin": [
+        5184,
+        3200
+      ],
+      "reused": false,
+      "scores": "68c6ba5d1be75e807d558a8207f4a57aebb237f1f832359f7b98c44edde83829"
+    },
+    {
+      "origin": [
+        5184,
+        3264
+      ],
+      "reused": false,
+      "scores": "cd40d15e9748f8a6e116a9585c2cd894d13d391095088364650cd4215d3f2c67"
+    },
+    {
+      "origin": [
+        5184,
+        3328
+      ],
+      "reused": false,
+      "scores": "7aabbdc197e5b0c3fd15bf4657a5db31ac87ddc9385b7c5c0cc601d8e7da8a9d"
+    },
+    {
+      "origin": [
+        5248,
+        2176
+      ],
+      "reused": true,
+      "scores": "beeb6e804f1ad611004c40cbdf973b3f2fe4285d624045d7871e5595fb9600cb"
+    },
+    {
+      "origin": [
+        5248,
+        2240
+      ],
+      "reused": false,
+      "scores": "824412bf3cbceb8da6ff0cff584b69b38e9a0712d2e4d159f97fb3d2283f7e75"
+    },
+    {
+      "origin": [
+        5248,
+        2304
+      ],
+      "reused": true,
+      "scores": "1a2a6a1f93a0623cc143e77dd5fd4fa109327afe8bd08efec28a275e7cfab58d"
+    },
+    {
+      "origin": [
+        5248,
+        2368
+      ],
+      "reused": false,
+      "scores": "e766845a43860f8a5b00f481dc5635e42787bc2c9439c0cce6c37ffa6ba1de76"
+    },
+    {
+      "origin": [
+        5248,
+        2432
+      ],
+      "reused": true,
+      "scores": "173e10a7d08151a0743faa8852a0512c47bafdde9fbdd6badc2cfcbf856dc548"
+    },
+    {
+      "origin": [
+        5248,
+        2496
+      ],
+      "reused": false,
+      "scores": "cf816a7b187751715ccdac29c43f59950cf6914bd103ba7d261ae9176b820c9f"
+    },
+    {
+      "origin": [
+        5248,
+        2560
+      ],
+      "reused": true,
+      "scores": "88e83ef99c096938f7fc58b3cfa46ff3cec25b6c44d1bdaedb6d770c65e5d34b"
+    },
+    {
+      "origin": [
+        5248,
+        2944
+      ],
+      "reused": true,
+      "scores": "9cecfbc674dab760e1922edd7483341d8d50586a8377ab620911fd52e7642f0d"
+    },
+    {
+      "origin": [
+        5248,
+        3008
+      ],
+      "reused": false,
+      "scores": "abc874045db8444aa93e3d5b81662b79591eaa54a2371c57129360615a08ffd8"
+    },
+    {
+      "origin": [
+        5248,
+        3072
+      ],
+      "reused": true,
+      "scores": "fddb15abe0b91208a66a560ff163167354b705ba79cf51de7583ac3dd94a8aba"
+    },
+    {
+      "origin": [
+        5248,
+        3136
+      ],
+      "reused": false,
+      "scores": "dcc10de3c9428c7651127901015454577b2ef1d20b5f94459f0dd952b7414e9b"
+    },
+    {
+      "origin": [
+        5248,
+        3200
+      ],
+      "reused": true,
+      "scores": "33bd9d9637dd882f76796d8731017f33772fb0b0a46956fdf1f57b7b0f7a8742"
+    },
+    {
+      "origin": [
+        5248,
+        3264
+      ],
+      "reused": false,
+      "scores": "c55985f209d46bcde55200895be86057b7c8693a38bd696ecc667c7fad49f6f6"
+    },
+    {
+      "origin": [
+        5248,
+        3328
+      ],
+      "reused": true,
+      "scores": "a3f0c1fac59ef14c2fff1d96b080fb04be2124de5d19890f3c19046c4da2c43c"
+    },
+    {
+      "origin": [
+        5312,
+        2176
+      ],
+      "reused": false,
+      "scores": "ac379a5f3ce34f446d8132c27dd866138aa704b2c6e6ba4198e2f2d493c622b3"
+    },
+    {
+      "origin": [
+        5312,
+        2240
+      ],
+      "reused": false,
+      "scores": "ccbb8fbd3ef41a41c81a8f222127bd201fcd3584f87ecd723ad8ef98dfaa027c"
+    },
+    {
+      "origin": [
+        5312,
+        2304
+      ],
+      "reused": false,
+      "scores": "fb6150c3e7fa719db800574ef98eeb882ce759812b78dbef0ba21daf7058b3af"
+    },
+    {
+      "origin": [
+        5312,
+        2368
+      ],
+      "reused": false,
+      "scores": "53db2fd4570be87849631a0a628a020cd45f9a908dc9149cf27d270b20c9bff4"
+    },
+    {
+      "origin": [
+        5312,
+        2432
+      ],
+      "reused": false,
+      "scores": "b5bb454c37d8c40c5917f05317e9c3f940e67f08ab330545200a9f0bfc797614"
+    },
+    {
+      "origin": [
+        5312,
+        2496
+      ],
+      "reused": false,
+      "scores": "fbfd324534fc2005e5e6b424c4e03f8ae3a5579493ad8011a6b52a7d15f74ed9"
+    },
+    {
+      "origin": [
+        5312,
+        2560
+      ],
+      "reused": false,
+      "scores": "ea956e02251c3d0ef60f390542f5fd4b9bc57f5b2d20747f37b8034de38b8d7a"
+    },
+    {
+      "origin": [
+        5312,
+        2944
+      ],
+      "reused": false,
+      "scores": "160df84994fcc6f298d65262c3994b975a4cfc14b53cfdb52bb12dcf8d2a1b19"
+    },
+    {
+      "origin": [
+        5312,
+        3008
+      ],
+      "reused": false,
+      "scores": "331b5eae2f4616764cdcf12c2d45b5deccd6e227a61dcd391def306f55954faf"
+    },
+    {
+      "origin": [
+        5312,
+        3072
+      ],
+      "reused": false,
+      "scores": "69c1c01d449ba3262c4e3e0d49e6ff54fcf60a8d5290bf08483ca5588aa08cbf"
+    },
+    {
+      "origin": [
+        5312,
+        3136
+      ],
+      "reused": false,
+      "scores": "bb27c0b9d363a869e0f8243ae1a356e2ff68aecf20e3d005d68094d46ab75695"
+    },
+    {
+      "origin": [
+        5312,
+        3200
+      ],
+      "reused": false,
+      "scores": "e45fd396abe384ab0cfa59b0c5987c6c6acc0b84b0232ec585cf8dbf28999b31"
+    },
+    {
+      "origin": [
+        5312,
+        3264
+      ],
+      "reused": false,
+      "scores": "00e864df419b61de805c290288237111771e4831d92288020b76234f3cb57bab"
+    },
+    {
+      "origin": [
+        5312,
+        3328
+      ],
+      "reused": false,
+      "scores": "b4d5dd162eab2401690eb09c296a774a489bb60a2ecd61ebdb08a16bb896104d"
+    },
+    {
+      "origin": [
+        5376,
+        2176
+      ],
+      "reused": true,
+      "scores": "75b377139848b5d7ecbca299ddd821ba0fe74abddb88af5d6922326cad98c3aa"
+    },
+    {
+      "origin": [
+        5376,
+        2240
+      ],
+      "reused": false,
+      "scores": "59a42530ba2d2c614dfdadfd04408ed3d9908206961af16d9b4386d23f272910"
+    },
+    {
+      "origin": [
+        5376,
+        2304
+      ],
+      "reused": true,
+      "scores": "66541c5eb8c86b23e908ae896f2ce01ce89becc08e65460ddadf63af622105e5"
+    },
+    {
+      "origin": [
+        5376,
+        2368
+      ],
+      "reused": false,
+      "scores": "9060094b30127f53c0b5803b45af53e31b70f89107e25003dc93b18e47556c94"
+    },
+    {
+      "origin": [
+        5376,
+        2432
+      ],
+      "reused": true,
+      "scores": "52f9ed897da340334a16b52f9175cd8873b120747888e1e355873b10cdbce466"
+    },
+    {
+      "origin": [
+        5376,
+        2496
+      ],
+      "reused": false,
+      "scores": "2c8d69fbd7b72498894928c0c3967aeec526aafcdc382c03b1925fc7d331cb5d"
+    },
+    {
+      "origin": [
+        5376,
+        2560
+      ],
+      "reused": true,
+      "scores": "97be9b18e232a21084667c2732189eb8edbdff8e8f7c7997348190ffea2fffc2"
+    },
+    {
+      "origin": [
+        5376,
+        2944
+      ],
+      "reused": true,
+      "scores": "6e04b912b230aa07314664d97389d53902f8f3221ef3ef0cf5f2b614468da45b"
+    },
+    {
+      "origin": [
+        5376,
+        3008
+      ],
+      "reused": false,
+      "scores": "12c943cdde10621a04596638508f08955cbf22de37d669d4c590dc3a9258eefd"
+    },
+    {
+      "origin": [
+        5376,
+        3072
+      ],
+      "reused": true,
+      "scores": "260b58e1661e7e3017fa5291e8d6b06cd7f53d448c573cefe927da6df5e35280"
+    },
+    {
+      "origin": [
+        5376,
+        3136
+      ],
+      "reused": false,
+      "scores": "443226c9b46c47cc294bf4f0ebc60f1fe6abed7bd6a3fa8690001d91c7b85555"
+    },
+    {
+      "origin": [
+        5376,
+        3200
+      ],
+      "reused": true,
+      "scores": "04945c70e3401ceff38cbf3bee74cde7b849c4c4001fe721cdc4fc8ac4ee7528"
+    },
+    {
+      "origin": [
+        5376,
+        3264
+      ],
+      "reused": false,
+      "scores": "59f1ba94ed31448b395e78ef5b37a383c99552c60d2a3c1ca6bfe65176f47138"
+    },
+    {
+      "origin": [
+        5376,
+        3328
+      ],
+      "reused": true,
+      "scores": "371b574c2163a13807aade823e431e01693d73872160c63bd3ce7bccbbef3b7c"
+    },
+    {
+      "origin": [
+        5440,
+        2176
+      ],
+      "reused": false,
+      "scores": "63b8e5f464ab580d66d005313e74f833d4f6231819b0ed233635d2811f96dfd7"
+    },
+    {
+      "origin": [
+        5440,
+        2240
+      ],
+      "reused": false,
+      "scores": "7c511f7adcb78ca7598ccdb52992fd945e0c5107b035878e27054b11a51507bd"
+    },
+    {
+      "origin": [
+        5440,
+        2304
+      ],
+      "reused": false,
+      "scores": "094233572c157694166de311ec7667100092977b304b4fdbc107b56b0a9845ca"
+    },
+    {
+      "origin": [
+        5440,
+        2368
+      ],
+      "reused": false,
+      "scores": "c2f8c7ab7fa9b6367b2b08fa4416d6ec750ff6ce2034adf234e9f47ef07aa42f"
+    },
+    {
+      "origin": [
+        5440,
+        2432
+      ],
+      "reused": false,
+      "scores": "e78689c297fd4f31a404ef1094e4a5e20804f103b876325099bb0d9f2e213bd4"
+    },
+    {
+      "origin": [
+        5440,
+        2496
+      ],
+      "reused": false,
+      "scores": "cfd42918a9241a643937dff5bb83a7d52c5ba39801672ce1725c30fcf6ae21c0"
+    },
+    {
+      "origin": [
+        5440,
+        2560
+      ],
+      "reused": false,
+      "scores": "9a0bb7a2f977a506864cd8cfa2879a5a44325970ac4c38920d8949776bf275ad"
+    },
+    {
+      "origin": [
+        5440,
+        2944
+      ],
+      "reused": false,
+      "scores": "99565ff2159106e92498de77b440eb62e64fb080b56186ea927781d650bc7e6c"
+    },
+    {
+      "origin": [
+        5440,
+        3008
+      ],
+      "reused": false,
+      "scores": "c1cfcd8ef1d4ccb78c8d38e09d60f72a48c73e43a6f30068a2571ba15bd5f897"
+    },
+    {
+      "origin": [
+        5440,
+        3072
+      ],
+      "reused": false,
+      "scores": "d6d394eeac41866d14b8184b43f71926d0f286204f105267cb59ff9835cc8121"
+    },
+    {
+      "origin": [
+        5440,
+        3136
+      ],
+      "reused": false,
+      "scores": "6c4be08b8aed8c0ddd24386235f37666c2fb153358d3d483f7fd554f71151d32"
+    },
+    {
+      "origin": [
+        5440,
+        3200
+      ],
+      "reused": false,
+      "scores": "0f5c829fc929ae1f83dcfe6d0ebfb0b9560561d4596013fadda5aace4429a068"
+    },
+    {
+      "origin": [
+        5440,
+        3264
+      ],
+      "reused": false,
+      "scores": "036cb53be131c526f456194eecf1f40e83f6e5ddbbfe1e5ee86ad753e7a1e931"
+    },
+    {
+      "origin": [
+        5440,
+        3328
+      ],
+      "reused": false,
+      "scores": "ac7c5656fc8c003c8c1941c95398a8615cda6b6e13ca0c4a36bd1d022c4c4779"
+    },
+    {
+      "origin": [
+        5504,
+        2176
+      ],
+      "reused": true,
+      "scores": "4cab01566b133b4150ec7db84f6dd74e29b4edf95d5f7ae0e7ad567e8936a662"
+    },
+    {
+      "origin": [
+        5504,
+        2240
+      ],
+      "reused": false,
+      "scores": "47153d693b1be9e42924639112e56f21fba93ffbed836fa93ac572c844d79fff"
+    },
+    {
+      "origin": [
+        5504,
+        2304
+      ],
+      "reused": true,
+      "scores": "3f100112b0a5fbd2c77349facf3010252d6bfe2e24a875decd352b21a4be409e"
+    },
+    {
+      "origin": [
+        5504,
+        2368
+      ],
+      "reused": false,
+      "scores": "0801d8d1e0037d80ad355d915564b0db59ebf6090f33cf5f679fb325d411095e"
+    },
+    {
+      "origin": [
+        5504,
+        2432
+      ],
+      "reused": true,
+      "scores": "5284ece6325db479d0dae2f72d6531aac49100a410bad88d8a1792b9519acc6e"
+    },
+    {
+      "origin": [
+        5504,
+        2496
+      ],
+      "reused": false,
+      "scores": "1e63b09f8181d96eb7cf59581e72c69b4917edf07a8c981381fc61e60214aaa3"
+    },
+    {
+      "origin": [
+        5504,
+        2560
+      ],
+      "reused": true,
+      "scores": "c6bf27ab56dae712a2c83a9603cdfface5ef4769c02177d745966f4abad1db3a"
+    },
+    {
+      "origin": [
+        5504,
+        2944
+      ],
+      "reused": true,
+      "scores": "9e1d34aef2252430ac71f5faf4beeab6f9a06d4d2041a8c1c279feefd9fe0eb1"
+    },
+    {
+      "origin": [
+        5504,
+        3008
+      ],
+      "reused": false,
+      "scores": "d66e78c31aeebe5220611b4a6f9bd51ba6c340e4744e589153013adb5e942925"
+    },
+    {
+      "origin": [
+        5504,
+        3072
+      ],
+      "reused": true,
+      "scores": "ea583ab6ceb62e78c040b7996e2e6c143d5a23342ba8a04a97f300289c28036a"
+    },
+    {
+      "origin": [
+        5504,
+        3136
+      ],
+      "reused": false,
+      "scores": "382ff89c2e1f9531b3185a559ab498ba5cd13e6e201a3908c3100c3f6d1f8819"
+    },
+    {
+      "origin": [
+        5504,
+        3200
+      ],
+      "reused": true,
+      "scores": "acd779f3716fb06cacb7a38afed2fcca8d9566c07084649653be34f58e3c368f"
+    },
+    {
+      "origin": [
+        5504,
+        3264
+      ],
+      "reused": false,
+      "scores": "5d9564a2b9441f627f6d7344b8e2fa71dc059b6180a9da02030a9d0df4f0626d"
+    },
+    {
+      "origin": [
+        5504,
+        3328
+      ],
+      "reused": true,
+      "scores": "9a44f9ce0958174e2c76093b6b97c87ff7af0bbba83ee938d8ec48faadb17879"
+    },
+    {
+      "origin": [
+        5568,
+        2176
+      ],
+      "reused": false,
+      "scores": "4cfb9c51020ab01c932ba0c311c2ae912a02211e44d5e6d1dce344dbcd6e6682"
+    },
+    {
+      "origin": [
+        5568,
+        2240
+      ],
+      "reused": false,
+      "scores": "c8f41a29621a73275d003b0591d6e0d68099726da06527573ed239eb875d3e38"
+    },
+    {
+      "origin": [
+        5568,
+        2304
+      ],
+      "reused": false,
+      "scores": "df844082e30ff1cdc56e095d5895a81053910be0acfc6e60c92d0e683b0dac26"
+    },
+    {
+      "origin": [
+        5568,
+        2368
+      ],
+      "reused": false,
+      "scores": "69ad76562aded5e8d7b25bdcd8c2b40d3b353c325a1cd7e33be8298eba4999ed"
+    },
+    {
+      "origin": [
+        5568,
+        2432
+      ],
+      "reused": false,
+      "scores": "8ad3a026faac466150167336bcc9b01c4d63026080252e2c02f93ca451632bc8"
+    },
+    {
+      "origin": [
+        5568,
+        2496
+      ],
+      "reused": false,
+      "scores": "7412847c42a6d304a9644accf029d45249613718143a00181800ed1e6ef783c7"
+    },
+    {
+      "origin": [
+        5568,
+        2560
+      ],
+      "reused": false,
+      "scores": "9d4941caccc1ddb4061e8cd8175a4ad602d9b1800d694d73031a2fef7c4db1ab"
+    },
+    {
+      "origin": [
+        5568,
+        2944
+      ],
+      "reused": false,
+      "scores": "4543bd05cf9f11aa9436d41353f4a22e0a01b697723b2eac8070e7a1abbd939e"
+    },
+    {
+      "origin": [
+        5568,
+        3008
+      ],
+      "reused": false,
+      "scores": "eaf341be75dcdddffe01b37f5b04aedaeabe00d6f85f7b5139396dd47cacfe92"
+    },
+    {
+      "origin": [
+        5568,
+        3072
+      ],
+      "reused": false,
+      "scores": "61b1c8f46ee332c3aa5501f95bb486ef0aba354aa1ac59316c3d1bf1eb927ea1"
+    },
+    {
+      "origin": [
+        5568,
+        3136
+      ],
+      "reused": false,
+      "scores": "4b0cc628c646cfb272c79f5a331341eb5517c807dbfe5be776486205b021d9b3"
+    },
+    {
+      "origin": [
+        5568,
+        3200
+      ],
+      "reused": false,
+      "scores": "11d3d593f2f1b63f25b33744b318f96f136611307a9d5ed06bf98bd31cfbbd5a"
+    },
+    {
+      "origin": [
+        5568,
+        3264
+      ],
+      "reused": false,
+      "scores": "ea5a91034c7522d753a4ac71a5a4eb708741b8951f7630e28982f43e19fbd4c8"
+    },
+    {
+      "origin": [
+        5568,
+        3328
+      ],
+      "reused": false,
+      "scores": "5082b63bdc9d37d0414fbafe89527cdca5280cee4d9989b5104bcc1ffa770bff"
+    },
+    {
+      "origin": [
+        5632,
+        2048
+      ],
+      "reused": true,
+      "scores": "5710165ea60fabdf98e901c33b63f6e75ed7d914df514dd2ee7520a1d31cb25a"
+    },
+    {
+      "origin": [
+        5632,
+        2112
+      ],
+      "reused": false,
+      "scores": "0fa35aba5ccacb23c1656bed181940dd92b1fc4e6833c4808787ae52dc4e638b"
+    },
+    {
+      "origin": [
+        5632,
+        2176
+      ],
+      "reused": true,
+      "scores": "e8b04e928eadac5aef3ef2f5bd8a63693de27bebfaf2483071302da40ce0dbed"
+    },
+    {
+      "origin": [
+        5632,
+        2240
+      ],
+      "reused": false,
+      "scores": "6d39f9eb5d78a2481c6b3294b5e9e43264ee1ee9c4473897a87fbe7c01ef4936"
+    },
+    {
+      "origin": [
+        5632,
+        2304
+      ],
+      "reused": true,
+      "scores": "aabbb168e8fb83a2619dc011cf058c9bde5addc37af6d72cfdf5529bbe747bd5"
+    },
+    {
+      "origin": [
+        5632,
+        2368
+      ],
+      "reused": false,
+      "scores": "d4985ec90f6834009e9f45620b7f747acfcb7c77277071c75b18c41aedca57f5"
+    },
+    {
+      "origin": [
+        5632,
+        2432
+      ],
+      "reused": true,
+      "scores": "00f01269da9eece53c2ec8647d9c80bb21b0f3b05f92bf59f04b19890ae88c26"
+    },
+    {
+      "origin": [
+        5632,
+        2496
+      ],
+      "reused": false,
+      "scores": "853714b31d73cb5d363f1679d3c7ef9b651f99d19b00289a3bc999fddd7a1d51"
+    },
+    {
+      "origin": [
+        5632,
+        2560
+      ],
+      "reused": true,
+      "scores": "b6d81333a65e6e32fefdc00bc4dca6e16acf8c52cfa467f56fecb30c524be45d"
+    },
+    {
+      "origin": [
+        5632,
+        2944
+      ],
+      "reused": true,
+      "scores": "91cd76f67726280eca36f20ca7b302f836056af18884cedc0e35711c4bce1696"
+    },
+    {
+      "origin": [
+        5632,
+        3008
+      ],
+      "reused": false,
+      "scores": "93668ecd75559d24f5cc8b2ae996fc63cc032cc28b58d6cead3d4d3ef0d06d32"
+    },
+    {
+      "origin": [
+        5632,
+        3072
+      ],
+      "reused": true,
+      "scores": "d7b71a31085f25393f1e1d15d6c0e7f03756b9b5ac7860b586751e887e4d50d2"
+    },
+    {
+      "origin": [
+        5632,
+        3136
+      ],
+      "reused": false,
+      "scores": "2f41403f7df6d452f055ffc2215c24f126ae7161c10af2e766fa97911c6e7798"
+    },
+    {
+      "origin": [
+        5632,
+        3200
+      ],
+      "reused": true,
+      "scores": "dc384aa32e4c8aceffa949b2bd902333398ec9820e3667e2b3d78d9ce7f7d735"
+    },
+    {
+      "origin": [
+        5632,
+        3264
+      ],
+      "reused": false,
+      "scores": "cbe23c074dabb05f915674d38ac2be23fa35a9d486ebeffaf73423138dff7cb7"
+    },
+    {
+      "origin": [
+        5632,
+        3328
+      ],
+      "reused": true,
+      "scores": "23c419688130fa382b2255ca91d9e964b35e3db4aa062ace292a05d4aaf79a4e"
+    },
+    {
+      "origin": [
+        5696,
+        2048
+      ],
+      "reused": false,
+      "scores": "7a0aee8a49ad1dfc10acb25aec3aa47ae5c85f7ea82c8726498ac28129eb6009"
+    },
+    {
+      "origin": [
+        5696,
+        2112
+      ],
+      "reused": false,
+      "scores": "ad122802529c997c3721d1c6de9a433f78bf2e70823f125aa54da501d1c374b4"
+    },
+    {
+      "origin": [
+        5696,
+        2176
+      ],
+      "reused": false,
+      "scores": "6bd57e1590a981f90478b3cdf39c015f0d8c46aef765504f1fe8313a29c42070"
+    },
+    {
+      "origin": [
+        5696,
+        2240
+      ],
+      "reused": false,
+      "scores": "ddfcfa0579ecda8972b23fc12f85d1eec3a01a285cfabc9197f49119536d3d3b"
+    },
+    {
+      "origin": [
+        5696,
+        2304
+      ],
+      "reused": false,
+      "scores": "003908ea2be2ae0ac606399b30f2317162be4f00cc2c1fe308f07e86d54e64b1"
+    },
+    {
+      "origin": [
+        5696,
+        2368
+      ],
+      "reused": false,
+      "scores": "f7f4cce3f9f47ffc56449344e1b52257b831fd1ada541fc4841548ba4548fa40"
+    },
+    {
+      "origin": [
+        5696,
+        2432
+      ],
+      "reused": false,
+      "scores": "74722ebde5557209d12f61e2466d0f4813b4c73779c29536c634a4a0a4c426d5"
+    },
+    {
+      "origin": [
+        5696,
+        2496
+      ],
+      "reused": false,
+      "scores": "e96cd6aff407608b2a0155628eb126093bfc881d635af8e76c81cf89cc253294"
+    },
+    {
+      "origin": [
+        5696,
+        2560
+      ],
+      "reused": false,
+      "scores": "58de27e2b72240af7f078fabb4aef688c3fb6e953630108f4b33214ad7416937"
+    },
+    {
+      "origin": [
+        5696,
+        2944
+      ],
+      "reused": false,
+      "scores": "8b5a236c70000042af4d72719411fd993d27d5b9a8a37b3556e28c939c542f7f"
+    },
+    {
+      "origin": [
+        5696,
+        3008
+      ],
+      "reused": false,
+      "scores": "0b3c2531956fc4e5e39852ec574f902f8e572bde0d74e974b176833670d0ab33"
+    },
+    {
+      "origin": [
+        5696,
+        3072
+      ],
+      "reused": false,
+      "scores": "b2dcfdddc494da618c513869aac2ef02328fbba0a0801d1b7b8805d78fae711b"
+    },
+    {
+      "origin": [
+        5696,
+        3136
+      ],
+      "reused": false,
+      "scores": "6741db883080eedcc8630742899a9034f78989ad6b8f56b50f2476886afb728e"
+    },
+    {
+      "origin": [
+        5696,
+        3200
+      ],
+      "reused": false,
+      "scores": "0a74438ea9b6fadb9f75a0c10d89346f927e41efcc3ed2959a1d95421f62f1c2"
+    },
+    {
+      "origin": [
+        5696,
+        3264
+      ],
+      "reused": false,
+      "scores": "ddd5c52a5c30c87060962c6ad56848dbe2cd0b1ad4901829ff8ed09f2361be7e"
+    },
+    {
+      "origin": [
+        5696,
+        3328
+      ],
+      "reused": false,
+      "scores": "4b4afa3782f895305199a7283af3090291a85128c10f8e388da5bed59ccb15be"
+    },
+    {
+      "origin": [
+        5760,
+        2048
+      ],
+      "reused": true,
+      "scores": "6dfc44ff1ff8cc70d033ba2868be4ce3629563e6083815bf12b3482a630fc775"
+    },
+    {
+      "origin": [
+        5760,
+        2112
+      ],
+      "reused": false,
+      "scores": "2162918faae7e90f50e204e4d219b15cde0a5729f9c8dfbc851b682d6e3e558d"
+    },
+    {
+      "origin": [
+        5760,
+        2176
+      ],
+      "reused": true,
+      "scores": "28602a90aee397110b11a43f0e0968bd7dc8158f80ac15176a722c1eb0dc7933"
+    },
+    {
+      "origin": [
+        5760,
+        2240
+      ],
+      "reused": false,
+      "scores": "aa1dbadc1f0e8b2b8613b6af42baaf617095679cd63f026df39faebb80a6ccb3"
+    },
+    {
+      "origin": [
+        5760,
+        2304
+      ],
+      "reused": true,
+      "scores": "7cab47cb7b02333d99a17202da462d2d5c6847af35cc04c8adeb73fb6b43cfdb"
+    },
+    {
+      "origin": [
+        5760,
+        2368
+      ],
+      "reused": false,
+      "scores": "8a7d438208cecb63590a7bd50b9da0a7d22fe008a063b5682928b2de096cd2b2"
+    },
+    {
+      "origin": [
+        5760,
+        2432
+      ],
+      "reused": true,
+      "scores": "98dfa112a961e2f3f868789a7f9ed0e4c8298e11bebc081cef962156b2e1a6f4"
+    },
+    {
+      "origin": [
+        5760,
+        2496
+      ],
+      "reused": false,
+      "scores": "52014f064c3866b14a7f41b870fa76789c244258ec135001d18ef7f4d84feaa3"
+    },
+    {
+      "origin": [
+        5760,
+        2560
+      ],
+      "reused": true,
+      "scores": "fe0fce82f95dcb8b517794a9f8c0b1227efd8eb151ddd8d31a647d3b9611dd70"
+    },
+    {
+      "origin": [
+        5760,
+        2944
+      ],
+      "reused": true,
+      "scores": "4702276dd25da893ed1515f0d8c0140b424217c040b3e3356bbea4b569547ef7"
+    },
+    {
+      "origin": [
+        5760,
+        3008
+      ],
+      "reused": false,
+      "scores": "997824c848dfc96adbd322a6b646fbe318491aad9f4b3a0ab2f602aa9aa76411"
+    },
+    {
+      "origin": [
+        5760,
+        3072
+      ],
+      "reused": true,
+      "scores": "de47db0ee23c9a138e78a13f853f12677c34db8e4515c8e91ffd2bd9bb4add04"
+    },
+    {
+      "origin": [
+        5760,
+        3136
+      ],
+      "reused": false,
+      "scores": "1d2a81e61e71babe3039b3700b92798bc960500b39ae2aead37fd42c72a352e3"
+    },
+    {
+      "origin": [
+        5760,
+        3200
+      ],
+      "reused": true,
+      "scores": "f349497b9b526e05515ae606ad225e0a1ed369d6b6906e3554f4117eae2d3c6b"
+    },
+    {
+      "origin": [
+        5760,
+        3264
+      ],
+      "reused": false,
+      "scores": "e762a0325668b7716a9ed38469a35411ef33a543036380e38496a2d7e4640538"
+    },
+    {
+      "origin": [
+        5760,
+        3328
+      ],
+      "reused": true,
+      "scores": "d5dffc94ce5bc283085992596673a23f6b1c7555325fb227f45688b1bc9152fe"
+    }
+  ]
+}
