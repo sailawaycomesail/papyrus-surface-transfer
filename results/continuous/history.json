@@ -1,0 +1,81 @@
+{
+  "as_of_utc": "2026-12-25 17:40:24",
+  "flags": {
+    "old_payload": 1,
+    "december_payload": 2,
+    "old_possible_fill": 4,
+    "december_possible_fill": 8,
+    "prior_and_prospective": 16,
+    "validation_and_survey": 32,
+    "earlier_detector_and_examples": 64,
+    "historical_ink": 128
+  },
+  "cases": {
+    "w016": {
+      "shape_zyx": [
+        328,
+        104,
+        104
+      ],
+      "sha256": "94a270bebe61533928ec02831d0f0a68266814e5f6dda55f56b3c8a3f82513e4",
+      "volumes": {
+        "20250728140407": {
+          "roots": 7,
+          "index_files": 549,
+          "range_files": 10288,
+          "missing_shards": 1
+        },
+        "20261223220525": {
+          "roots": 8,
+          "index_files": 579,
+          "range_files": 15598,
+          "missing_shards": 1
+        }
+      },
+      "counts": {
+        "old_payload": 8291,
+        "december_payload": 12616,
+        "old_possible_fill": 266536,
+        "december_possible_fill": 261299,
+        "prior_and_prospective": 9548,
+        "validation_and_survey": 1619,
+        "earlier_detector_and_examples": 597,
+        "historical_ink": 4760,
+        "either_payload": 12625,
+        "any_history": 293716
+      }
+    },
+    "46527": {
+      "shape_zyx": [
+        313,
+        91,
+        91
+      ],
+      "sha256": "40360f747e655411a3c683df560d6469283763b5d72e0e9992b4524f2b7a09c9",
+      "volumes": {
+        "20250804134230": {
+          "roots": 5,
+          "index_files": 340,
+          "range_files": 3983
+        },
+        "20261223201937": {
+          "roots": 6,
+          "index_files": 357,
+          "range_files": 6506
+        }
+      },
+      "counts": {
+        "old_payload": 3249,
+        "december_payload": 5173,
+        "old_possible_fill": 216187,
+        "december_possible_fill": 203037,
+        "prior_and_prospective": 4543,
+        "validation_and_survey": 554,
+        "earlier_detector_and_examples": 516,
+        "historical_ink": 0,
+        "either_payload": 5173,
+        "any_history": 237906
+      }
+    }
+  }
+}

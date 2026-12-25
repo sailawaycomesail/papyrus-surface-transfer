@@ -1,0 +1,156 @@
+{
+  "villa_commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+  "infer_sha256": "32d1fcb5900a38a10103e6162e8dd8a97d9ab0f2f791e8e251fcdbaa55285522",
+  "torch": "2.6.0+cpu",
+  "numpy": "2.5.5",
+  "shape": [
+    257,
+    323
+  ],
+  "roi": [
+    88,
+    199,
+    132,
+    314
+  ],
+  "fixtures": {
+    "ramp": {
+      "windows": 20,
+      "logits": "40e160f151cfd09511ce74c975429d1a0b40b6d359115f651b381ff7f86732de",
+      "full": {
+        "window": "4733c824a2daffd50af0cbcc91a203de0412f2335c49eb7191900b8c352e366f",
+        "numerator": "14df5f1bad3eedca537c6855735bd3f55490c1fefa947ce72d0da72ba7f6d8f3",
+        "weight": "004d684fb334422915816ca47f5f94636e5faee0b4f70a9132755ac7954b09d5",
+        "uint8": "8a498ad0a9c32ca416e3d3502370fff113f9128cd7391de903cb675d2b69a7a5"
+      },
+      "roi": {
+        "window": "4733c824a2daffd50af0cbcc91a203de0412f2335c49eb7191900b8c352e366f",
+        "numerator": "30a6546c55f4b26690226b9c09d630267e370de3092db8b0e7b0ef443bd70698",
+        "weight": "048271fe2e0da5b0b576c0216f66878e9fdfadcd149ea53a90db777c573cc3a4",
+        "uint8": "355fda7af8dc31514e28062718a7aab3941ebbe8d6d632cb78521c1e5db72d48"
+      },
+      "positive_weight_pixels": 78796,
+      "probe_yx_uint8": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          127,
+          1
+        ],
+        [
+          63,
+          64,
+          166
+        ],
+        [
+          127,
+          128,
+          87
+        ],
+        [
+          128,
+          192,
+          105
+        ],
+        [
+          128,
+          194,
+          100
+        ],
+        [
+          129,
+          195,
+          102
+        ],
+        [
+          170,
+          207,
+          143
+        ],
+        [
+          171,
+          207,
+          0
+        ],
+        [
+          256,
+          322,
+          247
+        ]
+      ]
+    },
+    "seed": {
+      "windows": 20,
+      "logits": "591ef355f981676edfeb51717d9420f372aa6a1c2a9f2a59d778d6b7a24162d1",
+      "full": {
+        "window": "4733c824a2daffd50af0cbcc91a203de0412f2335c49eb7191900b8c352e366f",
+        "numerator": "22e7b6c93653ab3b8ae7e073ae9d260a083e30ceab5b8432b1b0a892ebf4de1c",
+        "weight": "004d684fb334422915816ca47f5f94636e5faee0b4f70a9132755ac7954b09d5",
+        "uint8": "fa184adff0086f99cada336d5e1631cf33806527f1f6ccb439a578e9b99665fd"
+      },
+      "roi": {
+        "window": "4733c824a2daffd50af0cbcc91a203de0412f2335c49eb7191900b8c352e366f",
+        "numerator": "c5171564e4acf4bf60ab84def36efdffb39e87238644e66ac7d83f5518b03174",
+        "weight": "048271fe2e0da5b0b576c0216f66878e9fdfadcd149ea53a90db777c573cc3a4",
+        "uint8": "773b74ec04acccba2ccf2f4613cf27809c3a7bbe71cb609e5cfb95e081057571"
+      },
+      "positive_weight_pixels": 78796,
+      "probe_yx_uint8": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          127,
+          97
+        ],
+        [
+          63,
+          64,
+          11
+        ],
+        [
+          127,
+          128,
+          249
+        ],
+        [
+          128,
+          192,
+          185
+        ],
+        [
+          128,
+          194,
+          12
+        ],
+        [
+          129,
+          195,
+          114
+        ],
+        [
+          170,
+          207,
+          119
+        ],
+        [
+          171,
+          207,
+          0
+        ],
+        [
+          256,
+          322,
+          93
+        ]
+      ]
+    }
+  }
+}
