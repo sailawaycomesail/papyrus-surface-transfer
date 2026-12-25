@@ -2,11 +2,17 @@
 
 A surface traced in one reconstruction can miss its sheet by tens of voxels in another reconstruction of the same scan. This project moves the surface into the new volume while preserving its UV layout. Researchers can **load 94 existing surfaces on five scrolls**, convert another grid on any of **13 scan pairs**, or work with five historical grids matched to their original ink annotations.
 
-[Download the grids](USAGE.md#download-a-scroll) · [Inspect the surface comparisons](DEMO.md) · [Try the labeled crops](LABELS.md) · [Review the measurements](VALIDATION.md)
+[Get the grids](USAGE.md#download-a-scroll) · [Find a complete patch](INSPECTION.md) · [Render a TIFF](RENDER.md) · [Inspect 2,873 CT sites](PROSPECTIVE.md) · [Try the labeled crops](LABELS.md)
 
 ![Papyrus fibers and cross sections in the original reconstruction, at unchanged coordinates and after transfer on three scrolls](results/demo/overview.png)
 
 The same source patches appear in each column, sampled at their respective coordinates. [Full-resolution plates](DEMO.md) add axial, affine and smooth alternatives, orthogonal sections and the corresponding XY planes. [Download the offline comparison](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.0.0/results/compare.html) and open the saved HTML file in a browser to move the divider, swap models and inspect the layers. GitHub may show the HTML source if you open it directly.
+
+## Inspect a transfer before tracing
+
+1. [Download a 21-layer TIFF](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.1.0/results/render/PHerc0211/stack.tif) or [preview the depth section](results/render/PHerc0211/preview.png). Page 11 follows the transferred surface on PHerc0211. Step through the surrounding layers to see nearby structure.
+2. Use the [offline atlas](INSPECTION.md) to find a square without holes or sharp local turns. A 24 × 24 control-cell square passes the geometric and coverage checks on 90 of 94 grids. The other four require smaller windows.
+3. Check [the evidence for the coverage rule](PROSPECTIVE.md). On 2,215 new primary sites, **1,814 of 1,818** sites kept by the strict mask passed a two-way CT check within two voxels. The mask also discarded **221 sites that passed**. A large part of the apparent gain comes from excluding blank regions. The [offline CT browser](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.1.0/results/prospective/inspect.html) includes every primary site and 658 extra checks. Save the HTML file locally before opening it.
 
 ## What improved?
 
@@ -15,10 +21,11 @@ The same source patches appear in each column, sampled at their respective coord
 | Can we improve our initial affine transfers? | Median error fell **0.771 → 0.378 voxels** on 2,944 accepted matches near 75 surfaces. All 57 grids where the model changed improved their medians. The other 18 retained the affine. | [3,000 planned sites](VALIDATION.md) |
 | How do the new fits compare with published work? | On ten other scans, median error fell **0.460 → 0.344 voxels** over 540 held-out CT landmarks. Two scan medians worsened and one gain was below 0.001 voxel. The 95th percentile improved on all ten. | [Comparison with the published transforms](EXPANSION.md) |
 | Does that advantage carry over to actual surfaces on those ten scans? | On the two with qualifying grids, **10 medians improved and 9 worsened**. Only 542 of 760 locations had usable matches. | [Coverage and failures](VALIDATION.md#19-additional-grids) |
+| What happens to the texture on the actual surface? | On 1,851 measurable pairs of 19 × 19 surface patches, median CT correlation rose **0.039 → 0.904** from unchanged to transferred coordinates. The other 364 primary sites lacked a paired measurement. | [New surface measurements](PROSPECTIVE.md#what-the-ct-measured) |
 | Can the community software read the output? | Villa's native CPU reader verified **94 grids and 7,496,586 valid vertices**. Its registration code also loaded and evaluated all 20 exports for the ten additional pairs. | [Grid readback](DEMO.md#native-villa-compatibility) · [Transform checks](results/expansion/villa_check.json) |
 | Does alignment improve ink prediction? | Median CT correlation rose **0.290 → 0.914** on 40 PHerc0139 tiles. Mean held-out segment average precision fell **0.391 → 0.369** with a weak classifier. We found no evidence of improved ink detection. | [Ink experiment](INK.md) · [Frozen-model check](LABELS.md) |
 
-Error here is distance to a local automatic CT match. The tests use different locations and baselines. They cannot establish sheet identity everywhere. On one PHerc1447 grid, two ostensibly usable matches disagreed with both methods by about 50 voxels. The [coverage filter](COVERAGE.md) helps identify regions to inspect or omit. No new text is claimed.
+Error here is distance to a local automatic CT match. The tests use different locations and baselines. They cannot establish sheet identity everywhere. On one PHerc1447 grid, two ostensibly usable matches disagreed with both methods by about 50 voxels. A [mask-edge experiment](FAILURE.md) shows why the automatic search can fail there. The [coverage filter](COVERAGE.md) helps identify regions to inspect or omit. No new text is claimed.
 
 ## Start with one surface
 

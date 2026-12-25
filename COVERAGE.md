@@ -2,6 +2,8 @@
 
 This optional filter keeps **6,586,167 of 7,496,586 mapped vertices (87.86%)** across the five [selected archives](results/selected/). It removes 910,419 vertices that require extrapolating beyond the fitted landmarks or lack coarse CT signal. The output preserves the UV lattice and the coordinates of every retained vertex. The original ZIPs stay untouched.
 
+The [prospective study](PROSPECTIVE.md) tested this frozen rule on 2,215 additional primary sites. It retained 1,814 passing sites and four failures, while excluding 221 passing sites. For connected areas, the [offline atlas](INSPECTION.md) also checks cells, holes and local turns.
+
 ## Export a separate directory
 
 Use the [project Python environment](USAGE.md#install). Choose a new output directory. The ZIPs and the 94 precomputed masks are included, so exporting needs no network, source grids, CT cache or account.
@@ -40,7 +42,7 @@ The output keeps code 15. Code 0 denotes an existing hole. The script preserves 
 
 ## Known failure and retrospective coverage
 
-**PHerc1447, segment 20250502180708, needs particular care.** Of 40 pre-existing CT probes, only four passed the automatic match criterion. Two of those yielded distances of **52.30 and 48.19 voxels** between the selected transform and local matches. The exact cause is unresolved. Each of those two probes was outside the training hull. The filter excludes all 40 locations on this grid. Just 137 of its 11,037 mapped vertices survive, so treat the sparse remainder as unverified.
+**PHerc1447, segment 20250502180708, needs particular care.** Of 40 pre-existing CT probes, only four passed the automatic match criterion. Two of those yielded distances of **52.30 and 48.19 voxels** between the selected transform and local matches. A [retrospective texture experiment](FAILURE.md) implicates a shared mask edge. The correct papyrus layer remains unresolved. Each of those two probes was outside the training hull. The filter excludes all 40 locations on this grid. Just 137 of its 11,037 mapped vertices survive, so treat the sparse remainder as unverified.
 
 This is a **retrospective coverage analysis**. The archived probe results were already known when this filter was added. The mask builder uses training geometry and coarse scan values only. A separate [retrospective join](results/coverage/retrospective.json) looks up each previously sampled UV coordinate in its finished mask. Of 3,760 archived sites, 3,060 survive. Of these, 3,058 had passed the original automatic match criterion, including two with distances greater than two voxels. The 700 excluded sites include 428 previously accepted matches. Such counts describe the tradeoff on the existing sample. They cannot establish future performance or certify the retained surfaces.
 

@@ -1,0 +1,127 @@
+{
+  "format_version": 1,
+  "sample": "PHerc0211",
+  "segment": "20261028201525",
+  "target": "20261223201402",
+  "scan_id": "20250720140115",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0211/volumes/20261223201402-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+  "level": 0,
+  "voxel_pitch_um": 9.362,
+  "selected_model": "smooth",
+  "directory": "20261028201525-smooth-on-20261223201402.tifxyz",
+  "grid_file_sha256": {
+    "meta.json": "9578fcb5a6a1b8854d392d5ae8ed7462723bbcd74b500ca9e0d8034d86047e11",
+    "x.tif": "3841f580d1de3f0922b66185a6df00c1fd09d5edee19711db0b0fd8bc6a64536",
+    "y.tif": "963bc201ca0b632a740adc97d88ffb5968183e9abb790fc3321b1708b1261575",
+    "z.tif": "4f752724e56f72c51012dd15b8166529a0ad048a3e930f2c503b8744306b01b5"
+  },
+  "mask_sha256": "b6e3006d671e62d307eb9d93ad6bc72d02359a6b7f1b9f31d1605ab11ffb64d1",
+  "center_rc": [
+    43,
+    146
+  ],
+  "controls_rc_half_open": [
+    [
+      39,
+      142
+    ],
+    [
+      48,
+      151
+    ]
+  ],
+  "scale_xy": [
+    0.05,
+    0.05
+  ],
+  "center_voxel_xyz": [
+    3238.880615234375,
+    4038.781982421875,
+    8487.43359375
+  ],
+  "shape_drc": [
+    21,
+    128,
+    128
+  ],
+  "array": "float32 depth,row,column, native CT intensity",
+  "offset_voxels": [
+    -10.0,
+    -9.0,
+    -8.0,
+    -7.0,
+    -6.0,
+    -5.0,
+    -4.0,
+    -3.0,
+    -2.0,
+    -1.0,
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0
+  ],
+  "zero_layer": 10,
+  "uv_rule": "grid_rc = center_rc + ([row,col] + 0.5 - size/2) * [scale_y,scale_x]",
+  "normal": "unit(column tangent cross row tangent), finite differences on interpolated XYZ",
+  "sampling": "bilinear control surface, trilinear level-0 CT at xyz + offset * normal",
+  "envelope": {
+    "first_voxel_zyx": [
+      8416,
+      4013,
+      3169
+    ],
+    "last_voxel_zyx": [
+      8556,
+      4071,
+      3304
+    ],
+    "max_chunks": 18
+  },
+  "license": "CC BY-NC 4.0, Vesuvius Challenge. See DATA.md. https://creativecommons.org/licenses/by-nc/4.0/",
+  "chunk_sha256_zyx": {
+    "131,62,49": "28d335e7df75b5690a2e321238d640cf304022713546929d9fecdc87e3fa4a95",
+    "131,62,50": "f3a39c937e633a90df131b375bf428fb875189c61c8b178cdfa7d4df4c432367",
+    "131,63,49": "80b3cdf3e28c14391546d6539a425ef3fb073c4513374dc9fd48d645ea30d8c2",
+    "131,63,50": "4854773ce97b46cb75b47c2f65a41a738529558e22d3cd2897d863fc1b8159b0",
+    "131,63,51": "19d65477ede7857cf009c5e5e1d737da8b9ed710802f9f826ee183ae23c67528",
+    "132,62,49": "60b0afbed27c04ee481edc89d76268e0bd643254a83d8e997a942c955c98e1c2",
+    "132,62,50": "9ece5b02e70f0e0555c50414a8150131b6b913c9a67232f4481286697cb118d8",
+    "132,63,49": "43e5505df55d5649cb2cbb10fea970548c2ba54a6b626896be0632e9d6f648f5",
+    "132,63,50": "44cdc37143b5cfe4328e44420fd99c20058f2f114acdfd364db2aea01a717441",
+    "132,63,51": "cd6de90cfb1c0f85c16bcc8f1c84fd6c405e5119c09a3605367a7a6b75e83020",
+    "133,62,49": "6850ea5c1f85b49a72921403578669accab3433a9d78106a3889205f6331a129",
+    "133,62,50": "70c915f030d05a608b9f9c1b3ede6c72bc42724219b7688233d153f37b71da2f",
+    "133,63,49": "337f50cb65a8b8c80ca475e08c9aa5a4da1331c6b1e4d012b5afca3a9045ba7e",
+    "133,63,50": "2586ee7d031bf08f880374b3a5660ea5a5f8d613326996247d39c9e0ebe67c03",
+    "133,63,51": "094fc4935b8bbcd18e56d1c2faaba96db65a8f8bd3b9a5a9f61de70c4824f7dc"
+  },
+  "study_overlap": {
+    "validation": {
+      "plan_sha256": "171a3a3d70b1558a5f2b812a2cd3da697c31f52d893699c0f14978d911b815f9",
+      "shared_chunks_zyx": []
+    },
+    "prospective": {
+      "plan_sha256": "6964f7997dc35bdbdc908737ae3338a31ffb2fabfeea3e60e4f9b410bad4fa68",
+      "shared_chunks_zyx": []
+    }
+  },
+  "nonzero_fraction": 1.0,
+  "stack_float32_le_sha256": "c54bebdf705192205fc858b9dab1802bd645f46051508a4f4051d816e46da176",
+  "preview_window": [
+    13.852067337036134,
+    183.79168182373044
+  ],
+  "files_sha256": {
+    "stack.tif": "1a7ac1cd3c379fe40bc404d7ee0a40ae84300d26261b7c631db7af526ed62fa3",
+    "surface.npz": "b91652118126d837189e8805ad62ce04a4f4021e69853f20e4d2097cc6365a4e",
+    "preview.png": "0deb5f49436f5f7a0d7402cd9f922af82f814fd23a8a944c30aa26ec77825918"
+  }
+}

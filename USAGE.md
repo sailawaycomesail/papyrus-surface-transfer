@@ -18,7 +18,7 @@ Each ZIP contains TIFXYZ directories, a manifest of source paths and checksums, 
 
 ## Install
 
-For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.0.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.0.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
+For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.1.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.1.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
 
 ```sh
 uv venv --python 3.14 .venv
@@ -30,6 +30,17 @@ python transfer.py list
 ```
 
 ## Pick a workflow
+
+**Find a patch and sample its layers.** The [atlas](INSPECTION.md), the patch plan and verification of the supplied [example stack](RENDER.md) all work offline. Run the last command to fetch only the CT chunks needed to render your own copy. Use a new output directory.
+
+```sh
+python inspect_surface.py PHerc0211 20261028201525 --at 43 146 --cells 8 --html my-atlas.html
+python render_patch.py plan PHerc0211 20261028201525 43 146
+python render_patch.py verify results/render/PHerc0211 --atlas
+python render_patch.py render PHerc0211 20261028201525 43 146 my-stack
+```
+
+**Audit local matches.** Open `results/prospective/inspect.html` in a browser. Choose PHerc0139 and enter index 529 to see a retained site just beyond the two-voxel threshold. Run `python coverage_score.py` offline to rebuild and compare the [numerical results](PROSPECTIVE.md).
 
 **Restrict the supplied grids.** This offline command writes a new folder. It keeps only non-hole vertices within the training hull where both coarsened CT volumes have signal. It can discard good geometry. Warnings indicate limited support.
 
@@ -64,11 +75,12 @@ The first three smooth candidates use SciPy's radial basis interpolator. Their a
 
 ## Reproduce from public data
 
-Use a separate copy of the repository. Some commands write to `results/`. The core scan caches for this release occupied about 4 GiB here, in addition to the environment, source grids and optional render caches. Network requests read public objects anonymously. Each section below lists its specific commands and inputs.
+Use a separate copy of the repository. Some commands write to `results/`. The original scan caches occupied about 4 GiB here and the prospective study added about 2.1 GiB, in addition to the environment, source grids and optional render caches. Network requests read public objects anonymously. Each section below lists its specific commands and inputs.
 
 1. Reproduce the [original affine registrations](AFFINE.md) and [smooth check](REFINEMENT.md), then the [ten additional pairs](EXPANSION.md).
 2. Run `python bundles.py` to regenerate the five ZIPs from the two pinned grid manifests. Read back each file, compare orientation and inspect [native Villa compatibility](DEMO.md).
 3. Recreate the [3,760-site validation](VALIDATION.md) and [conservative masks](COVERAGE.md).
 4. Recreate the [native label experiment](INK.md) and [paired crops](LABELS.md).
+5. Replay the [two-way CT study](PROSPECTIVE.md#reproduce), [mask-edge experiment](FAILURE.md), [control window checks](INSPECTION.md) and [depth stacks](RENDER.md).
 
 The [data terms and credits](DATA.md) apply to every scan-derived file.

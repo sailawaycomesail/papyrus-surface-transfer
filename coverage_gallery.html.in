@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Inspect the CT matches · Papyrus surface transfer</title>
+<style>
+:root{color-scheme:light;--ink:#152c32;--muted:#496264;--green:#0e635c;--paper:#f8f7f0;--rule:#bfcbc4;--alert:#923b16;--amber:#ffc04b}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 system-ui,sans-serif}
+main{width:min(1150px,94%);margin:0 auto 2rem}
+.top,.tools,.nav,.header,.pair,.state{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.top{padding:18px 0 12px;border-bottom:2px solid var(--ink);letter-spacing:.12em;font-weight:750;text-transform:uppercase;font-size:12px}
+.top span:last-child{color:var(--green);letter-spacing:0}
+h1{font:normal clamp(29px,4vw,49px)/1.12 Georgia,serif;letter-spacing:-.025em;margin:24px 0 8px}
+h2{font:normal 26px/1.25 Georgia,serif;margin:0}
+p{margin:.35em 0 .7em}
+small,.meta,.hint,footer{color:var(--muted);font-size:14px}
+a{color:var(--green);text-underline-offset:3px}
+.filters{display:grid;grid-template-columns:1fr 1.28fr 1fr 1.25fr 1.18fr;gap:13px;margin:21px 0 12px}
+label{font-size:13px;font-weight:650;display:block}
+button,select{font:inherit;color:var(--ink);background:#fffef9;border-radius:6px;border:1px solid #9dafaa;padding:.62em .78em;min-height:42px;cursor:pointer}
+select{font-size:15px;display:block;width:100%;margin-top:5px;min-width:0;text-overflow:ellipsis}
+button:hover{background:#e2efea}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #b57924;outline-offset:3px}
+button:disabled{cursor:default;opacity:.5}
+.nav{padding:4px 0 15px;border-bottom:1px solid var(--rule);margin-bottom:18px}
+.nav strong{font-variant-numeric:tabular-nums;font-size:16px}
+.nav button,.tools button{font-size:14px;font-weight:600}
+#next{background:var(--green);color:white;border-color:var(--green)}
+#reset{background:transparent;border-color:transparent;text-decoration:underline;text-underline-offset:4px}
+.content{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(280px,1fr);gap:26px}
+.gallery{min-width:0}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:3px 0 8px}
+.col{font-size:15px;font-weight:740;line-height:1.25;overflow-wrap:anywhere}
+.col small{display:block;font-weight:400;margin-top:4px;font-size:13px}
+.views{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.frame{position:relative;aspect-ratio:1;background:#1f2728;overflow:hidden}
+.frame:after,.frame:before{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none}
+.frame:after{border:1px solid var(--amber);border-radius:50%;width:11%;height:11%;box-shadow:0 0 0 1px #161d1c77}
+.frame:before{background:var(--amber);border-radius:50%;height:3px;width:3px}
+.hideGuide .frame:before,.hideGuide .frame:after{display:none}
+canvas{display:block;width:100%;height:100%;image-rendering:pixelated}
+.xy{font:600 11px/1.4 system-ui;position:absolute;left:5px;bottom:5px;background:#162726db;color:#fff;padding:2px 5px;border-radius:3px}
+.tools{margin:9px 0}
+.tools label{display:flex;align-items:center;gap:7px}
+input{accent-color:var(--green);margin:0}
+input[type=checkbox]{width:17px;height:17px}
+#contrast{width:106px}
+.result{border-top:2px solid var(--ink);padding-top:12px}
+#outcome{color:var(--green);font-size:17px;display:block;font-weight:730}
+#outcome.fail{color:var(--alert)}
+.state{font-weight:700;margin:10px 0}
+.code{font:500 13px/1.4 ui-monospace,monospace;background:#eeede4;padding:3px 6px;border-radius:4px}
+aside p{font-size:14px;color:var(--muted)}
+#where{margin:5px 0 13px;font-size:14px}
+dl{margin:.75em 0 1em}
+dl div{display:flex;gap:12px;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--rule)}
+dt{font-size:14px;color:var(--muted)}
+dd{margin:0;font-variant-numeric:tabular-nums;font-weight:640;font-size:14px;text-align:right}
+.coords{font:14px/1.5 ui-monospace,monospace;word-break:normal;margin-bottom:.65em;display:block}
+#empty{margin:28px 0 90px;max-width:540px}
+[hidden]{display:none!important}
+details{border-top:1px solid var(--rule);margin-top:16px;padding:12px 0}
+details p{max-width:90ch}
+summary{color:var(--green);font-weight:700;cursor:pointer}
+footer{border-top:1px solid var(--rule);padding-top:16px}
+@media(max-width:880px){.content{grid-template-columns:1fr}.filters{grid-template-columns:repeat(3,minmax(0,1fr))}.result{display:grid;grid-template-columns:1fr 1fr;gap:24px}}
+@media(max-width:590px){main{width:93%}.top{font-size:10px;padding:12px 0 10px;gap:4px}.top span:last-child{font-size:11px}.filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:15px}.filters label:nth-child(2){grid-area:3/1/4/3}.nav{gap:9px;margin-bottom:11px}.nav strong{font-size:14px}.nav .pair{gap:7px}.nav .pair:last-child{width:100%;justify-content:space-between}.nav .pair:last-child button{min-height:30px;padding:3px 6px;font-size:13px}.cols,.views{gap:3px}.col{font-size:13px}.col small{font-size:12px}.xy{font-size:10px;bottom:3px;left:3px}.tools{gap:8px}.tools label{font-size:12px}.result{display:block}h1{margin-top:17px}.hint{font-size:13px}select{padding:.5em;font-size:16px}.content{gap:13px}.result>div+div{margin-top:16px}.tools a{font-size:13px}#contrast{width:80px}}
+#jump{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0}
+#siteNumber{width:86px;font:16px ui-monospace,monospace;border:1px solid #9dafaa;color:var(--ink);background:#fffef9;min-height:38px;padding:5px;border-radius:5px}
+#jump button{min-height:38px;padding:.4em .8em;font-size:14px}
+#goError{color:var(--alert);font-size:13px}
+</style>
+</head>
+<body><main>
+<div class="top"><span>Papyrus surface transfer</span><span id="total"></span></div>
+<h1>Inspect the CT matches</h1>
+<p class="hint">Compare the source vertex with two positions in the December scan. The gold marker follows the point being sampled.</p>
+<div class="filters">
+<label>Scroll<select id="sample"></select></label>
+<label>Surface<select id="segment"></select></label>
+<label>Draw<select id="arm"><option value="primary">Primary</option><option value="extra">Extra checks</option><option value="any">All sites</option></select></label>
+<label>Coverage<select id="screen"><option value="any">All areas</option><option value="strict">Kept</option><option value="lost">Excluded</option><option value="outside">Signal outside hull</option><option value="missing">Missing signal</option></select></label>
+<label>CT check<select id="gate"><option value="any">All results</option><option value="pass">Passed</option><option value="fail">Failed</option><option value="distant">Over 2 voxels</option></select></label>
+</div>
+<div class="nav"><div class="pair"><button id="prev" aria-label="Previous site">← Back</button><strong id="position" aria-live="polite"></strong><button id="next" aria-label="Next site">Next →</button></div><div class="pair"><button id="difficult">Inspect sparse PHerc1447</button><button id="reset">Reset filters</button></div></div>
+<form id="jump"><label for="siteNumber">Plan index on this scroll</label><input id="siteNumber" type="number" min="0" step="1" required inputmode="numeric"><button type="submit">Go to site</button><span id="goError" role="status"></span></form>
+<div id="empty" hidden>No sites match these filters. Choose another coverage or CT check, or reset the filters.</div>
+<div class="content" id="content">
+<div class="gallery">
+<div class="cols"><div class="col">Source CT<small>Original XYZ</small></div><div class="col">December<small>Original XYZ</small></div><div class="col">December<small>Moved XYZ</small></div></div>
+<div class="views" id="views"></div>
+<div class="tools"><label><input type="checkbox" id="guide" checked> Marker</label><label>Contrast<input type="range" id="contrast" min="50" max="320" value="100" step="5"></label><a id="download" download>Save six crops</a></div>
+<p class="hint">Top row, XY. Bottom row, XZ. Each cut is 37 × 37 native voxels, sampled through the actual grid vertex. Both images in a column share a centre. Black may indicate missing data. The image download preserves the original 8-bit grayscale.</p>
+</div>
+<aside class="result">
+<div>
+<h2 id="name"></h2><div class="meta" id="where"></div>
+<strong id="outcome"></strong><p id="why"></p>
+<div class="state"><span id="support"></span><span id="flag" class="code"></span></div>
+<p id="interpret"></p>
+<dl><div><dt>Forward peak</dt><dd id="peak"></dd></div><div><dt>Reverse peak</dt><dd id="reverse"></dd></div><div><dt>Return distance</dt><dd id="cycle"></dd></div><div><dt>Map to forward peak</dt><dd id="error"></dd></div><div><dt>Cube NCC · original → moved</dt><dd id="cube"></dd></div><div><dt>Surface NCC · original → moved</dt><dd id="uv"></dd></div></dl>
+</div>
+<div>
+<small id="old"></small><span id="oldpoint" class="coords"></span>
+<small id="new"></small><span id="newpoint" class="coords"></span>
+<p id="key"></p><p id="sparse"></p>
+<p>Distances are in voxels. A dash indicates an unavailable measurement. A pass alone cannot establish that this is the right sheet.</p>
+</div></aside></div>
+<details><summary>What counts as a pass?</summary>
+<p>The search uses a filtered 40³ volume near the source vertex. Both directions must find interior correlation peaks of at least 0.60. The return peak must lie within 1.5 voxels of the starting centre and the forward peak within 2 voxels of the predicted block centre. That centre can differ by up to 10 voxels per axis from the marked vertex. Texture scores use the vertex itself. NCC means normalized cross-correlation. “Over 2 voxels” shows all qualifying forward peaks that far from the prediction, including failures of the reverse check.</p>
+<p>The strict coverage mask requires both scans to have coarse signal and the source vertex to lie inside the convex hull of the training landmarks. Extra samples deliberately emphasize two types of excluded area. Use only the primary draw to estimate rates. The site number is the zero-based index in the scroll's archived plan.</p>
+</details>
+<footer>CT and surfaces by <a href="https://scrollprize.org/data">Vesuvius Challenge contributors</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> · Trilinearly sampled and rounded to grayscale. <a href="https://github.com/sailawaycomesail/papyrus-surface-transfer/blob/v2.1.0/PROSPECTIVE.md">Methods and credits</a></footer>
+</main>
+<script>
+const sites=/*DATA*/[];
+const el=id=>document.getElementById(id), sample=el('sample'), segment=el('segment'), arm=el('arm'), screenSelect=el('screen'), gate=el('gate');
+const uniq=a=>Array.from(new Set(a)).sort(), names=uniq(sites.map(r=>r.sample));
+for(const s of names)sample.add(new Option(s,s));
+const views=el('views'), canvases=[];
+for(let q=0;q<6;q++){
+ const item=document.createElement('div'), c=document.createElement('canvas'), tag=document.createElement('span');
+ item.className='frame';c.width=c.height=37;tag.className='xy';tag.textContent=q<3?'XY':'XZ';item.append(c,tag);views.append(item);canvases.push(c)
+}
+el('total').textContent=sites.length.toLocaleString('en-US')+' sites · '+names.length+' scrolls';
+let matches=[], at=0, serial=0;
+const fmt=x=>x==null?'—':x.toFixed(3);
+function segments(){
+ segment.replaceChildren(new Option('All surfaces','any'));
+ for(const s of uniq(sites.filter(r=>r.sample===sample.value).map(r=>r.segment)))segment.add(new Option(s,s));
+}
+function screenOK(r){
+ const k=screenSelect.value;
+ return k==='any'||(k==='strict'&&r.flags===15)||(k==='lost'&&r.flags!==15)||(k==='outside'&&r.flags===13)||(k==='missing'&&(r.flags&12)!==12);
+}
+function gateOK(r){
+ const k=gate.value;return k==='any'||(k==='pass'&&r.supported)||(k==='fail'&&!r.supported)||(k==='distant'&&r.forward&&r.error>2)
+}
+function filter(){
+ matches=sites.filter(r=>r.sample===sample.value&&(segment.value==='any'||r.segment===segment.value)&&(arm.value==='any'||(arm.value==='extra'?r.arm!=='primary':r.arm==='primary'))&&screenOK(r)&&gateOK(r));
+ at=0;show();
+}
+function show(){
+ const token=++serial, n=matches.length;
+ el('goError').textContent='';
+ el('siteNumber').max=sites.filter(r=>r.sample===sample.value).length-1;
+ el('siteNumber').value=n?matches[at].index:'';
+ el('content').hidden=!n;el('empty').hidden=!!n;
+ el('position').textContent=n?(at+1)+' of '+n:'0 sites';
+ el('prev').disabled=el('next').disabled=n<2;
+ if(!n)return;
+ const r=matches[at];
+ const png='data:image/png;base64,'+r.png;
+ const img=new Image();
+ img.onload=()=>{if(token!==serial)return;canvases.forEach((c,i)=>{c.getContext('2d').drawImage(img,(i%3)*37,Math.floor(i/3)*37,37,37,0,0,37,37)});views.dataset.site=r.sample+'-'+r.index}
+ img.src=png;
+ el('download').href=png;el('download').download=r.sample+'-site-'+r.index+'.png';
+ el('name').textContent=r.sample+' · '+r.index;
+ el('where').textContent=r.segment+' · Row '+r.rc[0]+', column '+r.rc[1];
+ el('outcome').textContent=r.supported?'Passed the CT check':'Failed the CT check';
+ el('outcome').className=r.supported?'':'fail';
+ el('why').textContent=!r.forward?'The forward search had a weak or boundary peak.':!r.reciprocal?'The reverse search failed the return check.':r.supported?'The return check passed and the prediction lies within two voxels of the peak.':'The prediction is more than two voxels from the reciprocal match.';
+ el('support').textContent=r.flags===15?'Kept by mask':'Excluded by mask';
+ el('flag').textContent='Code '+r.flags;
+ const reasons=[];
+ if(!(r.flags&2))reasons.push('outside the training hull');
+ if(!(r.flags&4))reasons.push('no coarse source signal');
+ if(!(r.flags&8))reasons.push('no coarse target signal');
+ el('interpret').textContent=reasons.length?reasons.join(' · '):'Inside the training hull with coarse signal in both scans.';
+ el('peak').textContent=fmt(r.peak);el('reverse').textContent=fmt(r.reverse_peak);el('cycle').textContent=fmt(r.closure);el('error').textContent=fmt(r.error);
+ el('cube').textContent=fmt(r.cube_unchanged)+' → '+fmt(r.cube_selected);el('uv').textContent=fmt(r.uv_unchanged)+' → '+fmt(r.uv_selected);
+ el('old').textContent='Source XYZ · '+r.old_id;el('new').textContent='Moved XYZ · '+r.new_id+' · '+r.method;
+ el('oldpoint').textContent=r.source.map(v=>v.toFixed(2)).join(', ');el('newpoint').textContent=r.selected.map(v=>v.toFixed(2)).join(', ');
+ el('sparse').textContent=r.possible_blank?'Possible earlier access to a blank cell. The sensitivity analysis omits such sites.':'';
+ el('key').textContent=(r.arm==='primary'?'Primary sample':'Extra sample')+' · Plan index '+r.index;
+}
+function reset(){
+ sample.value=names.includes('PHerc0211')?'PHerc0211':names[0];segments();arm.value='primary';gate.value=screenSelect.value='any';filter();
+}
+sample.onchange=()=>{segments();filter()};
+for(const s of [segment,arm,screenSelect,gate])s.onchange=filter;
+function step(dir){if(matches.length){at=(at+dir+matches.length)%matches.length;show()}}
+el('prev').onclick=()=>step(-1);el('next').onclick=()=>step(1);
+el('guide').onchange=()=>views.classList.toggle('hideGuide',!el('guide').checked);
+el('contrast').oninput=()=>{for(const c of canvases)c.style.filter='contrast('+el('contrast').value+'%)'};
+el('reset').onclick=reset;
+el('difficult').onclick=()=>{reset();sample.value='PHerc1447';segments();segment.value='20250502180708';filter()};
+document.onkeydown=e=>{if(['INPUT','SELECT','BUTTON'].includes(e.target.tagName))return;if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)};
+function jumpTo(name,index){
+ const k=sites.find(r=>r.sample===name&&r.index===index);
+ if(!k){el('goError').textContent='Unknown site on this scroll.';return}
+ sample.value=name;segments();arm.value='any';gate.value=screenSelect.value='any';filter();
+ at=matches.findIndex(r=>r.index===index);show();
+}
+el('jump').onsubmit=e=>{e.preventDefault();jumpTo(sample.value,Number(el('siteNumber').value))};
+if(names.length)reset();
+const link=location.hash.match(/^#(PHerc[0-9A-Z]+)-(\d+)$/);
+if(link)jumpTo(link[1],Number(link[2]));
+</script></body></html>

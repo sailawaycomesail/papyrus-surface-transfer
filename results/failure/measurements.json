@@ -1,0 +1,284 @@
+{
+  "sample": "PHerc1447",
+  "segment": "20250502180708",
+  "source": "20250521151220",
+  "target": "20261223155235",
+  "attribution": "Vesuvius Challenge CT data and derived crops, CC BY-NC 4.0. See DATA.md.",
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "voxel_pitch_um": 8.64,
+  "template_shape_zyx": [
+    40,
+    40,
+    40
+  ],
+  "vertex_shape_zyx": [
+    19,
+    19,
+    19
+  ],
+  "array_sha256": {
+    "source": "1a1ebccfd1d895d98570081ae4a3e786c480132950d98460d6362a27252c917d",
+    "peak": "04592ac9863d4c46500fa5d2ba88fdb9f2f2a68827f5f8865cc34b8633e507bf",
+    "affine": "1a762bad06a383bd46bdbbd890f10dccdea262935fd5c6b1320243593c7331e1",
+    "source_occupancy": "89c974f222d8d9d016873c0f3d4352eb7309dfca6a02ef3fd52f665ebe0c1cb1",
+    "target_occupancy": "b83a3b1fef7bfc45d44a84939b03acd077d86088740d0ed752aaa6bb57996934"
+  },
+  "sites": [
+    {
+      "index": 1,
+      "row_col": [
+        35,
+        131
+      ],
+      "xyz": [
+        5406.7568359375,
+        3863.975830078125,
+        22823.015625
+      ],
+      "block_zyx": [
+        356,
+        60,
+        84
+      ],
+      "inside_fit_hull": false,
+      "source_sha256": "dc77de1fb408d8ae9b361d60b1cb15c65c48b7ed09835a5cb7b8d61127c6939f",
+      "target_sha256": "91b1a3555e3e8a12511f3a8bb92e8aadf0ca6d946c5ae448215fe44532798306",
+      "peak_start_zyx": [
+        75,
+        12,
+        12
+      ],
+      "affine_start_zyx": [
+        74,
+        12,
+        12
+      ],
+      "match_xyz": [
+        5407.40913002598,
+        3871.3240398409125,
+        22814.277221921468
+      ],
+      "predicted_xyz": [
+        5407.346699409027,
+        3871.515665608608,
+        22813.7487531741
+      ],
+      "distance_voxels": 0.5655945842414762,
+      "archived_peak_ncc": 0.9505690564810179,
+      "vertex_texture_ncc": 0.9436988294164589,
+      "source_nonzero": 64000,
+      "peak_nonzero": 64000,
+      "affine_nonzero": 64000,
+      "source_vertex_nonzero_interpolated": 6859,
+      "binary_filtered_ncc_at_peak": null,
+      "binary_filtered_ncc_at_affine": null,
+      "raw_with_zeros": {
+        "n": 64000,
+        "peak": 0.9310836901396287,
+        "affine": 0.9008035634761132
+      },
+      "raw_common_nonzero": {
+        "n": 64000,
+        "peak": 0.9310836901396287,
+        "affine": 0.9008035634761132
+      },
+      "raw_common_eroded_once": {
+        "n": 54872,
+        "peak": 0.9307953518473282,
+        "affine": 0.9028640208063661
+      }
+    },
+    {
+      "index": 4,
+      "row_col": [
+        24,
+        95
+      ],
+      "xyz": [
+        5145.9150390625,
+        3227.908447265625,
+        22550.18359375
+      ],
+      "block_zyx": [
+        352,
+        50,
+        80
+      ],
+      "inside_fit_hull": false,
+      "source_sha256": "a5c23f9f9eca15a87a9dbeffda815b6d6a37e1f9112bc999737547bb92418e12",
+      "target_sha256": "ea0e42c76505a70177d11a9ca534c4f837f0d35d206575163a93e808f54f834a",
+      "peak_start_zyx": [
+        73,
+        12,
+        12
+      ],
+      "affine_start_zyx": [
+        73,
+        12,
+        12
+      ],
+      "match_xyz": [
+        5151.939688834012,
+        3231.697207257024,
+        22556.615189165983
+      ],
+      "predicted_xyz": [
+        5151.365281222674,
+        3231.5320098133457,
+        22556.890648424098
+      ],
+      "distance_voxels": 0.6581125300751515,
+      "archived_peak_ncc": 0.7756933111811339,
+      "vertex_texture_ncc": 0.7972752580204195,
+      "source_nonzero": 63997,
+      "peak_nonzero": 64000,
+      "affine_nonzero": 64000,
+      "source_vertex_nonzero_interpolated": 6859,
+      "binary_filtered_ncc_at_peak": null,
+      "binary_filtered_ncc_at_affine": null,
+      "raw_with_zeros": {
+        "n": 64000,
+        "peak": 0.7921466959271204,
+        "affine": 0.7921466959271204
+      },
+      "raw_common_nonzero": {
+        "n": 63997,
+        "peak": 0.7921311194488803,
+        "affine": 0.7921311194488803
+      },
+      "raw_common_eroded_once": {
+        "n": 54862,
+        "peak": 0.7916553235670848,
+        "affine": 0.7916553235670848
+      }
+    },
+    {
+      "index": 14,
+      "row_col": [
+        41,
+        133
+      ],
+      "xyz": [
+        5463.58984375,
+        3881.150390625,
+        22935.548828125
+      ],
+      "block_zyx": [
+        358,
+        60,
+        85
+      ],
+      "inside_fit_hull": false,
+      "source_sha256": "eb6f19f19438bdd83dd033e7289eb817cfb9be599fab635fda4f2d103ff14ac4",
+      "target_sha256": "2ad00073dba7de88bf3f1112dc4e701117f4cb63a06b2872701a228ed62860d8",
+      "peak_start_zyx": [
+        125,
+        23,
+        17
+      ],
+      "affine_start_zyx": [
+        75,
+        12,
+        12
+      ],
+      "match_xyz": [
+        5476.609029227507,
+        3882.952168637716,
+        22992.943898963746
+      ],
+      "predicted_xyz": [
+        5471.342595129219,
+        3871.514054015255,
+        22942.179017762614
+      ],
+      "distance_voxels": 52.30333600826254,
+      "archived_peak_ncc": 0.6352216718274917,
+      "vertex_texture_ncc": -0.08754701862442245,
+      "source_nonzero": 1920,
+      "peak_nonzero": 2240,
+      "affine_nonzero": 61120,
+      "source_vertex_nonzero_interpolated": 608,
+      "binary_filtered_ncc_at_peak": 0.6389120725811658,
+      "binary_filtered_ncc_at_affine": 0.01879931413002012,
+      "raw_with_zeros": {
+        "n": 64000,
+        "peak": 0.8337620202319681,
+        "affine": -0.07650129498377091
+      },
+      "raw_common_nonzero": {
+        "n": 1760,
+        "peak": 0.01048393555479329,
+        "affine": 0.7432905690237572
+      },
+      "raw_common_eroded_once": {
+        "n": 722,
+        "peak": 0.08166622759307195,
+        "affine": 0.7439842880848776
+      }
+    },
+    {
+      "index": 35,
+      "row_col": [
+        37,
+        119
+      ],
+      "xyz": [
+        5398.64599609375,
+        3621.403076171875,
+        22821.56640625
+      ],
+      "block_zyx": [
+        356,
+        56,
+        84
+      ],
+      "inside_fit_hull": false,
+      "source_sha256": "e06bb7ed799a6c988e439527a0cb60e2558424ce258275dd690b1fc29f241de2",
+      "target_sha256": "8e7dc806691833d9996a8ee13a9a447e4ec3f339decd70e71fc33a19e004a199",
+      "peak_start_zyx": [
+        121,
+        1,
+        16
+      ],
+      "affine_start_zyx": [
+        74,
+        12,
+        12
+      ],
+      "match_xyz": [
+        5411.2739533234235,
+        3604.8820437654053,
+        22860.581802404206
+      ],
+      "predicted_xyz": [
+        5407.347769372946,
+        3615.519823884424,
+        22813.74807074418
+      ],
+      "distance_voxels": 48.186883147563506,
+      "archived_peak_ncc": 0.6970223712865313,
+      "vertex_texture_ncc": null,
+      "source_nonzero": 1600,
+      "peak_nonzero": 1440,
+      "affine_nonzero": 61696,
+      "source_vertex_nonzero_interpolated": 0,
+      "binary_filtered_ncc_at_peak": 0.7477274676854807,
+      "binary_filtered_ncc_at_affine": 0.01372425681092501,
+      "raw_with_zeros": {
+        "n": 64000,
+        "peak": 0.8854994232458574,
+        "affine": 0.048671072318682
+      },
+      "raw_common_nonzero": {
+        "n": 1360,
+        "peak": -0.009773534305229772,
+        "affine": 0.5293446343230531
+      },
+      "raw_common_eroded_once": {
+        "n": 494,
+        "peak": 0.011332615833796298,
+        "affine": 0.5057949262516769
+      }
+    }
+  ]
+}

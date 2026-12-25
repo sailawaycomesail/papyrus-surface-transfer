@@ -1,5 +1,7 @@
 # How well do the transfers work near traced surfaces?
 
+This page preserves the original v2.0.0 evaluation. The [later two-way study](PROSPECTIVE.md) used a new site plan and kept failures in its primary denominator.
+
 We chose 40 additional sites on each of 94 current grids. This tests a different population from the bright landmarks used to fit the maps. The two panels have different baselines. The first compares against our [original three affine fits](AFFINE.md). The second compares against [published work on two other scrolls](EXPANSION.md).
 
 ![Changes in median error by surface on five scrolls](results/validation/segments.png)
@@ -33,7 +35,7 @@ This is a mixed result. Ten individual grid medians improved and nine got worse.
 
 ### A failure worth inspecting
 
-On PHerc1447 grid `20250502180708`, only four sites passed the nominal match check. At grid row 41, column 133 the peak was 0.635 and the selected prediction lay 52.30 voxels away. The published map disagreed by 52.40. At row 37, column 119 those distances were 48.19 and 48.22. Both sites lie outside the training hull. At the first vertex, directly sampled texture NCC was −0.088. At the second it was undefined. Neither map can be trusted there without inspection. The search itself may be wrong. Both observations remain in the table, and the median for this grid is 24.42 voxels. Use the [coverage screen](COVERAGE.md) when selecting work areas.
+On PHerc1447 grid `20250502180708`, only four sites passed the nominal match check. At grid row 41, column 133 the peak was 0.635 and the selected prediction lay 52.30 voxels away. The published map disagreed by 52.40. At row 37, column 119 those distances were 48.19 and 48.22. Both sites lie outside the training hull. At the first vertex, directly sampled texture NCC was −0.088. At the second it was undefined. Neither map can be trusted there without inspection. A [follow-up test](FAILURE.md) reproduced high scores after removing positive intensity variation, implicating a mask edge. Both observations remain in the table, and the median for this grid is 24.42 voxels. Use the [coverage screen](COVERAGE.md) when selecting work areas.
 
 The [site plan](results/validation/PHerc1447-plan.json) and [measured windows](results/validation/PHerc1447-ct.json) share the same order. The two sites are at zero-based offsets 14 and 35. The screen is evaluated retrospectively. None of the main numbers above use it as an exclusion rule.
 

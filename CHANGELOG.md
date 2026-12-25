@@ -1,5 +1,11 @@
 # Release history
 
+## [2.1.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.1.0) · 25 December 2026
+
+- Tested the original coverage rules on [2,215 primary sites and 658 extra sites](PROSPECTIVE.md) across all 94 grids. Published the fixed plan, source and target window hashes, failures and an offline browser with six CT sections per site. All original transfers and masks are unchanged.
+- Added a [patch finder](INSPECTION.md) and a [depth renderer](RENDER.md) with two downloadable 21-layer TIFF examples. Compared one candidate window per grid with Villa's native CPU sampler.
+- Investigated [two large PHerc1447 discrepancies](FAILURE.md). Mask boundaries can produce high correlations even after removing positive intensity variation.
+
 ## [2.0.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.0.0) · 25 December 2026
 
 - Added an offline TIFXYZ converter for 13 reconstruction pairs and packaged [94 selected grids on five scrolls](USAGE.md). The [conservative export](COVERAGE.md) retains 6,586,167 supported vertices.
