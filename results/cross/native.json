@@ -1,0 +1,194 @@
+{
+  "reader": "vcr::tifxyz::read + Surface::resample (Linear)",
+  "documented_villa_revision": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+  "bridge_source_sha256": "9b716cbc3dd732ec4fee625b18e35e6f11ea3b56e8442aab04c8885f8083f37c",
+  "metadata": {
+    "scale": [
+      0.2,
+      0.2
+    ],
+    "shape": [
+      1404,
+      1444
+    ],
+    "uuid": "PHerc0139-w016-20261223220525"
+  },
+  "bbox_xyz": [
+    [
+      1841.6995849609375,
+      2234.5234375,
+      1677.1988525390625
+    ],
+    [
+      4299.15625,
+      4535.431640625,
+      8473.2255859375
+    ]
+  ],
+  "canvas_rc": [
+    7020,
+    7220
+  ],
+  "file_sha256": {
+    "meta.json": "df4ef0be489184b0453b04967fc593c009ce93c0922ed9786e019eff87bdbd05",
+    "x.tif": "9820b9996f8480d0380b9734418f4c0c7b727a2ea082b29d9ff2969dfe2a780c",
+    "y.tif": "de4e51636f2bd56531e384da1adb2c9f72481993e46325a8cc27e6e5faf01228",
+    "z.tif": "cd1b95542a2038b58d06924b56ae99df0786739393305d69ec6e7ab83b71c3b2"
+  },
+  "xyz_float32_le_sha256": "47211442aa4ddc10c971a3878f2548953548c2c3ded81d9064282a894a44fd1a",
+  "exact_xyz_and_validity": true,
+  "valid_vertices": 1713552,
+  "missing_triplets_minus_one": 313824,
+  "native_grid_coordinates": "(pixel_rc + 0.5) / 5, sampled on a 0.1-cell native raster",
+  "exact_integer_anchors": 7056,
+  "patch_side_pixels": 128,
+  "minimum_origin_distance_pixels": 2323.0002,
+  "pixel_centers": 147456,
+  "max_xyz_distance_voxels": 0.00107728,
+  "patches": [
+    {
+      "control_origin_rc": [
+        200,
+        200
+      ],
+      "pixel_origin_rc": [
+        1000,
+        1001
+      ],
+      "xyz_distance_voxels_p50_p95_max": [
+        0.00018311,
+        0.00032123,
+        0.0005057
+      ],
+      "corner_instead_of_center_p50_voxels": 0.73599615
+    },
+    {
+      "control_origin_rc": [
+        200,
+        700
+      ],
+      "pixel_origin_rc": [
+        1001,
+        3503
+      ],
+      "xyz_distance_voxels_p50_p95_max": [
+        0.00019297,
+        0.00034624,
+        0.00056265
+      ],
+      "corner_instead_of_center_p50_voxels": 0.72520048
+    },
+    {
+      "control_origin_rc": [
+        200,
+        1190
+      ],
+      "pixel_origin_rc": [
+        1002,
+        5950
+      ],
+      "xyz_distance_voxels_p50_p95_max": [
+        0.00017312,
+        0.00032063,
+        0.0005257
+      ],
+      "corner_instead_of_center_p50_voxels": 0.72987368
+    },
+    {
+      "control_origin_rc": [
+        685,
+        200
+      ],
+      "pixel_origin_rc": [
+        3428,
+        1002
+      ],
+      "xyz_distance_voxels_p50_p95_max": [
+        0.00023852,
+        0.00049262,
+        0.0009486
+      ],
+      "corner_instead_of_center_p50_voxels": 0.72481683
+    },
+    {
+      "control_origin_rc": [
+        685,
+        700
+      ],
+      "pixel_origin_rc": [
+        3429,
+        3504
+      ],
+      "xyz_distance_voxels_p50_p95_max": [
+        0.00030428,
+        0.00055762,
+        0.00090669
+      ],
+      "corner_instead_of_center_p50_voxels": 0.73376938
+    },
+    {
+      "control_origin_rc": [
+        685,
+        1190
+      ],
+      "pixel_origin_rc": [
+        3425,
+        5951
+      ],
+      "xyz_distance_voxels_p50_p95_max": [
+        0.00024951,
+        0.00049905,
+        0.00086824
+      ],
+      "corner_instead_of_center_p50_voxels": 0.72219294
+    },
+    {
+      "control_origin_rc": [
+        1150,
+        200
+      ],
+      "pixel_origin_rc": [
+        5751,
+        1003
+      ],
+      "xyz_distance_voxels_p50_p95_max": [
+        0.00026232,
+        0.00055844,
+        0.00107728
+      ],
+      "corner_instead_of_center_p50_voxels": 0.73175594
+    },
+    {
+      "control_origin_rc": [
+        1150,
+        700
+      ],
+      "pixel_origin_rc": [
+        5752,
+        3500
+      ],
+      "xyz_distance_voxels_p50_p95_max": [
+        0.00032204,
+        0.00060787,
+        0.00104127
+      ],
+      "corner_instead_of_center_p50_voxels": 0.71590135
+    },
+    {
+      "control_origin_rc": [
+        1150,
+        1190
+      ],
+      "pixel_origin_rc": [
+        5753,
+        5952
+      ],
+      "xyz_distance_voxels_p50_p95_max": [
+        0.00031644,
+        0.00060556,
+        0.00107043
+      ],
+      "corner_instead_of_center_p50_voxels": 0.72917399
+    }
+  ]
+}

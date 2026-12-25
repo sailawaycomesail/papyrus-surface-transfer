@@ -2,11 +2,21 @@
 
 A surface traced in one reconstruction can miss its sheet by tens of voxels in another reconstruction of the same scan. This project moves the surface into the new volume while preserving its UV layout. Researchers can **load 94 existing surfaces on five scrolls**, convert another grid on any of **13 scan pairs**, or work with five historical grids matched to their original ink annotations.
 
-[Get the grids](USAGE.md#download-a-scroll) · [Find a complete patch](INSPECTION.md) · [Render a TIFF](RENDER.md) · [Inspect 2,873 CT sites](PROSPECTIVE.md) · [Test an ink detector](INK_TRANSFER.md)
+[Match the w016 labels](CROSS.md) · [Get the grids](USAGE.md#download-a-scroll) · [Find a complete patch](INSPECTION.md) · [Render a TIFF](RENDER.md) · [Inspect 2,873 CT sites](PROSPECTIVE.md) · [Test an ink detector](INK_TRANSFER.md)
 
 ![Papyrus fibers and cross sections in the original reconstruction, at unchanged coordinates and after transfer on three scrolls](results/demo/overview.png)
 
 The same source patches appear in each column, sampled at their respective coordinates. [Full-resolution plates](DEMO.md) add axial, affine and smooth alternatives, orthogonal sections and the corresponding XY planes. [Download the offline comparison](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.0.0/results/compare.html) and open the saved HTML file in a browser to move the divider, swap models and inspect the layers. GitHub may show the HTML source if you open it directly.
+
+## Follow w016 from its ink annotations to the December CT
+
+[Download the 15.9 MiB Villa grid](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.3.0/results/cross/w016.zip) · [Inspect all 54 sites offline](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.3.0/results/cross/inspect.html) · [Export a 21-plane patch](CROSS.md#open-a-patch)
+
+The new grid preserves the **7,020 × 7,220** UV coordinates of the published PHerc0139 w016 annotations across two acquisitions. On 54 separate sites, median CT correlation with the earlier 9.362 µm volume rose from **0.254 to 0.938**. Site 1 below is the one decline. The orange trace shows where the surface crosses each XY section.
+
+![Surface crops and cross sections at three predetermined w016 sites, including the decline at site 1](results/cross/surface.png)
+
+On 178,146 annotated validation pixels, [one fixed public detector](CROSS.md#how-well-does-the-detector-follow-the-annotations) reached **0.717 average precision** with the smooth transfer, **0.613** at unchanged coordinates and **0.716** with a simpler axial correction. The model developers monitored this one region during training. The small difference between the two corrections changed direction across neighborhoods. [Compare every score map](results/cross/detector.png).
 
 ## Inspect a transfer before tracing
 

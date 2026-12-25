@@ -1,5 +1,12 @@
 # Release history
 
+## [2.3.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.3.0) · 25 December 2026
+
+- Added a [w016 Villa grid and patch renderer](CROSS.md) that preserve the pooled annotation canvas from a 2.399 µm surface on the December 9.362 µm reconstruction.
+- Released all 54 survey comparisons with XY sections, six matched CT inputs per validation tile, the fixed-detector inference path, and an offline viewer.
+- On this monitored case, AP increased from 0.613 at unchanged coordinates to 0.717 after smooth correction. The axial alternative reached 0.716. [Sensitivity checks](CROSS_SENSITIVITY.md) show why the two corrections are hard to distinguish on ink.
+- Clarified how many sites in the prior five-scroll study belonged to PHerc0139. Preserved the previous studies and their tags.
+
 ## [2.2.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.2.0) · 25 December 2026
 
 - Released [59 disjoint PHerc0139 evaluation patches](INK_TRANSFER.md) with five CT views each, shared supervision, scores, ten held-out CNN weight files and an offline browser. Each fold excludes the entire test segment.

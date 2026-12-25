@@ -1,0 +1,357 @@
+{
+  "scope": "Post hoc paired AP differences, smooth minus the named comparator. No independence assumption or inferential tests.",
+  "checked": {
+    "pooled_records": 72,
+    "tile_records": 1656,
+    "absolute_tolerance": 1e-12,
+    "max_abs_error_below_1e_14": true
+  },
+  "omit_one_neighborhood": {
+    "omit_left": {
+      "unchanged": 0.0802036161,
+      "axial": -0.0076672972
+    },
+    "omit_right": {
+      "unchanged": 0.1195441041,
+      "axial": 0.0008490993
+    }
+  },
+  "by_group": {
+    "all": {
+      "unchanged": {
+        "pooled_ap_delta": 0.1044881736,
+        "two_class_tile_ap_delta": {
+          "count": 12,
+          "undefined": 0,
+          "higher": 8,
+          "lower": 4,
+          "tied": 0,
+          "min_median_max": [
+            -0.0673363659,
+            0.0350537263,
+            0.6315695552
+          ]
+        },
+        "omit_one_nonempty_tile_pooled_ap_delta": {
+          "count": 23,
+          "undefined": 0,
+          "higher": 23,
+          "lower": 0,
+          "tied": 0,
+          "min_median_max": [
+            0.0793695944,
+            0.1045260812,
+            0.11975215
+          ]
+        }
+      },
+      "axial": {
+        "pooled_ap_delta": 0.0013096695,
+        "two_class_tile_ap_delta": {
+          "count": 12,
+          "undefined": 0,
+          "higher": 4,
+          "lower": 8,
+          "tied": 0,
+          "min_median_max": [
+            -0.1064384498,
+            -0.001510118,
+            0.0950547899
+          ]
+        },
+        "omit_one_nonempty_tile_pooled_ap_delta": {
+          "count": 23,
+          "undefined": 0,
+          "higher": 17,
+          "lower": 6,
+          "tied": 0,
+          "min_median_max": [
+            -0.0066130703,
+            0.0008766875,
+            0.0139166838
+          ]
+        }
+      }
+    },
+    "distant": {
+      "unchanged": {
+        "pooled_ap_delta": 0.1625293173,
+        "two_class_tile_ap_delta": {
+          "count": 6,
+          "undefined": 0,
+          "higher": 2,
+          "lower": 4,
+          "tied": 0,
+          "min_median_max": [
+            -0.2605276912,
+            -0.0473580877,
+            0.4693058405
+          ]
+        },
+        "omit_one_nonempty_tile_pooled_ap_delta": {
+          "count": 12,
+          "undefined": 0,
+          "higher": 12,
+          "lower": 0,
+          "tied": 0,
+          "min_median_max": [
+            0.073941861,
+            0.163158166,
+            0.2553242018
+          ]
+        }
+      },
+      "axial": {
+        "pooled_ap_delta": 0.0182929733,
+        "two_class_tile_ap_delta": {
+          "count": 6,
+          "undefined": 0,
+          "higher": 4,
+          "lower": 2,
+          "tied": 0,
+          "min_median_max": [
+            -0.1049108213,
+            0.0167588603,
+            0.2867870003
+          ]
+        },
+        "omit_one_nonempty_tile_pooled_ap_delta": {
+          "count": 12,
+          "undefined": 0,
+          "higher": 12,
+          "lower": 0,
+          "tied": 0,
+          "min_median_max": [
+            0.0109504164,
+            0.018041812,
+            0.0228730903
+          ]
+        }
+      }
+    },
+    "fresh": {
+      "unchanged": {
+        "pooled_ap_delta": 0.1342063697,
+        "two_class_tile_ap_delta": {
+          "count": 6,
+          "undefined": 0,
+          "higher": 6,
+          "lower": 0,
+          "tied": 0,
+          "min_median_max": [
+            0.0199656087,
+            0.0887588782,
+            0.6315695552
+          ]
+        },
+        "omit_one_nonempty_tile_pooled_ap_delta": {
+          "count": 10,
+          "undefined": 0,
+          "higher": 10,
+          "lower": 0,
+          "tied": 0,
+          "min_median_max": [
+            0.0855132895,
+            0.1333902303,
+            0.1751128096
+          ]
+        }
+      },
+      "axial": {
+        "pooled_ap_delta": -0.0283019464,
+        "two_class_tile_ap_delta": {
+          "count": 6,
+          "undefined": 0,
+          "higher": 2,
+          "lower": 4,
+          "tied": 0,
+          "min_median_max": [
+            -0.1064384498,
+            -0.0016605503,
+            0.0950547899
+          ]
+        },
+        "omit_one_nonempty_tile_pooled_ap_delta": {
+          "count": 10,
+          "undefined": 0,
+          "higher": 0,
+          "lower": 10,
+          "tied": 0,
+          "min_median_max": [
+            -0.0433651888,
+            -0.0277281554,
+            -0.0189588444
+          ]
+        }
+      }
+    },
+    "fresh_distant": {
+      "unchanged": {
+        "pooled_ap_delta": 0.1372791723,
+        "two_class_tile_ap_delta": {
+          "count": 2,
+          "undefined": 0,
+          "higher": 1,
+          "lower": 1,
+          "tied": 0,
+          "min_median_max": [
+            -0.2605276912,
+            -0.1030355933,
+            0.0544565046
+          ]
+        },
+        "omit_one_nonempty_tile_pooled_ap_delta": {
+          "count": 2,
+          "undefined": 0,
+          "higher": 1,
+          "lower": 1,
+          "tied": 0,
+          "min_median_max": [
+            -0.2605276912,
+            -0.1030355933,
+            0.0544565046
+          ]
+        }
+      },
+      "axial": {
+        "pooled_ap_delta": 0.0150571334,
+        "two_class_tile_ap_delta": {
+          "count": 2,
+          "undefined": 0,
+          "higher": 2,
+          "lower": 0,
+          "tied": 0,
+          "min_median_max": [
+            0.0021061811,
+            0.0536063266,
+            0.105106472
+          ]
+        },
+        "omit_one_nonempty_tile_pooled_ap_delta": {
+          "count": 2,
+          "undefined": 0,
+          "higher": 2,
+          "lower": 0,
+          "tied": 0,
+          "min_median_max": [
+            0.0021061811,
+            0.0536063266,
+            0.105106472
+          ]
+        }
+      }
+    },
+    "left": {
+      "unchanged": {
+        "pooled_ap_delta": 0.1195441041,
+        "two_class_tile_ap_delta": {
+          "count": 6,
+          "undefined": 0,
+          "higher": 3,
+          "lower": 3,
+          "tied": 0,
+          "min_median_max": [
+            -0.0673363659,
+            0.0066691246,
+            0.4698939757
+          ]
+        },
+        "omit_one_nonempty_tile_pooled_ap_delta": {
+          "count": 11,
+          "undefined": 0,
+          "higher": 11,
+          "lower": 0,
+          "tied": 0,
+          "min_median_max": [
+            0.0271281119,
+            0.1183767956,
+            0.1859919679
+          ]
+        }
+      },
+      "axial": {
+        "pooled_ap_delta": 0.0008490993,
+        "two_class_tile_ap_delta": {
+          "count": 6,
+          "undefined": 0,
+          "higher": 2,
+          "lower": 4,
+          "tied": 0,
+          "min_median_max": [
+            -0.1064384498,
+            -0.0008474842,
+            0.0322494059
+          ]
+        },
+        "omit_one_nonempty_tile_pooled_ap_delta": {
+          "count": 11,
+          "undefined": 0,
+          "higher": 5,
+          "lower": 6,
+          "tied": 0,
+          "min_median_max": [
+            -0.0169437325,
+            -0.0007121589,
+            0.0326829361
+          ]
+        }
+      }
+    },
+    "right": {
+      "unchanged": {
+        "pooled_ap_delta": 0.0802036161,
+        "two_class_tile_ap_delta": {
+          "count": 6,
+          "undefined": 0,
+          "higher": 5,
+          "lower": 1,
+          "tied": 0,
+          "min_median_max": [
+            -0.0271838542,
+            0.0646066432,
+            0.6315695552
+          ]
+        },
+        "omit_one_nonempty_tile_pooled_ap_delta": {
+          "count": 12,
+          "undefined": 0,
+          "higher": 12,
+          "lower": 0,
+          "tied": 0,
+          "min_median_max": [
+            0.0213809132,
+            0.0802377823,
+            0.1099377102
+          ]
+        }
+      },
+      "axial": {
+        "pooled_ap_delta": -0.0076672972,
+        "two_class_tile_ap_delta": {
+          "count": 6,
+          "undefined": 0,
+          "higher": 2,
+          "lower": 4,
+          "tied": 0,
+          "min_median_max": [
+            -0.0802487696,
+            -0.0016605503,
+            0.0950547899
+          ]
+        },
+        "omit_one_nonempty_tile_pooled_ap_delta": {
+          "count": 12,
+          "undefined": 0,
+          "higher": 1,
+          "lower": 11,
+          "tied": 0,
+          "min_median_max": [
+            -0.0200535385,
+            -0.0089294913,
+            0.0294306676
+          ]
+        }
+      }
+    }
+  }
+}

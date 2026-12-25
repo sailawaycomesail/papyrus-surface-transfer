@@ -1,6 +1,6 @@
 # Does better surface alignment help ink prediction?
 
-This is the original 40-tile pilot. The [59-patch follow-up](INK_TRANSFER.md) holds the network fixed while changing CT inputs on separate regions. It includes a [new evaluation split](INK_SELECTION.md), model weights and an offline viewer.
+This is the original 40-tile pilot. For the later cross-resolution workflow, see [w016 with a public detector](CROSS.md). The [59-patch follow-up](INK_TRANSFER.md) holds the network fixed while changing CT inputs on separate regions. It includes a [new evaluation split](INK_SELECTION.md), model weights and an offline viewer.
 
 On five PHerc0139 segments, **smooth registration improved CT texture agreement on all 40 tiles. The ink classifier showed no corresponding gain.** Its average precision, averaged over the five held-out segments, fell from 0.391 at the original coordinates to 0.369 after the smooth warp. The experiment provides a reproducible way to test a stronger detector on exactly the same annotations.
 
