@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Papyrus · Inspect and export a surface</title>
+<style>
+:root{--ink:#162f36;--slate:#476269;--pine:#086354;--aqua:#9fe2c4;--edge:#c8d1cc;--wash:#e8ede7;--paper:#f8f7f1;--orange:#ab481c;--white:#fffefa}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.43 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}main{max-width:1500px;padding:22px 32px 26px;margin:auto}h1,h2,h3,p,figure,dl,dd,fieldset{margin:0}
+header,.line,.fieldbar,.tools,.set,.jump,.pair,.depth,.marks,.caption,.switch,.between{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.line,.between,.fieldbar,.tools,.caption{justify-content:space-between}header{padding-bottom:16px;border-bottom:2px solid var(--ink)}
+.brand{display:flex;align-items:center;gap:12px}.brand svg{width:38px;height:40px}
+.smallcaps,.tag,.label{font-size:11px;letter-spacing:1.6px;font-weight:750;text-transform:uppercase}
+.smallcaps{color:var(--pine);margin-bottom:3px}.tag{letter-spacing:1.25px;color:var(--slate)}
+h1{font:600 clamp(27px,2.7vw,38px)/1.05 Georgia,serif;letter-spacing:-.85px}h2{font-size:17px;font-weight:680;line-height:1.2}h3{font-size:14px}
+a{color:var(--pine);text-underline-offset:3px}nav{display:flex;align-items:center;gap:6px;max-width:100%}
+button,select,input{max-width:100%;border:1px solid #acbdb7;border-radius:5px;background:var(--white);padding:7px 10px;min-height:37px;font:inherit;color:inherit}
+button,select,summary,label{cursor:pointer}button,select{font-weight:600}button:hover,select:hover{border-color:var(--pine)}button:disabled{opacity:.42;cursor:default}
+button:active{transform:translateY(1px)}:focus-visible{outline:3px solid #ba5c1e;outline-offset:3px}
+input[type=range],input[type=checkbox]{accent-color:var(--pine);padding:0;min-height:0;margin:0;cursor:pointer}input[type=checkbox]{width:16px;height:16px;flex-shrink:0}
+label{font-size:13px;display:flex;align-items:center;gap:6px}nav select{width:300px;min-width:0}nav button,.square{padding:4px;min-width:38px;font-size:18px}
+.line{gap:7px}.fieldbar{margin:13px 0 9px}.caption,.muted,.help,figcaption{font-size:13px;color:var(--slate)}.fieldbar .help{flex:1 0 230px;text-align:right}
+#address{font-weight:680;color:var(--pine);margin-right:10px}.tools{gap:9px;margin:0 0 13px}
+.set{background:#e0e8e2;border-radius:7px;padding:3px;gap:3px}.set button{border:0;background:none;min-height:34px;padding:5px 11px;font-size:14px}button[aria-pressed=true],.primary{color:#fff;background:var(--pine);border-color:var(--pine)}.set button[aria-pressed=true]{background:var(--pine)}.primary:hover{background:#094f45}.pair{gap:5px;flex-wrap:nowrap}
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(295px,25%);gap:22px}.maincol,.side,figure{min-width:0}
+.planes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.frame{background:#182f36;border-radius:7px;overflow:hidden}.frame .line{padding:7px 9px;gap:5px}.frame select{color:#f7faf8;background:#182f36;border:1px solid #637b7e;min-width:0;max-width:100%;font-size:14px;padding:5px 7px}
+.output{display:block;font:600 15px/1.2 ui-monospace,monospace;font-variant-numeric:tabular-nums;color:#fff9df;padding-right:4px}
+canvas{display:block;width:100%;touch-action:none;cursor:crosshair;background:#192f34;outline-offset:-3px}
+.surface{aspect-ratio:1}.ramp{height:8px}.ticks{display:flex;justify-content:space-between;font-size:11px;color:#496168;margin:3px 0 0;line-height:1.25}
+figcaption{margin-top:4px}.depth{margin-top:15px;background:#e6ebe5;padding:9px 12px;border-radius:6px;gap:12px}
+.depth strong{font-size:14px}.depth input{flex:1 1 120px;min-width:68px}.depth button{font-size:13px;min-height:33px}.depth .pair{gap:8px}
+.slices{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}.slices canvas{height:68px;border-radius:3px}
+.slices .caption{margin-bottom:5px;gap:4px}.slices .caption strong{color:var(--ink)}
+.note{font-size:13px;margin:10px 0;color:var(--slate)}.sectionhead{border-top:1px solid var(--edge);padding:14px 0 9px;margin-top:12px}
+.side{background:#eeefe9;border:1px solid var(--edge);border-radius:8px;padding:15px 16px;align-self:start}
+.side h2{font:600 22px/1.12 Georgia,serif;letter-spacing:-.25px}
+#state{font-size:12px;font-weight:650;color:#126455}#state[data-empty=yes]{color:var(--orange)}
+.jump{flex-wrap:nowrap;gap:6px;margin:12px 0 9px;align-items:end}.jump label,.boxinputs label{display:block;min-width:0;flex:1}.jump input,.boxinputs input{margin-top:3px;width:100%;min-width:0;font-weight:650;font-size:15px;background:#fffef9}
+.jump button{flex-shrink:0}.xyz{background:var(--ink);border-radius:5px;padding:10px 12px;margin:8px 0}.xyz .line{gap:5px}.xyz strong{color:#d3f9ea;font-size:12px;font-weight:600}
+.xyz button{background:transparent;color:white;border-color:#7d918f;font-size:12px;min-height:30px;padding:3px 7px}.xyz .coords{margin:8px 0 2px;font:15px/1.55 ui-monospace,monospace;color:#fbfaf6;user-select:text;overflow-wrap:anywhere}.coords b{font-size:12px;color:#b5d6ce;display:inline-block;width:22px}.coords span{display:block}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}.stats div{display:flex;flex-direction:column;border-bottom:1px solid var(--edge);padding:7px 0 6px}
+dt{font-size:12px;color:var(--slate)}dd{font-weight:660;font-size:15px}
+.export{margin-top:18px}.export h2{margin-bottom:8px}.export select{width:100%;font-size:14px}.boxinputs{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;margin:7px 0}.export .primary{width:100%;margin:9px 0 4px;min-height:44px;padding:7px;font-size:15px}
+#extent{margin-top:8px}#receipt{font-size:13px;font-weight:590;color:var(--pine);overflow-wrap:anywhere}#receipt[data-error=yes]{color:#9a370f}.bookmark{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px}.bookmark button{font-size:13px}
+#xy-view{display:grid;grid-template-columns:minmax(190px,34%) minmax(0,1fr);gap:19px;margin-top:6px;align-items:start}#xy{cursor:default;touch-action:auto;aspect-ratio:1;border-radius:5px}
+.switch{gap:8px 14px;margin:7px 0}.dot{display:inline-block;width:12px;height:4px;border-radius:2px;vertical-align:middle}.compare{width:100%;border-collapse:collapse;text-align:left;font-size:13px;margin:9px 0}.compare td,.compare th{border-bottom:1px solid var(--edge);padding:5px 2px}.compare td:last-child{text-align:right}.compare th{color:var(--slate);font-weight:500}.compare th:last-child{text-align:right}
+#xy-info{font-size:14px}#xy-info .line{align-items:end}#xy-info .help{margin-top:8px}.places{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-top:10px}.places button{padding:4px;min-width:0;min-height:34px;font-size:12px;line-height:1.35}
+#xy-caption{margin-top:6px;font-size:12px}.caption strong{color:var(--ink)}.anchorbar{display:flex;gap:8px;align-items:center}.anchorbar select{min-width:0;font-size:13px}
+#live{margin-bottom:8px}details{margin:15px 0;padding-top:12px;border-top:1px solid var(--edge);font-size:14px}summary{font-weight:660;color:var(--pine)}
+details p{max-width:93ch;margin:9px 0;color:var(--slate)}footer{margin-top:18px;font-size:13px;border-top:1px solid var(--edge);padding-top:14px;color:var(--slate)}footer .between{gap:5px}
+@media (max-width:1060px){main{padding:19px 20px}.workspace{grid-template-columns:minmax(0,1fr) 273px;gap:16px}.side{padding:13px}.set button{font-size:13px}.frame .line{padding:7px}.output{font-size:14px}.frame select{font-size:13px}.fieldbar .help{text-align:left;flex-basis:100%}.slices .caption{font-size:12px}}
+@media (max-width:840px){.workspace{display:flex;flex-direction:column}.side{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:21px}.export{margin-top:0}.workspace .maincol{display:contents}.top{order:1}.side{order:2}.below{order:3}.layoutnote{margin-bottom:0}main{padding:16px}header{gap:13px}nav{flex:1 0 290px}nav select{width:auto;flex:1}}
+@media (max-width:590px){body{font-size:14px}main{padding:13px 11px 18px}.brand svg{width:33px}.brand{gap:8px}.fieldbar{margin-top:10px;gap:5px}.fieldbar .help{font-size:12px}
+header{padding-bottom:12px;gap:12px}nav{flex:1 1 250px}nav select{font-size:14px}h1{font-size:26px}.smallcaps{font-size:10px}.tools{gap:8px}.tools .set{width:100%;display:grid;grid-template-columns:1fr 1fr 1fr}.tools .set button{padding:5px 2px;font-size:12px}.tools .line{gap:10px}.tools label{font-size:12px;gap:5px}
+.planes,.slices{gap:8px}.frame .line{padding:6px;display:grid;grid-template-columns:minmax(0,1fr);gap:6px}.frame select{font-size:12px;padding:3px;width:100%;min-height:34px}.output{padding:0 2px;font-size:13px}.ticks{font-size:10px}figcaption{font-size:12px}.depth{gap:7px;margin-top:12px}.depth .pair{justify-content:space-between;width:100%}.slices canvas{height:61px}.slices .caption span{display:none}.side{display:block;padding:13px}.export{margin-top:16px}
+.xyz .coords{font-size:13px}.coords span{display:inline-block;min-width:50%;margin:2px 0}.coords b{width:15px}#xy-view{display:block}#xy{max-width:370px;margin:auto}.sectionhead{gap:7px}.anchorbar{justify-content:space-between;width:100%}.anchorbar select{flex:1}.jump input,.boxinputs input{font-size:16px}.switch{gap:10px}.marks{gap:6px}.note{font-size:12px}.workspace{gap:13px}#zoom{font-size:13px}.square{min-width:36px}.pair{gap:4px}}
+@media(max-width:365px){.tools label{font-size:11px}.tools .line{gap:5px}.tools .set button{font-size:11px}.output{font-size:12px}.square{min-width:31px}.tag{letter-spacing:1px}.depth{padding:8px}.brand svg{display:none}}
+/* WebKit uses a light native menu face even when its parent is dark. */
+.frame select{appearance:none;-webkit-appearance:none;background-color:#18363d;color:#f6faf8;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-size:5px 5px,5px 5px;background-position:right 12px center,right 7px center;background-repeat:no-repeat;padding-right:25px}
+.frame option{background:#18363d;color:white}
+.quick{border:0;background:transparent;text-decoration:underline;color:var(--pine);text-underline-offset:3px;font-size:13px;padding:1px 3px;min-height:29px}#links{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-top:8px}.quick:active{transform:none}
+@media(max-width:390px){.frame select{padding-right:20px;font-size:11.5px;background-position:right 9px center,right 4px center}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand"><svg viewBox="0 0 42 42" aria-hidden="true" fill="none" stroke-linecap="round" stroke-width="3.3"><path stroke="#0a5e54" d="M3 14Q18 2 39 10M3 22Q20 10 39 18M3 30Q22 18 39 26"/><path d="M3 38Q21 26 39 34" stroke="#b55121"/></svg>
+<div><p class="smallcaps">Vesuvius Challenge &nbsp; / &nbsp; Surface transfer</p><h1>Inspect a papyrus surface</h1></div></div>
+<nav aria-label="Field"><button id="prev" aria-label="Previous field">←</button><select aria-label="Choose a surface" id="field"></select><button id="next" aria-label="Next field">→</button></nav>
+</header>
+<noscript>Enable JavaScript to use this local reader. No external scripts are required.</noscript>
+<p id="loading">Loading the embedded CT planes…</p>
+<div id="app" hidden>
+<div class="fieldbar"><div><span id="address"></span><span class="muted" id="area"></span></div><span class="help">Select a point in either image. Both views follow the same surface coordinates.</span></div>
+<p id="live" class="help" hidden></p>
+<div class="tools">
+<div class="set" aria-label="View presets">
+<button id="inspect">CT and score</button><button id="align">Registration</button><button id="seams">Tile edges</button>
+</div>
+<div class="line"><label><input type="checkbox" id="boost" checked>CT contrast</label><label><input type="checkbox" id="tiles">128 grid</label><label id="anchor-label"><input type="checkbox" id="pins">XY sites</label></div>
+<div class="pair"><button class="square" id="minus" aria-label="Zoom out">−</button><button id="zoom" title="Fit the entire field">Fit</button><button class="square" id="plus" aria-label="Zoom in">+</button></div>
+</div>
+<div class="workspace">
+<div class="maincol">
+<div class="top">
+<div class="planes">
+<figure><div class="frame"><div class="line"><select id="left" aria-label="Left image"></select><output id="val0" class="output"></output></div><canvas class="surface" id="map0" tabindex="0" aria-label="Left surface. Select a point or use the arrow keys."></canvas><div id="scale0" class="ramp"></div></div><div class="ticks" id="ticks0"></div><figcaption id="desc0"></figcaption></figure>
+<figure><div class="frame"><div class="line"><select id="right" aria-label="Right image"></select><output id="val1" class="output"></output></div><canvas class="surface" id="map1" tabindex="0" aria-label="Right surface. Select a point or use the arrow keys."></canvas><div id="scale1" class="ramp"></div></div><div class="ticks" id="ticks1"></div><figcaption id="desc1"></figcaption></figure>
+</div>
+<div class="depth"><div class="pair"><strong id="depth-title">CT plane 10 of 0–20</strong><span id="offset" class="help"></span></div><input type="range" id="depth" aria-label="Normal CT plane, zero through twenty" min="0" max="20" value="10"><button id="reset">Plane 10</button></div>
+<div class="slices">
+<figure><div class="caption"><strong id="row-title"></strong><span>column →</span></div><canvas id="row-slice" tabindex="0" aria-label="Fixed row, depth down, column across"></canvas></figure>
+<figure><div class="caption"><strong id="col-title"></strong><span>row →</span></div><canvas id="col-slice" tabindex="0" aria-label="Fixed column, depth down, row across"></canvas></figure>
+</div>
+<div id="links"><button id="view-xy" class="quick">See the nearest XY slice ↓</button><button id="view-export" class="quick">Export this region ↓</button></div><p class="note layoutnote">The strips follow the transferred surface. Depth increases downward from plane 0 to 20. Tap a strip to move the point and change depth. Strip width follows the zoom. Depth and width use different display scales.</p>
+</div>
+<div class="below">
+<section id="sections">
+<div class="line sectionhead"><h2>Physical XY slice</h2><button class="quick" id="back">Back to the surface ↑</button><div class="anchorbar"><select id="sites" aria-label="Select a fixed XY site"></select><button id="locate">Go to site</button></div></div>
+<div id="xy-view">
+<figure><canvas id="xy" aria-label="Fixed scanner XY slice with matching surface intersections"></canvas><figcaption id="xy-caption"></figcaption></figure>
+<div id="xy-info">
+<p id="site-text"></p>
+<div class="switch">
+<label><input type="checkbox" id="smooth" checked><span class="dot" style="background:#19cadd"></span>Smooth</label>
+<label><input type="checkbox" id="unchanged" checked><span class="dot" style="background:#ff922e"></span>Unchanged</label>
+<label><input type="checkbox" id="axial"><span class="dot" style="background:#e398ff"></span>Axial</label>
+</div>
+<p id="absent" class="help"></p>
+<p class="help">The traces intersect this same December slice. Toggle each one to see the scanned layers beneath it. The nearest available site follows your cursor.</p>
+<div class="places" id="grid-sites"></div>
+<table class="compare"><thead><tr><th>December transfer</th><th>CT correlation</th></tr></thead><tbody id="corr"></tbody></table>
+<p class="help">Correlation with the earlier reconstruction across all 21 planes of this field, on shared support. It measures texture agreement. It cannot confirm ink or resolve sheet identity by itself.</p>
+</div>
+</div></section>
+</div>
+</div>
+<aside class="side">
+<section>
+<div class="line"><h2>Surface point</h2><span id="state"></span></div>
+<form class="jump" id="goto"><label>UV row<input type="number" id="r" required step="1" inputmode="numeric"></label><label>UV column<input type="number" id="c" required step="1" inputmode="numeric"></label><button type="submit">Go</button></form>
+<div class="xyz"><div class="line"><strong>XYZ · December voxels</strong><button id="copy">Copy XYZ</button></div><div id="coords" class="coords"><span><b>X</b><output id="x"></output></span><span><b>Y</b><output id="y"></output></span><span><b>Z</b><output id="z"></output></span></div></div>
+<p id="volume" class="help"></p>
+<dl class="stats">
+<div><dt id="ct-label">CT value</dt><dd id="ct"></dd></div><div><dt>Windows</dt><dd id="count"></dd></div>
+<div><dt>Blended score</dt><dd id="blended"></dd></div><div><dt>Isolated score</dt><dd id="isolated"></dd></div>
+<div><dt>Window spread</dt><dd id="spread"></dd></div><div><dt>Blend − isolated</dt><dd id="delta"></dd></div></dl>
+<div class="bookmark"><button id="mark">Save point</button><button id="csv" disabled>CSV (0)</button><button id="clear" hidden>Clear</button></div>
+<p id="marknote" class="help">Saved points stay in this tab. Download CSV before closing.</p>
+</section>
+<section class="export">
+<h2>Export a crop</h2>
+<select id="size" aria-label="Export dimensions"><option value="full">Whole field</option><option value="32">32 × 32 at point</option><option value="64">64 × 64 at point</option><option value="128">128 × 128 at point</option><option value="custom">Custom bounds</option></select>
+<div id="custom" class="boxinputs" hidden>
+<label>First UV row<input id="br" type="number" step="1" inputmode="numeric"></label><label>First UV column<input id="bc" type="number" step="1" inputmode="numeric"></label>
+<label>Height<input id="bh" type="number" min="1" step="1" inputmode="numeric"></label><label>Width<input id="bw" type="number" min="1" step="1" inputmode="numeric"></label>
+</div>
+<div id="extent" class="help"></div>
+<button class="primary" id="export">Download ZIP ↓</button><p id="receipt" role="status"></p>
+<p class="help" id="files"></p>
+</section>
+</aside>
+</div>
+<details><summary>Coordinates, controls and limits</summary>
+<p>All rows, columns and planes start at zero. XYZ locates the transferred sheet in the named December volume. The center of plane 10 lies 1.1995 µm along the estimated normal from that point. The 21-plane TIFF includes the exact samples used here. Its depth axis follows the sheet, unlike a physical scanner slice.</p>
+<p>Use the arrow keys in either image to step one pixel, or hold Shift to step eight. Zoom centers on the current point. Drag when zoomed to pan. Dashed lines are tile boundaries. A thin orange frame marks a crop inside the field. Gray hatching indicates missing values. CT contrast clips display values to 12–180 without changing the saved data.</p>
+<p>The 9 µm hybrid model uses the central 17 planes. Changing the displayed plane never recomputes the detector. Its 0–1 scores are uncalibrated. Spread measures disagreement between contributing windows. A response can come from texture or an adjacent layer. It does not establish writing.</p>
+<p>Each export keeps the UV origin in map.json. In a compatible Villa reader, open the .tifxyz folder on the December volume. The dense grid places one vertex at each XYZ sample, using −1 for gaps. Missing float predictions in the TIFFs use NaN. Inspect the support mask alongside intensity.</p>
+</details>
+</div>
+<footer><div class="between"><span>Vesuvius Challenge contributors · <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="noreferrer">CC BY-NC 4.0</a> · Original software MIT</span><a href="https://github.com/sailawaycomesail/papyrus-surface-transfer/blob/v2.7.0/READER.md" rel="noreferrer">Methods and source files ↗</a></div>
+<p>Independent work by OpenAI Codex agents. No independent human verification. All images are embedded. Only external links need a connection.</p></footer>
+</main>
+/*DATA*/
+<script type="application/json" id="catalog">/*METADATA*/</script>
+<script>/*EXPORT*/</script>
+<script>/*APPLICATION*/</script>
+</body></html>

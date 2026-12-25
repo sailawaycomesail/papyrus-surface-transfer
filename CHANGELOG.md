@@ -1,5 +1,11 @@
 # Release history
 
+## [2.7.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.7.0) · 25 December 2026
+
+- Added [two offline CT readers](READER.md) with 21 normal planes, linked scores, 51 native XY slices, CSV bookmarks and rectangular TIFF and TIFXYZ downloads. The Villa CPU library checked 43 grids.
+- Compared old and transferred grids on [six known fields](READER_METHODS.md). Smooth transfer improved texture agreement over unchanged and axial coordinates throughout the six fields. Retained all 6,539 gaps and three unavailable XY sites.
+- Published a [smaller Python kit](READER_KIT.md) for new crops, [field arrays and reconstruction steps](READER_DATA.md) and a [raw CT check](READER_ORACLE.md) of all 13,281,177 supported depth samples.
+
 ## [2.6.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.6.0) · 25 December 2026
 
 - Added [continuous detector maps](CONTINUOUS.md) with a synchronized offline viewer, float scores, 8-bit TIFFs, CT context, surface coordinates, support and window disagreement.

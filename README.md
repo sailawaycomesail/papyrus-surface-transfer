@@ -4,6 +4,16 @@ A surface traced in one reconstruction can miss its sheet by tens of voxels in a
 
 [Try PHerc0814](REPLICA.md) · [Match w016](CROSS.md) · [Get the grids](USAGE.md#download-a-scroll) · [Find a complete patch](INSPECTION.md) · [Render a TIFF](RENDER.md) · [Inspect 2,873 CT sites](PROSPECTIVE.md) · [Test an ink detector](INK_TRANSFER.md)
 
+## Inspect the sheet and export a Villa grid
+
+[Try two fields · 2.91 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.7.0/results/reader/pocket.html) · [Download all six · 44.1 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.7.0/results/reader/reader.html) · [Walk through an example](READER.md) · [Get the Python kit · 24.5 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.7.0/results/reader/kit.zip)
+
+Save either HTML file and open it in a browser. Pick a point in a detector map to see **21 CT planes and the exact surface coordinates**. Check the sheet against a nearby physical XY slice. Export a rectangle as TIFFs and a dense TIFXYZ grid for the corresponding December volume. The [native Villa check](READER_METHODS.md#verify-an-export) recovered every vertex and hole in 43 exported grids.
+
+![Earlier surface texture, unchanged and transferred December views and matching scanner XY slices on PHerc0139 and PHerc0814](results/reader/registration.png)
+
+In the right column, orange shows where the original grid crosses the December scan. Cyan shows the transferred grid. Smooth transfer matched the earlier CT texture more closely than unchanged or axial coordinates in [all six previously examined fields](READER_METHODS.md#results). The comparison measures alignment. It cannot confirm ink or sheet identity.
+
 ## Reduce tile seams in detector maps
 
 [Download the offline comparison · 10.4 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.6.0/results/continuous/review.html) · [Open five TIFFs or export your own crop](CONTINUOUS.md) · [Recheck the numbers](CONTINUOUS_METHODS.md)

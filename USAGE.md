@@ -18,7 +18,7 @@ Each ZIP contains TIFXYZ directories, a manifest of source paths and checksums, 
 
 ## Install
 
-For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.6.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.6.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
+For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.7.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.7.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
 
 ```sh
 uv venv --python 3.14 .venv
@@ -30,6 +30,8 @@ python transfer.py list
 ```
 
 ## Pick a workflow
+
+**Check a sheet and save a Villa crop.** Use the [offline CT reader](READER.md) to inspect 21 depths, compare physical sections and download a selected region with its XYZ map. The [small Python kit](READER_KIT.md) can also render new locations on w016 and 46527.
 
 **Inspect a continuous detector map.** [Compare five regions on two scrolls](CONTINUOUS.md) or export the CT, XYZ and both score maps for a small crop with `python continuous.py w016 1013 1654 ../crossing --size 27 29 --published`. Open `../crossing/review.html` locally. Use [CPU inference](CONTINUOUS_METHODS.md#run-the-detector) for other locations.
 
