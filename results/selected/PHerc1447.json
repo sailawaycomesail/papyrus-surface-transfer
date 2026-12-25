@@ -1,0 +1,760 @@
+{
+  "sample": "PHerc1447",
+  "source": "20250521151220",
+  "target": "20261223155235",
+  "method": "affine",
+  "archive": "PHerc1447-on-20261223155235.zip",
+  "counts": {
+    "source_valid": 481143,
+    "outside_source": 13279,
+    "outside_target": 45,
+    "retained": 467819,
+    "outside_fit_hull": 95619,
+    "edges": 921168,
+    "triangles": 906598,
+    "opposed_or_collapsed_normals": 0,
+    "degenerate_source_triangles": 0,
+    "grids": 18,
+    "max_relative_edge_change": 0.003479395802727714
+  },
+  "grids": [
+    {
+      "segment": "20250502180708",
+      "source_path": "PHerc1447/segments/20250502180708-auto_grown_20250502160708188/mesh/20250502180708-on-20250521151220-8.64um.tifxyz/",
+      "directory": "20250502180708-affine-on-20261223155235.tifxyz",
+      "shape_rc": [
+        133,
+        177
+      ],
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "outside_fit_hull": 10900,
+      "source_valid": 11623,
+      "outside_source": 583,
+      "outside_target": 3,
+      "retained": 11037,
+      "bbox": [
+        [
+          4491.9873046875,
+          2643.208984375,
+          22128.107421875
+        ],
+        [
+          5743.826171875,
+          4570.408203125,
+          24297.91796875
+        ]
+      ],
+      "edges": 21558,
+      "max_relative_edge_change": 0.003457806791477225,
+      "triangles": 21028,
+      "degenerate_source_triangles": 0,
+      "opposed_or_collapsed_normals": 0,
+      "sha256": {
+        "meta.json": "cdcd9dd3932c3d1474b4b94a7c1a4f3bacb8aa16a327694c3c98c8480bb864de",
+        "x.tif": "29e62b40d81be34131a6bd6ba07e63e3cdce795af9cd26546ad77d32ca5aff45",
+        "y.tif": "f5c598e16b5330250033409470929ae2afc5350d87d29f78e3cb36fbb8e82612",
+        "z.tif": "fd994551a372ab62a5e41ae6dfcde09cb712d8729fdc5bf7cbe69b042cf9807d"
+      }
+    },
+    {
+      "segment": "20250502180748",
+      "source_path": "PHerc1447/segments/20250502180748-auto_grown_20250502160748721/mesh/20250502180748-on-20250521151220-8.64um.tifxyz/",
+      "directory": "20250502180748-affine-on-20261223155235.tifxyz",
+      "shape_rc": [
+        206,
+        112
+      ],
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "outside_fit_hull": 6952,
+      "source_valid": 10542,
+      "outside_source": 529,
+      "outside_target": 2,
+      "retained": 10011,
+      "bbox": [
+        [
+          4068.80712890625,
+          2511.6953125,
+          20817.7890625
+        ],
+        [
+          5800.1611328125,
+          3965.9013671875,
+          24297.658203125
+        ]
+      ],
+      "edges": 19331,
+      "max_relative_edge_change": 0.0034522917520709573,
+      "triangles": 18620,
+      "degenerate_source_triangles": 0,
+      "opposed_or_collapsed_normals": 0,
+      "sha256": {
+        "meta.json": "c97bbbfb48536b55b1b4c644332ee28e377456febe9f1ec79451add02800996e",
+        "x.tif": "11d96e497cce161f15cc7127eac1bcbd7980d5d45974f6e59ffef1179bcd93ed",
+        "y.tif": "6cb7139a9bf1f068a2c3ea16c8b4f878c9b8d8bd98e08ec3501cda333fe9a0ed",
+        "z.tif": "d2e71f9979eccc9f138c227ce4b9039044b0a6e9fc41bcedf0dcaa9f015d54ac"
+      }
+    },
+    {
+      "segment": "20250502182142",
+      "source_path": "PHerc1447/segments/20250502182142-auto_grown_20250502161324419/mesh/20250502182142-on-20250521151220-8.64um.tifxyz/",
+      "directory": "20250502182142-affine-on-20261223155235.tifxyz",
+      "shape_rc": [
+        188,
+        128
+      ],
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "outside_fit_hull": 7029,
+      "source_valid": 12081,
+      "outside_source": 0,
+      "outside_target": 0,
+      "retained": 12081,
+      "bbox": [
+        [
+          4108.05224609375,
+          2276.137939453125,
+          20385.806640625
+        ],
+        [
+          5985.08740234375,
+          3992.046875,
+          23938.09375
+        ]
+      ],
+      "edges": 23556,
+      "max_relative_edge_change": 0.003445648729897499,
+      "triangles": 22936,
+      "degenerate_source_triangles": 0,
+      "opposed_or_collapsed_normals": 0,
+      "sha256": {
+        "meta.json": "73c03154624909897cda3eefea78dafd84ba5648dd08ab07413f6e4e761fc4d7",
+        "x.tif": "7d99f842eeadd771200227577df0d0a7f3710f6118fb2d0287361e3c476d75c4",
+        "y.tif": "bda24f4e34e647a0adbd03c98ce95e983ae4b85d304f359c8766b6e9caf1b334",
+        "z.tif": "21fac08f328234ba94adb2735885ae29454da4db8b8515e4d020a78de9f841cc"
+      }
+    },
+    {
+      "segment": "20250502182456",
+      "source_path": "PHerc1447/segments/20250502182456-auto_grown_20250502161202782/mesh/20250502182456-on-20250521151220-8.64um.tifxyz/",
+      "directory": "20250502182456-affine-on-20261223155235.tifxyz",
+      "shape_rc": [
+        236,
+        162
+      ],
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "outside_fit_hull": 12249,
+      "source_valid": 19127,
+      "outside_source": 2179,
+      "outside_target": 11,
+      "retained": 16937,
+      "bbox": [
+        [
+          4060.00048828125,
+          2793.485595703125,
+          20484.75390625
+        ],
+        [
+          5700.15869140625,
+          4619.3818359375,
+          24297.982421875
+        ]
+      ],
+      "edges": 32970,
+      "max_relative_edge_change": 0.003451416901023574,
+      "triangles": 32032,
+      "degenerate_source_triangles": 0,
+      "opposed_or_collapsed_normals": 0,
+      "sha256": {
+        "meta.json": "9a0cb7fc8cdc04f61fe379454b896326847c7e397b802b174cba33df38116abd",
+        "x.tif": "084c4ac35b99546a2d2f47d22b1c58279b41deb7c99d58027f42b5524554da5e",
+        "y.tif": "2f4e8c3a6d88effe112cb7604c806966bf96513b1ca26eb55c3fe5b8364feb42",
+        "z.tif": "41875ba0c0e54bd57ec6c4e9e910264088e77a06b2a5e58635603890ebc20521"
+      }
+    },
+    {
+      "segment": "20250502183138",
+      "source_path": "PHerc1447/segments/20250502183138-auto_grown_20250502162038685/mesh/20250502183138-on-20250521151220-8.64um.tifxyz/",
+      "directory": "20250502183138-affine-on-20261223155235.tifxyz",
+      "shape_rc": [
+        161,
+        106
+      ],
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "outside_fit_hull": 5524,
+      "source_valid": 8451,
+      "outside_source": 0,
+      "outside_target": 0,
+      "retained": 8451,
+      "bbox": [
+        [
+          4478.29541015625,
+          2663.1953125,
+          21108.3203125
+        ],
+        [
+          5529.03125,
+          4107.7783203125,
+          24115.90234375
+        ]
+      ],
+      "edges": 16320,
+      "max_relative_edge_change": 0.003441110144149606,
+      "triangles": 15708,
+      "degenerate_source_triangles": 0,
+      "opposed_or_collapsed_normals": 0,
+      "sha256": {
+        "meta.json": "623e33a985ce0ae5fd977c00eba07841f3c6e5a582a383dadb8e05f492b5be6b",
+        "x.tif": "1555745aa2ec6c86a17b5d6d751163c40929305bfb41fc85ca3fa9f2f72e2261",
+        "y.tif": "25f3f51da1d981a144a14a55bd9b3ca6d07e03fd8f2ba0ff0337ab2879c83998",
+        "z.tif": "539412729065130a7b6bbe03924f3bbbdf40cd88c8503db4f1b485576cca2bf3"
+      }
+    },
+    {
+      "segment": "20250502183421",
+      "source_path": "PHerc1447/segments/20250502183421-auto_grown_20250502161744358/mesh/20250502183421-on-20250521151220-8.64um.tifxyz/",
+      "directory": "20250502183421-affine-on-20261223155235.tifxyz",
+      "shape_rc": [
+        191,
+        193
+      ],
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "outside_fit_hull": 12525,
+      "source_valid": 17973,
+      "outside_source": 350,
+      "outside_target": 2,
+      "retained": 17621,
+      "bbox": [
+        [
+          4258.59814453125,
+          2544.063232421875,
+          20903.716796875
+        ],
+        [
+          5673.66796875,
+          4312.26953125,
+          24297.2421875
+        ]
+      ],
+      "edges": 34244,
+      "max_relative_edge_change": 0.0034474298727085184,
+      "triangles": 33192,
+      "degenerate_source_triangles": 0,
+      "opposed_or_collapsed_normals": 0,
+      "sha256": {
+        "meta.json": "3b2d4d26cb138ea6322b943a4cc1d32dddcd5e9756cb75b25593f0cb7ef705d5",
+        "x.tif": "e262bd4b4169d9912249560f03aa8fb15ca5d712dab779e456650954e2b55c5e",
+        "y.tif": "9bc424c84b713884248145ef4eb454a43584e4743fe8f84a49cce8fd77bfcdce",
+        "z.tif": "2048f36ba543978ba0af7276066daebf8d429e57c3e2a478487faf4494f4f5af"
+      }
+    },
+    {
+      "segment": "20250502184201",
+      "source_path": "PHerc1447/segments/20250502184201-auto_grown_20250502163549332/mesh/20250502184201-on-20250521151220-8.64um.tifxyz/",
+      "directory": "20250502184201-affine-on-20261223155235.tifxyz",
+      "shape_rc": [
+        179,
+        111
+      ],
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "outside_fit_hull": 9450,
+      "source_valid": 14600,
+      "outside_source": 2742,
+      "outside_target": 6,
+      "retained": 11852,
+      "bbox": [
+        [
+          4430.705078125,
+          2673.411376953125,
+          21524.572265625
+        ],
+        [
+          5527.21923828125,
+          4620.171875,
+          24297.341796875
+        ]
+      ],
+      "edges": 23280,
+      "max_relative_edge_change": 0.0034656378009143562,
+      "triangles": 22828,
+      "degenerate_source_triangles": 0,
+      "opposed_or_collapsed_normals": 0,
+      "sha256": {
+        "meta.json": "c28a1292c985513bcbd5b0a17265c84cab675abc4e09f6b28a77004fca38c73b",
+        "x.tif": "85cebdb033348749dfdab8028a1c4f4567dad8b8dc04dc17f9b98b57619f25f7",
+        "y.tif": "5aff0b0f74f028fd4b094b10947d952dbc8ede1f4b56c86882bc7f9811ed1a77",
+        "z.tif": "5f66230410fde9f684005f8ab47a9f033cf88f4a27676ff2878fc0702c10c1a2"
+      }
+    },
+    {
+      "segment": "20250502184658",
+      "source_path": "PHerc1447/segments/20250502184658-auto_grown_20250502163923577/mesh/20250502184658-on-20250521151220-8.64um.tifxyz/",
+      "directory": "20250502184658-affine-on-20261223155235.tifxyz",
+      "shape_rc": [
+        211,
+        143
+      ],
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "outside_fit_hull": 10031,
+      "source_valid": 17840,
+      "outside_source": 2881,
+      "outside_target": 8,
+      "retained": 14951,
+      "bbox": [
+        [
+          4295.40478515625,
+          2850.48583984375,
+          20961.986328125
+        ],
+        [
+          5568.685546875,
+          4517.9697265625,
+          24297.4765625
+        ]
+      ],
+      "edges": 29195,
+      "max_relative_edge_change": 0.0034551742658013307,
+      "triangles": 28464,
+      "degenerate_source_triangles": 0,
+      "opposed_or_collapsed_normals": 0,
+      "sha256": {
+        "meta.json": "b55a70031a7eebcfe85989a9335fd9d28cf4e805980c2bd8baba8281ac6116d9",
+        "x.tif": "bb2d5ea18fb982dbf49d1e2c158b2d8f9cea93b578c5b2ed0b1970515b53a48e",
+        "y.tif": "11c59f7e0a82e225fcc5f123c8ef584b5f0d7424890ca5e38e8047d84f9f9248",
+        "z.tif": "be82acdf3813c115d61038d7e1b3ed9e718ac938b1a16b66cc522e9f3ff2a7d6"
+      }
+    },
+    {
+      "segment": "20250502184845",
+      "source_path": "PHerc1447/segments/20250502184845-auto_grown_20250502164121265/mesh/20250502184845-on-20250521151220-8.64um.tifxyz/",
+      "directory": "20250502184845-affine-on-20261223155235.tifxyz",
+      "shape_rc": [
+        231,
+        110
+      ],
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "outside_fit_hull": 9574,
+      "source_valid": 19802,
+      "outside_source": 2877,
+      "outside_target": 9,
+      "retained": 16916,
+      "bbox": [
+        [
+          4087.423828125,
+          2745.429931640625,
+          20558.75
+        ],
+        [
+          5520.35595703125,
+          4687.91943359375,
+          24297.92578125
+        ]
+      ],
+      "edges": 33293,
+      "max_relative_edge_change": 0.003451680901083165,
+      "triangles": 32732,
+      "degenerate_source_triangles": 0,
+      "opposed_or_collapsed_normals": 0,
+      "sha256": {
+        "meta.json": "14089d7ba4b4b7aa7c69887e4cd474493ab9766a0cf74493c805b699be182c1a",
+        "x.tif": "8740b39ae8e212b624a4fa01bbae97d18a69834ec6822535e4842aa39a8d84be",
+        "y.tif": "366b86d33af797f50dc1481d4e4d4600590325b29e9cadd3e44ebdfe883373f8",
+        "z.tif": "d78a6ead28c7755e80d5ff2d02af1566a22646517bf22613458840a1682f2827"
+      }
+    },
+    {
+      "segment": "20250502185519",
+      "source_path": "PHerc1447/segments/20250502185519-auto_grown_20250502164303733/mesh/20250502185519-on-20250521151220-8.64um.tifxyz/",
+      "directory": "20250502185519-affine-on-20261223155235.tifxyz",
+      "shape_rc": [
+        160,
+        133
+      ],
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "outside_fit_hull": 11066,
+      "source_valid": 15521,
+      "outside_source": 1138,
+      "outside_target": 4,
+      "retained": 14379,
+      "bbox": [
+        [
+          4260.72998046875,
+          2610.06787109375,
+          21602.541015625
+        ],
+        [
+          5471.00537109375,
+          4786.98095703125,
+          24297.89453125
+        ]
+      ],
+      "edges": 28153,
+      "max_relative_edge_change": 0.003461415939878032,
+      "triangles": 27512,
+      "degenerate_source_triangles": 0,
+      "opposed_or_collapsed_normals": 0,
+      "sha256": {
+        "meta.json": "bf498d4a9ee9f272236f85e4cdb31797dcd478668f953ce806a91a5027de113f",
+        "x.tif": "b8520b336f7143523bc13e84369b9c2c2c150e46bd27e10db1b9a2ff7a0500fe",
+        "y.tif": "a5cd2f53e610f9b01069f4c0eb6275b1e1c90f83b06df33dea6bfd49fc70079e",
+        "z.tif": "c86241d52d1cde050f85d1f084edc941845c6e7419377dd16215d87365d185fd"
+      }
+    },
+    {
+      "segment": "20250502205333",
+      "source_path": "PHerc1447/segments/20250502205333-auto_grown_20250502181030065/mesh/20250502205333-on-20250521151220-8.64um.tifxyz/",
+      "directory": "20250502205333-affine-on-20261223155235.tifxyz",
+      "shape_rc": [
+        188,
+        129
+      ],
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "outside_fit_hull": 0,
+      "source_valid": 14055,
+      "outside_source": 0,
+      "outside_target": 0,
+      "retained": 14055,
+      "bbox": [
+        [
+          3107.069580078125,
+          3047.46875,
+          12579.494140625
+        ],
+        [
+          4115.48681640625,
+          4640.5048828125,
+          15956.0634765625
+        ]
+      ],
+      "edges": 27532,
+      "max_relative_edge_change": 0.003417775736359374,
+      "triangles": 26940,
+      "degenerate_source_triangles": 0,
+      "opposed_or_collapsed_normals": 0,
+      "sha256": {
+        "meta.json": "12bc4e2de0a7ecfbd07a03a08d0e35c6dc50cb552e18984c30f3698ece5d1b6c",
+        "x.tif": "5a088001e0981a322a251572c174cb489e893bec0743745b12c61da707cb9826",
+        "y.tif": "76e5a7eb684bcf5420525925e5a518c59bd7c5704c4f9db7c529a153a2a77e09",
+        "z.tif": "96f7523402056a7131f5848e8b2739bf07b365186394c9701dbb6841b0a10619"
+      }
+    },
+    {
+      "segment": "20250702235910",
+      "source_path": "PHerc1447/segments/20250702235910-auto_grown_20250702235910292/mesh/20250702235910-on-20250521151220-8.64um.tifxyz/",
+      "directory": "20250702235910-affine-on-20261223155235.tifxyz",
+      "shape_rc": [
+        149,
+        162
+      ],
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "outside_fit_hull": 0,
+      "source_valid": 14336,
+      "outside_source": 0,
+      "outside_target": 0,
+      "retained": 14336,
+      "bbox": [
+        [
+          2628.548583984375,
+          2232.97216796875,
+          11266.2783203125
+        ],
+        [
+          5606.99609375,
+          3289.145263671875,
+          14066.333984375
+        ]
+      ],
+      "edges": 28005,
+      "max_relative_edge_change": 0.0034171969813296954,
+      "triangles": 27316,
+      "degenerate_source_triangles": 0,
+      "opposed_or_collapsed_normals": 0,
+      "sha256": {
+        "meta.json": "223894b4c60b5d62a497fbb0ef7c7c2a9339e7142f01feda8117b47aeb8a673e",
+        "x.tif": "b6311c7aca3a71d2792071573f07056b0250be00328289501329c55b8c986456",
+        "y.tif": "28fb74f9786e376df42832957bb6bdfd669d6cc11c94c70f371c11020fda0a48",
+        "z.tif": "e42714343051c9a55228ace0f3df23d79fc5363dab6619db059b23cfa7a20961"
+      }
+    },
+    {
+      "segment": "20250703025628",
+      "source_path": "PHerc1447/segments/20250703025628-auto_grown_20250703025628283/mesh/20250703025628-on-20250521151220-8.64um.tifxyz/",
+      "directory": "20250703025628-affine-on-20261223155235.tifxyz",
+      "shape_rc": [
+        205,
+        213
+      ],
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "outside_fit_hull": 0,
+      "source_valid": 23834,
+      "outside_source": 0,
+      "outside_target": 0,
+      "retained": 23834,
+      "bbox": [
+        [
+          2499.58203125,
+          2692.2158203125,
+          2947.849365234375
+        ],
+        [
+          6045.82666015625,
+          4751.4775390625,
+          6908.9228515625
+        ]
+      ],
+      "edges": 46715,
+      "max_relative_edge_change": 0.0034000658614958823,
+      "triangles": 45718,
+      "degenerate_source_triangles": 0,
+      "opposed_or_collapsed_normals": 0,
+      "sha256": {
+        "meta.json": "956ad7dde1be58f971bbf2d33ee601a9cc461f1629c2b9360b7f0ce44abdb9c7",
+        "x.tif": "6c4540a666f3b0ae63cce3b537433e90b5f1c26fe014da2a2f91e28e6e4abf83",
+        "y.tif": "9e8171a4a55db0e6617bf111e5fc0efa8e66a9caafd8316d7e104afef7686724",
+        "z.tif": "8736a539542bd7c50d8bcb5e6d8a5005c32e39390f904737e8964baa52a2a5e9"
+      }
+    },
+    {
+      "segment": "20250703034159",
+      "source_path": "PHerc1447/segments/20250703034159-auto_grown_20250703034159599/mesh/20250703034159-on-20250521151220-8.64um.tifxyz/",
+      "directory": "20250703034159-affine-on-20261223155235.tifxyz",
+      "shape_rc": [
+        181,
+        261
+      ],
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "outside_fit_hull": 0,
+      "source_valid": 26908,
+      "outside_source": 0,
+      "outside_target": 0,
+      "retained": 26908,
+      "bbox": [
+        [
+          1922.5009765625,
+          2821.32080078125,
+          3627.01416015625
+        ],
+        [
+          4446.35107421875,
+          5507.181640625,
+          7139.78759765625
+        ]
+      ],
+      "edges": 52566,
+      "max_relative_edge_change": 0.003399301661358267,
+      "triangles": 51268,
+      "degenerate_source_triangles": 0,
+      "opposed_or_collapsed_normals": 0,
+      "sha256": {
+        "meta.json": "0a160cfaa52fdd2fa2df024c0ab8a74c5028c0508bc4b8fe0bafa57167637375",
+        "x.tif": "cd7cdeccbed9619a319d98e8f3e3a943e71f31f9a86659b31a07e459a8d860f2",
+        "y.tif": "c748bbb1b918a362693be5b4cfe95abe275d697fc54a60ed62766785138c0d78",
+        "z.tif": "2cb3b96c451a56285aae068c97f10fe77af209ad18e39558487f47df771397ca"
+      }
+    },
+    {
+      "segment": "20251105093211",
+      "source_path": "PHerc1447/segments/20251105093211-z_dbg_gen_00320/mesh/20251105093211-on-20250521151220-8.64um.tifxyz/",
+      "directory": "20251105093211-affine-on-20261223155235.tifxyz",
+      "shape_rc": [
+        682,
+        411
+      ],
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "outside_fit_hull": 319,
+      "source_valid": 28064,
+      "outside_source": 0,
+      "outside_target": 0,
+      "retained": 28064,
+      "bbox": [
+        [
+          2136.670654296875,
+          1624.5771484375,
+          5779.30908203125
+        ],
+        [
+          5437.5009765625,
+          3535.3935546875,
+          15249.8330078125
+        ]
+      ],
+      "edges": 54072,
+      "max_relative_edge_change": 0.003479395802727714,
+      "triangles": 52306,
+      "degenerate_source_triangles": 0,
+      "opposed_or_collapsed_normals": 0,
+      "sha256": {
+        "meta.json": "3c9eb98403fa505f7e4f89fa27c0d8fe77d426f5f8e4796651756b1cf2efb1e3",
+        "x.tif": "e97605507fe879cf5df2dd7c5d2c33f428b5ad5997878cf35de9805e5f0947e8",
+        "y.tif": "fae07d55f40aa426fe5182e7eb6fd532afb6f6b0013873e92d007bb8286c43d9",
+        "z.tif": "f2851a0573e42f1191e3e7324e5240c00e3b0f996c5e57a79ac618f46a8d7afa"
+      }
+    },
+    {
+      "segment": "20260928183143",
+      "source_path": "PHerc1447/segments/20260928183143-w058/mesh/20260928183143-on-20250521151220-8.64um.tifxyz/",
+      "directory": "20260928183143-affine-on-20261223155235.tifxyz",
+      "shape_rc": [
+        229,
+        404
+      ],
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "outside_fit_hull": 0,
+      "source_valid": 72034,
+      "outside_source": 0,
+      "outside_target": 0,
+      "retained": 72034,
+      "bbox": [
+        [
+          2170.7666015625,
+          2186.564453125,
+          10963.2861328125
+        ],
+        [
+          5485.12353515625,
+          4541.7490234375,
+          14468.0712890625
+        ]
+      ],
+      "edges": 143306,
+      "max_relative_edge_change": 0.0034306035650657485,
+      "triangles": 142548,
+      "degenerate_source_triangles": 0,
+      "opposed_or_collapsed_normals": 0,
+      "sha256": {
+        "meta.json": "946d0dc227e5b96ee74dafb38519a8bcbaf4186173013c741702648a83ebb71c",
+        "x.tif": "8183dc54ca980ba24bff60fa82daaca9f3b4c6a12a311c2969fb26135f59861d",
+        "y.tif": "fa2cc4293218202901a72e20051af927345bb7d66e3725e6523a2e81b30f9e00",
+        "z.tif": "3d2d5af3330380d3cca96d6d62f6da8b8d989952501b7afb6e50e0800de7b602"
+      }
+    },
+    {
+      "segment": "20260928183144",
+      "source_path": "PHerc1447/segments/20260928183144-w060/mesh/20260928183144-on-20250521151220-8.64um.tifxyz/",
+      "directory": "20260928183144-affine-on-20261223155235.tifxyz",
+      "shape_rc": [
+        231,
+        420
+      ],
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "outside_fit_hull": 0,
+      "source_valid": 75181,
+      "outside_source": 0,
+      "outside_target": 0,
+      "retained": 75181,
+      "bbox": [
+        [
+          2149.662353515625,
+          2163.016845703125,
+          10965.1005859375
+        ],
+        [
+          5548.890625,
+          4590.0361328125,
+          14468.548828125
+        ]
+      ],
+      "edges": 149574,
+      "max_relative_edge_change": 0.0034236283461579475,
+      "triangles": 148790,
+      "degenerate_source_triangles": 0,
+      "opposed_or_collapsed_normals": 0,
+      "sha256": {
+        "meta.json": "0666840925cf615a058831a52e4ee96dffcf1613e19475263f6ef58a15a6a95e",
+        "x.tif": "4371f763fd2cefd48a9d5b2b435e6172bbc38c82b7ff620e99f9d78df1c2a538",
+        "y.tif": "d40927260120f948712ac91fc388555ce4583d9b18f8c2143c9f326e8970efcc",
+        "z.tif": "3663651af4ad244707ebc4f92ee00ad1ecbfba191605a4e3243ac2dfe8efd85b"
+      }
+    },
+    {
+      "segment": "20260928183145",
+      "source_path": "PHerc1447/segments/20260928183145-w062/mesh/20260928183145-on-20250521151220-8.64um.tifxyz/",
+      "directory": "20260928183145-affine-on-20261223155235.tifxyz",
+      "shape_rc": [
+        238,
+        438
+      ],
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "outside_fit_hull": 0,
+      "source_valid": 79171,
+      "outside_source": 0,
+      "outside_target": 0,
+      "retained": 79171,
+      "bbox": [
+        [
+          2076.794677734375,
+          2134.0126953125,
+          10962.021484375
+        ],
+        [
+          5599.75341796875,
+          4628.69189453125,
+          14467.4775390625
+        ]
+      ],
+      "edges": 157498,
+      "max_relative_edge_change": 0.0034222077676093754,
+      "triangles": 156660,
+      "degenerate_source_triangles": 0,
+      "opposed_or_collapsed_normals": 0,
+      "sha256": {
+        "meta.json": "94f647c1dcb801209f194facbad808e10a21e78ae7bec43524a862b7c37cb580",
+        "x.tif": "666b483ac13a9e79b07f4f84059429d5c9606fe08dd7860a8ad718018810f3bc",
+        "y.tif": "70c44b06b5a1b32409bafff38dedb4ed61debf7b8f15d2d3b06ff1c4f21e4122",
+        "z.tif": "35d1af3907dfe494c770622db5f16b936e2477faa7f177902878ae9818add1e2"
+      }
+    }
+  ]
+}

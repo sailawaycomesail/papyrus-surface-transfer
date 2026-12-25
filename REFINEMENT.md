@@ -1,5 +1,7 @@
 # When does a smooth warp improve the transfer?
 
+> This page documents the initial three-pair experiment. See the [current downloads](USAGE.md), [subsequent validation](VALIDATION.md) and [native reader checks](DEMO.md#native-villa-compatibility).
+
 Use the affine matrices for interoperability. On **PHerc0139 and PHerc0814** a smooth warp using the same training points roughly halves median landmark error in a second evaluation. **Keep the affine for PHerc0009B**. A more flexible fit made its median error worse. All grids in `results/meshes/` use the affine so that readers can reproduce the geometry exactly from the six matrix files.
 
 ## Independent check on 216 additional patches
@@ -30,4 +32,4 @@ OPENBLAS_NUM_THREADS=1 python refine.py --sample PHerc0139 --segment 20260311000
 
 The warp operates directly on the original source geometry. Applying it to an already transferred mesh would move the surface twice. It preserves the UV lattice, invalidates out-of-volume vertices, writes a separate TIFXYZ grid and checks readback. In Python, call `refine.fit(registration_report)(xyz)` on an array whose last axis is XYZ.
 
-The smooth field has no certified inverse, and its behavior near masks, voids and outside the training hull has limited evidence. Check the local CT before using any transferred region for annotation. Distances here measure geometric agreement only. Improved ink detection or recovered text would require separate testing.
+The smooth field has no certified inverse, and its behavior near masks, voids and outside the training hull has limited evidence. Check the local CT before using any transferred region for annotation. Distances here measure geometric agreement only. A [subsequent ink test](INK.md) did not show an improvement in detection.

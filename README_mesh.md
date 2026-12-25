@@ -1,5 +1,7 @@
 # Transfer and check a papyrus surface
 
+> This page documents the initial three-pair experiment. See the [current downloads](USAGE.md), [subsequent validation](VALIDATION.md) and [native reader checks](DEMO.md#native-villa-compatibility).
+
 The affine transfer preserves **7,006,347 of 7,006,401 source vertices** across 75 published TIFXYZ grids. A check on the new CT using the saved grids shows similar papyrus texture at the corresponding surface locations.
 
 ![Papyrus texture at the same UV locations in old and new CT](results/mesh-surfaces.png)

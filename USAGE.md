@@ -1,0 +1,74 @@
+# Transfer and inspect a surface
+
+## Download a scroll
+
+Each ZIP contains TIFXYZ directories, a manifest of source paths and checksums, and data credits. The listed transfers already use the selected model on the original traced geometry. Open them on the **destination volume**. Keep a separate copy of the source.
+
+| Download | Original volume | Destination volume | Map | Grids | Valid output vertices | Manifest |
+|---|---|---|---|---:|---:|---|
+| [PHerc0139 · 40 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.0.0/results/selected/PHerc0139-on-20261223220525.zip) | 20250728140407 | 20261223220525 | Smooth | 38 | 4,210,060 | [JSON](results/selected/PHerc0139.json) |
+| [PHerc0814 · 16 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.0.0/results/selected/PHerc0814-on-20261223201937.zip) | 20250804134230 | 20261223201937 | Smooth | 19 | 1,605,619 | [JSON](results/selected/PHerc0814.json) |
+| [PHerc0009B · 11 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.0.0/results/selected/PHerc0009B-on-20261223152530.zip) | 20250521125136 | 20261223152530 | Affine | 18 | 1,190,668 | [JSON](results/selected/PHerc0009B.json) |
+| [PHerc0211 · 223 KiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.0.0/results/selected/PHerc0211-on-20261223201402.zip) | 20250821151803 | 20261223201402 | Smooth | 1 | 22,420 | [JSON](results/selected/PHerc0211.json) |
+| [PHerc1447 · 4.4 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.0.0/results/selected/PHerc1447-on-20261223155235.zip) | 20250521151220 | 20261223155235 | Affine | 18 | 467,819 | [JSON](results/selected/PHerc1447.json) |
+
+[PHerc0139 native annotation grids](LABELS.md) are a separate download. The table uses the current grids. If the task is to transfer the supplied ink labels, use their matching historical geometry.
+
+**Check the layer locally.** The transfer cannot fix mistakes in the original tracing, compensate for absent CT coverage or certify a sheet identity. Of the nonnegative finite input vertices, 13,333 fell outside the original volume and 45 more fell outside the target. They are stored as holes. Among retained vertices, 901,439 are outside the training convex hull. Over 14,715,610 tested triangles the source and destination normals never opposed each other or collapsed. This checks local orientation at the sampled vertices. It cannot rule out global self-intersections. The [support masks](COVERAGE.md) offer a more conservative starting point.
+
+## Install
+
+For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.0.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.0.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
+
+```sh
+uv venv --python 3.14 .venv
+uv pip install --python .venv/bin/python -r requirements.txt
+. .venv/bin/activate
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+python -m unittest discover -v
+python transfer.py list
+```
+
+## Pick a workflow
+
+**Restrict the supplied grids.** This offline command writes a new folder. It keeps only non-hole vertices within the training hull where both coarsened CT volumes have signal. It can discard good geometry. Warnings indicate limited support.
+
+```sh
+python selected_support.py export filtered --sample PHerc0139
+```
+
+**Convert an original TIFXYZ.** Specify a sample and its exact original volume ID from `python transfer.py list`. The input directory must contain float32 `x.tif`, `y.tif`, `z.tif` and `meta.json`. Use native level-0 XYZ coordinates. A same-size binary `mask.tif` or `mask.tiff` can mark excluded vertices with zeros. The output name must be unused and end in `.tifxyz`.
+
+```sh
+python transfer.py apply PHerc0139 20250728140407 path/to/original.tifxyz moved.tifxyz
+```
+
+Add `--affine` to request the affine baseline. This works offline for all 13 pairs. The output keeps UV scale, applies the mapping once and derives a fresh bounding box. Invalid XYZ triples become `(-1,-1,-1)`. The program writes only the geometry and its metadata. It rejects recognized transfers and records the original and destination IDs. Independently verify the IDs of imported files, especially when provenance metadata has been stripped. An arbitrary input grid cannot be identified from XYZ values alone.
+
+**Use the library.** Here the input is one real training coordinate. For a grid with holes, call `move` to get bounds and validity handling.
+
+```python
+import numpy as np
+from transfer import mapping, move
+reg, method, transform = mapping("PHerc0139")
+xyz = np.array([next(p["old_xyz"] for p in reg["points"] if p["used_for_fit"])])
+print(method, transform(xyz))
+grid = xyz.astype(np.float32).reshape(1, 1, 3)
+new_grid, counts = move(grid, reg, transform)
+print(counts["retained"])
+```
+
+The first three smooth candidates use SciPy's radial basis interpolator. Their affine alternatives have [six portable forward and reverse files](results/transforms/). For the other ten pairs, [Villa files](results/expansion/transforms/) include both the affine and the selected map. Look up the exact conventions in the [ten-pair guide](EXPANSION.md) before using an inverse. The CLI operates from original to December only.
+
+**Inspect the render.** Open `results/compare.html` locally in a browser. All images and scores are embedded. To rebuild it after generating the [plates](DEMO.md), run `python review_viewer.py`. The only external links go to the source, credits and optional downloads.
+
+## Reproduce from public data
+
+Use a separate copy of the repository. Some commands write to `results/`. The core scan caches for this release occupied about 4 GiB here, in addition to the environment, source grids and optional render caches. Network requests read public objects anonymously. Each section below lists its specific commands and inputs.
+
+1. Reproduce the [original affine registrations](AFFINE.md) and [smooth check](REFINEMENT.md), then the [ten additional pairs](EXPANSION.md).
+2. Run `python bundles.py` to regenerate the five ZIPs from the two pinned grid manifests. Read back each file, compare orientation and inspect [native Villa compatibility](DEMO.md).
+3. Recreate the [3,760-site validation](VALIDATION.md) and [conservative masks](COVERAGE.md).
+4. Recreate the [native label experiment](INK.md) and [paired crops](LABELS.md).
+
+The [data terms and credits](DATA.md) apply to every scan-derived file.

@@ -1,0 +1,1179 @@
+{
+  "reader": "vcr::tifxyz::read",
+  "tests": [
+    "source and packed file SHA-256",
+    "archive contents and manifest",
+    "selected model",
+    "fresh source remap vs native XYZ",
+    "exact XYZ vs tifffile",
+    "exact validity",
+    "shape",
+    "metadata scale and UUID",
+    "retained count"
+  ],
+  "archives": {
+    "PHerc0009B-on-20261223152530.zip": {
+      "method": "affine",
+      "grids": 18,
+      "source": "20250521125136",
+      "target": "20261223152530"
+    },
+    "PHerc0139-on-20261223220525.zip": {
+      "method": "smooth",
+      "grids": 38,
+      "source": "20250728140407",
+      "target": "20261223220525"
+    },
+    "PHerc0211-on-20261223201402.zip": {
+      "method": "smooth",
+      "grids": 1,
+      "source": "20250821151803",
+      "target": "20261223201402"
+    },
+    "PHerc0814-on-20261223201937.zip": {
+      "method": "smooth",
+      "grids": 19,
+      "source": "20250804134230",
+      "target": "20261223201937"
+    },
+    "PHerc1447-on-20261223155235.zip": {
+      "method": "affine",
+      "grids": 18,
+      "source": "20250521151220",
+      "target": "20261223155235"
+    }
+  },
+  "grids": 94,
+  "valid_vertices": 7496586,
+  "missing_vertices": 4027220,
+  "files": {
+    "PHerc0009B/20250510172639": {
+      "shape": [
+        257,
+        205
+      ],
+      "n_valid": 48723,
+      "n_missing": 3962,
+      "xyz_float32_le_sha256": "3a41d582865469e11be3b3b93a4c419c8602372de7d5e26d032726f69d9173f3",
+      "directory": "20250510172639-affine-on-20261223152530.tifxyz",
+      "method": "affine",
+      "target": "20261223152530"
+    },
+    "PHerc0009B/20250510172804": {
+      "shape": [
+        204,
+        295
+      ],
+      "n_valid": 57583,
+      "n_missing": 2597,
+      "xyz_float32_le_sha256": "42518cb20e74c7fe895b5cf54e65e82349679e192b6ce2bc8b0980cc5d59fb74",
+      "directory": "20250510172804-affine-on-20261223152530.tifxyz",
+      "method": "affine",
+      "target": "20261223152530"
+    },
+    "PHerc0009B/20250511200236": {
+      "shape": [
+        208,
+        201
+      ],
+      "n_valid": 38085,
+      "n_missing": 3723,
+      "xyz_float32_le_sha256": "59b9794417aa2044871cd376a6784b45ff1e17ad9d958627f609eb57ffabd715",
+      "directory": "20250511200236-affine-on-20261223152530.tifxyz",
+      "method": "affine",
+      "target": "20261223152530"
+    },
+    "PHerc0009B/20250919064353": {
+      "shape": [
+        336,
+        290
+      ],
+      "n_valid": 60668,
+      "n_missing": 36772,
+      "xyz_float32_le_sha256": "44d46a79a8df037a24798216267afa1ee09f0ae357e89a4f548c5797b70dcc17",
+      "directory": "20250919064353-affine-on-20261223152530.tifxyz",
+      "method": "affine",
+      "target": "20261223152530"
+    },
+    "PHerc0009B/20250919123506": {
+      "shape": [
+        363,
+        283
+      ],
+      "n_valid": 82109,
+      "n_missing": 20620,
+      "xyz_float32_le_sha256": "874228d146fa750a25b0cc0160cfa1994307c42b725a056a95cac366dcdc977a",
+      "directory": "20250919123506-affine-on-20261223152530.tifxyz",
+      "method": "affine",
+      "target": "20261223152530"
+    },
+    "PHerc0009B/20250919124722": {
+      "shape": [
+        366,
+        250
+      ],
+      "n_valid": 67403,
+      "n_missing": 24097,
+      "xyz_float32_le_sha256": "78e4124cf0fda2fccb623b951fb6af55210a2f0b18b48d120248479fcf848340",
+      "directory": "20250919124722-affine-on-20261223152530.tifxyz",
+      "method": "affine",
+      "target": "20261223152530"
+    },
+    "PHerc0009B/20250919124917": {
+      "shape": [
+        350,
+        189
+      ],
+      "n_valid": 51876,
+      "n_missing": 14274,
+      "xyz_float32_le_sha256": "11a851d113c41f314fb8c4a094cec80bf862e377db0931ed487d99d4291f6e12",
+      "directory": "20250919124917-affine-on-20261223152530.tifxyz",
+      "method": "affine",
+      "target": "20261223152530"
+    },
+    "PHerc0009B/20250919125302": {
+      "shape": [
+        309,
+        258
+      ],
+      "n_valid": 51179,
+      "n_missing": 28543,
+      "xyz_float32_le_sha256": "2ba0844603beb68c7f73db225f457a427bd45816afcfd17be5fbec50aeb0bc14",
+      "directory": "20250919125302-affine-on-20261223152530.tifxyz",
+      "method": "affine",
+      "target": "20261223152530"
+    },
+    "PHerc0009B/20250919125605": {
+      "shape": [
+        348,
+        287
+      ],
+      "n_valid": 65874,
+      "n_missing": 34002,
+      "xyz_float32_le_sha256": "6e0bb55cdaad9ee319f606d416041eefbb46355a56da4fae9ec9ce22cfca0625",
+      "directory": "20250919125605-affine-on-20261223152530.tifxyz",
+      "method": "affine",
+      "target": "20261223152530"
+    },
+    "PHerc0009B/20250919125754": {
+      "shape": [
+        352,
+        285
+      ],
+      "n_valid": 87961,
+      "n_missing": 12359,
+      "xyz_float32_le_sha256": "dd9451a2b45c4d41ad72ac6bf5f51b1790fa8520a5b90d1ea8a70fffa4994ad6",
+      "directory": "20250919125754-affine-on-20261223152530.tifxyz",
+      "method": "affine",
+      "target": "20261223152530"
+    },
+    "PHerc0009B/20250919130642": {
+      "shape": [
+        359,
+        263
+      ],
+      "n_valid": 61113,
+      "n_missing": 33304,
+      "xyz_float32_le_sha256": "0927c95e7f47aea57cd0441ef7d9a93f1ab348196ba2b865252bc6f5a2944423",
+      "directory": "20250919130642-affine-on-20261223152530.tifxyz",
+      "method": "affine",
+      "target": "20261223152530"
+    },
+    "PHerc0009B/20250919131352": {
+      "shape": [
+        382,
+        285
+      ],
+      "n_valid": 84371,
+      "n_missing": 24499,
+      "xyz_float32_le_sha256": "d6ec355c6861bd133c21cbbef3448eb83b96d95a2ee0f4036f22361c01d8639c",
+      "directory": "20250919131352-affine-on-20261223152530.tifxyz",
+      "method": "affine",
+      "target": "20261223152530"
+    },
+    "PHerc0009B/20250919131642": {
+      "shape": [
+        329,
+        181
+      ],
+      "n_valid": 41710,
+      "n_missing": 17839,
+      "xyz_float32_le_sha256": "2fc91deee3094c3bc6506747f723c7528bc0e1acaa90957629f017d248b9f8e4",
+      "directory": "20250919131642-affine-on-20261223152530.tifxyz",
+      "method": "affine",
+      "target": "20261223152530"
+    },
+    "PHerc0009B/20250919132115": {
+      "shape": [
+        362,
+        328
+      ],
+      "n_valid": 96342,
+      "n_missing": 22394,
+      "xyz_float32_le_sha256": "d9e18f76a2ea063b49312fcf1725b932d30e3e912f40aca516e67cfd85df8524",
+      "directory": "20250919132115-affine-on-20261223152530.tifxyz",
+      "method": "affine",
+      "target": "20261223152530"
+    },
+    "PHerc0009B/20250919133208": {
+      "shape": [
+        341,
+        251
+      ],
+      "n_valid": 66447,
+      "n_missing": 19144,
+      "xyz_float32_le_sha256": "03a20d56f0acc8a5baa4c8b65b1b84957dbf0a41602c824a24a4de1e25baf60d",
+      "directory": "20250919133208-affine-on-20261223152530.tifxyz",
+      "method": "affine",
+      "target": "20261223152530"
+    },
+    "PHerc0009B/20250919135433": {
+      "shape": [
+        352,
+        344
+      ],
+      "n_valid": 92886,
+      "n_missing": 28202,
+      "xyz_float32_le_sha256": "ccfbd228f71eebc4174befe1ec9f06bb8eeeea94d79bb322b5bcdfbdd76abdfb",
+      "directory": "20250919135433-affine-on-20261223152530.tifxyz",
+      "method": "affine",
+      "target": "20261223152530"
+    },
+    "PHerc0009B/20250919135915": {
+      "shape": [
+        329,
+        269
+      ],
+      "n_valid": 66876,
+      "n_missing": 21625,
+      "xyz_float32_le_sha256": "de3e3bc095dd5ad38e0145708b7d71232f34ee24963a546cda46b308cd98d765",
+      "directory": "20250919135915-affine-on-20261223152530.tifxyz",
+      "method": "affine",
+      "target": "20261223152530"
+    },
+    "PHerc0009B/20250919140325": {
+      "shape": [
+        357,
+        236
+      ],
+      "n_valid": 69462,
+      "n_missing": 14790,
+      "xyz_float32_le_sha256": "ccd66b3f8715439709c3cc9525e5fd93b882c0e1c299b87693aab234b939c081",
+      "directory": "20250919140325-affine-on-20261223152530.tifxyz",
+      "method": "affine",
+      "target": "20261223152530"
+    },
+    "PHerc0139/20250108000000": {
+      "shape": [
+        354,
+        331
+      ],
+      "n_valid": 97807,
+      "n_missing": 19367,
+      "xyz_float32_le_sha256": "2a1beeea7d97df8d2d88c9de3fe4f0f861ba95914bcd91aadad396dafae1693f",
+      "directory": "20250108000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20250108000001": {
+      "shape": [
+        362,
+        356
+      ],
+      "n_valid": 111436,
+      "n_missing": 17436,
+      "xyz_float32_le_sha256": "b792f01f83c5ca7532493cb4b6864018167bcf6a9ec08cf851941f4d09e1a1f5",
+      "directory": "20250108000001-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20250108000002": {
+      "shape": [
+        356,
+        355
+      ],
+      "n_valid": 107318,
+      "n_missing": 19062,
+      "xyz_float32_le_sha256": "238ea8950354d1387757cd569d478a3c898c1b135c1a4a4017144c3230673482",
+      "directory": "20250108000002-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20250108000003": {
+      "shape": [
+        353,
+        358
+      ],
+      "n_valid": 107710,
+      "n_missing": 18664,
+      "xyz_float32_le_sha256": "144f85f26ef384257d9e7713fe4461ee99307fd551522aebea0cdf427cac1f9a",
+      "directory": "20250108000003-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20250108000004": {
+      "shape": [
+        351,
+        361
+      ],
+      "n_valid": 107846,
+      "n_missing": 18865,
+      "xyz_float32_le_sha256": "6310bf7ce2555f9566e14673deb90da3cf8d641e9c792029133500efc32498d4",
+      "directory": "20250108000004-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20250108000005": {
+      "shape": [
+        347,
+        363
+      ],
+      "n_valid": 108164,
+      "n_missing": 17797,
+      "xyz_float32_le_sha256": "d753288d8ad1f609035e68711ad3344f04ddd2d23c11594a2e3e11394e6c1e40",
+      "directory": "20250108000005-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20250223000000": {
+      "shape": [
+        351,
+        487
+      ],
+      "n_valid": 148432,
+      "n_missing": 22505,
+      "xyz_float32_le_sha256": "08524bbc50390e280f7e5cb1d935f4595e98154c51536ef180b34fcb4e45c20c",
+      "directory": "20250223000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20250831000000": {
+      "shape": [
+        311,
+        388
+      ],
+      "n_valid": 104980,
+      "n_missing": 15688,
+      "xyz_float32_le_sha256": "8551625f3f135c68ef8c59a74f2c6cd1156d9a4015de2af67d20b70f575578ed",
+      "directory": "20250831000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20251226000000": {
+      "shape": [
+        375,
+        507
+      ],
+      "n_valid": 163091,
+      "n_missing": 27034,
+      "xyz_float32_le_sha256": "ff854fd86a7c6ab8f22df9297e155df27045883b0abd1c5d5c9e5859eb6d2fee",
+      "directory": "20251226000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260108000000": {
+      "shape": [
+        301,
+        390
+      ],
+      "n_valid": 103619,
+      "n_missing": 13771,
+      "xyz_float32_le_sha256": "7a8abdfbac78b0119dbaa4dc0a04dc8204feb602be2414eaf867f4f88fcf997e",
+      "directory": "20260108000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260112000000": {
+      "shape": [
+        297,
+        395
+      ],
+      "n_valid": 104559,
+      "n_missing": 12756,
+      "xyz_float32_le_sha256": "7d6ef1a9ff85ca81c52b12c4a76819c93e827e2f340493521b471336bfc8cf7c",
+      "directory": "20260112000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260115000000": {
+      "shape": [
+        294,
+        397
+      ],
+      "n_valid": 104730,
+      "n_missing": 11988,
+      "xyz_float32_le_sha256": "33bb87d3a5360fd997cc7d0ad2090da51f6e3076f4d55790a42b858ff9ac1fe4",
+      "directory": "20260115000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260115000001": {
+      "shape": [
+        349,
+        474
+      ],
+      "n_valid": 145447,
+      "n_missing": 19979,
+      "xyz_float32_le_sha256": "f818b2f3ca3e9fe5afb90f5628f151f95cc6cc4c224860607165dd663ed5b80d",
+      "directory": "20260115000001-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260126000000": {
+      "shape": [
+        291,
+        401
+      ],
+      "n_valid": 104044,
+      "n_missing": 12647,
+      "xyz_float32_le_sha256": "db53998c05505ffc7c5c1eeb431ad058724a08f85f9ac46f3c0c2a7dc816203b",
+      "directory": "20260126000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260127000000": {
+      "shape": [
+        369,
+        476
+      ],
+      "n_valid": 154927,
+      "n_missing": 20717,
+      "xyz_float32_le_sha256": "8b73fbf6f8a3625523c6b504044bf171b0f979a56cab1c8a961c71e2b394b249",
+      "directory": "20260127000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260130000000": {
+      "shape": [
+        344,
+        365
+      ],
+      "n_valid": 108504,
+      "n_missing": 17056,
+      "xyz_float32_le_sha256": "871c26bdb1450a5248c4d7e985bacd2ba2e422a94b81c9206d24991a951c74e2",
+      "directory": "20260130000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260203000000": {
+      "shape": [
+        345,
+        370
+      ],
+      "n_valid": 110535,
+      "n_missing": 17115,
+      "xyz_float32_le_sha256": "11c7b300ee10d0e60d1491718eb3e352ad2eb395d9bb74e9f715714ffbe3fe90",
+      "directory": "20260203000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260206000000": {
+      "shape": [
+        291,
+        383
+      ],
+      "n_valid": 99050,
+      "n_missing": 12403,
+      "xyz_float32_le_sha256": "5223df71ad67bc1cbaea19c396004fff4f2f7007c6ed628b4edec079061bfe42",
+      "directory": "20260206000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260206000001": {
+      "shape": [
+        284,
+        410
+      ],
+      "n_valid": 103731,
+      "n_missing": 12709,
+      "xyz_float32_le_sha256": "cfdf5c8cc870967ca2617f9469f394c423b73f2f857007408485d09515a085e3",
+      "directory": "20260206000001-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260206000002": {
+      "shape": [
+        372,
+        542
+      ],
+      "n_valid": 170876,
+      "n_missing": 30748,
+      "xyz_float32_le_sha256": "9eb2d8dd3ed7c78258194af71840729ae87fdd811a55a8e3d4f67106fee8a31a",
+      "directory": "20260206000002-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260210000000": {
+      "shape": [
+        365,
+        480
+      ],
+      "n_valid": 152261,
+      "n_missing": 22939,
+      "xyz_float32_le_sha256": "b5eb49eae10224aaee04120f4d73a8fd9b5ee05b075a51ed3b2c329e00894c43",
+      "directory": "20260210000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260215000000": {
+      "shape": [
+        345,
+        322
+      ],
+      "n_valid": 92317,
+      "n_missing": 18773,
+      "xyz_float32_le_sha256": "f17925ae2aa6fcfd80c49a8aba97edef345788132c3baa402a7e3dcd8a59b33e",
+      "directory": "20260215000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260219000000": {
+      "shape": [
+        345,
+        373
+      ],
+      "n_valid": 112113,
+      "n_missing": 16572,
+      "xyz_float32_le_sha256": "cee48e0edaad0ef3837dc6d62d661c3db78eda74943e82f4dde696b782bc5a42",
+      "directory": "20260219000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260219000001": {
+      "shape": [
+        278,
+        414
+      ],
+      "n_valid": 103596,
+      "n_missing": 11496,
+      "xyz_float32_le_sha256": "b0090d94dadce7adda94511ababb4ced0179fbd6c7dd8d66fd88cc4eae6e6640",
+      "directory": "20260219000001-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260220000000": {
+      "shape": [
+        362,
+        504
+      ],
+      "n_valid": 158195,
+      "n_missing": 24253,
+      "xyz_float32_le_sha256": "d801d9af0d0941b7e8f706ecbcfb6dbd401b00a1e22f3f24efb3a2d0e4d5c5b8",
+      "directory": "20260220000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260227000000": {
+      "shape": [
+        374,
+        475
+      ],
+      "n_valid": 159516,
+      "n_missing": 18134,
+      "xyz_float32_le_sha256": "1f466f91142934013c874a7e8eb05c0a4b65bbf423f4df70b5167e8a6a502af7",
+      "directory": "20260227000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260302000000": {
+      "shape": [
+        416,
+        375
+      ],
+      "n_valid": 99510,
+      "n_missing": 56490,
+      "xyz_float32_le_sha256": "ef097850ced7030c5c6336ffb561f8a5ae653c1c76b73a3315a6dd5d5079fa6e",
+      "directory": "20260302000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260302000001": {
+      "shape": [
+        258,
+        189
+      ],
+      "n_valid": 43682,
+      "n_missing": 5080,
+      "xyz_float32_le_sha256": "026b479b43941b19b677f797bbc4c551874bf6b9cd97182a02dea36156e5d3e5",
+      "directory": "20260302000001-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260303000000": {
+      "shape": [
+        342,
+        375
+      ],
+      "n_valid": 111701,
+      "n_missing": 16549,
+      "xyz_float32_le_sha256": "9f580c9d819474379b2388a357f74c1367048d5d48429592de1c3f1973cfe446",
+      "directory": "20260303000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260306000000": {
+      "shape": [
+        301,
+        362
+      ],
+      "n_valid": 94194,
+      "n_missing": 14768,
+      "xyz_float32_le_sha256": "cdb9194588b476fce69f03dbf4f9cd4dee534f34c9f4a950efdfb07e5ed4b2b2",
+      "directory": "20260306000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260306000001": {
+      "shape": [
+        368,
+        467
+      ],
+      "n_valid": 156361,
+      "n_missing": 15495,
+      "xyz_float32_le_sha256": "9ee8e2a005edd3b47caf14c642e5aa7ea0efe45b8efa4110d3c12445eeca0061",
+      "directory": "20260306000001-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260310000000": {
+      "shape": [
+        298,
+        350
+      ],
+      "n_valid": 89514,
+      "n_missing": 14786,
+      "xyz_float32_le_sha256": "af23d8fcda6cf8c01859700957892d70d35f5bcbc793a89d49d04c19bc1a5d56",
+      "directory": "20260310000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260311000000": {
+      "shape": [
+        337,
+        310
+      ],
+      "n_valid": 87408,
+      "n_missing": 17062,
+      "xyz_float32_le_sha256": "cab86321a5399a072411725fb42c2df083f5f960317667eb0e2cd71c67004e82",
+      "directory": "20260311000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260316000000": {
+      "shape": [
+        291,
+        339
+      ],
+      "n_valid": 84160,
+      "n_missing": 14489,
+      "xyz_float32_le_sha256": "087d1fe5d6b9087d05486167430a95c64e04c6b85a874ae90521275479592ada",
+      "directory": "20260316000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260317000000": {
+      "shape": [
+        283,
+        255
+      ],
+      "n_valid": 60865,
+      "n_missing": 11300,
+      "xyz_float32_le_sha256": "ec18efab86d7e58325c031dd89d5ad8065b7d4eff759da8669e91fba61a5fe4a",
+      "directory": "20260317000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260318000000": {
+      "shape": [
+        275,
+        457
+      ],
+      "n_valid": 112939,
+      "n_missing": 12736,
+      "xyz_float32_le_sha256": "0b1c2f693d86b1c452410818318cdb7ce66a48880b22d31e05ead12cc8a314d8",
+      "directory": "20260318000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260325000000": {
+      "shape": [
+        291,
+        402
+      ],
+      "n_valid": 104361,
+      "n_missing": 12621,
+      "xyz_float32_le_sha256": "668f11a56e2b46949b850d283f31492dcbb84f454a766661482bbe85ad200ed1",
+      "directory": "20260325000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0139/20260422000000": {
+      "shape": [
+        87,
+        261
+      ],
+      "n_valid": 20561,
+      "n_missing": 2146,
+      "xyz_float32_le_sha256": "ac50980c59d8c09d847fc28ca4178059ba1d1c148abed9b776fe15fe933294bb",
+      "directory": "20260422000000-smooth-on-20261223220525.tifxyz",
+      "method": "smooth",
+      "target": "20261223220525"
+    },
+    "PHerc0211/20261028201525": {
+      "shape": [
+        86,
+        300
+      ],
+      "n_valid": 22420,
+      "n_missing": 3380,
+      "xyz_float32_le_sha256": "a1ae1c6b6271a3a96b4e3a9e44f6b563c80f3d5d6e0aa4bc23c07c632ccc663d",
+      "directory": "20261028201525-smooth-on-20261223201402.tifxyz",
+      "method": "smooth",
+      "target": "20261223201402"
+    },
+    "PHerc0814/20250925161630": {
+      "shape": [
+        258,
+        950
+      ],
+      "n_valid": 90591,
+      "n_missing": 154509,
+      "xyz_float32_le_sha256": "6fb5391e2c1e8934bdd97d9856ba1876a7e57876d75e04d1ec02a83317b25223",
+      "directory": "20250925161630-smooth-on-20261223201937.tifxyz",
+      "method": "smooth",
+      "target": "20261223201937"
+    },
+    "PHerc0814/20250925182632": {
+      "shape": [
+        239,
+        1084
+      ],
+      "n_valid": 94978,
+      "n_missing": 164098,
+      "xyz_float32_le_sha256": "0d1e96162c5571330ff12c5b5554ac34c8dc1bbf67527a14b9ded8731ab215f5",
+      "directory": "20250925182632-smooth-on-20261223201937.tifxyz",
+      "method": "smooth",
+      "target": "20261223201937"
+    },
+    "PHerc0814/20250925204843": {
+      "shape": [
+        232,
+        1593
+      ],
+      "n_valid": 133796,
+      "n_missing": 235780,
+      "xyz_float32_le_sha256": "7b85a3d3d1945048c5064f42c1da6f57273c3c74f2b731fa7dca900b6764bb12",
+      "directory": "20250925204843-smooth-on-20261223201937.tifxyz",
+      "method": "smooth",
+      "target": "20261223201937"
+    },
+    "PHerc0814/20250925212701": {
+      "shape": [
+        204,
+        345
+      ],
+      "n_valid": 33729,
+      "n_missing": 36651,
+      "xyz_float32_le_sha256": "96bb2ce0ae9c72499bfaa61ee7ad639f280587009f20bb5cd0e59b6ff02f5399",
+      "directory": "20250925212701-smooth-on-20261223201937.tifxyz",
+      "method": "smooth",
+      "target": "20261223201937"
+    },
+    "PHerc0814/20250925222237": {
+      "shape": [
+        196,
+        595
+      ],
+      "n_valid": 51343,
+      "n_missing": 65277,
+      "xyz_float32_le_sha256": "f0d3d45054276d5bac41749b9f0c80365e281776836a36f08e349d4daacd3303",
+      "directory": "20250925222237-smooth-on-20261223201937.tifxyz",
+      "method": "smooth",
+      "target": "20261223201937"
+    },
+    "PHerc0814/20250926051122": {
+      "shape": [
+        270,
+        2589
+      ],
+      "n_valid": 236432,
+      "n_missing": 462598,
+      "xyz_float32_le_sha256": "490ce39d37a32d8b9edc03db1511ecebc8175e4c6a9e379da0d55c7f8d530e96",
+      "directory": "20250926051122-smooth-on-20261223201937.tifxyz",
+      "method": "smooth",
+      "target": "20261223201937"
+    },
+    "PHerc0814/20250926165636": {
+      "shape": [
+        241,
+        1361
+      ],
+      "n_valid": 124177,
+      "n_missing": 203824,
+      "xyz_float32_le_sha256": "187d50448d751273a3ed299eb6c0f26d82eaf6053ded29f7a6499c935b81151e",
+      "directory": "20250926165636-smooth-on-20261223201937.tifxyz",
+      "method": "smooth",
+      "target": "20261223201937"
+    },
+    "PHerc0814/20250926203608": {
+      "shape": [
+        231,
+        1223
+      ],
+      "n_valid": 101852,
+      "n_missing": 180661,
+      "xyz_float32_le_sha256": "2609d80e628d28d507c4fbfb9fbc5c807860fa6b6d7e8bdbd7f23f235c125a78",
+      "directory": "20250926203608-smooth-on-20261223201937.tifxyz",
+      "method": "smooth",
+      "target": "20261223201937"
+    },
+    "PHerc0814/20250928235953": {
+      "shape": [
+        252,
+        2638
+      ],
+      "n_valid": 252993,
+      "n_missing": 411783,
+      "xyz_float32_le_sha256": "2c0944a0dd22c6ff32248c1fabbb43407ad0849872fee556363c4642346b9645",
+      "directory": "20250928235953-smooth-on-20261223201937.tifxyz",
+      "method": "smooth",
+      "target": "20261223201937"
+    },
+    "PHerc0814/20250928235954": {
+      "shape": [
+        117,
+        174
+      ],
+      "n_valid": 13235,
+      "n_missing": 7123,
+      "xyz_float32_le_sha256": "ee3b8e1fa8a71d12c9b6ba506f3484e1a653592a780d3339dd606d8a2347660f",
+      "directory": "20250928235954-smooth-on-20261223201937.tifxyz",
+      "method": "smooth",
+      "target": "20261223201937"
+    },
+    "PHerc0814/20250929040153": {
+      "shape": [
+        168,
+        562
+      ],
+      "n_valid": 40621,
+      "n_missing": 53795,
+      "xyz_float32_le_sha256": "049cc6921b28a6e03c2e4cbc7f0ea093069fe826e82c4bb469bb74390f707923",
+      "directory": "20250929040153-smooth-on-20261223201937.tifxyz",
+      "method": "smooth",
+      "target": "20261223201937"
+    },
+    "PHerc0814/20250930083742": {
+      "shape": [
+        253,
+        1027
+      ],
+      "n_valid": 96291,
+      "n_missing": 163540,
+      "xyz_float32_le_sha256": "f7d468206a416cd28c4d5faba70fdceb2bd9b8bdc2dc8eff3e7b6881ef940590",
+      "directory": "20250930083742-smooth-on-20261223201937.tifxyz",
+      "method": "smooth",
+      "target": "20261223201937"
+    },
+    "PHerc0814/20251001060526": {
+      "shape": [
+        236,
+        1234
+      ],
+      "n_valid": 96829,
+      "n_missing": 194395,
+      "xyz_float32_le_sha256": "a2b981ca7e8df1f644247989fda363a92c1e7a01db0e27a30d3e498bdd79849e",
+      "directory": "20251001060526-smooth-on-20261223201937.tifxyz",
+      "method": "smooth",
+      "target": "20261223201937"
+    },
+    "PHerc0814/20260225160055": {
+      "shape": [
+        128,
+        127
+      ],
+      "n_valid": 8891,
+      "n_missing": 7365,
+      "xyz_float32_le_sha256": "4dc08dd6d522cd6b53483328048debfc7c535bde793ebdc7744339861060930f",
+      "directory": "20260225160055-smooth-on-20261223201937.tifxyz",
+      "method": "smooth",
+      "target": "20261223201937"
+    },
+    "PHerc0814/20260226000000": {
+      "shape": [
+        426,
+        691
+      ],
+      "n_valid": 175568,
+      "n_missing": 118798,
+      "xyz_float32_le_sha256": "b15ba74d4346668c3bf96b85398a17cfb44707f58134ff48ccd92c0aec0dd9db",
+      "directory": "20260226000000-smooth-on-20261223201937.tifxyz",
+      "method": "smooth",
+      "target": "20261223201937"
+    },
+    "PHerc0814/20260226110425": {
+      "shape": [
+        115,
+        186
+      ],
+      "n_valid": 13206,
+      "n_missing": 8184,
+      "xyz_float32_le_sha256": "b7333e58ad99f8f9621be4e822fdf017202deb92998fd389d5f41fcc222468b3",
+      "directory": "20260226110425-smooth-on-20261223201937.tifxyz",
+      "method": "smooth",
+      "target": "20261223201937"
+    },
+    "PHerc0814/20260226113324": {
+      "shape": [
+        116,
+        192
+      ],
+      "n_valid": 13634,
+      "n_missing": 8638,
+      "xyz_float32_le_sha256": "c938f1f9a7ac5975f5a4e8de4916ad5678f23e99138f75cd06cb83a76b955924",
+      "directory": "20260226113324-smooth-on-20261223201937.tifxyz",
+      "method": "smooth",
+      "target": "20261223201937"
+    },
+    "PHerc0814/20260226121302": {
+      "shape": [
+        118,
+        192
+      ],
+      "n_valid": 13742,
+      "n_missing": 8914,
+      "xyz_float32_le_sha256": "a606f871c5c10b284272e44188dd89fcb81c4c99a672b9637ae20f97ae4abd04",
+      "directory": "20260226121302-smooth-on-20261223201937.tifxyz",
+      "method": "smooth",
+      "target": "20261223201937"
+    },
+    "PHerc0814/20260226123353": {
+      "shape": [
+        91,
+        217
+      ],
+      "n_valid": 13711,
+      "n_missing": 6036,
+      "xyz_float32_le_sha256": "072eb852ba9d4e267fa13a0b7850870c7b8649d20899305cd48ce5424cde9453",
+      "directory": "20260226123353-smooth-on-20261223201937.tifxyz",
+      "method": "smooth",
+      "target": "20261223201937"
+    },
+    "PHerc1447/20250502180708": {
+      "shape": [
+        133,
+        177
+      ],
+      "n_valid": 11037,
+      "n_missing": 12504,
+      "xyz_float32_le_sha256": "8f82652083d5c590793ad464f6490489dbff264c08e1b34035c21561c423e2cd",
+      "directory": "20250502180708-affine-on-20261223155235.tifxyz",
+      "method": "affine",
+      "target": "20261223155235"
+    },
+    "PHerc1447/20250502180748": {
+      "shape": [
+        206,
+        112
+      ],
+      "n_valid": 10011,
+      "n_missing": 13061,
+      "xyz_float32_le_sha256": "17f93809639d7bbf77958dd35b397f36ea1877aea23b82bffe0e168711e4b9e6",
+      "directory": "20250502180748-affine-on-20261223155235.tifxyz",
+      "method": "affine",
+      "target": "20261223155235"
+    },
+    "PHerc1447/20250502182142": {
+      "shape": [
+        188,
+        128
+      ],
+      "n_valid": 12081,
+      "n_missing": 11983,
+      "xyz_float32_le_sha256": "ac6d1a55fac49846e1e6b17d2b72713a09ffa1a65003969a78d9e859db08a6ee",
+      "directory": "20250502182142-affine-on-20261223155235.tifxyz",
+      "method": "affine",
+      "target": "20261223155235"
+    },
+    "PHerc1447/20250502182456": {
+      "shape": [
+        236,
+        162
+      ],
+      "n_valid": 16937,
+      "n_missing": 21295,
+      "xyz_float32_le_sha256": "5cd2ed55db4112e26e1ca3f6748765125adc88f0e9a01b5a1e780a573d770194",
+      "directory": "20250502182456-affine-on-20261223155235.tifxyz",
+      "method": "affine",
+      "target": "20261223155235"
+    },
+    "PHerc1447/20250502183138": {
+      "shape": [
+        161,
+        106
+      ],
+      "n_valid": 8451,
+      "n_missing": 8615,
+      "xyz_float32_le_sha256": "8fbfbd39eb2ec1e86302c200e737b69127a63fdf9589dd1b2a130aa19a5125be",
+      "directory": "20250502183138-affine-on-20261223155235.tifxyz",
+      "method": "affine",
+      "target": "20261223155235"
+    },
+    "PHerc1447/20250502183421": {
+      "shape": [
+        191,
+        193
+      ],
+      "n_valid": 17621,
+      "n_missing": 19242,
+      "xyz_float32_le_sha256": "6e71883b630dadb6f77bd224aec047711862bfdbbf3d9da87679fa2c88599b97",
+      "directory": "20250502183421-affine-on-20261223155235.tifxyz",
+      "method": "affine",
+      "target": "20261223155235"
+    },
+    "PHerc1447/20250502184201": {
+      "shape": [
+        179,
+        111
+      ],
+      "n_valid": 11852,
+      "n_missing": 8017,
+      "xyz_float32_le_sha256": "eb16bfa28ca6a9ba8b0c1744adcf4f52266d5a0fc4019686147bdc70ee536c71",
+      "directory": "20250502184201-affine-on-20261223155235.tifxyz",
+      "method": "affine",
+      "target": "20261223155235"
+    },
+    "PHerc1447/20250502184658": {
+      "shape": [
+        211,
+        143
+      ],
+      "n_valid": 14951,
+      "n_missing": 15222,
+      "xyz_float32_le_sha256": "174e4d45b7d8d46e31daf055ff0346b8278aed7e8b8e8256b3fcd936b77481b1",
+      "directory": "20250502184658-affine-on-20261223155235.tifxyz",
+      "method": "affine",
+      "target": "20261223155235"
+    },
+    "PHerc1447/20250502184845": {
+      "shape": [
+        231,
+        110
+      ],
+      "n_valid": 16916,
+      "n_missing": 8494,
+      "xyz_float32_le_sha256": "201aa647d65befc0bedadf68a5765122c58d7ad90cb7503e96dcdc573fdc3265",
+      "directory": "20250502184845-affine-on-20261223155235.tifxyz",
+      "method": "affine",
+      "target": "20261223155235"
+    },
+    "PHerc1447/20250502185519": {
+      "shape": [
+        160,
+        133
+      ],
+      "n_valid": 14379,
+      "n_missing": 6901,
+      "xyz_float32_le_sha256": "da33935abf19606e7aa264b6fd8cd301c2d0031017c4b2cd6e9a2fdce119874c",
+      "directory": "20250502185519-affine-on-20261223155235.tifxyz",
+      "method": "affine",
+      "target": "20261223155235"
+    },
+    "PHerc1447/20250502205333": {
+      "shape": [
+        188,
+        129
+      ],
+      "n_valid": 14055,
+      "n_missing": 10197,
+      "xyz_float32_le_sha256": "de0c0f8929c80ec31ea07f669ef2cf7460907e407ebc28bc60037b3be885db0c",
+      "directory": "20250502205333-affine-on-20261223155235.tifxyz",
+      "method": "affine",
+      "target": "20261223155235"
+    },
+    "PHerc1447/20250702235910": {
+      "shape": [
+        149,
+        162
+      ],
+      "n_valid": 14336,
+      "n_missing": 9802,
+      "xyz_float32_le_sha256": "fb659f5cde16cfeac25b2ba74fd0f278d9525612e3210642d9a96b94fb3ced08",
+      "directory": "20250702235910-affine-on-20261223155235.tifxyz",
+      "method": "affine",
+      "target": "20261223155235"
+    },
+    "PHerc1447/20250703025628": {
+      "shape": [
+        205,
+        213
+      ],
+      "n_valid": 23834,
+      "n_missing": 19831,
+      "xyz_float32_le_sha256": "7ef7829771b98018dd093c23d4715f778c29971b0b9a9c5777da33530447ac57",
+      "directory": "20250703025628-affine-on-20261223155235.tifxyz",
+      "method": "affine",
+      "target": "20261223155235"
+    },
+    "PHerc1447/20250703034159": {
+      "shape": [
+        181,
+        261
+      ],
+      "n_valid": 26908,
+      "n_missing": 20333,
+      "xyz_float32_le_sha256": "8a5c514700d4fb90c3a3d69da885d46b57afaa17edfbcf7b5499ac4864e66526",
+      "directory": "20250703034159-affine-on-20261223155235.tifxyz",
+      "method": "affine",
+      "target": "20261223155235"
+    },
+    "PHerc1447/20251105093211": {
+      "shape": [
+        682,
+        411
+      ],
+      "n_valid": 28064,
+      "n_missing": 252238,
+      "xyz_float32_le_sha256": "10e508b3ef05a0a13d61680a343742a9674acc54db4be396aef5a29a485c244b",
+      "directory": "20251105093211-affine-on-20261223155235.tifxyz",
+      "method": "affine",
+      "target": "20261223155235"
+    },
+    "PHerc1447/20260928183143": {
+      "shape": [
+        229,
+        404
+      ],
+      "n_valid": 72034,
+      "n_missing": 20482,
+      "xyz_float32_le_sha256": "b9cbec223b99950880ffad6f6b486545d284679cd905b945c23b64395a733d8e",
+      "directory": "20260928183143-affine-on-20261223155235.tifxyz",
+      "method": "affine",
+      "target": "20261223155235"
+    },
+    "PHerc1447/20260928183144": {
+      "shape": [
+        231,
+        420
+      ],
+      "n_valid": 75181,
+      "n_missing": 21839,
+      "xyz_float32_le_sha256": "3b2e2f284ebf8401b987415e73787e6b10511532f23c37c8e6bfe63835392c38",
+      "directory": "20260928183144-affine-on-20261223155235.tifxyz",
+      "method": "affine",
+      "target": "20261223155235"
+    },
+    "PHerc1447/20260928183145": {
+      "shape": [
+        238,
+        438
+      ],
+      "n_valid": 79171,
+      "n_missing": 25073,
+      "xyz_float32_le_sha256": "8fbb420f5a3a5e1654586b371f5744d3b5b2e7cdcd2b9be054bb7c787b24bb57",
+      "directory": "20260928183145-affine-on-20261223155235.tifxyz",
+      "method": "affine",
+      "target": "20261223155235"
+    }
+  }
+}

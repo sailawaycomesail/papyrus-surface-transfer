@@ -1,0 +1,935 @@
+{
+  "sample": "PHerc0139",
+  "volume": "20250728140407",
+  "target": "20261223220525",
+  "label_set": "20260918",
+  "segments": {
+    "20250831000000": {
+      "label_path": "PHerc0139/segments/20250831000000-w040_2025083102/ink-labels/9.362um-volume-20250728140407/20260918/",
+      "grid_path": "PHerc0139/segments/20250831000000-w040_2025083102/mesh/20250831000000-on-20250728140407-9.362um.tifxyz/",
+      "superseded_by": "PHerc0139/segments/20250831000000-w040_2025083102/mesh/20250831000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "registration": "native",
+      "annotated_on": "20250728140407",
+      "arrays": [
+        "inklabels",
+        "supervision"
+      ],
+      "labelled_px": 745657,
+      "supervised_px": 1629734,
+      "layers_path": "PHerc0139/segments/20250831000000-w040_2025083102/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/",
+      "sha256": {
+        "PHerc0139/segments/20250831000000-w040_2025083102/mesh/20250831000000-on-20250728140407-9.362um.tifxyz/meta.json": "477f6a6f120fd5c612a103d76d1a9b09a18d2121242f7324474eadd592bfcc56",
+        "PHerc0139/segments/20250831000000-w040_2025083102/mesh/20250831000000-on-20250728140407-9.362um.tifxyz/x.tif": "4cc50b835663e35f00accd7e12b2e2eea2f1ac8c60c140601974752105128573",
+        "PHerc0139/segments/20250831000000-w040_2025083102/mesh/20250831000000-on-20250728140407-9.362um.tifxyz/y.tif": "45ed92a905f13752fc027fe857b2cd8ce0505bf64a0f9ebd3d7ea7ab27f802a5",
+        "PHerc0139/segments/20250831000000-w040_2025083102/mesh/20250831000000-on-20250728140407-9.362um.tifxyz/z.tif": "aafc0207e6713280e1dd50863976998225ab911a3c4a528ff3add21b10f9a755",
+        "PHerc0139/segments/20250831000000-w040_2025083102/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/.zattrs": "cde869a04a8b490a960812af1d8a7c2f8eae2d471575da85c4f2b31803fb47d4",
+        "PHerc0139/segments/20250831000000-w040_2025083102/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/0/.zarray": "063ef0a16a27b7b4aca77b64b50058ee65387a3881ac2a0603f49cbce380b353",
+        "PHerc0139/segments/20250831000000-w040_2025083102/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/zarr.json": "2aea1edb5bd9702e785f296642a1979a044828bcb76cd4616a0ff30506db5890",
+        "PHerc0139/segments/20250831000000-w040_2025083102/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/0/zarr.json": "724aa32644816de2ca221f371fade896ec44ec6796797887e0d9e35f84b35818",
+        "PHerc0139/segments/20250831000000-w040_2025083102/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/0/c/0/0": "eb305034c5cd91202c14f93a3a20ad80acb4ae4cbf413546828d9ba49f6ea1db",
+        "PHerc0139/segments/20250831000000-w040_2025083102/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/zarr.json": "664f09446443924aa35c360a1518869011e5a78d0b9c112bbe53d54afed33257",
+        "PHerc0139/segments/20250831000000-w040_2025083102/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/0/zarr.json": "724aa32644816de2ca221f371fade896ec44ec6796797887e0d9e35f84b35818",
+        "PHerc0139/segments/20250831000000-w040_2025083102/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/0/c/0/0": "952fe2bd1d4e40247685a1948ca90e5e1ab807ce0d311dc633c723e093a01331"
+      },
+      "newer_grid_shape": [
+        311,
+        388
+      ],
+      "newer_grid_x_sha256": "72df06d5fa957625be257e313c1a6bddc4d8e978d1a8644e3c8955fd2791e219"
+    },
+    "20260108000000": {
+      "label_path": "PHerc0139/segments/20260108000000-w041_2026010816/ink-labels/9.362um-volume-20250728140407/20260918/",
+      "grid_path": "PHerc0139/segments/20260108000000-w041_2026010816/mesh/20260108000000-on-20250728140407-9.362um.tifxyz/",
+      "superseded_by": "PHerc0139/segments/20260108000000-w041_2026010816/mesh/20260108000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "registration": "native",
+      "annotated_on": "20250728140407",
+      "arrays": [
+        "inklabels",
+        "supervision"
+      ],
+      "labelled_px": 231421,
+      "supervised_px": 555629,
+      "layers_path": "PHerc0139/segments/20260108000000-w041_2026010816/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/",
+      "sha256": {
+        "PHerc0139/segments/20260108000000-w041_2026010816/mesh/20260108000000-on-20250728140407-9.362um.tifxyz/meta.json": "b58cab96f265b0309b3d2e495fd51cd5ce47fa8b42a94422d1f13a9a5005c0a5",
+        "PHerc0139/segments/20260108000000-w041_2026010816/mesh/20260108000000-on-20250728140407-9.362um.tifxyz/x.tif": "47828814454f2ddc35dc92096d6a5b97e86d847953307fbb791a022bc0eb9159",
+        "PHerc0139/segments/20260108000000-w041_2026010816/mesh/20260108000000-on-20250728140407-9.362um.tifxyz/y.tif": "f3cbc41a0f49817a09d14f1eb8ce886201a93d00d32da40c9a2116a30c9eb46a",
+        "PHerc0139/segments/20260108000000-w041_2026010816/mesh/20260108000000-on-20250728140407-9.362um.tifxyz/z.tif": "c959ea891a675ed0e617354fdf09d475c40fa36a814d8acbd596565241d11a16",
+        "PHerc0139/segments/20260108000000-w041_2026010816/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/.zattrs": "800bd4060bc7f7cff48b655a16823fac76a5b2b3f7d1d186943cc2aabba0e4b3",
+        "PHerc0139/segments/20260108000000-w041_2026010816/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/0/.zarray": "4b6065d478699d3dc225ed72ed7bc4b1e703a9ef73307e9145dd1c538b047ef2",
+        "PHerc0139/segments/20260108000000-w041_2026010816/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/zarr.json": "e29da2842ed38f33393192c81afa645b795fc88a9e3a7b6ff2d978b5e54e72b1",
+        "PHerc0139/segments/20260108000000-w041_2026010816/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/0/zarr.json": "a968c1d2c01f45da242f4869c9f32250c9214723d850a734ae74733c0ae2d4ed",
+        "PHerc0139/segments/20260108000000-w041_2026010816/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/0/c/0/0": "fbba125b0d1a287a333a56a1b51f554212613a2f27f4a201021e1928bb60a11c",
+        "PHerc0139/segments/20260108000000-w041_2026010816/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/zarr.json": "e0cd4a15ffe5c6e1c355d62e89e8903e69d70ee73e2c27e940c91c2c4e220293",
+        "PHerc0139/segments/20260108000000-w041_2026010816/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/0/zarr.json": "a968c1d2c01f45da242f4869c9f32250c9214723d850a734ae74733c0ae2d4ed",
+        "PHerc0139/segments/20260108000000-w041_2026010816/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/0/c/0/0": "c5e37d89d877310628f1e314ac4538ba0e9304d6ea74885f8db6676c4b5f0733"
+      },
+      "newer_grid_shape": [
+        301,
+        390
+      ],
+      "newer_grid_x_sha256": "090649a092500d78feccbd8a35a21125231a44682eb99efad66511eb61ae2851"
+    },
+    "20260115000000": {
+      "label_path": "PHerc0139/segments/20260115000000-w044_2026011522/ink-labels/9.362um-volume-20250728140407/20260918/",
+      "grid_path": "PHerc0139/segments/20260115000000-w044_2026011522/mesh/20260115000000-on-20250728140407-9.362um.tifxyz/",
+      "superseded_by": "PHerc0139/segments/20260115000000-w044_2026011522/mesh/20260115000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "registration": "native",
+      "annotated_on": "20250728140407",
+      "arrays": [
+        "inklabels",
+        "supervision"
+      ],
+      "labelled_px": 455469,
+      "supervised_px": 1190307,
+      "layers_path": "PHerc0139/segments/20260115000000-w044_2026011522/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/",
+      "sha256": {
+        "PHerc0139/segments/20260115000000-w044_2026011522/mesh/20260115000000-on-20250728140407-9.362um.tifxyz/meta.json": "f14ee5f9e633d222cb6548b57726faf7afa24d045be8859873f6813a579ee4cd",
+        "PHerc0139/segments/20260115000000-w044_2026011522/mesh/20260115000000-on-20250728140407-9.362um.tifxyz/x.tif": "d2f87c47ec14d042511b485c1cc56e014256f0fcedd008e442971ce6c7b166e2",
+        "PHerc0139/segments/20260115000000-w044_2026011522/mesh/20260115000000-on-20250728140407-9.362um.tifxyz/y.tif": "1db5cd79aa264c8eb787f41d5c0d0a37e0843de9219f4279fd92d4f453f8401e",
+        "PHerc0139/segments/20260115000000-w044_2026011522/mesh/20260115000000-on-20250728140407-9.362um.tifxyz/z.tif": "8a8132efcbf0d92178f450e6aae750811ed49257c8f5ac17dd25826f5e33c82f",
+        "PHerc0139/segments/20260115000000-w044_2026011522/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/.zattrs": "fb8f9872638330a673e4066a0426c14732042337c2817148bb8ff887733d2ad2",
+        "PHerc0139/segments/20260115000000-w044_2026011522/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/0/.zarray": "64b36b3feb1f064de76c4ebdac6e1b4afaf332cc2aeae66b78aa55d200c21153",
+        "PHerc0139/segments/20260115000000-w044_2026011522/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/zarr.json": "6c348be9962535cd0847cd2c85875ed045d405ab1d189946e1d303813acb4770",
+        "PHerc0139/segments/20260115000000-w044_2026011522/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/0/zarr.json": "87ac9a46cad229d47330cbd18ae91c70866db044f2edf0e4d2e82314b3d79d4d",
+        "PHerc0139/segments/20260115000000-w044_2026011522/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/0/c/0/0": "4f0ab4e131fd137257bbbb6e519a062e7d37d2b408fa555fefbe20b0c90efc93",
+        "PHerc0139/segments/20260115000000-w044_2026011522/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/zarr.json": "697c6fd75be5ef11d00384b57a9055c9c30a561530616d6fb567854110d1df9c",
+        "PHerc0139/segments/20260115000000-w044_2026011522/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/0/zarr.json": "87ac9a46cad229d47330cbd18ae91c70866db044f2edf0e4d2e82314b3d79d4d",
+        "PHerc0139/segments/20260115000000-w044_2026011522/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/0/c/0/0": "d6bca7d685e98c0b3dda2f0a7043bc3daf9ed5a8f60397ff1d6dac28f92b185c"
+      },
+      "newer_grid_shape": [
+        294,
+        397
+      ],
+      "newer_grid_x_sha256": "23ccb22e76634a1647f92411a513c8ab9589e528837b687469644221757b07b3"
+    },
+    "20260302000000": {
+      "label_path": "PHerc0139/segments/20260302000000-w039_2026030210/ink-labels/9.362um-volume-20250728140407/20260918/",
+      "grid_path": "PHerc0139/segments/20260302000000-w039_2026030210/mesh/20260302000000-on-20250728140407-9.362um.tifxyz/",
+      "superseded_by": "PHerc0139/segments/20260302000000-w039_2026030210/mesh/20260302000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "registration": "native",
+      "annotated_on": "20250728140407",
+      "arrays": [
+        "inklabels",
+        "supervision"
+      ],
+      "labelled_px": 184948,
+      "supervised_px": 576220,
+      "layers_path": "PHerc0139/segments/20260302000000-w039_2026030210/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/",
+      "sha256": {
+        "PHerc0139/segments/20260302000000-w039_2026030210/mesh/20260302000000-on-20250728140407-9.362um.tifxyz/meta.json": "cb39ff500098a2d745b23058af8e0123fa079065870e010efff74800945426df",
+        "PHerc0139/segments/20260302000000-w039_2026030210/mesh/20260302000000-on-20250728140407-9.362um.tifxyz/x.tif": "b1915cd9722f5da1842f2e8fe25e002736f66221e5ddc0644921d21f25ba894b",
+        "PHerc0139/segments/20260302000000-w039_2026030210/mesh/20260302000000-on-20250728140407-9.362um.tifxyz/y.tif": "2435bf0ef1d04f74997b9be2bf19fd351f7657dcb6770df68400f212af4bd466",
+        "PHerc0139/segments/20260302000000-w039_2026030210/mesh/20260302000000-on-20250728140407-9.362um.tifxyz/z.tif": "48cdea7956f6474cdf1d506a21cfd12af7ae5f3f7ee1a3a8052e879a34e0e0d1",
+        "PHerc0139/segments/20260302000000-w039_2026030210/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/.zattrs": "6f96a330f4a2d1e35d28b746a11d5a51ebbb26be7e0362fc127535cfa97dc145",
+        "PHerc0139/segments/20260302000000-w039_2026030210/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/0/.zarray": "b3f0eeff1059ba1ac5e7b8e664f3c7512379c87e1e28abeb768ee10d4850fed2",
+        "PHerc0139/segments/20260302000000-w039_2026030210/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/zarr.json": "b4a1a34695f4d693108b7445fa104013339e2c015019e9dd089f6938fb2540c6",
+        "PHerc0139/segments/20260302000000-w039_2026030210/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/0/zarr.json": "85ee35d518ac4404e926a6868c24013a88adc2d80349b45594142236c5203bff",
+        "PHerc0139/segments/20260302000000-w039_2026030210/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/0/c/0/0": "6f7b7887e24dd8ac166995603147e1770d44716b0b912938347a55ae32cc6dc0",
+        "PHerc0139/segments/20260302000000-w039_2026030210/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/zarr.json": "1117a35444d4129e1f607fd688b5a8817d5674a05f751d716b00dd0562d06cf9",
+        "PHerc0139/segments/20260302000000-w039_2026030210/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/0/zarr.json": "85ee35d518ac4404e926a6868c24013a88adc2d80349b45594142236c5203bff",
+        "PHerc0139/segments/20260302000000-w039_2026030210/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/0/c/0/0": "830eee464a5ab7a659a9a033005a06985feb8d5bf96c2334acc32d649202b9e8"
+      },
+      "newer_grid_shape": [
+        416,
+        375
+      ],
+      "newer_grid_x_sha256": "f86240e08a5f853507a8ffa9d54d2d1ce4b54e57070d0a091333f904c27ce51d"
+    },
+    "20260317000000": {
+      "label_path": "PHerc0139/segments/20260317000000-w035_2026031718/ink-labels/9.362um-volume-20250728140407/20260918/",
+      "grid_path": "PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um.tifxyz/",
+      "superseded_by": "PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "registration": "native",
+      "annotated_on": "20250728140407",
+      "arrays": [
+        "inklabels",
+        "supervision"
+      ],
+      "labelled_px": 396164,
+      "supervised_px": 1071121,
+      "layers_path": "PHerc0139/segments/20260317000000-w035_2026031718/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/",
+      "sha256": {
+        "PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um.tifxyz/meta.json": "11752e63185cc6bc8842cf6f4d7aef84a7e3ec7b0b4eb5c10bf99842e7cd8dda",
+        "PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um.tifxyz/x.tif": "d827a5d2e51035c91da74b5fba4fea55c9df9d8f58c6ec7f534d6012ee2f7b69",
+        "PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um.tifxyz/y.tif": "41f1df324572b68450f4da92dcd4598844f602982f1965e5bea67e6de080d664",
+        "PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um.tifxyz/z.tif": "b61f8bbcd9cb538f43cd72678fd4d38a25cc1643daa4bcfdd7f2e9954f9a1e81",
+        "PHerc0139/segments/20260317000000-w035_2026031718/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/.zattrs": "b95dec627c88cde2f89b5c8b685b73f0ad242838f798d597a2d426909d7fd8f3",
+        "PHerc0139/segments/20260317000000-w035_2026031718/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/0/.zarray": "198fe201477e275420a6100c383d382f6312b3c48ad8859bcea6c3aef34a8e5e",
+        "PHerc0139/segments/20260317000000-w035_2026031718/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/zarr.json": "b3908d86adc336d4f99b9d2b557b1e58d949cee37ab15abd91cf8d0400d52c94",
+        "PHerc0139/segments/20260317000000-w035_2026031718/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/0/zarr.json": "8fd210540303a70023b4513aedef242df8d453644abd5c1812deddebc6761b0c",
+        "PHerc0139/segments/20260317000000-w035_2026031718/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/0/c/0/0": "b0db4f2af6f306a99eaa39661950a472c54006b9ea47e10f38f960aa21385f49",
+        "PHerc0139/segments/20260317000000-w035_2026031718/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/zarr.json": "e9607db0c8c952f12f64d90f4a7a2b46a8ab677459d60f7ca0abbd01f4ef8d74",
+        "PHerc0139/segments/20260317000000-w035_2026031718/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/0/zarr.json": "8fd210540303a70023b4513aedef242df8d453644abd5c1812deddebc6761b0c",
+        "PHerc0139/segments/20260317000000-w035_2026031718/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/0/c/0/0": "8d21bb35550e5793a86519ccdcee1afc6b26c80dba3d2197536cec8996d53ed1"
+      },
+      "newer_grid_shape": [
+        283,
+        255
+      ],
+      "newer_grid_x_sha256": "243f09dd87a8cd9dbf2754739c74ffdaab459082ec5c221cefa7bef5dfc3746f"
+    }
+  },
+  "tiles": [
+    {
+      "segment": "20250831000000",
+      "tile": [
+        6,
+        52
+      ],
+      "n_supervised": 16384,
+      "lo": [
+        2006,
+        3007,
+        3175
+      ],
+      "hi": [
+        2132,
+        3186,
+        3352
+      ],
+      "layer_sha256": "cb0c01341498d41a792bf08aeee4c940e4daaf702766901fac1d00cb0c44585f"
+    },
+    {
+      "segment": "20260108000000",
+      "tile": [
+        15,
+        5
+      ],
+      "n_supervised": 16384,
+      "lo": [
+        2947,
+        2488,
+        4409
+      ],
+      "hi": [
+        3114,
+        2562,
+        4582
+      ],
+      "layer_sha256": "635795ef93460115c9c0a922be0d9b477bd3eba8b8148a298736171dea7c72a3"
+    },
+    {
+      "segment": "20260115000000",
+      "tile": [
+        31,
+        23
+      ],
+      "n_supervised": 16384,
+      "lo": [
+        4438,
+        3910,
+        6266
+      ],
+      "hi": [
+        4548,
+        4069,
+        6452
+      ],
+      "layer_sha256": "f9b5a191791dc017eff1f9e49037bc872347dd0a21ecf853ab97e1e54c782038"
+    },
+    {
+      "segment": "20260302000000",
+      "tile": [
+        31,
+        32
+      ],
+      "n_supervised": 16384,
+      "lo": [
+        3040,
+        4073,
+        4032
+      ],
+      "hi": [
+        3239,
+        4156,
+        4213
+      ],
+      "layer_sha256": "6d2d0777a6b3085629cbf5f2b758f986ee473acb76bbf34ecc42b6dcf11f6a78"
+    },
+    {
+      "segment": "20260317000000",
+      "tile": [
+        6,
+        9
+      ],
+      "n_supervised": 16384,
+      "lo": [
+        3722,
+        2462,
+        3517
+      ],
+      "hi": [
+        3877,
+        2574,
+        3698
+      ],
+      "layer_sha256": "d6bd4a99bb34961218f7fe85aec0f94da79a97e9a6669e9805d9176b3194268d"
+    },
+    {
+      "segment": "20250831000000",
+      "tile": [
+        46,
+        23
+      ],
+      "n_supervised": 11118,
+      "lo": [
+        3993,
+        3802,
+        7961
+      ],
+      "hi": [
+        4139,
+        3976,
+        8120
+      ],
+      "layer_sha256": "523ae0e8d7c9fd8b4d7e6d705ae785da6b2a9a7183428fa8b6ff2e5af421c481"
+    },
+    {
+      "segment": "20260108000000",
+      "tile": [
+        42,
+        35
+      ],
+      "n_supervised": 12483,
+      "lo": [
+        3041,
+        4585,
+        7572
+      ],
+      "hi": [
+        3211,
+        4680,
+        7763
+      ],
+      "layer_sha256": "dbad0717d114dafe127764f3deab0af576b4da3889f6a2fb3af2038ee6996cc1"
+    },
+    {
+      "segment": "20260115000000",
+      "tile": [
+        36,
+        33
+      ],
+      "n_supervised": 8708,
+      "lo": [
+        3335,
+        4595,
+        6898
+      ],
+      "hi": [
+        3503,
+        4657,
+        7082
+      ],
+      "layer_sha256": "79caefebd173ae2da80fa0b74148ce79bb55bc464ec862c5c654161ef56cbfa8"
+    },
+    {
+      "segment": "20260302000000",
+      "tile": [
+        37,
+        19
+      ],
+      "n_supervised": 10480,
+      "lo": [
+        4377,
+        3275,
+        4746
+      ],
+      "hi": [
+        4439,
+        3457,
+        4957
+      ],
+      "layer_sha256": "6ac912beb38b45e39fc1058f256951a039541627313fe4b30b3ae623de1ac1b2"
+    },
+    {
+      "segment": "20260317000000",
+      "tile": [
+        20,
+        21
+      ],
+      "n_supervised": 8666,
+      "lo": [
+        3934,
+        3915,
+        5135
+      ],
+      "hi": [
+        4071,
+        4062,
+        5312
+      ],
+      "layer_sha256": "56117a6bb215a93c7200a064258684aee72d4d0df1042a4c05faf63a4d9574ef"
+    },
+    {
+      "segment": "20250831000000",
+      "tile": [
+        11,
+        17
+      ],
+      "n_supervised": 9803,
+      "lo": [
+        4194,
+        2760,
+        3727
+      ],
+      "hi": [
+        4327,
+        2930,
+        3923
+      ],
+      "layer_sha256": "de0ddd2d3003cdd067c90f20123edad132f6ba56876bc91ce0424381fc973e5e"
+    },
+    {
+      "segment": "20260108000000",
+      "tile": [
+        16,
+        17
+      ],
+      "n_supervised": 12596,
+      "lo": [
+        4328,
+        2889,
+        4405
+      ],
+      "hi": [
+        4422,
+        3089,
+        4596
+      ],
+      "layer_sha256": "bba67bed86ef2033574b6660cd761eb97f9462d682b5acaf9c908b5dd32fe8de"
+    },
+    {
+      "segment": "20260115000000",
+      "tile": [
+        36,
+        15
+      ],
+      "n_supervised": 16218,
+      "lo": [
+        4241,
+        2979,
+        6898
+      ],
+      "hi": [
+        4401,
+        3130,
+        7082
+      ],
+      "layer_sha256": "945be9f50688054eeba8aa59dec1bb944e09b3bc08542b9e5b4e94e96d060bab"
+    },
+    {
+      "segment": "20260302000000",
+      "tile": [
+        36,
+        39
+      ],
+      "n_supervised": 16384,
+      "lo": [
+        2206,
+        4181,
+        4686
+      ],
+      "hi": [
+        2380,
+        4264,
+        4872
+      ],
+      "layer_sha256": "de719e9003fa5173a15685e2c003b825e589986e1f4a11949a121d011b38af8f"
+    },
+    {
+      "segment": "20260317000000",
+      "tile": [
+        21,
+        5
+      ],
+      "n_supervised": 9774,
+      "lo": [
+        3261,
+        2729,
+        5388
+      ],
+      "hi": [
+        3429,
+        2785,
+        5561
+      ],
+      "layer_sha256": "2495d1fc5e04a10d2e7a50ee20a4343dd76f87eb93e95e0979ffa6700d053d91"
+    },
+    {
+      "segment": "20250831000000",
+      "tile": [
+        28,
+        40
+      ],
+      "n_supervised": 15615,
+      "lo": [
+        2355,
+        4276,
+        5808
+      ],
+      "hi": [
+        2518,
+        4395,
+        5991
+      ],
+      "layer_sha256": "44bebd94b013bb514cc64fa13912d04e2af5301c395c55bc2d3937e7ccfa7879"
+    },
+    {
+      "segment": "20260108000000",
+      "tile": [
+        17,
+        11
+      ],
+      "n_supervised": 15620,
+      "lo": [
+        3708,
+        2511,
+        4610
+      ],
+      "hi": [
+        3880,
+        2586,
+        4813
+      ],
+      "layer_sha256": "89afebecd7f72d57199c6f429cc928264d9c845f5028fb31c76220feefaf6706"
+    },
+    {
+      "segment": "20260115000000",
+      "tile": [
+        30,
+        30
+      ],
+      "n_supervised": 8567,
+      "lo": [
+        3677,
+        4428,
+        6137
+      ],
+      "hi": [
+        3840,
+        4498,
+        6319
+      ],
+      "layer_sha256": "54363c59b6e9b368666f70695d659f050a92c620e3b06328a94f7fa80bd62033"
+    },
+    {
+      "segment": "20260302000000",
+      "tile": [
+        36,
+        33
+      ],
+      "n_supervised": 14404,
+      "lo": [
+        2967,
+        4208,
+        4625
+      ],
+      "hi": [
+        3145,
+        4269,
+        4801
+      ],
+      "layer_sha256": "ac8c8da4f387fa068353f21e76bfad2ee7070f2d66f337dd5646a8e6f6440579"
+    },
+    {
+      "segment": "20260317000000",
+      "tile": [
+        11,
+        17
+      ],
+      "n_supervised": 10715,
+      "lo": [
+        4121,
+        3312,
+        4042
+      ],
+      "hi": [
+        4220,
+        3499,
+        4227
+      ],
+      "layer_sha256": "b01d4721220c1c8f2241f9231537c04554254be0a7a647946059a031b35abba2"
+    },
+    {
+      "segment": "20250831000000",
+      "tile": [
+        30,
+        12
+      ],
+      "n_supervised": 14038,
+      "lo": [
+        3719,
+        2795,
+        6126
+      ],
+      "hi": [
+        3910,
+        2962,
+        6289
+      ],
+      "layer_sha256": "9cd0dfe7ef090833d13bca367b97c9b99a6b419f14ce8f28eae7d14ea8c91416"
+    },
+    {
+      "segment": "20260108000000",
+      "tile": [
+        14,
+        14
+      ],
+      "n_supervised": 9824,
+      "lo": [
+        4027,
+        2599,
+        4204
+      ],
+      "hi": [
+        4183,
+        2742,
+        4383
+      ],
+      "layer_sha256": "149e14ceed54d53acdf4b33e99d24923a5fa859f908397ad1d724c2fac9a504e"
+    },
+    {
+      "segment": "20260115000000",
+      "tile": [
+        36,
+        27
+      ],
+      "n_supervised": 15851,
+      "lo": [
+        4064,
+        4334,
+        6894
+      ],
+      "hi": [
+        4233,
+        4451,
+        7079
+      ],
+      "layer_sha256": "c131c17f7cf074ecbc089637b115dbfddb67983eff07d74328240403cfb78630"
+    },
+    {
+      "segment": "20260302000000",
+      "tile": [
+        36,
+        23
+      ],
+      "n_supervised": 11567,
+      "lo": [
+        4149,
+        3742,
+        4582
+      ],
+      "hi": [
+        4270,
+        3895,
+        4762
+      ],
+      "layer_sha256": "0ad130f96bd8088a360c09bd808ece99b2a9a2c322aa7e3c46ba2ccb7ee30957"
+    },
+    {
+      "segment": "20260317000000",
+      "tile": [
+        16,
+        12
+      ],
+      "n_supervised": 16030,
+      "lo": [
+        4098,
+        2828,
+        4732
+      ],
+      "hi": [
+        4256,
+        2975,
+        4924
+      ],
+      "layer_sha256": "819730e0a25b1ccc867911593d1a13e3e4a4a345b86f6b3e8bdd358ec1172ed5"
+    },
+    {
+      "segment": "20250831000000",
+      "tile": [
+        29,
+        59
+      ],
+      "n_supervised": 16307,
+      "lo": [
+        2700,
+        2744,
+        5954
+      ],
+      "hi": [
+        2885,
+        2883,
+        6119
+      ],
+      "layer_sha256": "25c3bba69df459961064da8cc4743c2a558c45c01e7cd90d84ff7d15eb6f7e20"
+    },
+    {
+      "segment": "20260108000000",
+      "tile": [
+        15,
+        12
+      ],
+      "n_supervised": 16384,
+      "lo": [
+        3810,
+        2513,
+        4359
+      ],
+      "hi": [
+        3980,
+        2640,
+        4549
+      ],
+      "layer_sha256": "122757afa4b8db086ea190a4ee5432ddd76c3c609464210d58e075f6aa0ee7a5"
+    },
+    {
+      "segment": "20260115000000",
+      "tile": [
+        36,
+        21
+      ],
+      "n_supervised": 16275,
+      "lo": [
+        4485,
+        3672,
+        6919
+      ],
+      "hi": [
+        4581,
+        3835,
+        7106
+      ],
+      "layer_sha256": "54f2d1041c0cf36ec2826fa62a79f21d29b887f597fa3883bb2b346c98e2ffc7"
+    },
+    {
+      "segment": "20260302000000",
+      "tile": [
+        34,
+        20
+      ],
+      "n_supervised": 9123,
+      "lo": [
+        4224,
+        3342,
+        4384
+      ],
+      "hi": [
+        4348,
+        3512,
+        4559
+      ],
+      "layer_sha256": "84f32d13c3a5b70a59d45d2cf3e1b1b9fa329d970d9bcbd6a194b0bd69a17535"
+    },
+    {
+      "segment": "20260317000000",
+      "tile": [
+        14,
+        22
+      ],
+      "n_supervised": 11551,
+      "lo": [
+        3760,
+        3893,
+        4370
+      ],
+      "hi": [
+        3907,
+        4056,
+        4550
+      ],
+      "layer_sha256": "a42d2fc137485ce88a584ec571f02c842d8a285d47dddbe5ebf4944f79a4e841"
+    },
+    {
+      "segment": "20250831000000",
+      "tile": [
+        19,
+        22
+      ],
+      "n_supervised": 16384,
+      "lo": [
+        4328,
+        3506,
+        4632
+      ],
+      "hi": [
+        4432,
+        3718,
+        4820
+      ],
+      "layer_sha256": "0cad2e72bb0aa9aaa55e0a49db83523c84ba86d2bf10e1db8c28efd2d59b32c7"
+    },
+    {
+      "segment": "20260108000000",
+      "tile": [
+        17,
+        6
+      ],
+      "n_supervised": 12764,
+      "lo": [
+        3070,
+        2491,
+        4644
+      ],
+      "hi": [
+        3241,
+        2556,
+        4835
+      ],
+      "layer_sha256": "3fb9cea016a12e5f0f4d79e71d5608a8b47a29c5079e711a4df28d9cb494bd3b"
+    },
+    {
+      "segment": "20260115000000",
+      "tile": [
+        34,
+        30
+      ],
+      "n_supervised": 13142,
+      "lo": [
+        3695,
+        4469,
+        6636
+      ],
+      "hi": [
+        3862,
+        4550,
+        6818
+      ],
+      "layer_sha256": "17ff9289d606c7b705c509bd8215bf4114d847b6605b487198a6faeeec66d08b"
+    },
+    {
+      "segment": "20260302000000",
+      "tile": [
+        30,
+        34
+      ],
+      "n_supervised": 10479,
+      "lo": [
+        2789,
+        4093,
+        3955
+      ],
+      "hi": [
+        2969,
+        4193,
+        4126
+      ],
+      "layer_sha256": "6044a20a490f2b58d604a074502623b482733ae4841d6f0d8605116c45296503"
+    },
+    {
+      "segment": "20260317000000",
+      "tile": [
+        9,
+        4
+      ],
+      "n_supervised": 8450,
+      "lo": [
+        3102,
+        2456,
+        3918
+      ],
+      "hi": [
+        3270,
+        2533,
+        4090
+      ],
+      "layer_sha256": "2cbacb2712b0427b81586e732e5e809a9435611c9f23a36a7b6c3b847a69b642"
+    },
+    {
+      "segment": "20250831000000",
+      "tile": [
+        34,
+        34
+      ],
+      "n_supervised": 16232,
+      "lo": [
+        3147,
+        4520,
+        6507
+      ],
+      "hi": [
+        3318,
+        4567,
+        6691
+      ],
+      "layer_sha256": "585174c32e54a858c7233b4a5bd9628725274edef4744988104941bcc4a93d4c"
+    },
+    {
+      "segment": "20260108000000",
+      "tile": [
+        16,
+        14
+      ],
+      "n_supervised": 16384,
+      "lo": [
+        4043,
+        2649,
+        4452
+      ],
+      "hi": [
+        4196,
+        2767,
+        4642
+      ],
+      "layer_sha256": "52995d4f709822bf7de35d5fb240f2196eab9c291495089aac9042938b7a1f1b"
+    },
+    {
+      "segment": "20260115000000",
+      "tile": [
+        32,
+        27
+      ],
+      "n_supervised": 9632,
+      "lo": [
+        4033,
+        4272,
+        6377
+      ],
+      "hi": [
+        4214,
+        4399,
+        6577
+      ],
+      "layer_sha256": "8bd4a28fdac9aa311fa201c8e46cf58befeb4c7db03136a6f5f01301f910fa5a"
+    },
+    {
+      "segment": "20260302000000",
+      "tile": [
+        34,
+        33
+      ],
+      "n_supervised": 11452,
+      "lo": [
+        2951,
+        4129,
+        4405
+      ],
+      "hi": [
+        3125,
+        4174,
+        4585
+      ],
+      "layer_sha256": "67185cf3e2a4bee167c5afcdc1de763a7f904ccfc1a061c8d6e8a29a793a4497"
+    },
+    {
+      "segment": "20260317000000",
+      "tile": [
+        18,
+        18
+      ],
+      "n_supervised": 8988,
+      "lo": [
+        4091,
+        3548,
+        4905
+      ],
+      "hi": [
+        4221,
+        3736,
+        5077
+      ],
+      "layer_sha256": "a23f0eda7d8ab80526238115cbefb0a9c92c07f989932994ee2848dd188a6fb6"
+    }
+  ]
+}

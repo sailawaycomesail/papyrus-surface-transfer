@@ -1,0 +1,63 @@
+{
+  "sample": "PHerc0211",
+  "source": "20250821151803",
+  "target": "20261223201402",
+  "method": "smooth",
+  "archive": "PHerc0211-on-20261223201402.zip",
+  "counts": {
+    "source_valid": 22420,
+    "outside_source": 0,
+    "outside_target": 0,
+    "retained": 22420,
+    "outside_fit_hull": 0,
+    "edges": 44377,
+    "triangles": 43914,
+    "opposed_or_collapsed_normals": 0,
+    "degenerate_source_triangles": 0,
+    "grids": 1,
+    "max_relative_edge_change": 0.0029504166022733536
+  },
+  "grids": [
+    {
+      "segment": "20261028201525",
+      "source_path": "PHerc0211/segments/20261028201525-crop1711-lines123-v9/mesh/20261028201525-on-20250821151803-9.362um.tifxyz/",
+      "directory": "20261028201525-smooth-on-20261223201402.tifxyz",
+      "shape_rc": [
+        86,
+        300
+      ],
+      "scale": [
+        0.05,
+        0.05
+      ],
+      "outside_fit_hull": 0,
+      "source_valid": 22420,
+      "outside_source": 0,
+      "outside_target": 0,
+      "retained": 22420,
+      "bbox": [
+        [
+          2480.84765625,
+          3214.77392578125,
+          7557.2939453125
+        ],
+        [
+          4300.8740234375,
+          4288.984375,
+          9335.2275390625
+        ]
+      ],
+      "edges": 44377,
+      "max_relative_edge_change": 0.0029504166022733536,
+      "triangles": 43914,
+      "degenerate_source_triangles": 0,
+      "opposed_or_collapsed_normals": 0,
+      "sha256": {
+        "meta.json": "9578fcb5a6a1b8854d392d5ae8ed7462723bbcd74b500ca9e0d8034d86047e11",
+        "x.tif": "3841f580d1de3f0922b66185a6df00c1fd09d5edee19711db0b0fd8bc6a64536",
+        "y.tif": "963bc201ca0b632a740adc97d88ffb5968183e9abb790fc3321b1708b1261575",
+        "z.tif": "4f752724e56f72c51012dd15b8166529a0ad048a3e930f2c503b8744306b01b5"
+      }
+    }
+  ]
+}

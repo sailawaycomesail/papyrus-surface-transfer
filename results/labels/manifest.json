@@ -1,0 +1,126 @@
+{
+  "source": "20250728140407",
+  "target": "20261223220525",
+  "method": "smooth",
+  "label_set": "20260918",
+  "sample": "PHerc0139",
+  "license": "CC BY-NC 4.0",
+  "codes": {
+    "0": "supervised background",
+    "1": "supervised ink",
+    "255": "ignore"
+  },
+  "spacing": 20,
+  "segments": {
+    "20250831000000": {
+      "directory": "20250831000000-native-UV-on-20261223220525.tifxyz",
+      "mask": "20250831000000-labels.png",
+      "shape_rc": [
+        6400,
+        7980
+      ],
+      "source_grid": "PHerc0139/segments/20250831000000-w040_2025083102/mesh/20250831000000-on-20250728140407-9.362um.tifxyz/",
+      "native_labels": "PHerc0139/segments/20250831000000-w040_2025083102/ink-labels/9.362um-volume-20250728140407/20260918/",
+      "source_supervised": 1629734,
+      "excluded_ink_outside_supervision": 28932,
+      "dropped_supervised": 0,
+      "ink": 716725,
+      "background": 913009,
+      "sha256": {
+        "20250831000000-native-UV-on-20261223220525.tifxyz/meta.json": "d12a05cbc450fc8e19f83affd5f35d21e45d11dd860cc6b8ed0c305cd6d0e23c",
+        "20250831000000-native-UV-on-20261223220525.tifxyz/x.tif": "12026e8eddf6b35ef495133119cd170bb2b16d8f3a6e2fd821ffc29fe5d06a18",
+        "20250831000000-native-UV-on-20261223220525.tifxyz/y.tif": "7092626cb048057a9caa29ceb59758c1aa23ccea070b8f97e888c6cb15bbb99f",
+        "20250831000000-native-UV-on-20261223220525.tifxyz/z.tif": "3572895e27c8374a9b5f11553bf8ec81a55e802d0131507ce8b09387d4c4b6bf",
+        "20250831000000-labels.png": "7a7c3d03eb599a14c5ad007a2d0b09f91e6fee64c491cc980293f10aae8ce2aa"
+      }
+    },
+    "20260108000000": {
+      "directory": "20260108000000-native-UV-on-20261223220525.tifxyz",
+      "mask": "20260108000000-labels.png",
+      "shape_rc": [
+        6200,
+        8020
+      ],
+      "source_grid": "PHerc0139/segments/20260108000000-w041_2026010816/mesh/20260108000000-on-20250728140407-9.362um.tifxyz/",
+      "native_labels": "PHerc0139/segments/20260108000000-w041_2026010816/ink-labels/9.362um-volume-20250728140407/20260918/",
+      "source_supervised": 555629,
+      "excluded_ink_outside_supervision": 1537,
+      "dropped_supervised": 0,
+      "ink": 229884,
+      "background": 325745,
+      "sha256": {
+        "20260108000000-native-UV-on-20261223220525.tifxyz/meta.json": "e0086b79e276309e14b0e2ec3d4f9a3e3d34ba229824ad5e7eec44b1bd3c22c0",
+        "20260108000000-native-UV-on-20261223220525.tifxyz/x.tif": "dc552d4c54dde35cda359191b092f36983ca9f345fe6d4119341cb6c44b6e793",
+        "20260108000000-native-UV-on-20261223220525.tifxyz/y.tif": "df1ecf5244deab10a0cfd31b200ced9a9d92ec03ffd870509a1c0665c8e2083e",
+        "20260108000000-native-UV-on-20261223220525.tifxyz/z.tif": "10670c7d9fa7233a8f98b4aaeea62215e29bb883773fc68014a1880322dff587",
+        "20260108000000-labels.png": "3bd3cfbb2b470538f60c053b3ffbfda55027d378001c53774d367a4ce8e3be94"
+      }
+    },
+    "20260115000000": {
+      "directory": "20260115000000-native-UV-on-20261223220525.tifxyz",
+      "mask": "20260115000000-labels.png",
+      "shape_rc": [
+        6040,
+        8160
+      ],
+      "source_grid": "PHerc0139/segments/20260115000000-w044_2026011522/mesh/20260115000000-on-20250728140407-9.362um.tifxyz/",
+      "native_labels": "PHerc0139/segments/20260115000000-w044_2026011522/ink-labels/9.362um-volume-20250728140407/20260918/",
+      "source_supervised": 1190307,
+      "excluded_ink_outside_supervision": 4172,
+      "dropped_supervised": 0,
+      "ink": 451297,
+      "background": 739010,
+      "sha256": {
+        "20260115000000-native-UV-on-20261223220525.tifxyz/meta.json": "69763d0e18e780bb76b91ff380805276e89a8952a0a02d9050862a58b45fc8b0",
+        "20260115000000-native-UV-on-20261223220525.tifxyz/x.tif": "1e5e3a20cc5e422dcedb2f61acd56d0c3799ac362ff3a55efbab4a6678199702",
+        "20260115000000-native-UV-on-20261223220525.tifxyz/y.tif": "09b842571d8a610b2fb54c0781e2ee0a9aa1d0c2c17f57d2c629690421204be9",
+        "20260115000000-native-UV-on-20261223220525.tifxyz/z.tif": "e7797fa7cae2af1b3cbb34fe285b18b49c9206d3ed50942ec506fb3651954a7f",
+        "20260115000000-labels.png": "b2f90deab46d07a2af3beee53e8e1793038bb79f7c6fd080a62595ae162a2eef"
+      }
+    },
+    "20260302000000": {
+      "directory": "20260302000000-native-UV-on-20261223220525.tifxyz",
+      "mask": "20260302000000-labels.png",
+      "shape_rc": [
+        8560,
+        7720
+      ],
+      "source_grid": "PHerc0139/segments/20260302000000-w039_2026030210/mesh/20260302000000-on-20250728140407-9.362um.tifxyz/",
+      "native_labels": "PHerc0139/segments/20260302000000-w039_2026030210/ink-labels/9.362um-volume-20250728140407/20260918/",
+      "source_supervised": 576220,
+      "excluded_ink_outside_supervision": 2519,
+      "dropped_supervised": 0,
+      "ink": 182429,
+      "background": 393791,
+      "sha256": {
+        "20260302000000-native-UV-on-20261223220525.tifxyz/meta.json": "880ced29582e02ec1095cb716575ca914754502b0d071cb6e19ae4906ecc9a5a",
+        "20260302000000-native-UV-on-20261223220525.tifxyz/x.tif": "a468264b209a888b1812fe8168f245f8be902f32bc5d44325889fa7114b367dc",
+        "20260302000000-native-UV-on-20261223220525.tifxyz/y.tif": "96cf98902b5283647f2d2106b6c2dcc53528e43a9ef5d548ba4e2e4ab2fb5d12",
+        "20260302000000-native-UV-on-20261223220525.tifxyz/z.tif": "569477274be76e513d545e6d3ae510d6d473ba6e3b00543bcc76d398c8bfc80e",
+        "20260302000000-labels.png": "8b632ed744b627cc3a1ead12070cf22f660d5cb102fe95d1051f1281734d5ba8"
+      }
+    },
+    "20260317000000": {
+      "directory": "20260317000000-native-UV-on-20261223220525.tifxyz",
+      "mask": "20260317000000-labels.png",
+      "shape_rc": [
+        5820,
+        5240
+      ],
+      "source_grid": "PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um.tifxyz/",
+      "native_labels": "PHerc0139/segments/20260317000000-w035_2026031718/ink-labels/9.362um-volume-20250728140407/20260918/",
+      "source_supervised": 1071121,
+      "excluded_ink_outside_supervision": 62129,
+      "dropped_supervised": 0,
+      "ink": 334035,
+      "background": 737086,
+      "sha256": {
+        "20260317000000-native-UV-on-20261223220525.tifxyz/meta.json": "4dbc72aac207ae9b9bc5cabd2d15f1a3af344a1a5ba63cfda4c24ba7bc5a3b65",
+        "20260317000000-native-UV-on-20261223220525.tifxyz/x.tif": "5db7231948c1c83a7480171ac218bad6dd5723d32d3b0b13de00951800ea24c7",
+        "20260317000000-native-UV-on-20261223220525.tifxyz/y.tif": "6d21ffba494ed82a65ff54dd97511e417259ece153aaf20b15a616e55e74d079",
+        "20260317000000-native-UV-on-20261223220525.tifxyz/z.tif": "a565de916f5c7fd4f71213c9eba115c400051ef64af29e3efd7ce71deb9609ff",
+        "20260317000000-labels.png": "ed2abf99e937185b0d9c31d84e8348f55f0a7ede245cbc486981aa43ff88b2fe"
+      }
+    }
+  }
+}

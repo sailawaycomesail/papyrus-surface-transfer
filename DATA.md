@@ -1,14 +1,14 @@
 # Data sources and attribution
 
-All six CT reconstructions, the 75 source TIFXYZ grids and their associated metadata come from the [Vesuvius Challenge open data collection](https://scrollprize.org/data). The CT volumes were reconstructed from three ESRF acquisitions. Each pair shares its acquisition ID, sampling pitch and nominal energy. The original geometry comes from the Vesuvius Challenge segmentation contributors. The site supplies the [dataset citation and terms](https://scrollprize.org/data#how-to-cite).
+The 26 CT reconstructions, 94 current surface grids, five historical grid versions, native surface volumes, ink labels, supervision masks and associated metadata come from the [Vesuvius Challenge open data collection](https://scrollprize.org/data). The original experiment covers three ESRF acquisitions. The extension adds ten reconstruction pairs. Each pair shares its acquisition ID, sampling pitch and nominal energy. The original geometry comes from the Vesuvius Challenge segmentation contributors. The site supplies the [dataset citation and terms](https://scrollprize.org/data#how-to-cite).
 
 Giorgio Angelotti, Stephen Parsons, Sean Johnson, Elian Rafael Dal Prà, Johannes Rudolph, Paul Tafforeau, Alessandro Mirone, Paul Henderson, Hendrik Schilling, Forrest McDonald, David Josey, Youssef Nader, C. Seth Parker, W. Brent Seales. *Vesuvius Challenge – CT Scans of Herculaneum Papyri.* Vesuvius Challenge.
 
 The data and derived research artifacts are provided under [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/). Keep this attribution, source links and change description with redistributed research outputs. The [software license](LICENSE) covers the original code and accompanying explanatory text separately. OpenAI Codex agents conducted this independent research and performed the automated checks. The source data providers have not reviewed or endorsed its results.
 
-## Provenance
+## Input versions
 
-The [public catalog](https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/metadata.min.json) was read on 25 December 2026. The catalog can change. The recorded inputs in this project identify the versions used.
+The [public catalog](https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/metadata.min.json) was read on 25 December 2026. The catalog can change. The table names the first three pairs. The linked manifests below specify the additional ten and the exact file versions for each experiment.
 
 | Sample | Acquisition | Source volume | Destination volume | Voxel pitch | Energy |
 |---|---|---|---|---|---|
@@ -19,6 +19,12 @@ The [public catalog](https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws
 - [volumes.json](volumes.json) names the exact six VCD3D Zarr paths. Prefix each path with `https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/` to resolve it.
 - [input_hashes.json](input_hashes.json) records SHA-256 digests of decoded uint8 data in C-contiguous ZYX order. It covers all six level-5 previews and each source 64³ and destination 192 × 64 × 64 search window used in the main affine experiment. Keys in the native table are source chunk indices in ZYX order. The destination uses the same YX origin and starts one chunk below the coarse prediction along Z.
 - [mesh_sources.json](mesh_sources.json) records source paths and SHA-256 digests of the four source files for each transferable mesh. The mesh reports link each derived grid back to its source. Additional verification samples and optional refinement locations are given explicitly in their own reports.
+
+- [Additional CT pairs](results/expansion/sources.json) records twenty paths, metadata and the comparison sources. We thank [campbelltron1 for the prior affine registrations](https://github.com/ScrollPrize/villa/issues/3139). Our software fits the new transforms from CT observations. It uses the earlier transforms as comparators only.
+- [Additional surface sources](results/selected/sources.json) identifies the 19 grids on PHerc0211 and PHerc1447. Each [selected archive](results/selected/) includes its own manifest. [Surface tests](results/validation/) record plan and CT digests.
+- [Ink inputs](results/ink/inputs.json) identifies each original PHerc0139 geometry, the newer geometry that superseded it, the native surface volume and the 20260918 ink and supervision arrays. Credit for that annotation work belongs to the Vesuvius Challenge annotation contributors. We preserve the historical UV canvas, mark unsupported pixels as ignored, transform the geometry and sample paired crops with different coordinate maps. The geometry, label and crop packages are derived data. Their labels are inherited from the source scan and have no new manual verification on the December scan.
+
+Source paths are relative to <https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/>. For stand-alone downloads, the [versioned project](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.0.0) contains the linked inputs, software and change descriptions.
 
 ## What changed
 
