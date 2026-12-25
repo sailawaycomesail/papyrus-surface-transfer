@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-12-25",
+  "source": "https://huggingface.co/buckets/scrollprize/datasets/tree/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0814-46527",
+  "dataset_card": "https://huggingface.co/buckets/scrollprize/datasets/tree/ink_9um",
+  "case": "pherc0814-46527",
+  "segment": "20260226000000-46527_2um_try2",
+  "scan": "20260309142202",
+  "level": 2,
+  "shape_zyx": [
+    21,
+    2130,
+    3455
+  ],
+  "chunk_shape_zyx": [
+    21,
+    128,
+    128
+  ],
+  "annotation_channel": 10,
+  "resolution_um_zyx": [
+    9.596,
+    9.596,
+    9.596
+  ],
+  "origin_rc_file_sha256": "73caf93cd4e2a1a3077e84a57c7ea01be02a614cde8bc535bcec6dff34689307",
+  "support_receipt_sha256": "b357710ecd1c479a9520ce15372c83ea314e2c1d574f37c5eae3be289b452727",
+  "credit": "Vesuvius Challenge ink annotation contributors and the ScrollPrize 9 µm alignment team.",
+  "attribution": "https://scrollprize.org/data#how-to-cite",
+  "redistribution": "Obtain annotations from the publisher. Keep masks, local metadata and any label overlays private unless separately authorized.",
+  "arrays": {
+    "validation_mask": {
+      "chunk_count": 459,
+      "unique_content_count": 16,
+      "index_sha256": "f7a0cd566ff4f012b8c8c6e6792a84e865aec1e8451ae9d463d3416bef89e581",
+      "object_hashes_sha256": "f3ae6cfeb2e2b0029824164fcf4e832fe59a01e9492d7b450fe910fab02c9e2f",
+      "metadata_sha256": {
+        ".zattrs": "a45a86e16a22c07b7a99566766bca3df0cb922efe42afff504e3393da2a31ac7",
+        ".zgroup": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959",
+        "0/.zarray": "6d35e50273e289cb032f1c7fb22f034467f17f559b4bc636ef0b31dc414cf223"
+      }
+    },
+    "supervision_mask": {
+      "chunk_count": 459,
+      "unique_content_count": 29,
+      "index_sha256": "b5aff8ec733846b25d061d057ab17574c95a1aa3b3ed4abd1ced0d102cfcaeb8",
+      "object_hashes_sha256": "2487ecba284547ee8363418b986764844323fee832d9949a45f61a8fffba912c",
+      "metadata_sha256": {
+        ".zattrs": "a45a86e16a22c07b7a99566766bca3df0cb922efe42afff504e3393da2a31ac7",
+        ".zgroup": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959",
+        "0/.zarray": "6d35e50273e289cb032f1c7fb22f034467f17f559b4bc636ef0b31dc414cf223"
+      }
+    }
+  }
+}

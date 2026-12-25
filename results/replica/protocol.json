@@ -1,0 +1,17 @@
+{
+  "scope": "PHerc0814 case 46527. Replicate the 0139 w016 comparison on a second physical scroll. Fixed registration, public model and pooling. No training, threshold search or site-specific correction. Local protocol and inputs saved before new CT measurements, retrieval of ink classes or predictions. This is not a public preregistration.",
+  "geometry": "2.399 um XYZ through revision 2 including its residual. Require agreement with the published historical t2 lattice after float32 rounding. Transfer to December via the frozen PHerc0814 map. Retain missing vertices. Five pooled pixels per control interval with half-pixel centers. Bilinear centers, unit row cross column, central tangents where possible, one-sided at boundaries, never through holes. Require support across all CT views. Fill unsupported context with zero in all six views, including archive pooled. No validation pixel may be missing.",
+  "views": ["pooled", "previous", "unchanged", "axial", "affine", "smooth"],
+  "depth": "Same physical depths as w016. Level 2 archived XY. Source indices 13 through 96 in groups of four rounded to nearest even. Coarse scans sampled once at each group mean physical offset by trilinear interpolation.",
+  "survey": {
+    "selection": "Geometry and retained access history only. A 128-aligned design gave zero sites (194 incomplete, all 222 complete intersected previous reads). Try 64, 48, 32, 24 in order, first with at least 16 eligible selections, no mixed sizes. 16-pixel lattice, 8 by 8 spatial strata, nearest to each midpoint first. Require full support, no shared 64-cube index with retained history, label sites or earlier survey sites, and at least 12 empty planes along a separating axis between study boxes. Envelope includes XY sections. 64 gave 9 and 48 gave 24. Keep all 24 at 48.",
+    "primary": "Compare median whole 21-plane Pearson correlation to previous for smooth and unchanged. Count paired wins, losses, missing values. Report every site and all comparators.",
+    "secondary": "Correlate with archived pooled data, check reversed depth and keep XY sections. Also report CT results descriptively on all label tiles with common support."
+  },
+  "ink": {
+    "selection": "All 17 tiles touching the original validation support. Each intersects recorded prior CT access. Official online-validation regions were monitored during model training. No blind validation or inference about independent populations.",
+    "model": "Same published ink_9um hybrid_3d2d seed42 step 75000 as w016. Frozen ink_reference.score, CPU, batch size 1, central 17 of 21 planes, eight-view D4 logit average, no calibration.",
+    "primary": "Pooled average precision smooth versus unchanged on all 161051 marked validation pixels, retaining adjacent tiles and ties.",
+    "secondary": "All conditions, AUROC, mean AUROC among tiles with both classes, AP and AUROC shifted circularly by 64 on both tile axes. Repeat for >=128 Chebyshev distance from training labels, 12 complete contexts, 5 partial contexts, and complete intersection with distant. Compare per-tile AP and omitted-tile pooled AP against unchanged and axial. Independently recompute rankings. Keep undefined and missing results explicit."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "case": "pherc0814-46527",
+  "shape_rc": [
+    2130,
+    3455
+  ],
+  "validation_bounds_rc_inclusive": [
+    [
+      1624,
+      258
+    ],
+    [
+      2034,
+      816
+    ]
+  ],
+  "origins_sha256": "73caf93cd4e2a1a3077e84a57c7ea01be02a614cde8bc535bcec6dff34689307",
+  "training_pixels": 428993,
+  "overlap": 0,
+  "partial_canvas_tiles": [],
+  "minimum_chebyshev_distance": 128,
+  "tile_count": 17,
+  "validation_pixels": 161051,
+  "strict_pixels": 77225,
+  "strict_nonempty_tiles": 10,
+  "arrays": {
+    "origin_rc": "7335e62c818b01f28129b7eb8904cd5e133cbd061565ed39edd8da40c0542a23",
+    "validation": "96764d35c55c259580c16f17e43da1e62c947f0047d049042b8ee637d20ea399",
+    "strict": "6508853933663e0f0354ef944070b9653055542c91831a853f34ca4e59e45d87"
+  },
+  "validation_pixels_per_tile": [
+    1057,
+    1654,
+    4988,
+    9451,
+    11160,
+    15440,
+    5619,
+    15403,
+    16384,
+    16384,
+    16384,
+    3537,
+    9293,
+    14403,
+    12251,
+    7570,
+    73
+  ],
+  "strict_pixels_per_tile": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3991,
+    5952,
+    9598,
+    11300,
+    2794,
+    9293,
+    14403,
+    12251,
+    7570,
+    73
+  ]
+}
