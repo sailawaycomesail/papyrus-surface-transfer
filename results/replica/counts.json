@@ -1,0 +1,25 @@
+{
+  "case": "pherc0814-46527",
+  "n_tiles": 17,
+  "training_supervision": 428993,
+  "training_marked_ink": 127043,
+  "validation": {
+    "pixels": 161051,
+    "marked_ink": 60127,
+    "background": 100924,
+    "nonempty_tiles": 17,
+    "two_class_tiles": 11
+  },
+  "conservative": {
+    "pixels": 77225,
+    "marked_ink": 38061,
+    "background": 39164,
+    "nonempty_tiles": 10,
+    "two_class_tiles": 8
+  },
+  "array_sha256": {
+    "origin_rc": "7335e62c818b01f28129b7eb8904cd5e133cbd061565ed39edd8da40c0542a23",
+    "truth": "dda510b53888c2c2b0eb2a45a87cd8680e79135e329732b72c6680308921611a",
+    "strict_truth": "9431658e103d9fe43288e318498503329e638c2c2893195e6ef4397bfef045a3"
+  }
+}

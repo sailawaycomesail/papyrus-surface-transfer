@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>PHerc0814 · 46527 | Inspect the transferred surface</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f2eb;color:#192d31;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1150px,100%);margin:auto;padding:25px 28px}p,h1,h2,h3,figure{margin:0}a{color:#075e55}
+h1{font:600 clamp(28px,3.1vw,40px)/1.12 Georgia,serif;letter-spacing:-.6px}h2{font-size:17px}h3{font-size:16px}
+.eyebrow{color:#096858;font-size:12px;font-weight:740;letter-spacing:1.7px;margin-bottom:6px}header,.row,.actions,.tools,nav,.mode,label,.site,.name,.scale{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+header,.row,.site,.tools,.name{justify-content:space-between}header{margin-bottom:13px}strong,.metric{color:#07695f}.muted,figcaption,.note{color:#4b6263}.note,figcaption{font-size:13px}button,select{font:inherit;color:inherit;cursor:pointer;min-height:41px;border-radius:7px;background:#fffdf8;padding:6px 11px;border:1px solid #aabbb5}
+button:hover,select:hover{border-color:#085d53}button:focus-visible,select:focus-visible,input:focus-visible,canvas:focus-visible{outline:3px solid #c86731;outline-offset:2px}input{accent-color:#096858}input[type=checkbox]{width:18px;height:18px;margin:0}
+button[aria-pressed=true]{background:#155d54;color:white;border-color:#155d54}.mode{padding:4px;border-radius:10px;background:#dfe6df;gap:3px}.mode button{border:none;min-height:36px;font-size:14px;font-weight:620}.mode button[aria-pressed=false]{background:transparent}
+.site{margin:17px auto 11px;border-block:1px solid #bdccc6;padding:10px 0}.site nav{gap:6px}.arrow{font-size:20px;min-width:43px;padding:0}.actions{gap:15px;font-size:14px}label{gap:7px;cursor:pointer}
+.tools{gap:9px}.scale{flex:1;min-width:0;gap:9px}.scale input{margin:0;max-width:305px;min-width:70px;flex:1;cursor:pointer}#depthLabel{min-width:133px;font-size:14px;color:#435c5e}
+#average{font-size:14px;min-height:37px}.panels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:19px;margin:18px 0 14px}
+.card{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.name{margin-bottom:4px;gap:4px}.metric{font-weight:710}.note{overflow-wrap:anywhere}.coords{margin-top:6px}
+figcaption{margin-bottom:4px}figure{min-width:0}canvas{display:block;width:100%;aspect-ratio:1;background:#243437;cursor:crosshair;touch-action:manipulation;border-radius:3px}
+.panels.all{grid-template-columns:repeat(6,minmax(0,1fr));gap:13px}.panels.all .card{display:block}.panels.all h3{font-size:14px}
+#explain,.readout{font-size:14px}.readout{margin-top:10px;color:#193f3d;padding:10px 12px;border-radius:5px;background:#e3ebe4}.readout:empty{display:none}
+.lower{border-block:1px solid #bdccc6;margin:22px 0 16px;padding:19px 0 21px;display:grid;grid-template-columns:285px minmax(0,1fr);gap:38px}
+#map{display:grid;width:100%;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin:12px 0 8px;max-width:295px}
+#map>*{min-width:0;width:100%;aspect-ratio:1;border-radius:4px;display:grid;place-items:center;min-height:0;padding:0;font-size:13px;font-weight:640}
+#map span{background:#e1e2d9}#map button{border-color:#97ada7}#map button[aria-pressed=true]{border-color:#155d54}
+.jump{display:flex;flex-wrap:wrap;gap:7px;margin:11px 0 0}.jump button{font-size:13px;min-height:35px;padding:5px 10px}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid #d2dad3;text-align:right;padding:6px 8px}th{font-weight:620}th:first-child,td:first-child{text-align:left;padding-left:0}td:last-child,th:last-child{padding-right:0}thead{font-size:12px;color:#475e5e}td svg{display:block;margin:auto;width:100%;height:27px}td.profile,th.profile{width:29%;text-align:center}.tabletop{margin-bottom:7px}.tabletop button{min-height:31px;padding:3px 9px;font-size:13px}
+#inspect .note{margin-top:8px}.reproduce{margin:10px 0 19px}details>summary{cursor:pointer;font-weight:610}details p{font-size:14px;margin:9px 0 4px;max-width:88ch}
+code{display:block;background:#e3ebe4;border-radius:5px;overflow-wrap:anywhere;padding:9px 12px;user-select:all;font-size:13px}footer{border-top:1px solid #bdccc6;padding-top:14px;font-size:12px;color:#475f60}footer details{margin-top:8px}footer details p{font-size:12px}
+[hidden]{display:none!important}#status:empty{display:none}
+@media(max-width:940px){.lower{gap:20px;grid-template-columns:260px minmax(0,1fr)}.panels{gap:12px}.panels.all{grid-template-columns:repeat(3,minmax(0,1fr))}.card{display:block}.card figure+figure{margin-top:8px}.name h3{font-size:15px}.actions{gap:10px}.site{gap:11px}td,th{padding:6px 4px}.tools{flex-wrap:wrap}.scale{flex-basis:100%}.scale input{max-width:none}}
+@media(max-width:740px){main{padding:18px 14px}.lower{grid-template-columns:minmax(0,1fr);gap:23px}#inspect{grid-row:1}#map{max-width:345px}.panels{gap:9px}.controls{margin-top:6px}.tools{gap:8px}.note{font-size:12px}.site nav{width:100%;flex-wrap:nowrap}.site select{width:0;flex:1}.site{margin-top:13px}.mode{width:100%}.mode button{flex:1}#headline,.actions{font-size:14px}.panels.all .name,.name{display:block}.name h3,.panels.all h3{font-size:14px}.coords{font-size:12px}.metric{font-size:15px}}
+@media(max-width:460px){main{padding:15px 11px}.eyebrow{font-size:11px}h1{font-size:27px}.mode button{padding-inline:5px}.site select{font-size:14px;padding-inline:4px}.actions{font-size:13px;gap:15px}.panels,.panels.all{gap:6px;margin:13px 0 11px}.panels.all{row-gap:12px}.name h3,.panels.all h3{font-size:13px}figcaption{font-size:12px}.coords{font-size:11px}.scale{gap:6px;flex-wrap:nowrap}.scale label{display:none}#depthLabel{font-size:12px;min-width:105px}#average{font-size:13px;padding-inline:8px}.lower{margin-top:15px}.tabletop h2{font-size:15px}table{font-size:12px}thead{font-size:11px}td,th{padding:5px 3px}td.profile,th.profile{width:22%}}
+</style></head>
+<body><main>
+<header>
+<div><div class="eyebrow">PHerc0814 &nbsp; / &nbsp; 46527 &nbsp; · &nbsp; CT SURVEY</div>
+<h1>Inspect the transferred surface</h1></div>
+<div class="mode" role="group" aria-label="Comparison mode"><button id="cut" aria-pressed="true">Surface &amp; XY</button><button id="all" aria-pressed="false">All six surfaces</button></div>
+</header>
+<p id="headline">Compare the earlier reconstruction with the December reconstruction at unchanged and transferred coordinates.</p>
+<div class="site">
+<nav aria-label="Survey navigation"><button id="before" class="arrow" aria-label="Previous site">←</button><select id="cases" aria-label="Site and UV origin"></select><button id="after" class="arrow" aria-label="Next site">→</button></nav>
+<div class="actions"><label id="traceLabel"><input type="checkbox" id="trace" checked>Mesh trace</label><label><input id="focus" type="checkbox" checked>Boost contrast</label></div>
+</div>
+<div class="tools">
+<div class="scale"><label for="depth">Depth</label><input aria-label="Depth plane, zero through twenty" id="depth" type="range" min="0" max="20" value="10"><output for="depth" id="depthLabel"></output>
+<button id="average" aria-pressed="true">Mean 9–11</button></div>
+<div id="correlation" class="note">Numbers show 21-plane correlation with earlier CT.</div></div>
+<div id="panels" class="panels"></div>
+<p class="muted" id="explain"></p>
+<p id="readout" class="readout" aria-live="polite"></p>
+<p id="status" role="alert"></p>
+<div class="lower">
+<section><h2>Survey locations</h2>
+<div id="map" role="group" aria-label="Survey on an 8 by 8 UV grid"></div>
+<p class="note">One selected site per numbered cell. Gray cells have no selected site. Rows increase downwards.</p>
+<div class="jump"><button id="low">Lowest smooth NCC</button><button id="small">Smallest gain</button></div>
+</section>
+<section id="inspect">
+<div class="row tabletop"><h2 id="pixel"></h2><button id="reset">Recenter</button></div>
+<table aria-label="Pixel profile and full-stack correlations">
+<thead><tr><th scope="col">Surface</th><th scope="col" class="profile">21 planes</th><th scope="col">Value</th><th scope="col">vs earlier</th><th scope="col">vs pooled</th></tr></thead>
+<tbody id="profiles"></tbody>
+</table>
+<p class="note">Indexing starts at zero. Select a surface pixel to compare its raw value or three-plane mean across all six stacks. Profiles share a 0–255 scale. The last two columns give normalized cross-correlation (NCC) over the entire 21 × 48 × 48 stack, independent of the displayed depth and contrast.</p>
+</section>
+</div>
+<details class="reproduce" id="reproduce"><summary>Recreate this smooth transfer and check the coordinates</summary>
+<p id="origin"></p><p>From the project directory, place the unpacked grid beside <b>pooled_grid.py</b> and run the command below. Rendering requires cached source chunks or access to the public data. This viewer works entirely offline.</p>
+<code id="command"></code>
+<p>All indices start at zero. Each pooled pixel lies half a pixel inside its UV cell. The 21 groups span source planes 13–96 in groups of four. Offsets run along the local surface normal in 9.362 µm voxels. The XY plane stays fixed at zero offset.</p>
+<p>The pooled reference uses an archived high-resolution surface volume. Earlier CT uses the previous 9.362 µm reconstruction. The other four views sample December CT with unchanged coordinates, an axial fit, a 3D affine fit or a smooth displacement fit. High correlation measures CT agreement. It cannot confirm individual layer identity or establish ink recovery.</p>
+</details>
+<footer>
+Derived from <a href="https://scrollprize.org/data" rel="noreferrer">Vesuvius Challenge</a> CT and segmentation data · <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="noreferrer">CC BY-NC 4.0</a> · Original software MIT · Automated research with OpenAI Codex. No independent human verification.
+<details><summary>Credits, sources and modifications</summary>
+<p>Giorgio Angelotti, Stephen Parsons, Sean Johnson, Elian Rafael Dal Prà, Johannes Rudolph, Paul Tafforeau, Alessandro Mirone, Paul Henderson, Hendrik Schilling, Forrest McDonald, David Josey, Youssef Nader, C. Seth Parker and W. Brent Seales. <i>Vesuvius Challenge – CT Scans of Herculaneum Papyri.</i> Segmentation by the Vesuvius Challenge contributors.</p>
+<p>PHerc0814 · Surface 20260226000000-46527_2um_try2. Archived surface volume 20260309142202. Earlier CT 20250804134230. December CT 20261223201937. The source geometry was transferred, cropped and sampled at matched UV positions. The optional contrast window maps 12–180 to black–white. The orange lines use triangulated control cells. The viewer contains no ink labels or scores.</p></details>
+</footer><noscript>Enable JavaScript to inspect the locally embedded CT arrays.</noscript>
+</main>
+<script>
+"use strict";
+const data=/*SURVEY*/[];
+const $=id=>document.getElementById(id);
+const names={pooled:"Pooled",previous:"Earlier CT",unchanged:"Unchanged",axial:"Axial",affine:"Affine",smooth:"Smooth"};
+const primary=["previous","unchanged","smooth"];
+const methods=Object.keys(names), pad=x=>String(x).padStart(2,"0"), format=x=>x===null?"n/a":x.toFixed(3);
+let pos=0,all=false,average=true,plane=10,point=[24,24],raw={},inspectXY=null,marked=false;
+function make(tag,text,cls){
+ const e=document.createElement(tag);
+ if(text!==undefined)e.textContent=text;
+ if(cls)e.className=cls;
+ return e
+}
+function pressed(id,b){$(id).setAttribute("aria-pressed",String(b))}
+function profileValue(m,i){return raw[m].charCodeAt(i*48*48+point[0]*48+point[1])}
+function value(s,i){
+ return average?(s.charCodeAt(9*2304+i)+s.charCodeAt(10*2304+i)+s.charCodeAt(11*2304+i))/3:s.charCodeAt(plane*2304+i)
+}
+function coords(x){return x.map(v=>v.toFixed(2)).join(", ")}
+function draw(c,m,xy){
+ const side=xy?49:48,size=c.width,ratio=size/side;
+ const src=xy?raw[m+"_xy"]:raw[m];
+ const base=make("canvas");base.width=base.height=side;
+ const pixels=base.getContext("2d"),buf=pixels.createImageData(side,side),a=buf.data;
+ for(let i=0;i<side*side;i++){
+  const v=xy?src.charCodeAt(i):value(src,i);
+  a[i*4]=a[i*4+1]=a[i*4+2]=$("focus").checked?(v-12)*255/168:v;
+  a[i*4+3]=255
+ }
+ pixels.putImageData(buf,0,0);
+ const ctx=c.getContext("2d");ctx.imageSmoothingEnabled=false;ctx.drawImage(base,0,0,size,size);
+ if(xy&&$("trace").checked){
+  ctx.beginPath();
+  for(const [u,v] of data[pos].xy[m].lines){
+   ctx.moveTo((u[0]+.5)*ratio,(u[1]+.5)*ratio);
+   ctx.lineTo((v[0]+.5)*ratio,(v[1]+.5)*ratio)
+  }
+  ctx.lineWidth=3.5;ctx.strokeStyle="#ff985d";ctx.lineCap="round";ctx.stroke()
+ }
+ const loc=xy?(inspectXY===null?null:inspectXY):(marked?point:null);
+ if(loc){
+  for(const [color,width] of [["#173735",4],["#acffcf",2]]){
+   ctx.strokeStyle=color;ctx.lineWidth=width;
+   ctx.strokeRect(loc[1]*ratio-2,loc[0]*ratio-2,ratio+4,ratio+4)
+  }
+ }
+}
+function pick(canvas,evt,xy){
+ const rect=canvas.getBoundingClientRect(),side=xy?49:48;
+ const index=t=>Math.max(0,Math.min(side-1,Math.floor(side*t)));
+ const p=[index((evt.clientY-rect.top)/rect.height),index((evt.clientX-rect.left)/rect.width)];
+ if(xy){inspectXY=p}else{marked=true;point=p;inspectXY=null}
+ update()
+}
+function createPanels(){
+ const box=$("panels");box.classList.toggle("all",all);box.replaceChildren();
+ for(const m of all?methods:primary){
+  const card=make("section"),head=make("div",undefined,"name"),metric=make("span",undefined,"metric");
+  metric.id=m+"Metric";head.append(make("h3",names[m]),metric);
+  const views=make("div",undefined,"card");
+  for(const xy of all?[false]:[false,true]){
+   const f=make("figure"),c=make("canvas");c.width=c.height=xy?392:384;
+   c.id=(xy?"xy-":"uv-")+m;c.tabIndex=0;c.setAttribute("role","img");
+   const description=names[m]+(xy?" XY section":" surface")+". Arrow keys select pixels.";
+   c.setAttribute("aria-label",description);
+   c.onclick=evt=>pick(c,evt,xy);
+   c.onkeydown=evt=>{
+    if(!["ArrowUp","ArrowLeft","ArrowDown","ArrowRight"].includes(evt.key))return;
+    evt.preventDefault();evt.stopPropagation();
+    const p=xy?(inspectXY??[24,24]):point;
+    const axis=evt.key==="ArrowLeft"||evt.key==="ArrowRight"?1:0;
+    p[axis]=Math.max(0,Math.min(xy?48:47,p[axis]+(["ArrowUp","ArrowLeft"].includes(evt.key)?-1:1)));
+    if(xy){inspectXY=p}else{marked=true;inspectXY=null}
+    update()
+   };
+   f.append(make("figcaption",xy?"XY section":"Surface"),c);views.append(f)
+  }
+  card.append(head,views);
+  if(!all){const lab=make("p",undefined,"note coords");lab.id="center-"+m;card.append(lab)}
+  box.append(card)
+ }
+ pressed("all",all);pressed("cut",!all);$("traceLabel").hidden=all;
+ $("explain").textContent=all?"Select a pixel in any 48 × 48 surface to compare it across all methods. The depth slider moves every surface together.":"Orange shows the mesh crossing each 49 × 49 XY section at its own mapped center. Select a section to inspect raw CT values. Select a surface to compare matching UV pixels.";
+}
+function profiles(){
+ const r=data[pos],rows=[];
+ $("pixel").textContent="UV row "+(r.origin[0]+point[0])+" · column "+(r.origin[1]+point[1]);
+ for(const m of methods){
+  const tr=make("tr"),name=make("th",names[m]);name.scope="row";
+  const cell=make("td",undefined,"profile");
+  const el=t=>document.createElementNS("http://www.w3.org/2000/svg",t);
+  const svg=el("svg");svg.setAttribute("viewBox","0 0 200 30");svg.setAttribute("preserveAspectRatio","none");svg.setAttribute("aria-hidden","true");
+  const marker=el("rect");
+  for(const [k,v] of Object.entries({x:average?85:plane*10-4,y:0,width:average?30:8,height:30,fill:"#f3d2af"}))marker.setAttribute(k,v);
+  const line=el("polyline");
+  line.setAttribute("points",Array.from({length:21},(_,i)=>i*10+","+(29-28*profileValue(m,i)/255)).join(" "));
+  line.setAttribute("fill","none");line.setAttribute("stroke","#07695f");line.setAttribute("stroke-width","2");line.setAttribute("vector-effect","non-scaling-stroke");svg.append(marker,line);cell.append(svg);
+  const num=make("td",value(raw[m],point[0]*48+point[1]).toFixed(average?1:0));num.id="value-"+m;
+  tr.append(name,cell,num,make("td",format(r.ncc.previous[m])),make("td",format(r.ncc.pooled[m])));rows.push(tr)
+ }
+ $("profiles").replaceChildren(...rows)
+}
+function update(){
+ const row=data[pos];document.body.dataset.loaded="no";
+ const z=(4*plane-39.5)*2.399/9.362;
+ $("depthLabel").textContent=average?"−0.90 to +1.15 vx":"Plane "+plane+" · "+(z>=0?"+":"")+z.toFixed(2)+" vx";
+ $("depth").value=plane;pressed("average",average);
+ for(const m of all?methods:primary){
+  $(m+"Metric").textContent=m==="previous"?"Reference":format(row.ncc.previous[m]);
+  draw($("uv-"+m),m,false);
+  if(!all){
+   draw($("xy-"+m),m,true);
+   $("center-"+m).textContent="XYZ · "+coords(row.xy[m].xyz)
+  }
+ }
+ profiles();
+ let text="";
+ if(inspectXY!==null&&!all){
+  const [r,c]=inspectXY;
+  text="XY offset ("+(c-24)+", "+(r-24)+") · "+primary.map(m=>names[m]+" "+raw[m+"_xy"].charCodeAt(r*49+c)).join(" · ")
+ }else if(marked){
+  text=$("pixel").textContent+" · "+(all?methods:primary).map(m=>names[m]+" "+$("value-"+m).textContent).join(" · ")
+ }
+ $("readout").textContent=text;document.body.dataset.loaded="yes"
+}
+function show(i){
+ pos=(Number(i)+data.length)%data.length;
+ const r=data[pos];$("cases").value=pos;
+ for(const m of methods)raw[m]=atob(r.stacks[m]);
+ for(const m of primary)raw[m+"_xy"]=atob(r.xy[m].image);
+ for(const b of $("map").querySelectorAll("button"))b.setAttribute("aria-pressed",String(Number(b.value)===pos));
+ $("origin").textContent="Site "+(pos+1)+" · UV origin (row, column) = ("+r.origin.join(", ")+"). The XY center uses pixel (24, 24) within this crop.";
+ $("command").textContent="python pooled_grid.py 46527 PHerc0814-46527-20261223201937.tifxyz "+r.origin.join(" ")+" site-"+pad(pos+1)+" --size 48 48";
+ update()
+}
+function mode(b){all=b;inspectXY=null;createPanels();update()}
+function score(i){return data[i].ncc.previous}
+function gain(i){return score(i).smooth-score(i).unchanged}
+function lowest(metric){
+ const valid=data.map((_,i)=>i).filter(i=>score(i).smooth!==null&&score(i).unchanged!==null);
+ if(valid.length)show(valid.reduce((a,b)=>metric(b)<metric(a)?b:a))
+}
+function start(){
+ $("cases").replaceChildren(...data.map((r,i)=>new Option("Site "+pad(i+1)+" / "+data.length+" · UV (r, c) "+r.origin.join(", "),i)));
+ for(let i=0;i<64;i++){
+  const j=data.findIndex(r=>r.stratum[0]*8+r.stratum[1]===i);
+  if(j<0){const empty=make("span");empty.setAttribute("aria-hidden","true");$("map").append(empty);continue}
+  const b=make("button",j+1);b.value=j;b.title="Site "+(j+1)+" · UV "+data[j].origin.join(", ");
+  b.setAttribute("aria-label",b.title);b.onclick=()=>show(j);$("map").append(b)
+ }
+ const valid=data.filter(r=>r.ncc.previous.smooth!==null&&r.ncc.previous.unchanged!==null);
+ const median=m=>{const v=valid.map(r=>r.ncc.previous[m]).sort((a,b)=>a-b),k=Math.floor(v.length/2);return v.length?format((v[k]+v[v.length-k-1])/2):"n/a"};
+ $("headline").textContent="Median correlation with earlier CT across "+valid.length+" paired sites · Unchanged "+median("unchanged")+" · Affine "+median("affine")+" · Smooth "+median("smooth")+".";
+ $("cases").onchange=e=>show(e.target.value);$("before").onclick=()=>show(pos-1);$("after").onclick=()=>show(pos+1);
+ $("low").onclick=()=>lowest(i=>score(i).smooth);$("small").onclick=()=>lowest(gain);
+ $("trace").onchange=$("focus").onchange=update;
+ $("reset").onclick=()=>{point=[24,24];marked=false;inspectXY=null;update()};
+ $("depth").oninput=e=>{plane=Number(e.target.value);average=false;update()};
+ $("average").onclick=()=>{average=!average;if(average)plane=10;update()};
+ $("cut").onclick=()=>mode(false);$("all").onclick=()=>mode(true);
+ document.addEventListener("keydown",e=>{
+  if(e.altKey||e.metaKey||e.ctrlKey||["CANVAS","INPUT","SELECT","BUTTON"].includes(e.target.tagName))return;
+  if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();show(pos+(e.key==="ArrowLeft"?-1:1))}
+ });
+ createPanels();show(0)
+}
+try{start()}catch(e){$("status").textContent="Unable to display the embedded survey. "+e.message;document.body.dataset.loaded="error";throw e}
+</script></body></html>

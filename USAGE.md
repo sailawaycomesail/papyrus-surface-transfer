@@ -18,7 +18,7 @@ Each ZIP contains TIFXYZ directories, a manifest of source paths and checksums, 
 
 ## Install
 
-For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.3.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.3.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
+For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.4.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.4.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
 
 ```sh
 uv venv --python 3.14 .venv
@@ -30,6 +30,8 @@ python transfer.py list
 ```
 
 ## Pick a workflow
+
+**Match PHerc0814 case 46527.** Use the [2,130 × 3,455 pooled grid](REPLICA.md#open-a-patch) to export a 21-plane TIFF and support mask from a zero-based annotation position. The [three-way comparison](REPLICA_METHODS.md#compare-corrections) renders a rectangle with the axial, affine and smooth transfers on common support.
 
 **Match the w016 ink coordinates.** Use the [pooled w016 surface](CROSS.md#open-a-patch) and its 21-plane TIFF command for the 7,020 × 7,220 PHerc0139 canvas. The [offline viewer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.3.0/results/cross/inspect.html) shows CT cross sections and detector scores. The standard lower-resolution version of this segment uses a different UV lattice.
 

@@ -1,5 +1,12 @@
 # Release history
 
+## [2.4.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.4.0) · 25 December 2026
+
+- Added the [PHerc0814 46527 grid and offline CT viewer](REPLICA.md) for a second physical scroll. All 24 separate survey patches improved over unchanged coordinates.
+- Released a [rectangular crop renderer](REPLICA.md#open-a-patch) for both annotation grids with explicit support masks. PHerc0814 also has an [axial and affine export tool](REPLICA_METHODS.md#compare-corrections).
+- Repeated the fixed detector comparison on 161,051 monitored pixels. Smooth raised AP from 0.326 to 0.777. Axial reached 0.786. The release includes all six inputs and outputs, the [pre-measurement protocol](results/replica/protocol.json), and an [exploratory check of every circular translation](results/replica/shifts.json).
+- Preserved all earlier study files, results and tags.
+
 ## [2.3.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.3.0) · 25 December 2026
 
 - Added a [w016 Villa grid and patch renderer](CROSS.md) that preserve the pooled annotation canvas from a 2.399 µm surface on the December 9.362 µm reconstruction.

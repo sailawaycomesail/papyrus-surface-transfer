@@ -1,0 +1,67 @@
+{
+  "sample": "PHerc0814",
+  "via": "20250804134230",
+  "target": "20261223201937",
+  "source": "PHerc0814/segments/20260226000000-46527_2um_try2/mesh/20260226000000-on-20250804134230-9.362um-t2.tifxyz/",
+  "shape_rc": [
+    426,
+    691
+  ],
+  "canvas_rc": [
+    2130,
+    3455
+  ],
+  "scale": [
+    0.2,
+    0.2
+  ],
+  "valid": 175568,
+  "missing": 118798,
+  "source_xyz": "ee69f84f29b046445fced5e2dfc0231551c06f47a2d43d008f5488951c501459",
+  "grids": {
+    "axial": {
+      "bbox": [
+        [
+          1556.1175537109375,
+          2039.430908203125,
+          2364.9990234375
+        ],
+        [
+          3310.703369140625,
+          3981.73974609375,
+          4340.69482421875
+        ]
+      ],
+      "directory": "PHerc0814-46527-axial-20261223201937.tifxyz",
+      "xyz": "f9cf522eeee222b9ab3119da1441beea2aac394bb0635b5cc066770a30b225cb",
+      "files": {
+        "meta.json": "e114f0224cecb2ef2438d38a6763fc658a9c3e7dbefe610b82d5143351e93d47",
+        "x.tif": "c17a1679196b22f814e8e5d0d4785a312bf2a09235a1439464f9b1ede49ef741",
+        "y.tif": "739a186d045affb61e1324b0e4187d49a4b29e90184bab31cbd9eb263dcb46f6",
+        "z.tif": "e9134b9e3c25bbcb2da066393f73ee3273aecb5f92540b65f3f2938df4deaea1"
+      }
+    },
+    "affine": {
+      "bbox": [
+        [
+          1555.3912353515625,
+          2039.156982421875,
+          2364.9560546875
+        ],
+        [
+          3310.708251953125,
+          3982.3525390625,
+          4340.72021484375
+        ]
+      ],
+      "directory": "PHerc0814-46527-affine-20261223201937.tifxyz",
+      "xyz": "5876a05eec3081e082e4def9e8f845dc51db39ba8f59f8b0c5a9886c0f98bb0b",
+      "files": {
+        "meta.json": "aab7dffd1bd297bc9db14cef70b0d86e843cccfb0ad75422a414d6bb9a99efde",
+        "x.tif": "cb47f5f5e843b18c0130b519997556cd0a0b93d1561fa302f7c55b0c183432a9",
+        "y.tif": "3191f3668af52e549cade79a0489ba12c68af5a00fbb7f45f77fc69c44abec96",
+        "z.tif": "d9e41db69afb843f67f07a38afd4e19e6b39c27c26ce36b262569c1316bc9910"
+      }
+    }
+  }
+}

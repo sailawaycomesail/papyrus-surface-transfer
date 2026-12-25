@@ -1,24 +1,34 @@
 # Reuse traced papyrus surfaces on the December CT scans
 
-A surface traced in one reconstruction can miss its sheet by tens of voxels in another reconstruction of the same scan. This project moves the surface into the new volume while preserving its UV layout. Researchers can **load 94 existing surfaces on five scrolls**, convert another grid on any of **13 scan pairs**, or work with five historical grids matched to their original ink annotations.
+A surface traced in one reconstruction can miss its sheet by tens of voxels in another reconstruction of the same scan. This project moves the surface into the new volume while preserving its UV layout. Researchers can **load 94 existing surfaces on five scrolls**, convert another grid on any of **13 scan pairs**, or look up original ink coordinates on **PHerc0139 and PHerc0814**.
 
-[Match the w016 labels](CROSS.md) · [Get the grids](USAGE.md#download-a-scroll) · [Find a complete patch](INSPECTION.md) · [Render a TIFF](RENDER.md) · [Inspect 2,873 CT sites](PROSPECTIVE.md) · [Test an ink detector](INK_TRANSFER.md)
+[Try PHerc0814](REPLICA.md) · [Match w016](CROSS.md) · [Get the grids](USAGE.md#download-a-scroll) · [Find a complete patch](INSPECTION.md) · [Render a TIFF](RENDER.md) · [Inspect 2,873 CT sites](PROSPECTIVE.md) · [Test an ink detector](INK_TRANSFER.md)
 
-![Papyrus fibers and cross sections in the original reconstruction, at unchanged coordinates and after transfer on three scrolls](results/demo/overview.png)
+## Transfer the same ink coordinates on two scrolls
 
-The same source patches appear in each column, sampled at their respective coordinates. [Full-resolution plates](DEMO.md) add axial, affine and smooth alternatives, orthogonal sections and the corresponding XY planes. [Download the offline comparison](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.0.0/results/compare.html) and open the saved HTML file in a browser to move the divider, swap models and inspect the layers. GitHub may show the HTML source if you open it directly.
+[Download the PHerc0814 Villa grid · 1.67 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.4.0/results/replica/PHerc0814-46527.zip) · [Explore 24 sites offline](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.4.0/results/replica/review.html) · [Render a patch with its support mask](REPLICA.md#open-a-patch)
+
+The original ink annotations on two 2.399 µm surfaces now line up with a December 9.362 µm grid at the same pixel addresses. With a fixed public ink detector, changing only where the CT was sampled raised average precision from **0.613 to 0.717** on PHerc0139 and **0.326 to 0.777** on PHerc0814. A simpler axial correction reached **0.716 and 0.786**, respectively. The model developers monitored both regions during training. [Compare the alternatives, limitations and individual failures](REPLICA.md).
+
+![Side-by-side CT correlation and fixed-model average precision for four coordinate choices on each of two scrolls](results/replica/comparison.png)
+
+On PHerc0814, **all 24** separate survey patches showed better texture agreement with the previous CT after smooth correction. Median correlation rose from 0.004 to 0.953. [See the surface and cross sections](results/replica/surface.png), [compare the detector maps](results/replica/detector.png) or [export the axial and affine alternatives](REPLICA_METHODS.md#compare-corrections). The viewer lets you click a fiber and follow its intensity through all 21 planes. Save the HTML file and open it in a browser.
 
 ## Follow w016 from its ink annotations to the December CT
 
 [Download the 15.9 MiB Villa grid](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.3.0/results/cross/w016.zip) · [Inspect all 54 sites offline](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.3.0/results/cross/inspect.html) · [Export a 21-plane patch](CROSS.md#open-a-patch)
 
-The new grid preserves the **7,020 × 7,220** UV coordinates of the published PHerc0139 w016 annotations across two acquisitions. On 54 separate sites, median CT correlation with the earlier 9.362 µm volume rose from **0.254 to 0.938**. Site 1 below is the one decline. The orange trace shows where the surface crosses each XY section.
+The w016 grid preserves the **7,020 × 7,220** UV coordinates of the published PHerc0139 w016 annotations across two acquisitions. On 54 separate sites, median CT correlation with the earlier 9.362 µm volume rose from **0.254 to 0.938**. Site 1 below is the one decline. The orange trace shows where the surface crosses each XY section.
 
 ![Surface crops and cross sections at three predetermined w016 sites, including the decline at site 1](results/cross/surface.png)
 
 On 178,146 annotated validation pixels, [one fixed public detector](CROSS.md#how-well-does-the-detector-follow-the-annotations) reached **0.717 average precision** with the smooth transfer, **0.613** at unchanged coordinates and **0.716** with a simpler axial correction. The model developers monitored this one region during training. The small difference between the two corrections changed direction across neighborhoods. [Compare every score map](results/cross/detector.png).
 
 ## Inspect a transfer before tracing
+
+![Papyrus fibers and cross sections in the original reconstruction, at unchanged coordinates and after transfer on three scrolls](results/demo/overview.png)
+
+The same source patches appear in each column, sampled at their respective coordinates. [Full-resolution plates](DEMO.md) add axial, affine and smooth alternatives, orthogonal sections and the corresponding XY planes. [Download the offline comparison](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.0.0/results/compare.html) and open the saved HTML file in a browser to move the divider, swap models and inspect the layers. GitHub may show the HTML source if you open it directly.
 
 1. [Download a 21-layer TIFF](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.1.0/results/render/PHerc0211/stack.tif) or [preview the depth section](results/render/PHerc0211/preview.png). Page 11 follows the transferred surface on PHerc0211. Step through the surrounding layers to see nearby structure.
 2. Use the [offline atlas](INSPECTION.md) to find a square without holes or sharp local turns. A 24 × 24 control-cell square passes the geometric and coverage checks on 90 of 94 grids. The other four require smaller windows.
@@ -28,18 +38,19 @@ On 178,146 annotated validation pixels, [one fixed public detector](CROSS.md#how
 
 [Download one test segment · 3 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.2.0/results/ink_transfer/test/20260302000000.npz) or [get all five](INK_TRANSFER.md#download-a-test-segment). Each of the 59 patches has five 21-layer CT stacks, a shared label map and its original UV location. There are **825,681 supervised pixels**. The [offline ink browser](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.2.0/results/ink_transfer/views/index.html) lets you inspect every prediction beside its annotation.
 
-The smooth transfer improved CT correlation on all 59 patches. The convolutional model's average precision rose on two segments and fell on three. [The paired experiment](INK_TRANSFER.md) includes disjoint training and test regions, held-out weights, a spatial control and full-resolution scores. We found no dependable ink detection gain.
+The smooth transfer improved CT correlation on all 59 patches. The convolutional model's average precision rose on two segments and fell on three. [The paired experiment](INK_TRANSFER.md) includes disjoint training and test regions, held-out weights, a spatial control and full-resolution scores. That experiment found no dependable ink detection gain.
 
 ## What improved?
 
 | Question | Result | Evidence |
 |---|---|---|
+| Can a detector reuse existing annotation coordinates? | On two monitored regions, AP rose by **0.104 and 0.451** for smooth versus unchanged coordinates. The simpler axial alternative was competitive on both. | [Two-scroll results](REPLICA.md) · [Full replay](REPLICA_METHODS.md) |
 | Can we improve our initial affine transfers? | Median error fell **0.771 → 0.378 voxels** on 2,944 accepted matches near 75 surfaces. All 57 grids where the model changed improved their medians. The other 18 retained the affine. | [3,000 planned sites](VALIDATION.md) |
 | How do the new fits compare with published work? | On ten other scans, median error fell **0.460 → 0.344 voxels** over 540 held-out CT landmarks. Two scan medians worsened and one gain was below 0.001 voxel. The 95th percentile improved on all ten. | [Comparison with the published transforms](EXPANSION.md) |
 | Does that advantage carry over to actual surfaces on those ten scans? | On the two with qualifying grids, **10 medians improved and 9 worsened**. Only 542 of 760 locations had usable matches. | [Coverage and failures](VALIDATION.md#19-additional-grids) |
 | What happens to the texture on the actual surface? | On 1,851 measurable pairs of 19 × 19 surface patches, median CT correlation rose **0.039 → 0.904** from unchanged to transferred coordinates. The other 364 primary sites lacked a paired measurement. | [New surface measurements](PROSPECTIVE.md#what-the-ct-measured) |
 | Can the community software read the output? | Villa's native CPU reader verified **94 grids and 7,496,586 valid vertices**. Its registration code also loaded and evaluated all 20 exports for the ten additional pairs. | [Grid readback](DEMO.md#native-villa-compatibility) · [Transform checks](results/expansion/villa_check.json) |
-| Did the first pilot improve ink prediction? | Median CT correlation rose **0.290 → 0.914** on 40 PHerc0139 tiles. Mean held-out segment average precision fell **0.391 → 0.369** with a weak classifier. We found no evidence of improved ink detection. | [Ink experiment](INK.md) · [Frozen-model check](LABELS.md) |
+| Did the first pilot improve ink prediction? | Median CT correlation rose **0.290 → 0.914** on 40 PHerc0139 tiles. Mean held-out segment average precision fell **0.391 → 0.369** with a weak classifier. The pilot found no gain in ink detection. | [Ink experiment](INK.md) · [Frozen-model check](LABELS.md) |
 
 Error here is distance to a local automatic CT match. The tests use different locations and baselines. They cannot establish sheet identity everywhere. On one PHerc1447 grid, two ostensibly usable matches disagreed with both methods by about 50 voxels. A [mask-edge experiment](FAILURE.md) shows why the automatic search can fail there. The [coverage filter](COVERAGE.md) helps identify regions to inspect or omit. No new text is claimed.
 
