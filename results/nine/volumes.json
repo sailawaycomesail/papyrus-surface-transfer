@@ -1,0 +1,36 @@
+{
+  "layers": "PHerc0009B/segments/20250919125754-auto_grown_20250919055754487_inp_hr/surface-volumes/2.401um-0.35m-77keV-volume-20250820154339.zarr/",
+  "pins": {
+    ".zattrs": "6332fd1a7965d40019e86bb62bf018e4704a10a24847aed0e2be93796b5d66af",
+    "2/.zarray": "4cbea1d97c89f529805a8ece8156d9a0370e8a09444bafa3b51b1d22de97cd3e"
+  },
+  "volumes": {
+    "20250521125136": {
+      "path": "PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "sha256": "83f221a4c197687a424a63e803ee78d12262ea1e9154b4bfbb600e49e7ce8934",
+      "shape": [
+        9598,
+        7837,
+        7837
+      ]
+    },
+    "20250820154339": {
+      "path": "PHerc0009B/volumes/20250820154339-2.401um-0.3m-77keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "sha256": "e946a6b769c246cb5dcdf658208449d448147578f8320791a27161b5ebb4bc0c",
+      "shape": [
+        29112,
+        28259,
+        28259
+      ]
+    },
+    "20261223152530": {
+      "path": "PHerc0009B/volumes/20261223152530-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "sha256": "4a9fd3fce23c7838c0a8850667033e94fd132498401ed6091327486291576370",
+      "shape": [
+        9597,
+        7837,
+        7837
+      ]
+    }
+  }
+}

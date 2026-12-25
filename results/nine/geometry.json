@@ -1,0 +1,89 @@
+{
+  "archive": {
+    "bytes": 10434124,
+    "sha256": "af69643e799bac60cded793128525f3065f60d86f4e94c0dea51f9859bebd82a"
+  },
+  "bbox": [
+    [
+      1988.1630859375,
+      3565.30322265625,
+      1729.3492431640625
+    ],
+    [
+      7544.765625,
+      4915.26416015625,
+      8567.03515625
+    ]
+  ],
+  "canvas_rc": [
+    6340,
+    5130
+  ],
+  "fine_to_previous": {
+    "cells": 1129823,
+    "cosine": [
+      0.99881108,
+      0.99945924,
+      0.99984896,
+      0.99999995
+    ],
+    "nonpositive": 0
+  },
+  "historical_t2_exact_vertices": 87961,
+  "historical_t2_inverse_error_voxels": [
+    6.18e-06,
+    0.00031917,
+    0.00081117,
+    0.0021711
+  ],
+  "holes": 168792,
+  "native": {
+    "max_error_voxels": 0.001030483,
+    "median_pitch_rc_um": [
+      9.6148505,
+      9.6111014
+    ],
+    "missing": 2401,
+    "queries": 26411,
+    "villa_commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+    "windows": 11
+  },
+  "percentiles": [
+    0,
+    50,
+    95,
+    100
+  ],
+  "previous": "20250521125136",
+  "previous_to_smooth": {
+    "cells": 1129823,
+    "cosine": [
+      0.99999669,
+      0.99999985,
+      1.0,
+      1.0
+    ],
+    "nonpositive": 0
+  },
+  "registration_sha256": "3aa14c8cfe7e3b73a7f688cfd2383493896edcf0bfc4fef1b7c894209e27a30b",
+  "sample": "PHerc0009B",
+  "scale": [
+    0.2,
+    0.2
+  ],
+  "segment": "20250919125754",
+  "shape_rc": [
+    1268,
+    1026
+  ],
+  "source": "20250820154339",
+  "sources_sha256": "b708cb253b5ddf0869f6917951dc8b95abb6485285ee9d81d09207e845bbe75d",
+  "target": "20261223152530",
+  "valid": 1132176,
+  "xyz_sha256": {
+    "axial": "cd7e7c0c969394119816c90fb48e8de95460a0e272fbebf9e00c5ee0eb71ad99",
+    "fine": "6ab18847e460bd2584c690351013129d6b29c2e1c060f730f35759356534de51",
+    "previous": "f78c4667d680c24a998329ec3e90c6a6af2e9c8e3a1eef5355c10285979137a2",
+    "smooth": "80d04fb72987dc3cfda6bb651e3134710e63d79a5acc91d2ad9c1a1e9af08809"
+  }
+}
