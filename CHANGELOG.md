@@ -1,5 +1,11 @@
 # Release history
 
+## [2.6.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.6.0) · 25 December 2026
+
+- Added [continuous detector maps](CONTINUOUS.md) with a synchronized offline viewer, float scores, 8-bit TIFFs, CT context, surface coordinates, support and window disagreement.
+- Compared four ways to assemble scores across five regions. The ratio of tile-edge jumps to nearby changes fell from 18.88–45.09 to 0.90–1.07 with Villa’s Hann convention. The [upstream numerical check](CONTINUOUS_REFERENCE.md) covers all 622,592 output pixels.
+- Rechecked 339,197 supervised pixels from the previously monitored regions. Pooled average precision improved on both scrolls. The [full report](CONTINUOUS_METHODS.md) retains weaker results, fixed controls, the exploratory eight-symmetry comparison and [differences from older CT patches](CONTINUOUS_EDGES.md).
+
 ## [2.5.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.5.0) · 25 December 2026
 
 - Added [two ready-to-open CT patches](EARLIER.md), a coordinate lookup for each sample and a command that exports matched stacks from either scroll. The [offline viewer](results/earlier/review.html) links all 41,088 raw scores to their windows and pooled UV coordinates.

@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Surface maps · Compare overlapping predictions</title>
+<style>
+:root{--paper:#f5f2eb;--ink:#162e32;--muted:#496260;--teal:#086a5c;--line:#c3cfc7;--wash:#e4eae2;--gray:#dedfd8;--gold:#e38b42}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.47 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1320px;margin:auto;padding:24px 30px}p,h1,h2,h3,figure,dl,dd{margin:0}a,strong{color:var(--teal)}
+h1{font:600 clamp(28px,3vw,40px)/1.12 Georgia,serif;letter-spacing:-.75px}h2{font-size:17px;line-height:1.3}h3{font-size:15px}
+.eyebrow{font-size:12px;font-weight:780;letter-spacing:1.65px;color:var(--teal);margin-bottom:6px}
+header,nav,.bar,.row,.controls,.segmented,label,.zoom,.tools,.legend,.linehead,.jump,.block{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header,.bar,.row,.linehead,.tools{justify-content:space-between}.sub,.hint,.ticks,figcaption,.note{font-size:13px;color:var(--muted)}
+button,select,input{border-radius:6px;background:#fffdf8;border:1px solid #a5b8b2;color:inherit;min-height:39px;font:inherit;padding:5px 10px}
+button,select,label{cursor:pointer}button:hover,select:hover{border-color:var(--teal)}button:disabled{opacity:.45;cursor:default}button[aria-pressed=true]{background:#155d54;color:white;border-color:#155d54}
+:focus-visible{outline:3px solid #b9652f;outline-offset:2px}input[type=checkbox]{min-height:0;accent-color:#12695f;width:17px;height:17px;margin:0}label{gap:6px}
+nav{gap:5px;flex-wrap:nowrap}nav button,.zoom button{padding-inline:7px;min-width:40px;font-size:19px}#cases{min-width:0;max-width:390px}
+#intro{margin:12px 0 16px;max-width:102ch}.bar{border-block:1px solid var(--line);padding:10px 0;gap:9px}.controls{gap:18px;font-size:14px}
+.segmented{background:#e0e6de;border-radius:9px;gap:3px;padding:4px}.segmented button{font-weight:610;border:0;font-size:14px;min-height:35px;padding:5px 12px}.segmented button[aria-pressed=false]{background:transparent}
+.zoom{gap:4px}#fit{font-size:14px;min-width:68px}.summary{margin:12px 0 3px;gap:8px}.summary strong{font-size:15px}.cluster{font-size:13px;color:var(--muted)}.sub{max-width:100%;overflow-wrap:anywhere}
+#groupInfo{margin-bottom:14px}.workspace{display:grid;grid-template-columns:minmax(0,1fr) 259px;gap:26px}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.maphead{margin-bottom:9px;flex-wrap:nowrap;gap:5px}.maphead select{font-size:16px;font-weight:680;min-width:0;max-width:74%;border-color:var(--line)}
+.maphead output{font-size:16px;font-weight:720;color:var(--teal)}canvas{display:block;width:100%;cursor:crosshair}.plane{aspect-ratio:1;touch-action:manipulation;border-radius:4px;outline:1px solid #455c5c33}
+.zoomed .plane{touch-action:none;cursor:grab}.zoomed .plane:active{cursor:grabbing}
+.scale{margin:9px 0 2px;height:8px;border-radius:2px}.ticks{display:flex;justify-content:space-between;font-size:12px;line-height:1.55}
+figcaption{margin-top:3px;line-height:1.4}.hint{line-height:1.45}.below{border-top:1px solid var(--line);margin-top:16px;padding-top:11px}.below p{margin-top:4px}
+.side{border-left:1px solid var(--line);padding-left:20px;min-width:0}.tools{min-height:39px;margin-bottom:9px}
+#overview{aspect-ratio:1;border-radius:4px;touch-action:manipulation}#coordinate{font-size:15px;line-height:1.3}
+.readout{margin:10px 0}.readout div{display:flex;justify-content:space-between;gap:4px;border-bottom:1px solid var(--line);padding:5px 0;font-size:14px}
+dd{font-weight:660;text-align:right;font-family:ui-monospace,monospace}.readout dt:before,.legend span:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:var(--dot,transparent)}
+#status{font-size:13px;font-weight:630;color:var(--teal)}#status.missing{color:#8d472b}
+.jump{gap:6px;align-items:flex-end}.jump label{font-size:12px;display:grid;gap:2px;grid-template-columns:minmax(0,1fr);flex:1;min-width:0}.jump input{width:100%;min-width:0;font-size:15px;padding:4px 5px}.jump button{min-width:44px}.annotation{margin:10px 0 0}.warning{font-size:13px;color:#8d472b;margin-top:6px}
+.profile{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}.linehead{gap:10px;margin-bottom:6px}.legend{font-size:13px;gap:16px;color:#264747}
+.linehead .segmented button{padding:4px 10px;min-height:29px;font-size:13px}#profile{height:128px;touch-action:manipulation}
+.export{margin:16px 0;border-block:1px solid var(--line);padding:16px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:11px}
+.export p{margin-top:3px}code{user-select:all;overflow-wrap:anywhere;font-size:13px;color:#174a45;font-weight:570;line-height:1.5}footer{font-size:12px;color:var(--muted)}details{margin-top:9px}summary{font-weight:650;cursor:pointer}details p{margin-top:5px;max-width:112ch}
+[hidden],.warning:empty{display:none!important}
+@media(max-width:1080px){main{padding:22px 21px}.workspace{gap:18px;grid-template-columns:minmax(0,1fr) 217px}.side{padding-left:14px}.segmented button{font-size:13px;padding-inline:8px}.controls{gap:12px;font-size:13px}.maphead select{font-size:14px;max-width:72%}.maphead output{font-size:14px}.readout div{font-size:13px}.pair{gap:11px}.linehead{gap:8px}}
+@media(max-width:930px){.workspace{display:block}.side{display:grid;grid-template-columns:185px minmax(0,1fr);column-gap:20px;border:0;padding:15px 0 0;margin-top:15px;border-top:1px solid var(--line)}.side .tools{grid-column:1/-1;min-height:unset}.readout{margin-top:0}.side .annotation{grid-column:1/-1}.side .tools{justify-content:flex-start;gap:16px}.maphead select{font-size:16px}.bar .controls{margin-left:auto}.bar .segmented{flex:1;flex-wrap:nowrap}.bar .segmented button{flex:1}#cases{max-width:350px}.legend{gap:10px}}
+@media(max-width:780px){header{gap:12px}nav{width:100%}#cases{flex:1;max-width:none;width:0}#intro{font-size:14px}.bar .segmented{flex-basis:100%}.bar .controls{justify-content:space-between;width:100%}.bar label{font-size:14px}.summary{margin:11px auto}.legend{font-size:12px}.linehead h2{font-size:16px}.tools #coordinate{font-size:15px}.summary .sub{font-size:12px}}
+@media(max-width:560px){main{padding:16px 12px}.eyebrow{font-size:11px}#intro{font-size:14px;margin:10px 0 11px}.bar{padding:8px 0;gap:8px}.bar .segmented{display:grid;grid-template-columns:1fr 1fr;gap:3px}.bar .segmented button{font-size:13px;padding:3px;min-height:30px}.bar .controls{gap:6px}.bar label{font-size:12px;gap:4px}.zoom button{min-width:33px;min-height:35px;padding:2px 4px}#fit{min-width:47px;padding-inline:2px;font-size:12px}.pair{gap:8px}.maphead{display:block;margin-bottom:5px}.maphead select{width:100%;max-width:100%;font-size:14px;padding:3px;min-height:35px}.maphead output{display:block;margin-top:3px;font-size:13px}.ticks,figcaption{font-size:11px;line-height:1.3}.scale{height:6px;margin:7px 0 3px}.side{grid-template-columns:minmax(0,1fr) 54%;column-gap:11px}.readout div{font-size:12px;padding:4px 0}.readout dt:before{height:7px;width:7px;margin-right:4px}.jump{grid-column:1/-1;margin-top:6px}.jump input{font-size:16px}.readout{margin:0}.side .tools{gap:8px;justify-content:space-between}.side .tools #coordinate{font-size:14px}.tools #status{font-size:12px}.side .annotation,.hint{font-size:12px}.summary{gap:3px}.summary strong{font-size:14px}.summary .cluster{font-size:12px}.linehead .legend{order:3;flex-basis:100%}.linehead h2{max-width:53%}#cases{font-size:14px;padding-inline:5px}.export{gap:7px}.export p{font-size:12px}code{font-size:12px}.profile{margin-top:14px}#profile{height:106px}}
+@media(max-width:380px){main{padding-inline:10px}.bar label{font-size:11px}.bar input[type=checkbox]{width:14px;height:14px}.bar .controls{gap:3px}.side{grid-template-columns:minmax(0,1fr) 57%;gap:7px}.readout div{font-size:11px}.maphead select{font-size:13px}.linehead .segmented button{font-size:12px;padding-inline:6px}.ticks{font-size:10px}.jump{margin-top:3px}}
+</style></head>
+<body><main>
+<header>
+<div><div class="eyebrow">SURFACE TRANSFER &nbsp; / &nbsp; INK DETECTOR</div><h1>Where do predictions change?</h1></div>
+<nav aria-label="Select a surface crop"><button id="before" aria-label="Previous crop">←</button><select id="cases" aria-label="Scroll and crop"></select><button id="after" aria-label="Next crop">→</button></nav>
+</header>
+<p id="intro">Compare isolated 128 × 128 windows with overlapping predictions on the same CT. Pick a pixel in either map to inspect both scores. These areas have no ink annotations. Bright responses alone cannot establish ink.</p>
+<div class="bar">
+<div class="segmented" id="presets" role="group" aria-label="Map pair">
+<button id="scores">Both scores</button><button id="context">CT and blend</button><button id="variation">Change and spread</button><button id="valid">CT and support</button>
+</div>
+<div class="controls"><label><input id="grid" type="checkbox" checked>128 grid</label><label><input id="contrast" type="checkbox">CT boost</label>
+<div class="zoom"><button id="minus" aria-label="Zoom out">−</button><button id="fit" aria-label="Fit full crop">1×</button><button id="plus" aria-label="Zoom in">+</button></div></div></div>
+<div class="row summary"><strong id="where"></strong><span class="cluster" id="extent"></span><span class="sub" id="count"></span></div>
+<p class="hint" id="groupInfo"></p>
+<div id="error" role="alert" class="warning"></div>
+<div class="workspace">
+<div>
+<div class="pair">
+<figure><div class="row maphead"><select id="left" aria-label="Left map"></select><output id="leftValue"></output></div>
+<canvas id="map0" class="plane" tabindex="0" role="img"></canvas><div class="scale" id="scale0"></div><div class="ticks" id="ticks0"></div><figcaption id="note0"></figcaption></figure>
+<figure><div class="row maphead"><select id="right" aria-label="Right map"></select><output id="rightValue"></output></div>
+<canvas id="map1" class="plane" tabindex="0" role="img"></canvas><div class="scale" id="scale1"></div><div class="ticks" id="ticks1"></div><figcaption id="note1"></figcaption></figure>
+</div>
+<div class="below hint"><p>Both views stay aligned. Zoom with + or −, drag to pan, or select a point on the CT overview. The grid marks isolated window boundaries. Hatched pixels lack common score support.</p></div>
+</div>
+<aside class="side">
+<div class="tools"><h2 id="coordinate"></h2><span id="status"></span></div>
+<figure><canvas id="overview" tabindex="0" role="img" aria-label="CT plane 10 overview and current field of view"></canvas><figcaption>CT overview · plane 10</figcaption></figure>
+<dl class="readout" aria-live="polite">
+<div><dt>CT value</dt><dd id="ct"></dd></div>
+<div><dt style="--dot:#a04e2b">Isolated</dt><dd id="isolated"></dd></div>
+<div><dt style="--dot:#08766c">Blended</dt><dd id="blended"></dd></div>
+<div><dt>Change</dt><dd id="change"></dd></div>
+<div><dt>Spread</dt><dd id="spread"></dd></div>
+<div><dt>Support</dt><dd id="support"></dd></div>
+</dl>
+<form class="jump" id="jump"><label>UV row<input type="number" id="y" step="1" inputmode="numeric" required></label><label>UV column<input type="number" id="x" step="1" inputmode="numeric" required></label><button>Go</button></form>
+<p class="hint annotation">Pooled UV indices start at zero. Use arrow keys on a map for one-pixel steps. Hold Shift to move eight.</p>
+</aside>
+</div>
+<section class="profile">
+<div class="linehead"><h2 id="transect"></h2>
+<div class="legend"><span style="--dot:#a04e2b">Isolated</span><span style="--dot:#08766c">Blended</span><span style="--dot:#9aa49e">No support</span></div>
+<div class="segmented" role="group" aria-label="Score profile direction"><button id="horizontal" aria-pressed="true">Row</button><button id="vertical" aria-pressed="false">Column</button></div></div>
+<canvas id="profile" tabindex="0" role="img" aria-label="Scores along the selected surface line"></canvas>
+<p class="hint">Select a point on the profile to move the cursor. Scores are uncalibrated model outputs on a fixed 0–1 scale. Change is blended minus isolated. Spread is the weighted population standard deviation across overlapping scores.</p></section>
+<div class="export"><div><code id="command" tabindex="0"></code><p class="hint">Run from the project directory with a new output folder. This page works offline. Rebuilding the crop may require cached inputs or data access.</p></div><button id="copy">Copy</button></div>
+<footer>
+<a href="https://github.com/sailawaycomesail/papyrus-surface-transfer/blob/v2.6.0/CONTINUOUS.md" rel="noreferrer">Methods and reproduction</a> · <a href="https://scrollprize.org/data" rel="noreferrer">Vesuvius Challenge data</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="noreferrer">CC BY-NC 4.0</a> · Original software MIT · Independent research and automated checks by OpenAI Codex without human verification.
+<details><summary>About the images and scores</summary>
+<p>The project transferred traced surfaces to December CT, rendered matched inputs and compared the same <a href="https://huggingface.co/scrollprize/ink_9um" rel="noreferrer">ScrollPrize 9 µm detector</a> on isolated and overlapping windows. Both score maps already contain sigmoid outputs. No test-time augmentation or second sigmoid is applied. Display color maps are linear, and zoom uses nearest-neighbor pixels. CT boost maps values 12–180 to black–white for display only.</p>
+<p>The overview shows the supplied CT plane even where prediction support is missing. Grid lines locate window edges. The displayed values are rounded. No model weights or annotation overlays are embedded. Neither score agreement nor disagreement establishes ink presence.</p>
+<p>PHerc0139 · w016 · 20250108000004-w029_2025010827 · volume 20261223220525. PHerc0814 · 46527 · 20260226000000-46527_2um_try2 · volume 20261223201937. Segmentation by Vesuvius Challenge contributors.</p>
+<p>Giorgio Angelotti, Stephen Parsons, Sean Johnson, Elian Rafael Dal Prà, Johannes Rudolph, Paul Tafforeau, Alessandro Mirone, Paul Henderson, Hendrik Schilling, Forrest McDonald, David Josey, Youssef Nader, C. Seth Parker and W. Brent Seales. <i>Vesuvius Challenge – CT Scans of Herculaneum Papyri.</i></p>
+<p id="provenance" style="overflow-wrap:anywhere"></p>
+</details>
+</footer><noscript>Enable JavaScript to inspect the embedded maps.</noscript></main>
+<script>
+"use strict";
+const patches=/*PATCHES*/[];
+const $=id=>document.getElementById(id);
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const format=v=>v.toLocaleString("en-US");
+const scorePalette=["#15243b","#175070","#127d83","#49aa95","#accc82","#f8df74","#fff6cf"];
+const types={
+ isolated:{label:"Isolated",ticks:["0","0.5","1"],colors:scorePalette,note:"Each window scored on its own."},
+ blended:{label:"Blended",ticks:["0","0.5","1"],colors:scorePalette,note:"Weighted mean of overlapping scores."},
+ ct:{label:"CT plane 10",ticks:["0","128","255"],colors:["#000000","#ffffff"],note:"Original grayscale, plane 10."},
+ change:{label:"Change",ticks:["−1","0","+1"],colors:["#9b351a","#dd8558","#f4eedb","#4da5a0","#07534f"],note:"Blended minus isolated."},
+ spread:{label:"Spread",ticks:["0","0.25","0.5"],colors:["#1e233c","#544577","#a8638a","#e79c67","#fff1ad"],note:"Weighted standard deviation."},
+ support:{label:"Support",ticks:["Missing","Supported"],colors:["#c2c5bc","#09695e"],note:"Valid predictions in both score maps."}
+};
+const presets={scores:["isolated","blended"],context:["ct","blended"],variation:["change","spread"],valid:["ct","support"]};
+const palettes={};
+for(const [k,t] of Object.entries(types)){
+ const stops=t.colors.map(s=>s.slice(1).match(/../g).map(x=>parseInt(x,16)));
+ palettes[k]=Array.from({length:1025},(_,i)=>{
+  const v=(stops.length-1)*i/1024,a=Math.min(Math.floor(v),stops.length-2);
+  return stops[a].map((x,j)=>Math.round(x+(stops[a+1][j]-x)*(v-a)))
+ })
+}
+let which=0,meta,a,H,W,topEdge=0,leftEdge=0,row=0,col=0,zoom=1,vertical=false,cache={},drag=null;
+const local=patches[0].group==="local";
+const pair=()=>[$("left").value,$("right").value];
+function bytes(s){
+ const text=atob(s),out=new Uint8Array(text.length);
+ for(let i=0;i<text.length;i++)out[i]=text.charCodeAt(i);
+ return out
+}
+function floats(s){
+ const buffer=bytes(s).buffer,reader=new DataView(buffer),out=new Float32Array(buffer.byteLength/4);
+ for(let i=0;i<out.length;i++)out[i]=reader.getFloat32(i*4,true);
+ return out
+}
+function valid(i){return (a.support[i>>3]>>(i&7))&1}
+function number(k,i){
+ if(k==="ct")return a.ct[i];
+ if(k==="support")return valid(i);
+ if(!valid(i))return NaN;
+ if(k==="change")return a.blended[i]-a.isolated[i];
+ return a[k][i]
+}
+function label(k,i,precision){
+ const x=number(k,i);
+ if(!Number.isFinite(x))return "—";
+ if(k==="ct")return String(x);
+ if(k==="support")return x?"Valid":"Missing";
+ return (k==="change"&&x>0?"+":"")+x.toFixed(precision)
+}
+function position(k,x){
+ if(k==="ct")return $("contrast").checked?(x-12)/168:x/255;
+ if(k==="change")return (x+1)/2;
+ if(k==="spread")return x*2;
+ return x
+}
+function texture(k){
+ if(cache[k])return cache[k];
+ const tile=document.createElement("canvas");tile.width=W;tile.height=H;
+ const ctx=tile.getContext("2d"),im=ctx.createImageData(W,H),d=im.data,colors=palettes[k];
+ for(let i=0;i<W*H;i++){
+  const x=number(k,i);
+  const absent=!Number.isFinite(x)||(k==="support"&&x===0);
+  const rgb=absent?((i%W+Math.floor(i/W))%10<3?[181,187,178]:[222,224,216]):colors[clamp(Math.round(1024*position(k,x)),0,1024)];
+  d[i*4]=rgb[0];d[i*4+1]=rgb[1];d[i*4+2]=rgb[2];d[i*4+3]=255
+ }
+ ctx.putImageData(im,0,0);cache[k]=tile;return tile
+}
+function line(ctx,x1,y1,x2,y2){
+ ctx.moveTo(x1,y1);ctx.lineTo(x2,y2)
+}
+// Keep the visible rectangle on integer pixel boundaries, even for odd sizes.
+// Reserve neutral space around very narrow maps instead of filling a square.
+function size(){
+ const aspect=clamp(W/H,.6,5/3);
+ return [
+  clamp(Math.round(Math.max(H,W/aspect)/zoom),1,H),
+  clamp(Math.round(Math.max(W,H*aspect)/zoom),1,W)
+ ]
+}
+function box(canvas,overview){
+ const [h,w]=overview?[H,W]:size();
+ const cw=canvas.width,ch=canvas.height,unit=cw/Math.max(1,canvas.clientWidth);
+ const s=Math.min(cw/w,ch/h),width=Math.max(3*unit,s*w),height=Math.max(3*unit,s*h);
+ return {h,w,unit,sx:width/w,sy:height/h,width,height,dx:(cw-width)/2,dy:(ch-height)/2}
+}
+function paint(canvas,k,overview=false){
+ const [r,c]=overview?[0,0]:[topEdge,leftEdge];
+ const {h,w,unit,sx,sy,width:cw,height:ch,dx,dy}=box(canvas,overview);
+ const ctx=canvas.getContext("2d");
+ ctx.save();
+ ctx.fillStyle="#dfe4dd";ctx.fillRect(0,0,canvas.width,canvas.height);
+ ctx.translate(dx,dy);
+ ctx.imageSmoothingEnabled=false;
+ ctx.drawImage(texture(k),c,r,w,h,0,0,cw,ch);
+ ctx.beginPath();ctx.rect(0,0,cw,ch);ctx.clip();
+ if($("grid").checked&&!overview){
+  ctx.beginPath();
+  for(let x=128-meta.origin[1]%128;x<W;x+=128)line(ctx,(x-c)*sx,0,(x-c)*sx,ch);
+  for(let y=128-meta.origin[0]%128;y<H;y+=128)line(ctx,0,(y-r)*sy,cw,(y-r)*sy);
+  ctx.strokeStyle="rgba(17,35,42,.8)";ctx.lineWidth=unit*1.6;ctx.stroke();
+  ctx.setLineDash([4*unit,3*unit]);ctx.strokeStyle="#fff9de";ctx.lineWidth=unit*.9;ctx.stroke();ctx.setLineDash([])
+ }
+ if(overview&&zoom>1){
+  const [vh,vw]=size();
+  ctx.lineWidth=3*unit;ctx.strokeStyle="#16383b";ctx.strokeRect(leftEdge*sx,topEdge*sy,vw*sx,vh*sy);
+  ctx.lineWidth=1.3*unit;ctx.strokeStyle="#ffeead";ctx.strokeRect(leftEdge*sx,topEdge*sy,vw*sx,vh*sy)
+ }
+ const cx=(col-c+.5)*sx,cy=(row-r+.5)*sy,rad=Math.max(Math.min(sx,sy)*.52,3*unit),arm=rad+6*unit;
+ ctx.beginPath();
+ line(ctx,cx-arm,cy,cx-rad,cy);line(ctx,cx+rad,cy,cx+arm,cy);
+ line(ctx,cx,cy-arm,cx,cy-rad);line(ctx,cx,cy+rad,cx,cy+arm);
+ ctx.strokeStyle="#172b32";ctx.lineWidth=unit*3.6;ctx.stroke();ctx.strokeStyle="#fff7de";ctx.lineWidth=unit*1.7;ctx.stroke();ctx.restore()
+}
+function locate(center){
+ const [h,w]=size();
+ if(center){topEdge=Math.round(row+.5-h/2);leftEdge=Math.round(col+.5-w/2)}
+ else{
+  topEdge=clamp(topEdge,row-h+1,row);
+  leftEdge=clamp(leftEdge,col-w+1,col)
+ }
+ topEdge=clamp(topEdge,0,H-h);leftEdge=clamp(leftEdge,0,W-w)
+}
+function legends(){
+ const keys=pair();
+ for(const [j,k] of keys.entries()){
+  const t=types[k],boost=k==="ct"&&$("contrast").checked;
+  $("scale"+j).style.background=k==="support"?"linear-gradient(90deg,#d6dbd2 50%,#09695e 50%)":"linear-gradient(90deg,"+t.colors.join(",")+")";
+  $("ticks"+j).replaceChildren(...(boost?["≤12","96","≥180"]:t.ticks).map(s=>{
+    const x=document.createElement("span");x.textContent=s;return x
+  }));
+  $("note"+j).textContent=boost?"Contrast window 12–180, plane 10.":t.note;
+  $("map"+j).setAttribute("aria-label",t.label+" at "+meta.sample+". Select a pixel or use the arrow keys.")
+ }
+ for(const [id,p] of Object.entries(presets))$(id).setAttribute("aria-pressed",String(keys[0]===p[0]&&keys[1]===p[1]))
+}
+function axis(){
+ const offset=vertical?topEdge:leftEdge,n=size()[vertical?0:1];
+ const origin=meta.origin[vertical?0:1],point=vertical?row:col;
+ const idx=i=>vertical?(offset+i)*W+col:row*W+offset+i;
+ return {offset,n,origin,point,idx}
+}
+function profile(){
+ const cv=$("profile"),w=cv.clientWidth,h=cv.clientHeight;
+ if(!w||!h)return;
+ cv.width=w*2;cv.height=h*2;
+ const ctx=cv.getContext("2d");ctx.scale(2,2);
+ const {offset,n,origin,point,idx}=axis(),x0=30,x1=w-17,y0=8,y1=h-22;
+ const x=t=>x0+(t+.5)*(x1-x0)/n,y=v=>y1-v*(y1-y0);
+ ctx.font="11px system-ui";ctx.textBaseline="middle";
+ ctx.fillStyle="#d9dfd7";
+ for(let i=0;i<n;i++)if(!valid(idx(i)))ctx.fillRect(x(i-.5),y0,(x1-x0)/n+.3,y1-y0);
+ for(const v of [0,.5,1]){
+  ctx.beginPath();line(ctx,x0,y(v),x1,y(v));ctx.lineWidth=1;ctx.strokeStyle="#bdccc5";ctx.stroke();
+  ctx.fillStyle="#48605e";ctx.textAlign="right";ctx.fillText(v.toString(),x0-6,y(v))
+ }
+ if($("grid").checked){
+  ctx.setLineDash([4,4]);ctx.strokeStyle="#819c93";ctx.beginPath();
+  for(let i=1;i<n;i++)if((i+origin+offset)%128===0)line(ctx,x(i-.5),y0,x(i-.5),y1);
+  ctx.stroke();ctx.setLineDash([])
+ }
+ const tickCount=Math.min(n-1,w>650?6:3);
+ ctx.fillStyle="#48605e";
+ for(let i=0;i<=tickCount;i++){
+  const index=tickCount?Math.round(i*(n-1)/tickCount):0;
+  ctx.textAlign=!tickCount?"center":i===0?"left":i===tickCount?"right":"center";
+  ctx.fillText(String(offset+origin+index),x(index),h-9)
+ }
+ const u=point-offset;
+ ctx.strokeStyle="#243f40";ctx.lineWidth=1;ctx.beginPath();line(ctx,x(u),y0,x(u),y1);ctx.stroke();
+ for(const k of ["isolated","blended"]){
+  const color=k==="isolated"?"#a04e2b":"#08766c";
+  ctx.strokeStyle=ctx.fillStyle=color;ctx.lineWidth=1.75;
+  ctx.beginPath();
+  for(let i=0;i<n;i++){
+   if(!valid(idx(i)))continue;
+   const value=a[k][idx(i)];
+   if(i&&valid(idx(i-1)))ctx.lineTo(x(i),y(value));
+   else ctx.moveTo(x(i),y(value));
+   if((i===0||!valid(idx(i-1)))&&(i===n-1||!valid(idx(i+1))))ctx.fillRect(x(i)-1,y(value)-1,2,2)
+  }
+  ctx.stroke();
+  if(valid(idx(u))){
+   ctx.beginPath();ctx.arc(x(u),y(a[k][idx(u)]),3.2,0,Math.PI*2);ctx.fill();ctx.strokeStyle="#fffdf2";ctx.lineWidth=1;ctx.stroke()
+  }
+ }
+ $("transect").textContent=vertical?"Scores down column "+(meta.origin[1]+col):"Scores along row "+(meta.origin[0]+row);
+}
+function update(){
+ const i=row*W+col,absolute=[meta.origin[0]+row,meta.origin[1]+col];
+ $("coordinate").textContent="UV "+absolute.join(", ");
+ $("status").textContent=valid(i)?"Supported":"No common score";
+ $("status").classList.toggle("missing",!valid(i));
+ for(const k of Object.keys(types)){
+  $(k).textContent=label(k,i,6);$(k).title=Number.isFinite(number(k,i))?String(number(k,i)):"No common prediction"
+ }
+ $("y").value=absolute[0];$("x").value=absolute[1];
+ for(const [j,k] of pair().entries()){
+  $(j?"rightValue":"leftValue").textContent=label(k,i,4);
+  paint($("map"+j),k)
+ }
+ paint($("overview"),"ct",true);profile()
+}
+function preset(id){
+ [$("left").value,$("right").value]=presets[id];legends();update()
+}
+function choose(r,c,center=false){
+ row=clamp(Math.round(r),0,H-1);col=clamp(Math.round(c),0,W-1);locate(center);update()
+}
+function magnify(z){
+ const limit=local?2**Math.ceil(Math.log2(Math.max(H,W))):32;
+ zoom=clamp(z,1,limit);
+ $("minus").disabled=zoom===1;$("plus").disabled=zoom===limit;
+ $("fit").textContent=zoom===1?"Fit":zoom+"×";
+ document.body.classList.toggle("zoomed",zoom>1);
+ locate(true);update()
+}
+function show(index){
+ document.body.dataset.loaded="no";
+ which=(Number(index)+patches.length)%patches.length;
+ meta=patches[which];[H,W]=meta.shape;
+ const raw=meta.arrays;
+ a={ct:bytes(raw.ct),support:bytes(raw.support),isolated:floats(raw.isolated),blended:floats(raw.blended),spread:floats(raw.spread)};
+ if(a.ct.length!==W*H||a.support.length!==Math.ceil(W*H/8)||["isolated","blended","spread"].some(k=>a[k].length!==W*H))throw new Error("Map dimensions differ.");
+ cache={};drag=null;row=Math.floor(H/2);col=Math.floor(W/2);
+ $("cases").value=String(which);
+ $("where").textContent=meta.sample+" / "+meta.case+" · "+(local?"Local export":meta.group);
+ const [r,c]=meta.origin;
+ $("extent").textContent=H+" × "+W+" · UV rows "+r+"–"+(r+H-1)+" · columns "+c+"–"+(c+W-1);
+ $("groupInfo").textContent=local?"Local export · Neutral margins frame narrow fields. Very thin strips are enlarged to a minimum of three screen pixels. Zoom in to inspect individual values.":meta.group==="fresh"?"Fresh · The CT chunk positions are absent from the project’s indexed history.":"Reserved · These locations avoid earlier detector and survey windows. Some CT chunk positions were previously accessed.";
+ $("count").textContent=format(meta.supported)+" of "+format(W*H)+" pixels supported";
+ $("provenance").textContent=meta.id+".npz · SHA-256 "+meta.sha256;
+ $("command").textContent=local?"Local export":"python continuous.py "+meta.case+" "+r+" "+c+" new-map --size "+H+" "+W+" --published";
+ $("copy").textContent="Copy";$("error").textContent="";
+ $("y").min=r;$("y").max=r+H-1;$("x").min=c;$("x").max=c+W-1;
+ for(const canvas of [$("map0"),$("map1"),$("overview")]){
+  if(local){
+   const aspect=clamp(W/H,.6,5/3),long=Math.max(512,2*W,2*H);
+   canvas.width=Math.round(long*Math.min(1,aspect));canvas.height=Math.round(long*Math.min(1,1/aspect))
+  }else{canvas.width=2*W;canvas.height=2*H}
+  canvas.style.aspectRatio=canvas.width+" / "+canvas.height
+ }
+ legends();magnify(1);document.body.dataset.loaded="yes"
+}
+function cursor(canvas,e){
+ const rect=canvas.getBoundingClientRect();
+ const {width,height,dx,dy}=box(canvas,canvas.id==="overview");
+ return [((e.clientY-rect.top)*canvas.height/rect.height-dy)/height,((e.clientX-rect.left)*canvas.width/rect.width-dx)/width]
+}
+function clickMap(canvas,e){
+ const [fy,fx]=cursor(canvas,e),overview=canvas.id==="overview";
+ const [h,w]=overview?[H,W]:size();
+ const y=clamp(Math.floor(fy*h),0,h-1),x=clamp(Math.floor(fx*w),0,w-1);
+ choose(y+(overview?0:topEdge),x+(overview?0:leftEdge),overview)
+}
+function connect(canvas){
+ canvas.onpointerdown=e=>{
+  if(!e.isPrimary||e.button!==0)return;
+  const pan=zoom>1&&canvas.id!=="overview";
+  if(!pan){clickMap(canvas,e);return}
+  canvas.setPointerCapture(e.pointerId);
+  drag={id:e.pointerId,start:cursor(canvas,e),r:topEdge,c:leftEdge,y:row,x:col,moved:false}
+ };
+ canvas.onpointermove=e=>{
+  if(!drag||drag.id!==e.pointerId||!canvas.hasPointerCapture(e.pointerId))return;
+  const [y,x]=cursor(canvas,e);
+  const [h,w]=size();
+  const dr=Math.round((drag.start[0]-y)*h),dc=Math.round((drag.start[1]-x)*w);
+  if(!dr&&!dc&&!drag.moved)return;
+  drag.moved=true;
+  topEdge=clamp(drag.r+dr,0,H-h);leftEdge=clamp(drag.c+dc,0,W-w);
+  row=drag.y+topEdge-drag.r;col=drag.x+leftEdge-drag.c;update()
+ };
+ canvas.onpointerup=e=>{
+  if(!drag||drag.id!==e.pointerId)return;
+  if(!drag.moved)clickMap(canvas,e);
+  drag=null
+ };
+ canvas.onpointercancel=canvas.onlostpointercapture=()=>{drag=null};
+}
+function arrows(e){
+ const d={ArrowUp:[-1,0],ArrowDown:[1,0],ArrowLeft:[0,-1],ArrowRight:[0,1]}[e.key];
+ if(!d)return;e.preventDefault();const k=e.shiftKey?8:1;choose(row+k*d[0],col+k*d[1])
+}
+function start(){
+ if(local){
+  document.querySelector("nav").hidden=true;
+  $("copy").hidden=true
+ }
+ for(const [i,p] of patches.entries())$("cases").add(new Option((i+1)+" / "+patches.length+" · "+p.sample+" · "+p.id,String(i)));
+ for(const sel of [$("left"),$("right")]){
+  for(const [k,t] of Object.entries(types))sel.add(new Option(t.label,k));
+  sel.onchange=()=>{legends();update()}
+ }
+ $("left").value="isolated";$("right").value="blended";
+ for(const id of Object.keys(presets))$(id).onclick=()=>preset(id);
+ $("cases").onchange=e=>show(e.target.value);$("before").onclick=()=>show(which-1);$("after").onclick=()=>show(which+1);
+ $("plus").onclick=()=>magnify(zoom*2);$("minus").onclick=()=>magnify(zoom/2);$("fit").onclick=()=>magnify(1);
+ $("grid").onchange=update;$("contrast").onchange=()=>{delete cache.ct;legends();update()};
+ $("jump").onsubmit=e=>{e.preventDefault();choose(Number($("y").value)-meta.origin[0],Number($("x").value)-meta.origin[1],true)};
+ for(const id of ["overview","map0","map1"])connect($(id));
+ for(const canvas of document.querySelectorAll("canvas"))canvas.onkeydown=arrows;
+ for(const id of ["horizontal","vertical"])$(id).onclick=()=>{
+  vertical=id==="vertical";$("horizontal").setAttribute("aria-pressed",String(!vertical));$("vertical").setAttribute("aria-pressed",String(vertical));profile()
+ };
+ $("profile").onclick=e=>{
+  const {offset,n}=axis(),canvas=$("profile");
+  const at=offset+clamp(Math.floor((e.clientX-canvas.getBoundingClientRect().left-30)*n/(canvas.clientWidth-47)),0,n-1);
+  if(vertical)choose(at,col);else choose(row,at)
+ };
+ $("copy").onclick=async()=>{
+  const code=$("command"),text=code.textContent;
+  try{await navigator.clipboard.writeText(text);if(code.textContent===text)$("copy").textContent="Copied"}
+  catch{const range=document.createRange();range.selectNodeContents(code);const sel=getSelection();sel.removeAllRanges();sel.addRange(range);$("copy").textContent="Selected"}
+ };
+ window.addEventListener("resize",()=>{if(meta)update()});
+ show(0)
+}
+try{start()}catch(e){$("error").textContent="Unable to read the embedded maps. "+e.message;document.body.dataset.loaded="error";throw e}
+</script></body></html>

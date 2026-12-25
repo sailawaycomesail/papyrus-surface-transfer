@@ -4,6 +4,18 @@ A surface traced in one reconstruction can miss its sheet by tens of voxels in a
 
 [Try PHerc0814](REPLICA.md) · [Match w016](CROSS.md) · [Get the grids](USAGE.md#download-a-scroll) · [Find a complete patch](INSPECTION.md) · [Render a TIFF](RENDER.md) · [Inspect 2,873 CT sites](PROSPECTIVE.md) · [Test an ink detector](INK_TRANSFER.md)
 
+## Reduce tile seams in detector maps
+
+[Download the offline comparison · 10.4 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.6.0/results/continuous/review.html) · [Open five TIFFs or export your own crop](CONTINUOUS.md) · [Recheck the numbers](CONTINUOUS_METHODS.md)
+
+A detector looking at isolated tiles can create a grid of sharp edges in its output. On five regions across two scrolls, score jumps at tile boundaries were **19–45 times** the nearby change. Overlapping the windows and weighting their centers more heavily brought that ratio to **0.90–1.07**. Tap a pixel in the offline comparison to inspect the CT and follow the scores across a boundary.
+
+![The same CT with isolated and blended predictions, followed by disagreement between overlapping windows on PHerc0139 and PHerc0814](results/continuous/comparison.png)
+
+The [renderer](continuous.py) preserves the full surface coordinates when you request a crop. It returns a continuous float map, 8-bit TIFF, CT surface, XYZ lookup, coverage and disagreement. It uses [Villa’s existing flat inference convention](CONTINUOUS_REFERENCE.md). All 622,592 displayed intensity values matched the upstream conversion from the same window predictions.
+
+The five regions measure grid artifacts. In a separate check on 40 previously monitored tiles, pooled ink average precision rose from 0.6225 to 0.6750 on PHerc0139 and 0.7413 to 0.8193 on PHerc0814. Some within-tile results worsened. [See the controls, limitations and eight-symmetry follow-up](CONTINUOUS.md#do-the-maps-agree-better-with-ink-annotations). These tests do not establish a new reading.
+
 ## Follow a detector score back to the CT
 
 [Download the offline score browser · 246 KiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.5.0/results/earlier/review.html) · [PHerc0814 example · 4.53 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.5.0/results/earlier/46527.zip) · [PHerc0139 example · 4.23 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.5.0/results/earlier/w016.zip)

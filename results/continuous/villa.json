@@ -1,0 +1,116 @@
+{
+  "villa_commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+  "infer_sha256": "32d1fcb5900a38a10103e6162e8dd8a97d9ab0f2f791e8e251fcdbaa55285522",
+  "torch": "2.6.0+cpu",
+  "numpy": "2.5.5",
+  "scope": "Five disjoint geometric study regions, using cached post-sigmoid float32 window probabilities. No model replay or annotation reads. Compare original parent regions and the same schedule after a virtual 32-pixel crop on the upper and left canvas edges.",
+  "method": "Villa flat functions from the source listed above selected parent windows and ROI intersections, built tapers, accumulated clipped probabilities and weights, and produced uint8 pixels in memory. Independently recompute normalized maps and two-pass weighted population standard deviation from per-window outputs.",
+  "regions": 5,
+  "cases": [
+    {
+      "id": "w016-reserved-1",
+      "shape": [
+        512,
+        512
+      ],
+      "hann_windows": 81,
+      "hann_positive_weights": 262144,
+      "blended_uint8_sha256": "bc17275aacd6199cf58869fa7b2f6459f51d1296c16b318821aca418fb544ce8",
+      "blended_score_sha256": "3001f2dd3845c696356f5c45387ec92aaa6c0b64e775493fa840766f39cb9a99"
+    },
+    {
+      "id": "w016-reserved-2",
+      "shape": [
+        512,
+        512
+      ],
+      "hann_windows": 81,
+      "hann_positive_weights": 262144,
+      "blended_uint8_sha256": "3025bb7e667af8e06492060afbe138ff0a8d730f005f50f2f99750bdb266df41",
+      "blended_score_sha256": "5ed4bae97189f147e65922e67a7dcad010a4c527a4ca1dccc43b3ccfaebb243f"
+    },
+    {
+      "id": "w016-fresh-1",
+      "shape": [
+        128,
+        128
+      ],
+      "hann_windows": 9,
+      "hann_positive_weights": 16384,
+      "blended_uint8_sha256": "199bf9f06c81054018b39569dcd7449e9d7cd70e9b50584d27e6d228d22fc53e",
+      "blended_score_sha256": "0ea39a05dc43960ba6e1e036b2c196375b32c75aa47e935d48ecd65ef1666015"
+    },
+    {
+      "id": "w016-fresh-2",
+      "shape": [
+        128,
+        128
+      ],
+      "hann_windows": 9,
+      "hann_positive_weights": 16384,
+      "blended_uint8_sha256": "9dd608fa871921d015ca7844ca7d0c6e49af1a87554fdcda60525a8333929684",
+      "blended_score_sha256": "52bd0558c6c489e2e0daea74dc872b96f3f57406539b94b6d3fcd724967d0159"
+    },
+    {
+      "id": "46527-reserved-1",
+      "shape": [
+        256,
+        256
+      ],
+      "hann_windows": 25,
+      "hann_positive_weights": 65536,
+      "blended_uint8_sha256": "44e81fbd8f64e40f2ab6788ebb2bcce1fd669ec879076a7f154c96d57a268423",
+      "blended_score_sha256": "f1d6aa7b80ab7bbd82545f8d86582e9c2447dc73f00ccc372ec399d52a54b672"
+    }
+  ],
+  "runs_by_arm": {
+    "blended": {
+      "windows": 205,
+      "nonempty": 205,
+      "covered": 622592,
+      "pixels": 622592
+    },
+    "blended_offset": {
+      "windows": 268,
+      "nonempty": 268,
+      "covered": 622592,
+      "pixels": 622592
+    },
+    "isolated": {
+      "windows": 44,
+      "nonempty": 44,
+      "covered": 622592,
+      "pixels": 622592
+    },
+    "isolated_offset": {
+      "windows": 67,
+      "nonempty": 67,
+      "covered": 622592,
+      "pixels": 622592
+    },
+    "uniform": {
+      "windows": 205,
+      "nonempty": 205,
+      "covered": 622592,
+      "pixels": 622592
+    },
+    "uniform_offset": {
+      "windows": 268,
+      "nonempty": 268,
+      "covered": 622592,
+      "pixels": 622592
+    }
+  },
+  "all_six_schedules": {
+    "regions_times_schedules": 30,
+    "compared_pixels": 3735552,
+    "max_abs_difference_vs_two_pass_float64_spread": 1.4889545874030574e-08,
+    "max_abs_difference_in_weight_sums": 0,
+    "max_abs_difference_in_weighted_probability_sums": 0,
+    "mismatched_stored_score_pixels": 0
+  },
+  "default_hann": {
+    "compared_stored_uint8_pixels": 622592,
+    "different_stored_uint8_pixels": 0
+  }
+}
