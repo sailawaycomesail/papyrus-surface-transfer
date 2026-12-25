@@ -1,0 +1,451 @@
+{
+  "review_date_utc": "2026-12-25",
+  "model": "scrollprize/timesformer_GP_scroll1",
+  "upload_utc": "2024-12-12T15:19:24.000Z",
+  "upload_commit": "edf2a21f0c4d6464573fa7f6777bfaa8a25e3bba",
+  "model_card_commit": "61b81d31ddb93c89a2b3b00c66769d18bd96ccb2",
+  "hub_metadata_urls": [
+    "https://huggingface.co/api/models/scrollprize/timesformer_GP_scroll1/revision/edf2a21f0c4d6464573fa7f6777bfaa8a25e3bba?blobs=true",
+    "https://huggingface.co/api/models/scrollprize/timesformer_GP_scroll1/revision/61b81d31ddb93c89a2b3b00c66769d18bd96ccb2?blobs=true"
+  ],
+  "weights_metadata_only": {
+    "rfilename": "model.safetensors",
+    "blobId": "84b16718a8453d4154150cd347da6e3993c0402c",
+    "size": 151853128,
+    "lfs": {
+      "sha256": "490a98f9491e1180274ed3a0c0a9c611d73a0109c0e0c0fbba1097562a972488",
+      "size": 151853128,
+      "pointerSize": 134
+    }
+  },
+  "catalog": {
+    "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/metadata.min.json",
+    "sha256": "f3ecec91b88e5226adad3888a86e0a2dbf05fba626a01eb235bb6242742a7f19",
+    "samples": {
+      "PHercParis4": {
+        "earliest_listed_scan": "20230205180739",
+        "volumes": [
+          {
+            "volume": "20230205180739",
+            "scan": "20230205180739",
+            "pixel_um": 7.91,
+            "energy_keV": 54.0
+          },
+          {
+            "volume": "20230206171837",
+            "scan": "20230206171837",
+            "pixel_um": 7.91,
+            "energy_keV": 54.0
+          }
+        ]
+      },
+      "PHerc0139": {
+        "earliest_listed_scan": "20250720065842",
+        "volumes": [
+          {
+            "volume": "20250728140407",
+            "scan": "20250720065842",
+            "pixel_um": 9.362,
+            "energy_keV": 113.0
+          },
+          {
+            "volume": "20260102150214",
+            "scan": "20251205005141",
+            "pixel_um": 2.399,
+            "energy_keV": 78.0
+          },
+          {
+            "volume": "20261223220525",
+            "scan": "20250720065842",
+            "pixel_um": 9.362,
+            "energy_keV": 113.0
+          }
+        ]
+      },
+      "PHerc0814": {
+        "earliest_listed_scan": "20250719170512",
+        "volumes": [
+          {
+            "volume": "20250804134230",
+            "scan": "20250719170512",
+            "pixel_um": 9.362,
+            "energy_keV": 113.0
+          },
+          {
+            "volume": "20260309142202",
+            "scan": "20251206184543",
+            "pixel_um": 2.399,
+            "energy_keV": 78.0
+          },
+          {
+            "volume": "20261223201937",
+            "scan": "20250719170512",
+            "pixel_um": 9.362,
+            "energy_keV": 113.0
+          }
+        ]
+      }
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://huggingface.co/scrollprize/timesformer_GP_scroll1/blob/61b81d31ddb93c89a2b3b00c66769d18bd96ccb2/README.md",
+      "lines": [
+        [
+          19,
+          32
+        ],
+        [
+          44,
+          48
+        ]
+      ],
+      "usage": "Model author, stated MIT licence, original repository and tensor shape",
+      "sha256": "ca0ac6bd73e7283b3a37208583f5ace0ee37df4f23ec067d65f3064929dfa060"
+    },
+    {
+      "url": "https://huggingface.co/scrollprize/timesformer_GP_scroll1/blob/61b81d31ddb93c89a2b3b00c66769d18bd96ccb2/config.json",
+      "lines": [
+        [
+          9,
+          17
+        ]
+      ],
+      "usage": "Released 26-frame configuration",
+      "sha256": "2ee2277144c365b8a7a0b88eb3347d83c9a5226850c186f35bb6c33e531b0a73"
+    },
+    {
+      "url": "https://huggingface.co/scrollprize/timesformer_GP_scroll1/blob/61b81d31ddb93c89a2b3b00c66769d18bd96ccb2/timesformer_model.py",
+      "lines": [
+        [
+          14,
+          33
+        ]
+      ],
+      "usage": "One input channel, frame permutation, native output logits",
+      "sha256": "695546b575ffd7d52040b28f1a00e1fc5bfe64bc10c17dee85442e8566031eb8"
+    },
+    {
+      "url": "https://github.com/younader/Vesuvius-Grandprize-Winner/blob/0efba1b508a334dbce048326ff0ecf88e75d929c/readme.md",
+      "lines": [
+        [
+          6,
+          7
+        ],
+        [
+          14,
+          19
+        ],
+        [
+          31,
+          40
+        ]
+      ],
+      "usage": "Grand Prize team and recommended original scripts",
+      "sha256": "18e716b0a7370f288820f3fa3f4113a53582c230a5e1f6385ed39bfcc5ea4f0d"
+    },
+    {
+      "url": "https://github.com/younader/Vesuvius-Grandprize-Winner/blob/0efba1b508a334dbce048326ff0ecf88e75d929c/download.sh",
+      "lines": [
+        [
+          8,
+          19
+        ],
+        [
+          34,
+          41
+        ],
+        [
+          48,
+          49
+        ]
+      ],
+      "usage": "Scroll 1, PHercParis4 and special wrap paths",
+      "sha256": "c7a2f42bc2252d1339bfa71053fa28e4b9c51137e8c888caabfc7e318618c3b6"
+    },
+    {
+      "url": "https://github.com/younader/Vesuvius-Grandprize-Winner/blob/0efba1b508a334dbce048326ff0ecf88e75d929c/train_timesformer_og.py",
+      "lines": [
+        [
+          47,
+          51
+        ],
+        [
+          78,
+          104
+        ],
+        [
+          128,
+          145
+        ],
+        [
+          174,
+          195
+        ],
+        [
+          204,
+          204
+        ],
+        [
+          279,
+          308
+        ],
+        [
+          317,
+          343
+        ],
+        [
+          418,
+          425
+        ]
+      ],
+      "usage": "Layer order and exceptions, transforms, training source list, 4x4 mask resampling, loss, 26-frame network",
+      "sha256": "c0bab7da756df6d1b7d277877fc64731d32331b7b5c1bf7091df2e6b4cc5f076"
+    },
+    {
+      "url": "https://github.com/younader/Vesuvius-Grandprize-Winner/blob/0efba1b508a334dbce048326ff0ecf88e75d929c/inference_timesformer.py",
+      "lines": [
+        [
+          11,
+          17
+        ],
+        [
+          71,
+          76
+        ],
+        [
+          119,
+          137
+        ],
+        [
+          167,
+          183
+        ],
+        [
+          224,
+          247
+        ],
+        [
+          310,
+          343
+        ],
+        [
+          369,
+          390
+        ]
+      ],
+      "usage": "Actual layer start, window stride, input clipping, reversal, display postprocessing, stale wrapper frame count",
+      "sha256": "e236cba85e35af3abae28f6ed47f14bc46bdf1112ad883e81974f44714413a37"
+    },
+    {
+      "url": "https://github.com/younader/Vesuvius-Grandprize-Winner/blob/0efba1b508a334dbce048326ff0ecf88e75d929c/requirements.txt",
+      "lines": [
+        [
+          1,
+          12
+        ]
+      ],
+      "usage": "Albumentations and timesformer-pytorch versions not pinned",
+      "sha256": "c884d6a7e12dfe46092885cac9779d7105c889f9db1b18da75efedf36f392588"
+    },
+    {
+      "url": "https://github.com/albumentations-team/albumentations/blob/e3b47b3a127f92541cfeb16abbb44a6f8bf79cc8/albumentations/augmentations/transforms.py",
+      "lines": [
+        [
+          184,
+          213
+        ]
+      ],
+      "usage": "Albumentations 1.3.1 default intensity denominator",
+      "sha256": "d18161352a57e503056558469d4dd0f32ebd2bd0e9db08f5349ba77ebfdc2b11"
+    },
+    {
+      "url": "https://github.com/albumentations-team/albumentations/blob/e3b47b3a127f92541cfeb16abbb44a6f8bf79cc8/albumentations/augmentations/functional.py",
+      "lines": [
+        [
+          81,
+          99
+        ]
+      ],
+      "usage": "Float32 reciprocal multiply in the multi-channel path",
+      "sha256": "635b6781c0b05f874b9d5c2187e0ec3a30965d07da7c9cdb32c5dde1606f9cde"
+    },
+    {
+      "url": "https://github.com/albumentations-team/albumentations/blob/e3b47b3a127f92541cfeb16abbb44a6f8bf79cc8/albumentations/pytorch/transforms.py",
+      "lines": [
+        [
+          60,
+          94
+        ]
+      ],
+      "usage": "HWC to CHW",
+      "sha256": "bbb04b8d377321c12ebcf5649f5d829623d5fbea598bb368af84ab6be2e75b76"
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/blob/e9ebda29d87ce0916ab08c06ab26fd3766a870e5/torch/nn/functional.py",
+      "lines": [
+        [
+          3761,
+          3776
+        ]
+      ],
+      "usage": "PyTorch 2.0.1 interpolate default nearest",
+      "sha256": "f66a758d3f97f47b74291f3bdd945b6f9ce9be43b4e79a3bf0891f266abaea6c"
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/blob/e9ebda29d87ce0916ab08c06ab26fd3766a870e5/aten/src/ATen/native/UpSample.h",
+      "lines": [
+        [
+          308,
+          317
+        ],
+        [
+          331,
+          348
+        ]
+      ],
+      "usage": "Nearest mapping uses floor of scaled output index",
+      "sha256": "6909566f89e62bb6808d50a1861868a0d24e74b566e6261f6d8cda0da4cba894"
+    },
+    {
+      "url": "https://github.com/ScrollPrize/villa/blob/54e1f07ad8097953035351f4b1db834ee1d59c99/scrollprize.org/docs/06_tutorial3.md",
+      "lines": [
+        [
+          415,
+          418
+        ],
+        [
+          452,
+          452
+        ],
+        [
+          497,
+          497
+        ]
+      ],
+      "usage": "Historical rendering recipe, 7.91 µm native layer step and middle layer 32",
+      "sha256": "8f666f7fd2353935646e70e37e6236444d50abe3e5cb0c76909a293a64524d82"
+    },
+    {
+      "url": "https://github.com/educelab/volume-cartographer/blob/0ce3af356286779ea3c5731fe7200e3172ae3304/apps/src/Render.cpp",
+      "lines": [
+        [
+          136,
+          136
+        ],
+        [
+          657,
+          662
+        ]
+      ],
+      "usage": "Historical normal orientation option",
+      "sha256": "e51fe7382bbc36d1dd2ed540df9c457ff3a200b1ed17607c92042f2642c9e384"
+    },
+    {
+      "url": "https://github.com/educelab/volume-cartographer/blob/0ce3af356286779ea3c5731fe7200e3172ae3304/apps/src/LayerFromPPM.cpp",
+      "lines": [
+        [
+          69,
+          77
+        ],
+        [
+          225,
+          235
+        ],
+        [
+          252,
+          263
+        ]
+      ],
+      "usage": "Layer generator interval and ordering",
+      "sha256": "e75a7bf3c439d57637018e5692c487340fcca94a810c2f2baf4058f80235c2fb"
+    },
+    {
+      "url": "https://github.com/educelab/volume-cartographer/blob/0ce3af356286779ea3c5731fe7200e3172ae3304/core/src/LineGenerator.cpp",
+      "lines": [
+        [
+          29,
+          56
+        ]
+      ],
+      "usage": "Bidirectional stack order from negative to positive offsets",
+      "sha256": "28cea0c007afae6c90c0af55ef0cd6fa4862adb895dfa68b4edfeffa9d62f6bf"
+    },
+    {
+      "url": "https://github.com/educelab/volume-cartographer/blob/0ce3af356286779ea3c5731fe7200e3172ae3304/texturing/src/LayerTexture.cpp",
+      "lines": [
+        [
+          43,
+          54
+        ]
+      ],
+      "usage": "PPM position and normal define layer samples",
+      "sha256": "7d05fe5fc9c1fc3fe288ef4811f6d86290f84b7d5a60e7afe9b9d19bc3daf2fa"
+    },
+    {
+      "url": "https://github.com/ScrollPrize/villa/blob/54e1f07ad8097953035351f4b1db834ee1d59c99/volume-cartographer/apps/src/vc_render_tifxyz.cpp",
+      "lines": [
+        [
+          904,
+          912
+        ]
+      ],
+      "usage": "Viewer-facing convention on standard UV, distinct from default orientation",
+      "sha256": "368c75c2b2fe723d95bf7525239d0743241eea35bd67c485228543010434e7dd"
+    },
+    {
+      "url": "https://github.com/ScrollPrize/villa/blob/54e1f07ad8097953035351f4b1db834ee1d59c99/deprecated/ink-detection/inference_timesformer.py",
+      "lines": [
+        [
+          11,
+          16
+        ],
+        [
+          97,
+          115
+        ],
+        [
+          145,
+          161
+        ],
+        [
+          295,
+          306
+        ]
+      ],
+      "usage": "Later historical port defaults to stride 32",
+      "sha256": "fc77f9b6403c7cfbcc0f5aa4af8aff081fbf3a5216b24c9abca199f24ddd6621"
+    },
+    {
+      "url": "https://github.com/ScrollPrize/villa/blob/54e1f07ad8097953035351f4b1db834ee1d59c99/ink-detection/optimized_inference/inference.py",
+      "lines": [
+        [
+          94,
+          105
+        ],
+        [
+          277,
+          291
+        ],
+        [
+          358,
+          358
+        ]
+      ],
+      "usage": "Generic optimized defaults differ from GP preprocessing",
+      "sha256": "f7e758fb2c8bf6c9fbb812090628b34b61619d88d54c24eac68d89a1739cb6ea"
+    },
+    {
+      "url": "https://github.com/ScrollPrize/villa/blob/54e1f07ad8097953035351f4b1db834ee1d59c99/ink-detection/optimized_inference/model_timesformer.py",
+      "lines": [
+        [
+          15,
+          49
+        ]
+      ],
+      "usage": "Additional confirmation of input and logit shapes",
+      "sha256": "12a11b83d8aa8c3d0082af9b4822579e1ce0294e5fd30e8be6b5b693bf3f4f04"
+    }
+  ],
+  "scope": "Primary-source code and catalog metadata only. The 7.91 µm depth pitch is inferred from historical Scroll 1 rendering. Exact segment orientation, local UV scale, original dependency versions and complete training lineage are not established by the model upload."
+}
