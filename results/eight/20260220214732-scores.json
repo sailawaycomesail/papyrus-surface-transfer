@@ -1,0 +1,1958 @@
+{
+  "checkpoint": "e635558ae6a1a807a7e5ec1e83adfd45bc3c0ac53883ea43f1d4e085d62a9cab",
+  "count": "7c5cd2ef2e74a61bf8f7798aa508ca6bd7a847f18802bb0c12e079a315c30fa6",
+  "fixed": "76ef6d267ca62192daa2acc9ae505bcdbb5d12db31989c8778c8b26609b01c3b",
+  "order": [
+    "reference",
+    "raw",
+    "native",
+    "wide",
+    "smooth",
+    "guard"
+  ],
+  "overlap": "110ec40799fb0ca08c414840feb889216f90e96badd4e37df16526ece27943aa",
+  "stride": 64,
+  "study": "222eab99f542f4f15fb6271d6aabd813b2e99736bb87248ac3aa59e90772454d",
+  "taper": "4733c824a2daffd50af0cbcc91a203de0412f2335c49eb7191900b8c352e366f",
+  "windows": [
+    {
+      "origin": [
+        640,
+        2048
+      ],
+      "scores": "116afb92e0e5c673577c33a707ac4dba1f15740aebba488f446783e6bb4fea16"
+    },
+    {
+      "origin": [
+        640,
+        2112
+      ],
+      "scores": "1fb114164a7d723e005b5a0a43e227347a0557723f4fa1044d3b823866ab02dd"
+    },
+    {
+      "origin": [
+        640,
+        2176
+      ],
+      "scores": "d28b00ff0d08fe30714bd5d30b46558a7b1c8967ad7467b05bbe68530d3bca87"
+    },
+    {
+      "origin": [
+        704,
+        2048
+      ],
+      "scores": "1729730a579301a50b841a74ed779e0811cb56c084e9c67b0f478ac37fc9367b"
+    },
+    {
+      "origin": [
+        704,
+        2112
+      ],
+      "scores": "b67c0fc25bf9c725eb3bee17746051c9f6532ed0d3d029fd73076c0ec3d42430"
+    },
+    {
+      "origin": [
+        704,
+        2176
+      ],
+      "scores": "85b9651ac95aeaa5da3ac8ebab06329c6d67baf48eda547b322eb6794e7bc412"
+    },
+    {
+      "origin": [
+        768,
+        1920
+      ],
+      "scores": "d09a54e31de9846716caa6942afa78cd4d47308ac46d63ee82e3a56d393476ee"
+    },
+    {
+      "origin": [
+        768,
+        1984
+      ],
+      "scores": "4ff53b3d9cd19560bab3f9932fe249c53f57a24292505fc2a2e0081c40667dc9"
+    },
+    {
+      "origin": [
+        768,
+        2048
+      ],
+      "scores": "9fbbea2fae5d1d607d12d4a539a88be59fc76764a05134dccf4aad6b7747ed56"
+    },
+    {
+      "origin": [
+        768,
+        2112
+      ],
+      "scores": "8bc0c879a9b8bfcd9fb3c444ff6db0d56f602fa1a60acab71157380020f6ca33"
+    },
+    {
+      "origin": [
+        768,
+        2176
+      ],
+      "scores": "dd952a49ce81536da845718daee354a9bd53010a45a418c69c2ef88d4261ee40"
+    },
+    {
+      "origin": [
+        768,
+        2240
+      ],
+      "scores": "56f71984f6f903a8075d19e6d0de72c3e40327580d9693319693481ff2c3ee54"
+    },
+    {
+      "origin": [
+        768,
+        2304
+      ],
+      "scores": "e2d85c11b3624ab44d52cac14da5cb7b8eef29215e9fd6aada08be8777e02e06"
+    },
+    {
+      "origin": [
+        768,
+        2368
+      ],
+      "scores": "27fde3f928d2dec7ff69c3ad7e968b4e2be756899209dcb775c8994ec92bfef2"
+    },
+    {
+      "origin": [
+        768,
+        2432
+      ],
+      "scores": "9a530eaee31ae923920f419d414bd02faa10bcd7e64e586920b7ffd840d3feeb"
+    },
+    {
+      "origin": [
+        768,
+        2496
+      ],
+      "scores": "b679cbf7a2755e9e2821b8327c66df48917c9527f4719ab492b95ed8c49ce086"
+    },
+    {
+      "origin": [
+        768,
+        2560
+      ],
+      "scores": "bdbde6600133521f2ecad0176e483171c8a916c81c5a1b54bcb09f0f956167c5"
+    },
+    {
+      "origin": [
+        768,
+        2624
+      ],
+      "scores": "a07818247ebefb72bfb89ba37a78c973d7d46805a9fc9999e0f46f29b2984d6a"
+    },
+    {
+      "origin": [
+        768,
+        2688
+      ],
+      "scores": "8d655f85748fef248dc60ddfc9c9b23046fa37bbaed93207212b861ed2279930"
+    },
+    {
+      "origin": [
+        768,
+        2752
+      ],
+      "scores": "ac664fc8b64069187d74c9fa37c181db3d7e5fa539804fcc85122a9986979caf"
+    },
+    {
+      "origin": [
+        768,
+        2816
+      ],
+      "scores": "358e7c518fe506be86d8de25f318c78d20bfb933d69fdf388e852eef04b97cc6"
+    },
+    {
+      "origin": [
+        768,
+        2880
+      ],
+      "scores": "1a71cf92cbd74eda8b2cbf8e2ef0ef3ab8c373391ea1f54f8b0b1e209a0659f1"
+    },
+    {
+      "origin": [
+        768,
+        2944
+      ],
+      "scores": "004c1bf82c33edce30522053b1f47a17ab6ad26f123a4573b6ac202665623b0f"
+    },
+    {
+      "origin": [
+        832,
+        1920
+      ],
+      "scores": "8ddc247aa2a48ac3fd7370169a0e5e069889f204b214a148db5444290e62b343"
+    },
+    {
+      "origin": [
+        832,
+        1984
+      ],
+      "scores": "4e3e4251bce4d5886d37dd1186668ef85b12a70a90e2be7392f9c9d5bf644769"
+    },
+    {
+      "origin": [
+        832,
+        2048
+      ],
+      "scores": "cf5b00ca8e63dc801825bf06a3a37024490abf1e2b1a7d72c7ef38a80325564a"
+    },
+    {
+      "origin": [
+        832,
+        2112
+      ],
+      "scores": "1844577c5458fcb68cb8cc98ff716f2e40953460488ae84f21fbf06b6822a929"
+    },
+    {
+      "origin": [
+        832,
+        2176
+      ],
+      "scores": "635ad07889592e92617ef1be87e1508ff40b61960225170fce15d590d1f0e469"
+    },
+    {
+      "origin": [
+        832,
+        2240
+      ],
+      "scores": "d09257d3a6fe4e2db142d8436922ef30672f07be1ce169e5f87ef8d36677f3f1"
+    },
+    {
+      "origin": [
+        832,
+        2304
+      ],
+      "scores": "53bb9595539418bcba225d2f9c1886e4a50ba7b333fc40aa18c5302954fa2050"
+    },
+    {
+      "origin": [
+        832,
+        2368
+      ],
+      "scores": "15db8f18474369339636925a498b687866696a2450e816a397b14d0a8b3e1687"
+    },
+    {
+      "origin": [
+        832,
+        2432
+      ],
+      "scores": "1bfa25c14c0c2e0fdfe90c81940c77e3e8676711aa45c7e73f86777dcef95a19"
+    },
+    {
+      "origin": [
+        832,
+        2496
+      ],
+      "scores": "ca8ea32ae364e3959d2a43d49b9b85367a425fbc13bdb08d061679e1bb7b2e3e"
+    },
+    {
+      "origin": [
+        832,
+        2560
+      ],
+      "scores": "7654e00eb3989924c7b9c8b6b985dedb1128aa114b6bd7e6c9d029f34f00e6a2"
+    },
+    {
+      "origin": [
+        832,
+        2624
+      ],
+      "scores": "851b0511c1ba38df3bc97187438e29e0fdfb858af72f71614baf296ce77c7d7c"
+    },
+    {
+      "origin": [
+        832,
+        2688
+      ],
+      "scores": "2d77e98dbfc89cf8e2acbd19987e72a16c9aa369a28aea679acd72f784e09c8d"
+    },
+    {
+      "origin": [
+        832,
+        2752
+      ],
+      "scores": "a8f689a831736ed5becc24eff48b1b012d26ee218f877a2e78abc09910c73318"
+    },
+    {
+      "origin": [
+        832,
+        2816
+      ],
+      "scores": "0f17a23ed39590a0dbe0d2b31fc8c47e253947c75ff228942d7f47cd5ce688b5"
+    },
+    {
+      "origin": [
+        832,
+        2880
+      ],
+      "scores": "4ac9ffa2bfe4063b214bfed5c69a45414c96a36c17ed8ce143e72eadfe43b97a"
+    },
+    {
+      "origin": [
+        832,
+        2944
+      ],
+      "scores": "7f0600f6424fee409a9cd8981b018ae5fd55ad53016f7749e1167d64db8a4100"
+    },
+    {
+      "origin": [
+        896,
+        1792
+      ],
+      "scores": "ecdb724de3b5a0eb31f06930b3619532876b74f52a878ec093c33fb2f0f5af92"
+    },
+    {
+      "origin": [
+        896,
+        1856
+      ],
+      "scores": "f3f742410131f53d0b11b902e9db8cbf2a3e9c416eb558ab9cd53a003d450113"
+    },
+    {
+      "origin": [
+        896,
+        1920
+      ],
+      "scores": "aeb9d71de560eece551922a92a3a10c50e193604edddc5006d1e757ec67eb94a"
+    },
+    {
+      "origin": [
+        896,
+        1984
+      ],
+      "scores": "b934b2b8fa1e90140e91564b77525d06483105cd0ee49e97163c7bbc9f751abf"
+    },
+    {
+      "origin": [
+        896,
+        2048
+      ],
+      "scores": "28a2aa1657e35cb16b5726a6e1d5a0ced8b075aab24de3a6d80ffa84daa1fb5b"
+    },
+    {
+      "origin": [
+        896,
+        2112
+      ],
+      "scores": "76768a1cfc94f80944d11fa921b091287b56459b1af0bec846ee08e3815601b4"
+    },
+    {
+      "origin": [
+        896,
+        2176
+      ],
+      "scores": "f062e02a4c87fdbe0e78d04d8f55e492f1bb70a8542c146971b190a1f0ec47a1"
+    },
+    {
+      "origin": [
+        896,
+        2240
+      ],
+      "scores": "e95f3aa6777cc6aa767f1b8e4f4fc5dc5345a862aff204b431c2e485d76aadc9"
+    },
+    {
+      "origin": [
+        896,
+        2304
+      ],
+      "scores": "4e2862ae8973d2979a6c7d71d659b4ca5eccd012f6ae6f9637721e3824e9807d"
+    },
+    {
+      "origin": [
+        896,
+        2368
+      ],
+      "scores": "36e76763c87855d259aa46fb54aa0e8d5bc95abb149e57dd3e40849b38f9970b"
+    },
+    {
+      "origin": [
+        896,
+        2432
+      ],
+      "scores": "26966bb4480fdcdeec9353c661b4f58123b2b2643ba7badb4f102b5df4bc6feb"
+    },
+    {
+      "origin": [
+        896,
+        2496
+      ],
+      "scores": "24971d0e86977b6c9813377cd91ea4dae28b935b958569fa6cdb65150614b883"
+    },
+    {
+      "origin": [
+        896,
+        2560
+      ],
+      "scores": "d6fb595ed5fbe5c33bdddccab39d81953d255c4ce4ef62d2a4053923b0356184"
+    },
+    {
+      "origin": [
+        896,
+        2624
+      ],
+      "scores": "52c1371778831bc9c843f66e831cd1fba242c5d741e4198d76236c97ba18cea9"
+    },
+    {
+      "origin": [
+        896,
+        2688
+      ],
+      "scores": "182cb786c93c5cb01842a52a5193bad97c2f47bca7217bcf8f522070ef39407b"
+    },
+    {
+      "origin": [
+        896,
+        2752
+      ],
+      "scores": "7bff54d3cfa2013b6c00ce1a9e0825c240e7f97b771a5bd90f0c88551fec735d"
+    },
+    {
+      "origin": [
+        896,
+        2816
+      ],
+      "scores": "5ae74a27674b1229508300f0c03d2511c7245317f35e63044a38d937e65cb6c8"
+    },
+    {
+      "origin": [
+        896,
+        2880
+      ],
+      "scores": "dd2ac3cbb417db33777ac6ceaf3fc359838c24fc06a4372e0379211929553fcf"
+    },
+    {
+      "origin": [
+        896,
+        2944
+      ],
+      "scores": "42874bc579cccea634ad4450ea4c55dfeb3bd9e923e2bfb9380bd06ea1a6f7f1"
+    },
+    {
+      "origin": [
+        960,
+        1792
+      ],
+      "scores": "c3f7d2ec1d64a9988b27b78f13dc53b22ba366833180f35f70857ac88e4a16c8"
+    },
+    {
+      "origin": [
+        960,
+        1856
+      ],
+      "scores": "09e5fa9e662eb02c2b334c9ad0838ecb600ffe72cc18cf0f71982bc3bdb78ca1"
+    },
+    {
+      "origin": [
+        960,
+        1920
+      ],
+      "scores": "a0ace9a4b7c39474133f071eb26b7ef9be99bf60d07f001a5068b5db7d8b9a60"
+    },
+    {
+      "origin": [
+        960,
+        1984
+      ],
+      "scores": "cfa98301fea2fa6c7382c38150b809fb6fc5ee302e6e3c10c2ca3a5e35f5d993"
+    },
+    {
+      "origin": [
+        960,
+        2048
+      ],
+      "scores": "54bb49ef140ed5c92f5d89e48539fd3c3d77acf6585ae133a221b8e2a3f2a94d"
+    },
+    {
+      "origin": [
+        960,
+        2112
+      ],
+      "scores": "a396eaac4604c098bc4954f357cf104cd7ca72c437e168ecb6af4ec8ff1f4af1"
+    },
+    {
+      "origin": [
+        960,
+        2176
+      ],
+      "scores": "90f478cde87816f731df50631a22ec5bb4eeb577d7f54beff5659efb1c572216"
+    },
+    {
+      "origin": [
+        960,
+        2240
+      ],
+      "scores": "9488ed352cc9af28049edd2ebb78a04393321a4975f1ae3338ddd094666a4dae"
+    },
+    {
+      "origin": [
+        960,
+        2304
+      ],
+      "scores": "ac9e6b19b73b8ed68e4d6cb362d2f78311e84148cc290ae391ac81337db7f8b8"
+    },
+    {
+      "origin": [
+        960,
+        2368
+      ],
+      "scores": "ce447404f24ced5d853f58dd4fd26149e7aa989b698953a26c8bd52456f41bd2"
+    },
+    {
+      "origin": [
+        960,
+        2432
+      ],
+      "scores": "5c84b39d760ae32e05a4feb4d0b6ba9f7b28bb98eb8f034c539cc4244076eaae"
+    },
+    {
+      "origin": [
+        960,
+        2496
+      ],
+      "scores": "8a5edeb6b5b1f71100df1b807aadcede380784aad866d4f27655d8f713c5001b"
+    },
+    {
+      "origin": [
+        960,
+        2560
+      ],
+      "scores": "26e9f6e7220dc47482e6654a7f80adaffd5998251cf562f5f4a831e7670775cc"
+    },
+    {
+      "origin": [
+        960,
+        2624
+      ],
+      "scores": "a69fa0adf3a4d4333ab1dda6ae7572a1fd7b466a2ed3b672520772554ae55aaa"
+    },
+    {
+      "origin": [
+        960,
+        2688
+      ],
+      "scores": "25000abe19874940dcc9dc4394fb70cf898d2deb2c1b7e4b60c4ce84a8f508c6"
+    },
+    {
+      "origin": [
+        960,
+        2752
+      ],
+      "scores": "ba90c413e22200b419303c6fe3c4aecb272cf9b073a9351c267f964ca33230dc"
+    },
+    {
+      "origin": [
+        960,
+        2816
+      ],
+      "scores": "5f9b1d68df1562c0a424c71f4e785e05ee6c87a817d69e43e5f6ec3ae5afe416"
+    },
+    {
+      "origin": [
+        960,
+        2880
+      ],
+      "scores": "93db0a37326a9b01934d11593176beb13d418f7ad011ea8c4b6ca828d0646dd1"
+    },
+    {
+      "origin": [
+        960,
+        2944
+      ],
+      "scores": "1dad6a2747f4bb0b8ca3b22412d9b5f2b2083efcd5b39f3a31f2c443419ec395"
+    },
+    {
+      "origin": [
+        1024,
+        1792
+      ],
+      "scores": "f27f78a53e1f378f7bfc1d1561f22d02e2561a751bad46470baca5f1a87ed743"
+    },
+    {
+      "origin": [
+        1024,
+        1856
+      ],
+      "scores": "0956974034f37db28ea8765d6401781626c6b4f331338b288b99f49369b14850"
+    },
+    {
+      "origin": [
+        1024,
+        1920
+      ],
+      "scores": "b960c1a9707f66cafd960b488066f80f7125314ebed57ae677d214332144208a"
+    },
+    {
+      "origin": [
+        1024,
+        1984
+      ],
+      "scores": "1cb5e557d8eeb1e0686b4aa2f10a11b34e3035d30da8675e292e9890010d9a87"
+    },
+    {
+      "origin": [
+        1024,
+        2048
+      ],
+      "scores": "744616b459771b71ced3ffc83811be9a1ae2f736a252d349dc040cabb78f7fef"
+    },
+    {
+      "origin": [
+        1024,
+        2112
+      ],
+      "scores": "3a15317fe769fa35d82f48af60089d7a057bcfa3e860c116748fb1ebb48a8674"
+    },
+    {
+      "origin": [
+        1024,
+        2176
+      ],
+      "scores": "a93f5df0736ee027b375e65bd669268d166f6b8c5142b5fc205a7d28b5726cd5"
+    },
+    {
+      "origin": [
+        1024,
+        2240
+      ],
+      "scores": "1efbccc80a64972d5a977af88c9522f2650ad323c959a0bc6dd235f3a083b923"
+    },
+    {
+      "origin": [
+        1024,
+        2304
+      ],
+      "scores": "9c6a9bed953f555ff57d63fcc74b1ee2279ec3e0d3ba7406399d82765f815713"
+    },
+    {
+      "origin": [
+        1024,
+        2368
+      ],
+      "scores": "22910954e203cffc8a8dc76b340ed23725428be62bcc86be5d942504c33d99c0"
+    },
+    {
+      "origin": [
+        1024,
+        2432
+      ],
+      "scores": "32e7134b7024d75efe20ac0533b5946ee05425eef6d411d9949b76a86cc21642"
+    },
+    {
+      "origin": [
+        1024,
+        2496
+      ],
+      "scores": "bb4e7d5929376551506f3a815c3894310736988a1fff2ad49cb59081df3b28ab"
+    },
+    {
+      "origin": [
+        1024,
+        2560
+      ],
+      "scores": "4687a5f8cf06bc825244343463f2163bf29e7c50f3029c5fdc260f3038324f80"
+    },
+    {
+      "origin": [
+        1024,
+        2624
+      ],
+      "scores": "5854e8ec471b9c9668f1036896c4613f09096ed6b0c941a014906cafaf8463b0"
+    },
+    {
+      "origin": [
+        1024,
+        2688
+      ],
+      "scores": "ebe86676db52a791244c635f1190ceecace6fa6548928101d22b84c17ee2d09c"
+    },
+    {
+      "origin": [
+        1024,
+        2752
+      ],
+      "scores": "c1557cf7b3c1804e74cf614b604633b70514304f220f5538eecf10f78e9727ef"
+    },
+    {
+      "origin": [
+        1024,
+        2816
+      ],
+      "scores": "dc312ddc1cc1e1bebc1dc13aba577f5c82bd050b3979e3dfe8394564008494f0"
+    },
+    {
+      "origin": [
+        1024,
+        2880
+      ],
+      "scores": "904d10d1a87edb8f15458048a9a77448cc67156389e57b3a1157a3932598c238"
+    },
+    {
+      "origin": [
+        1024,
+        2944
+      ],
+      "scores": "27c1e1a1bdd65286ecbdd254a845864f4ec8838216b62e9b24fc06dcf50113da"
+    },
+    {
+      "origin": [
+        1088,
+        1792
+      ],
+      "scores": "3445c4a2782fbe1968c535aab99e66403c593e329615f7d4f6ce3ee9d98587fc"
+    },
+    {
+      "origin": [
+        1088,
+        1856
+      ],
+      "scores": "72bd9f342feb5d76c7479406ba348f9d892b2f9510dd1b50b4ec6bd3e30fde12"
+    },
+    {
+      "origin": [
+        1088,
+        1920
+      ],
+      "scores": "d1518bd5d13b7c4a0bc38ce082b236d610566aa09d9826d9312b2bb45f334b8b"
+    },
+    {
+      "origin": [
+        1088,
+        1984
+      ],
+      "scores": "ab80a8d1b4e216ead5a7405bb6ef5d15b098080fe13b232676b7881e82a5f7e2"
+    },
+    {
+      "origin": [
+        1088,
+        2048
+      ],
+      "scores": "dafaf919eba0a39dcd6ed87512d6c33bd12d28b603ee894bef8e006a1b282e80"
+    },
+    {
+      "origin": [
+        1088,
+        2112
+      ],
+      "scores": "ae55c98df250fbae653544e5136cb469e4be8e5ea82aadfeed563216598bd3b2"
+    },
+    {
+      "origin": [
+        1088,
+        2176
+      ],
+      "scores": "30b240a02ce607ad25414b63f3b27f7a74afa9f8e62a3258242aebda1e9087d1"
+    },
+    {
+      "origin": [
+        1088,
+        2240
+      ],
+      "scores": "8b980a22750a77032e9fde6759a78081e1e777b6bcc9a7005e88d2994c248559"
+    },
+    {
+      "origin": [
+        1088,
+        2304
+      ],
+      "scores": "9eb5e9fc4cf48fe4ecf1c7d111d6455770e24ea45ecc64291955243109ee7211"
+    },
+    {
+      "origin": [
+        1088,
+        2368
+      ],
+      "scores": "a3c389f596de4c6f09c6fdc453e2a1a57c9cc46e89b2b9026312a0a86adc59bf"
+    },
+    {
+      "origin": [
+        1088,
+        2432
+      ],
+      "scores": "e93f90a71ed8008b037cecd37339749ebae411dfa7b5a0a835cba62685ecd26d"
+    },
+    {
+      "origin": [
+        1088,
+        2496
+      ],
+      "scores": "3bcf321f73d0b52b0d27bf2c1c9b25cc3262e81f5adde4569f2aee9c6fd341ff"
+    },
+    {
+      "origin": [
+        1088,
+        2560
+      ],
+      "scores": "3fb83f9d4603d31c393db828d30295fbe634fd988c74801dcdaade8159bf318b"
+    },
+    {
+      "origin": [
+        1088,
+        2624
+      ],
+      "scores": "7e6c8c489af1c8fcb2b76e1cb1579125b350d8e7ee867cba54bcf7e56996df62"
+    },
+    {
+      "origin": [
+        1088,
+        2688
+      ],
+      "scores": "0eca0467fb7d013cc95656d9bc072dadc020a6239c506db53e9fe0c2eb0bf0de"
+    },
+    {
+      "origin": [
+        1088,
+        2752
+      ],
+      "scores": "d3a67e42768d8671b86a35468aa23b9ea5670540b8a49eae9e90e080d3354f37"
+    },
+    {
+      "origin": [
+        1088,
+        2816
+      ],
+      "scores": "aea6506ad19fa5330d072609ba79b11d06c17daaf6f8edc0f4a901485dfccf16"
+    },
+    {
+      "origin": [
+        1088,
+        2880
+      ],
+      "scores": "36f017908557070ba9cbb8863eb66f9d91734e9de3d91e671ad92c151717214b"
+    },
+    {
+      "origin": [
+        1088,
+        2944
+      ],
+      "scores": "5d7dabcdb5570adbe19785599d802a21878381cd4584dff7185ce1c1bee39ead"
+    },
+    {
+      "origin": [
+        1152,
+        1792
+      ],
+      "scores": "d044996ac92592018373493067281b47c79fbcd7e0c468f432620ad7a8fe7e02"
+    },
+    {
+      "origin": [
+        1152,
+        1856
+      ],
+      "scores": "b95547a4a57995be9c7f78c021fe9c7cdecbd9fd0c910f8745cdf7a816ede426"
+    },
+    {
+      "origin": [
+        1152,
+        1920
+      ],
+      "scores": "289e1adcc606edfc85c59bde79fe81c82518ad41fc32b629e10af756ed3c3471"
+    },
+    {
+      "origin": [
+        1152,
+        1984
+      ],
+      "scores": "a3a323d07ed3d3428b345cd871b43288536520cb18b56e1033b6400e52a1df28"
+    },
+    {
+      "origin": [
+        1152,
+        2048
+      ],
+      "scores": "fdf65868e0d76928d4936ca08d78dce9c6f62f032661d9466247dac42f8c0ebd"
+    },
+    {
+      "origin": [
+        1152,
+        2112
+      ],
+      "scores": "ec697a5e9462621e15af31aad6ee69dff587c8704d4f54665b5440acee024890"
+    },
+    {
+      "origin": [
+        1152,
+        2176
+      ],
+      "scores": "841eef90cc2aeae05c06266a8dd55884364d95899d54be0061dc43e27b4ac87a"
+    },
+    {
+      "origin": [
+        1152,
+        2240
+      ],
+      "scores": "b0dc0142d98e429621540feeef082e34c2294f0e0c275a15ab409e01f2f3e8a6"
+    },
+    {
+      "origin": [
+        1152,
+        2304
+      ],
+      "scores": "91d0a6dfdbc33402d7fc7d1f919c04c5c13a012745826eae7d0e2fc4e8f5f056"
+    },
+    {
+      "origin": [
+        1152,
+        2368
+      ],
+      "scores": "c9495fad6b414c8ae07b92b9776b825fd686d112bc58dc068e57a3e5c4f14b83"
+    },
+    {
+      "origin": [
+        1152,
+        2432
+      ],
+      "scores": "39a7495f29d7e0eee5698ae1060984f24456253502f3a4062468966281d26a35"
+    },
+    {
+      "origin": [
+        1152,
+        2496
+      ],
+      "scores": "81bd272e1b4cc0cf7404f811e9c3a49b8625142cfcc07659596dc6cca8179196"
+    },
+    {
+      "origin": [
+        1152,
+        2560
+      ],
+      "scores": "e53b822c1436c441ae78b88d42a803ce0bed70520f4e8d7c8b202c1de0784a1e"
+    },
+    {
+      "origin": [
+        1152,
+        2624
+      ],
+      "scores": "5b0c45c6a45303a2dab1391e7122f9711a83950b56cd72c1c5acbcd13ef5cccb"
+    },
+    {
+      "origin": [
+        1152,
+        2688
+      ],
+      "scores": "48346c180beb429989232ecd74cd1daa62ae94580f6ff0f38bc1daf3b7007a55"
+    },
+    {
+      "origin": [
+        1152,
+        2752
+      ],
+      "scores": "659a4293b5bf3ff028f9ec28bf1e96de857c67dc4bb1a746f923983619d34280"
+    },
+    {
+      "origin": [
+        1152,
+        2816
+      ],
+      "scores": "226034719d0817456495fdc263acfe76e750cf5c709fbbe07ebc12331fbfcf5c"
+    },
+    {
+      "origin": [
+        1152,
+        2880
+      ],
+      "scores": "abe9900757224b5faa539d4629f13bbc41d962c2a70e50d1ebbbf4863f09a904"
+    },
+    {
+      "origin": [
+        1152,
+        2944
+      ],
+      "scores": "26565df6daeed390a7941cdb7b2029dd8e3971e99eb5845b876d8137a68ac16a"
+    },
+    {
+      "origin": [
+        2432,
+        1664
+      ],
+      "scores": "e89cb616f95300e21993602f10355169dbeb80c9b20b693c6db0a9dbe4165bfc"
+    },
+    {
+      "origin": [
+        2432,
+        1728
+      ],
+      "scores": "fc17a556547038421888889ee4cee454032e6c71ab8b8718743099aa01c138d5"
+    },
+    {
+      "origin": [
+        2432,
+        1792
+      ],
+      "scores": "63f550f939c1ed0b7a9cc42cc46b4ff2a1dc022e9eed9648b3688c0218fa10d4"
+    },
+    {
+      "origin": [
+        2432,
+        1856
+      ],
+      "scores": "7f9ba24337bbb2ad12c1fc420f6681271b3be00402d38f1ca7f6c802c2011c65"
+    },
+    {
+      "origin": [
+        2432,
+        1920
+      ],
+      "scores": "ff44e7caa4adcd101b02d17fceac28477c8bf2627d6d9905b2b772b30981330f"
+    },
+    {
+      "origin": [
+        2432,
+        1984
+      ],
+      "scores": "aad6bbdbb89692220effbde92f520f49667a0b0f4ccfb2e785f46fedbecfaadb"
+    },
+    {
+      "origin": [
+        2432,
+        2048
+      ],
+      "scores": "53eae87861136ccdb791839574c19cdbb0bb3758fe70ef29815c91d6d5008f14"
+    },
+    {
+      "origin": [
+        2432,
+        2816
+      ],
+      "scores": "b992a0eb15cd35243afe897b7bd8f0f130d2407974929246aea4c9e710915dfa"
+    },
+    {
+      "origin": [
+        2432,
+        2880
+      ],
+      "scores": "3db406e3d73bc1da393b771f5dbf814d9dc55fc339d64529137b9857620dbedf"
+    },
+    {
+      "origin": [
+        2432,
+        2944
+      ],
+      "scores": "44b52c205cce5059a2817cc72a4626b9926172e32123959ad92f49254a8adb8a"
+    },
+    {
+      "origin": [
+        2432,
+        3008
+      ],
+      "scores": "896724c6a500ea7519cb316371a512e2121213941318fdc1e6e79c5aa798aa79"
+    },
+    {
+      "origin": [
+        2432,
+        3072
+      ],
+      "scores": "36c1b3a7db74b4b6aabc0b9508ca506b20d59f8fb92591d3f45ab9ce1d555bfa"
+    },
+    {
+      "origin": [
+        2496,
+        1664
+      ],
+      "scores": "24727a543f8e0f9c97c771ce673d46bbeae844bf55b5a1a27a7b24cea748a997"
+    },
+    {
+      "origin": [
+        2496,
+        1728
+      ],
+      "scores": "34717eab83796598f0920a8f34b6dea7204551c4d655f5c2991a385271865693"
+    },
+    {
+      "origin": [
+        2496,
+        1792
+      ],
+      "scores": "f4ceb6621a91007a9e83eeefbdde18185229e7ee30f2ac6888c6b9975f1df888"
+    },
+    {
+      "origin": [
+        2496,
+        1856
+      ],
+      "scores": "ad8528db5561c4e13015fb7695814ff0a737e20b9208f0e5855c48d4438176b3"
+    },
+    {
+      "origin": [
+        2496,
+        1920
+      ],
+      "scores": "2879105280c8fc433b14058bb36f2a8112d95a9ae73f054679adebd1aeb8c4e9"
+    },
+    {
+      "origin": [
+        2496,
+        1984
+      ],
+      "scores": "8e5f86c1aae16489e887e9f82e027dbffe2c6f2f4d98170d2d88d62483d1ebf3"
+    },
+    {
+      "origin": [
+        2496,
+        2048
+      ],
+      "scores": "463e8b66df47fbf3df7b1315dd9d2984496d84976da3a403707b9333bb9179e3"
+    },
+    {
+      "origin": [
+        2496,
+        2816
+      ],
+      "scores": "d93a6b885314cc06317ef079c053fb7ebce08da83b9a3ab08841e49e1a53bf2c"
+    },
+    {
+      "origin": [
+        2496,
+        2880
+      ],
+      "scores": "aab4f36f5b64a7674ad0d4a8266292587daf9b47ba171a18db8617efda4a3397"
+    },
+    {
+      "origin": [
+        2496,
+        2944
+      ],
+      "scores": "780c5a1e830599d753f09ec7e4093c04d5ff4399f10a11126a84762823e696c4"
+    },
+    {
+      "origin": [
+        2496,
+        3008
+      ],
+      "scores": "7717bd55ec9974ea68939a5a8f4997bc80c2b43b742a39d1d6c23568350ff168"
+    },
+    {
+      "origin": [
+        2496,
+        3072
+      ],
+      "scores": "5b8a7345acb22e02fccfe8d8c119c9238c381b6287f4923a17f4b991ffb1564d"
+    },
+    {
+      "origin": [
+        2560,
+        1536
+      ],
+      "scores": "9afc0e0b53943b0711b39d031f0279142f2c73d095092d38b421c798ee6086f7"
+    },
+    {
+      "origin": [
+        2560,
+        1600
+      ],
+      "scores": "517e85a12209d46921ee857716e68a7e59dce504f56719d099a597815cae2228"
+    },
+    {
+      "origin": [
+        2560,
+        1664
+      ],
+      "scores": "7fb850ba64a4318453e7bb35a89f2178d192cb562f22a39ca557fedcf315e13d"
+    },
+    {
+      "origin": [
+        2560,
+        1728
+      ],
+      "scores": "ce1f0d07e09b244455ab2b725831f6ed3b061deadee6ec5e286ff03ddd09f5b0"
+    },
+    {
+      "origin": [
+        2560,
+        1792
+      ],
+      "scores": "fc7476356cc182e6dcb8ed750b738b6f5f842e5c9562e756417f4f590a23ba92"
+    },
+    {
+      "origin": [
+        2560,
+        1856
+      ],
+      "scores": "9cb41decd1d986f03af01e985fe65c78dd4afdffcc35c1a8e847ce35bd95fadc"
+    },
+    {
+      "origin": [
+        2560,
+        1920
+      ],
+      "scores": "fea47bdb2aaedc871780e53c78d7caf451883cbe71777053a09c794689c33781"
+    },
+    {
+      "origin": [
+        2560,
+        1984
+      ],
+      "scores": "3ed3f866f2862a5f5d26e03b1095e167f32aecca610ac08b6471099ad911c637"
+    },
+    {
+      "origin": [
+        2560,
+        2048
+      ],
+      "scores": "8c5110447a74c7f83fc4a5a97dbb40299fe5851ade1a5c7c84affbdbfd954ae7"
+    },
+    {
+      "origin": [
+        2560,
+        2112
+      ],
+      "scores": "02e837293eb5d330256fb25f8893c0e4c57935d8ac6c64f963ee63d0e607b725"
+    },
+    {
+      "origin": [
+        2560,
+        2176
+      ],
+      "scores": "d51901fa3773730a60ad4eea0f94d7e77a36a5c9ca1306d9d35d5ad6115256d9"
+    },
+    {
+      "origin": [
+        2560,
+        2816
+      ],
+      "scores": "8a5d0a54c9d7e636602adc87743133472773edad81e50f56eec6e0aa44491f28"
+    },
+    {
+      "origin": [
+        2560,
+        2880
+      ],
+      "scores": "e9fd8f8c4a22586439a5bdcc554b7b4c6e1183bd4796e4f69355896d205196b8"
+    },
+    {
+      "origin": [
+        2560,
+        2944
+      ],
+      "scores": "39cf07af257d756b57f87e5a57088c448d202820296a0799d4fb49e841b9e44a"
+    },
+    {
+      "origin": [
+        2560,
+        3008
+      ],
+      "scores": "21bc1a889d6c9cb4f3f5f94e8298bb244d2ffc07278a2e40bca94afd984f603a"
+    },
+    {
+      "origin": [
+        2560,
+        3072
+      ],
+      "scores": "adab60005eaee5428cd25ffa0baba8a3f16ac9ce63036756d7cb3aec76d62d32"
+    },
+    {
+      "origin": [
+        2560,
+        3136
+      ],
+      "scores": "2ed386c51060160147acfab0dd31031b0ec5d0bf6123ff7249629cf7a24c968d"
+    },
+    {
+      "origin": [
+        2560,
+        3200
+      ],
+      "scores": "db02ec2d908e48d55317225357856fb7c8eeb80c41771e3bf2bb0e549d865e47"
+    },
+    {
+      "origin": [
+        2624,
+        1536
+      ],
+      "scores": "c698bab76f2a0aa501c85f000a8f1cca58e523530987e37b48d5bc9282fca27d"
+    },
+    {
+      "origin": [
+        2624,
+        1600
+      ],
+      "scores": "3b22901d84048bc1350238bf7377247f9d1839c568bfcb646a19f9219b837cd1"
+    },
+    {
+      "origin": [
+        2624,
+        1664
+      ],
+      "scores": "f5895a3e893f3329eaa9d6324b54d6fef711a0322f62cd23b0a3a5e2a4bbef2b"
+    },
+    {
+      "origin": [
+        2624,
+        1728
+      ],
+      "scores": "1c9fdeb9bb6f17ce9cf13af9428696bed9e21fcaba3beb5313ee3e723d7c28b6"
+    },
+    {
+      "origin": [
+        2624,
+        1792
+      ],
+      "scores": "5700cdd9bc09022d662b82ee680175b0011f952e97ffe55060211eea3178564f"
+    },
+    {
+      "origin": [
+        2624,
+        1856
+      ],
+      "scores": "68def64727c9a44759710269f525cb000ea9d3942f4cf4e2ce6fd802020fac6a"
+    },
+    {
+      "origin": [
+        2624,
+        1920
+      ],
+      "scores": "6e9ce3f119373bab0fda24c91619555e5d30d384840f4dddaad3b6e6ce45b701"
+    },
+    {
+      "origin": [
+        2624,
+        1984
+      ],
+      "scores": "ad433df542cae6b247e56e618ecd51f519be40cd91c55a373881eb8ad7f7d90a"
+    },
+    {
+      "origin": [
+        2624,
+        2048
+      ],
+      "scores": "b49f5d45a0e314b6f9e9caba80023adfb8a9b3d6ecc9585e508f9eea6b60bd9e"
+    },
+    {
+      "origin": [
+        2624,
+        2112
+      ],
+      "scores": "c68c7481151fa909e2ff4d06e011851320feec90352e37c3ebbfe2ef33f7c852"
+    },
+    {
+      "origin": [
+        2624,
+        2176
+      ],
+      "scores": "a0d390b35d7680c73a1896b36f37d6efebd263f6cc3652f5dda614d135c906c7"
+    },
+    {
+      "origin": [
+        2624,
+        2816
+      ],
+      "scores": "01c4279a52e40cd0838a56c95907f6df88363a6fbd68dc6385fa4f9160509117"
+    },
+    {
+      "origin": [
+        2624,
+        2880
+      ],
+      "scores": "0a087983b64bb7e5c726f7c1ec151dee7bbfbd628484a2d13a9b2539150288a5"
+    },
+    {
+      "origin": [
+        2624,
+        2944
+      ],
+      "scores": "67fff95d39e225e91754bda4ddc20a8a01a20052d38941ea6ee1f68e4dc838c8"
+    },
+    {
+      "origin": [
+        2624,
+        3008
+      ],
+      "scores": "c4fe979465e76380e94fe5011c7e768a8c0ec64cd28393094a094c271615dbcf"
+    },
+    {
+      "origin": [
+        2624,
+        3072
+      ],
+      "scores": "3f4d1328e72741450678408a1a2c1f85f80393d03fad88ba016225f67a2ea417"
+    },
+    {
+      "origin": [
+        2624,
+        3136
+      ],
+      "scores": "12b244309d05741b784f921d29429d87234cdc57064e58c030aa42709f4f9d72"
+    },
+    {
+      "origin": [
+        2624,
+        3200
+      ],
+      "scores": "187cdfd81856391f8862072df075f2c474e08ec19cbe14b215bc796400667707"
+    },
+    {
+      "origin": [
+        2688,
+        1536
+      ],
+      "scores": "94a53396bf0b3f3c6fc1f702723da64919dbbce67ff9db605f7ec96955327761"
+    },
+    {
+      "origin": [
+        2688,
+        1600
+      ],
+      "scores": "b57d93d625daa6894c2de7e6fef714522b7741bcff776bfbc959492f87eb98c4"
+    },
+    {
+      "origin": [
+        2688,
+        1664
+      ],
+      "scores": "24ef114e4844193487c6891dac81daf5b6c055ca4cc1fcb3cf3ddfc35107573c"
+    },
+    {
+      "origin": [
+        2688,
+        1728
+      ],
+      "scores": "fbf79667a7c1002912b9aa2a4ae489aae7d489fc6910b595c592040086b6a33f"
+    },
+    {
+      "origin": [
+        2688,
+        1792
+      ],
+      "scores": "0b4a585e1bedee05bf325e9acd6eb22e149af36fea3aded93de02312e474a22f"
+    },
+    {
+      "origin": [
+        2688,
+        1856
+      ],
+      "scores": "11842b76b46cea763ec234426818e1d6800573f44da7dc173fd8a401402dd972"
+    },
+    {
+      "origin": [
+        2688,
+        1920
+      ],
+      "scores": "d47f79ae73a82d72996944b8aead9c2f62bdefb60b4f7219389ec55c2994b542"
+    },
+    {
+      "origin": [
+        2688,
+        1984
+      ],
+      "scores": "4192b2969685911a636dd61683e80fd494541f8e5c2fd326d858f56c77f4b8cb"
+    },
+    {
+      "origin": [
+        2688,
+        2048
+      ],
+      "scores": "43fa78c4cca67b19bee37bfe3fcc277266e67e9e5828f1ce1c79fbe35cdc818e"
+    },
+    {
+      "origin": [
+        2688,
+        2112
+      ],
+      "scores": "0c4e8994452a61d4e74b2ed0d8437fecca73fb44b7fc6ee07bc995f64172aba4"
+    },
+    {
+      "origin": [
+        2688,
+        2176
+      ],
+      "scores": "0bcc3e97648b24db6dca9b7a90ddf5470b86a2b7131ba349cfc78665d97bcc00"
+    },
+    {
+      "origin": [
+        2688,
+        2816
+      ],
+      "scores": "5490a9ae9c86e1d883368fd73bbe1b91b896fece4260df2d7c23fb2a6afbddc2"
+    },
+    {
+      "origin": [
+        2688,
+        2880
+      ],
+      "scores": "4643c71e820a93005779bd41d65744c783d82ee0be276ac0ecd47ed887db025e"
+    },
+    {
+      "origin": [
+        2688,
+        2944
+      ],
+      "scores": "0bc460b8428ed0b6f1e005f4e0eda568c4e5c7a5e19ebce01170ce3eb41a1152"
+    },
+    {
+      "origin": [
+        2688,
+        3008
+      ],
+      "scores": "bd9e069446e6f2d3262838a2f1d3ad1b177ec7eefb6726f4d5e695770178c6c0"
+    },
+    {
+      "origin": [
+        2688,
+        3072
+      ],
+      "scores": "7a943e11ad361dd4a5341a6798fd7a6e0ef95ff2c1493771fa870e7f79e15718"
+    },
+    {
+      "origin": [
+        2688,
+        3136
+      ],
+      "scores": "4c75788c45e4b01654304fba5f7a118e528f61d7e47117b085a70452341f6893"
+    },
+    {
+      "origin": [
+        2688,
+        3200
+      ],
+      "scores": "27fc31f7d76a644e3cbf89fbd6efbd07141c76d252e8a9d376a1f6a2fc824a2d"
+    },
+    {
+      "origin": [
+        2752,
+        1536
+      ],
+      "scores": "87d96d9f4430f5e6f98ddd8b7a404638de7aae339d2f4bd0adc62620deb382b4"
+    },
+    {
+      "origin": [
+        2752,
+        1600
+      ],
+      "scores": "473c2c351ce7009c3a4e8fbadbb02a8c1cdecb418147d064c01ffd107ddb3639"
+    },
+    {
+      "origin": [
+        2752,
+        1664
+      ],
+      "scores": "3d53de26ab42b45448b71974b39226dbdef56aa4af0e409617cc63862478463b"
+    },
+    {
+      "origin": [
+        2752,
+        1728
+      ],
+      "scores": "653c95c7ac8313bd3cc65fe43513c0ec546e82de835426ff345dd346faa87cd0"
+    },
+    {
+      "origin": [
+        2752,
+        1792
+      ],
+      "scores": "67aa1caefd38c8f44643d4909d21138d20928e935c8ec607f094ac13a5f125fb"
+    },
+    {
+      "origin": [
+        2752,
+        1856
+      ],
+      "scores": "70a1d474e143e2e14ae3a79963101cf646de9f58ee101db639d50767e1017751"
+    },
+    {
+      "origin": [
+        2752,
+        1920
+      ],
+      "scores": "c201dedfd3dee475b8b01e43c635b4296d0e56e66d09958a61c2fe587e4a86ff"
+    },
+    {
+      "origin": [
+        2752,
+        1984
+      ],
+      "scores": "31b97ec34a221fa8a28eae605190d52b737daad43c9655731b46bb4bc62d7a7b"
+    },
+    {
+      "origin": [
+        2752,
+        2048
+      ],
+      "scores": "e1a7a903d3f116252874e67a17129a291f6b5e9108b294dd43d0d85973eaa980"
+    },
+    {
+      "origin": [
+        2752,
+        2112
+      ],
+      "scores": "1785ff1ff06e866bf2f2f12f355644fe28cfe747c5f9f6c91df83f242b6323f6"
+    },
+    {
+      "origin": [
+        2752,
+        2176
+      ],
+      "scores": "93c9e9446366474dad8dfb7b064ad4aefb803b7ac9bb63a85feea81d5eb50d4d"
+    },
+    {
+      "origin": [
+        2752,
+        2816
+      ],
+      "scores": "731fe40f3c1d526b2c22c8b910aa84e87d25bb4880ba2e03832a93baa8433126"
+    },
+    {
+      "origin": [
+        2752,
+        2880
+      ],
+      "scores": "f0b7380b02c4472885bd749b61a56752c6f85955870f97b9913a2ec934a5a879"
+    },
+    {
+      "origin": [
+        2752,
+        2944
+      ],
+      "scores": "0c28ab76ae80e16f708b0f1c34188b087d8842a97ad4fd82f321fdaf7f78cfc1"
+    },
+    {
+      "origin": [
+        2752,
+        3008
+      ],
+      "scores": "07eae64ec12ac47b17c627cf0b586c30691516d8d950b81bdc4be7949f6278b2"
+    },
+    {
+      "origin": [
+        2752,
+        3072
+      ],
+      "scores": "54e14ef72fefdb02c5b133fe77e9f5de9492450929e0d2d85c9686a28947bbdc"
+    },
+    {
+      "origin": [
+        2752,
+        3136
+      ],
+      "scores": "c51bba1b84ee4217fbfa26cad080794bff88c1de1a9ab32a39e4589a6526b496"
+    },
+    {
+      "origin": [
+        2752,
+        3200
+      ],
+      "scores": "c86a77278a1600c25de99e0a6835904419a6149851d0de945165ea97e8bc3a81"
+    },
+    {
+      "origin": [
+        2816,
+        1536
+      ],
+      "scores": "564a8febf25342f72ace136c6a41d4cc7aa03a733796fdcd6eddf3f2ea843eef"
+    },
+    {
+      "origin": [
+        2816,
+        1600
+      ],
+      "scores": "6760543c5f5e72977c1b25ddf6fdeaf41297ac88dcf859b836cb97ee25d2316f"
+    },
+    {
+      "origin": [
+        2816,
+        1664
+      ],
+      "scores": "8bb1a8853c34c9cece08778b6764275e304f8c80ca000288ee04e83118b52df8"
+    },
+    {
+      "origin": [
+        2816,
+        1728
+      ],
+      "scores": "e284b34884bc6cc96a0b1ac85a881b8713a516c6e72679f80fe01e4b724029d2"
+    },
+    {
+      "origin": [
+        2816,
+        1792
+      ],
+      "scores": "1cb07272fa999af938d49082e414272bd63b94ae7c722c1493301edc5d568324"
+    },
+    {
+      "origin": [
+        2816,
+        1856
+      ],
+      "scores": "aee391e335ca2fdad6cfc9f50354661a2c96dd0fdf86056baa6080493f376e3f"
+    },
+    {
+      "origin": [
+        2816,
+        1920
+      ],
+      "scores": "a180358bab7b561c3b57cd57a80b56e4b52d8c341caa4e018cf357724e138cea"
+    },
+    {
+      "origin": [
+        2816,
+        1984
+      ],
+      "scores": "2a76e9d7d77db7555ded2bfdcd50298740db1d5ce5e477d59670fe2f37a6ae15"
+    },
+    {
+      "origin": [
+        2816,
+        2048
+      ],
+      "scores": "a62ac1a77610d4889c4c132aadbc3dfd6e25f41b285c52d762d1d70eefa39675"
+    },
+    {
+      "origin": [
+        2816,
+        2112
+      ],
+      "scores": "75d068f6c26372016a60f800bda2db80d17e2ac82113e8ca286d874b05733ffd"
+    },
+    {
+      "origin": [
+        2816,
+        2176
+      ],
+      "scores": "be79df31e51b71b0ef00fc1d343ab30ff975a89a3a023eaf66f263d589c91c5c"
+    },
+    {
+      "origin": [
+        2816,
+        2816
+      ],
+      "scores": "e7f09abcf5d19624f54be63e7cae810ad2d725a35cd0c1342a6e74da1bc5d154"
+    },
+    {
+      "origin": [
+        2816,
+        2880
+      ],
+      "scores": "348b07ae14e197747af160b3d4b4fbb8298b4b470c47924fcf2e2a9da287b9ac"
+    },
+    {
+      "origin": [
+        2816,
+        2944
+      ],
+      "scores": "6a2539ec418b5138708ff95218b0ec43ac3eb1e6f33d9621c9b9fff310704050"
+    },
+    {
+      "origin": [
+        2816,
+        3008
+      ],
+      "scores": "5142d42ff9345fc26e28b6932ced7fc82b10cc5f2b793571f7be9642cc247338"
+    },
+    {
+      "origin": [
+        2816,
+        3072
+      ],
+      "scores": "b34fd1aaba09df3148ba7170522097b05eb93f3a8875f091503c67315777789c"
+    },
+    {
+      "origin": [
+        2816,
+        3136
+      ],
+      "scores": "ef6d1774a35526f3dc22d46f5c2a23c1bbebdd851ced5cabccd34a2d2906ef79"
+    },
+    {
+      "origin": [
+        2816,
+        3200
+      ],
+      "scores": "195e21c2267e953cc2845713ce59e46e6dab6abeaa5c7f66f2424e84719e8fec"
+    },
+    {
+      "origin": [
+        2880,
+        1536
+      ],
+      "scores": "8742160c9e163eff1db7d4c1f959416babdd2fda1061dc61665d99c9ff9f5597"
+    },
+    {
+      "origin": [
+        2880,
+        1600
+      ],
+      "scores": "e778bd7966d0b8b656a2eb303f002da5303af2c4814f0873e09c53439f44a6b7"
+    },
+    {
+      "origin": [
+        2880,
+        1664
+      ],
+      "scores": "8c5eb8328fc060fc28e9c6e148fece8a0a1ab1485f9ea851a46f887b66e24740"
+    },
+    {
+      "origin": [
+        2880,
+        1728
+      ],
+      "scores": "577b1eb77a5da6b19a4622533836c660db3fbe7090bdb91f9f1296146b83411b"
+    },
+    {
+      "origin": [
+        2880,
+        1792
+      ],
+      "scores": "59abcdda9739753d9cb3808784ca5b20d291ac518c2ab85ee8b4181d36c29400"
+    },
+    {
+      "origin": [
+        2880,
+        1856
+      ],
+      "scores": "6bcf129b28760807be6ea5a386a85a01a673680d8ff882e65a0d35b60535d903"
+    },
+    {
+      "origin": [
+        2880,
+        1920
+      ],
+      "scores": "f3f096ff7e01cfcf194d75f394163ddee5e319ce38e0b0c4a22b4f5aef352d5c"
+    },
+    {
+      "origin": [
+        2880,
+        1984
+      ],
+      "scores": "f004765cb257de0d4b504e1b69c77953042c3ebc1a20b366396b109ebfa64b81"
+    },
+    {
+      "origin": [
+        2880,
+        2048
+      ],
+      "scores": "dc30bb40aa60be92e1093f86720f87367335878d90ff8d83215322e479dc8922"
+    },
+    {
+      "origin": [
+        2880,
+        2112
+      ],
+      "scores": "90fd396ce8fb86fc5cdfecc273ac06f5e25e4277e17f0117acadc1eb7c70b2e6"
+    },
+    {
+      "origin": [
+        2880,
+        2176
+      ],
+      "scores": "7e42d4fd0c8a16882ec798c7d193488a6697ab108bf453045f85c5420c8e88ef"
+    },
+    {
+      "origin": [
+        2944,
+        1536
+      ],
+      "scores": "993decb575b91b8191dd88bfdccee924f42df4305364dd52abcf5420ef590c8b"
+    },
+    {
+      "origin": [
+        2944,
+        1600
+      ],
+      "scores": "cb8a5217f9efeffacca2943c854d38f9eaac76a0ed280f2eb79bce205b77a31e"
+    },
+    {
+      "origin": [
+        2944,
+        1664
+      ],
+      "scores": "879f56a0639210a38c60e13ea2ed66b41115cf5ca78e50a35059c0f24abbd3e8"
+    },
+    {
+      "origin": [
+        2944,
+        1728
+      ],
+      "scores": "a4dd61aa6d17ffcac69f5437dd9723bcec6b94e04d9971418ec660b1f1a1317e"
+    },
+    {
+      "origin": [
+        2944,
+        1792
+      ],
+      "scores": "33c6379b84d7af506e55a5f06aa60628713c33d0618de7c5a91dc20dfc5c1e30"
+    },
+    {
+      "origin": [
+        2944,
+        1856
+      ],
+      "scores": "91562bcb4437f3124a862a4e3f0098188dd1c332ce54a5e883195f151e0c664e"
+    },
+    {
+      "origin": [
+        2944,
+        1920
+      ],
+      "scores": "ad075d4237aa4eb89f0fddbcbcba3f63955285b4ceb2c5461ac5ae8da94626f3"
+    },
+    {
+      "origin": [
+        2944,
+        1984
+      ],
+      "scores": "673efd50654f95b21e001771662d4c542fb064c12dade82d4a5e92b382cf6c98"
+    },
+    {
+      "origin": [
+        2944,
+        2048
+      ],
+      "scores": "6de5fe561c23952d039f3f7841a36a725ad06b625e012a92faa4c1606112c87d"
+    },
+    {
+      "origin": [
+        2944,
+        2112
+      ],
+      "scores": "183da519499d021629d2ed76cf9e01a3d3a8848d67df949e4836c68069b255f1"
+    },
+    {
+      "origin": [
+        2944,
+        2176
+      ],
+      "scores": "b0baebd7eca04aff104cc4918234d3412afd48b9899adf5b45317e1e527e2be7"
+    },
+    {
+      "origin": [
+        3008,
+        1920
+      ],
+      "scores": "47545fade629ce1d73619715072168c4f0eb5461d1adb88abf85740feb38df3b"
+    },
+    {
+      "origin": [
+        3008,
+        1984
+      ],
+      "scores": "5ab0624a671417fad6f05c20353c38c6fea9d2932fea6187e443e8d78c757858"
+    },
+    {
+      "origin": [
+        3008,
+        2048
+      ],
+      "scores": "cbe8d384326450000fb8b5b3d683a6dd4046cd67e6861245b0b78f283d65ac09"
+    },
+    {
+      "origin": [
+        3072,
+        1920
+      ],
+      "scores": "ce8c0d09b50aee4dac515413fb36e49de31508baf64da3ae181ff2e779cbab0d"
+    },
+    {
+      "origin": [
+        3072,
+        1984
+      ],
+      "scores": "584c36ea2b8150f00ce461f955c9e66ef42884be0178b03e4b97ebbbac2d9b0d"
+    },
+    {
+      "origin": [
+        3072,
+        2048
+      ],
+      "scores": "87c556a9a23fe433469587932cfd1fc3689baf248d2ffe533e26004fd750f8ec"
+    }
+  ]
+}
