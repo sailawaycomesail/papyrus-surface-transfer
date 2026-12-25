@@ -1,0 +1,99 @@
+{
+  "display": "256 by 256 full model support. Scores 0 to 1. Overlap minus isolated clipped to +/-0.25.",
+  "evaluation": "Whole published populations separately. No AP calculated on display crops.",
+  "rows": [
+    {
+      "annotated": 178146,
+      "ap": {
+        "isolated": 0.6224948561784637,
+        "overlap": 0.6750131604564716
+      },
+      "crop": {
+        "available": 65536,
+        "candidates": 10,
+        "eligible": 59356,
+        "origin_rc": [
+          4992,
+          1792
+        ],
+        "segment": "w016",
+        "tied": 1
+      },
+      "display_sha256": "a3fdf8b7fc23d200c951f7c73ecfaf7bf4652fe7997b7a961a3801358386d471",
+      "sample": "PHerc0139",
+      "source": "continuous/known.json",
+      "source_sha256": "a851f1a9b36ba93eafaf6d7045d33e375721a7958d47ab33430d471f145eac96",
+      "status": "Monitored"
+    },
+    {
+      "annotated": 161051,
+      "ap": {
+        "isolated": 0.7413467568426749,
+        "overlap": 0.8192753451755466
+      },
+      "crop": {
+        "available": 62371,
+        "candidates": 9,
+        "eligible": 59422,
+        "origin_rc": [
+          1792,
+          384
+        ],
+        "segment": "46527",
+        "tied": 1
+      },
+      "display_sha256": "80b7087d7c6e374ca12d40bf6f651103d25919c359076084f73c0cfaabc5bbb5",
+      "sample": "PHerc0814",
+      "source": "continuous/known.json",
+      "source_sha256": "a851f1a9b36ba93eafaf6d7045d33e375721a7958d47ab33430d471f145eac96",
+      "status": "Monitored"
+    },
+    {
+      "annotated": 785607,
+      "ap": {
+        "isolated": 0.6950200093293074,
+        "overlap": 0.7933504830507734
+      },
+      "crop": {
+        "available": 65536,
+        "candidates": 48,
+        "eligible": 65536,
+        "origin_rc": [
+          5248,
+          3072
+        ],
+        "segment": "20250919125754",
+        "tied": 2
+      },
+      "display_sha256": "0ed71618895641b7c864b146f4d274eae2d79c1c57ad282286ebe82e58a135ca",
+      "sample": "PHerc0009B",
+      "source": "nine/regions.json",
+      "source_sha256": "f5fec8cabea431a446d106dd4a61ad45eeea442e910ddc6b6d3adc8c7654535b",
+      "status": "Exploratory"
+    },
+    {
+      "annotated": 3655473,
+      "ap": {
+        "isolated": 0.5078614769010534,
+        "overlap": 0.5720631614565316
+      },
+      "crop": {
+        "available": 65536,
+        "candidates": 222,
+        "eligible": 65536,
+        "origin_rc": [
+          640,
+          3328
+        ],
+        "segment": "20260220213127",
+        "tied": 43
+      },
+      "display_sha256": "955cc4060566d4e85784e95b8555ad78e07dce4125d6dbefdce13b7cad747afa",
+      "sample": "PHerc0841",
+      "source": "eight/metrics.json",
+      "source_sha256": "983f3f63c7a876caf910a3ced9efe431b68c110376375b6f10acf3fe2a95f821",
+      "status": "Protocol fixed first"
+    }
+  ],
+  "selection": "Complete adjacent 2 by 2 fields, most eligible centers, then segment, row, column."
+}

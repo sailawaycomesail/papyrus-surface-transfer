@@ -1,5 +1,11 @@
 # Release history
 
+## [2.11.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.11.0) · 25 December 2026
+
+- Transferred [three PHerc0841 surfaces](EIGHT_GRID.md) to a second acquisition while preserving the fine annotation canvas. Added a [small starter kit](EIGHT_QUICKSTART.md) with three CT examples, a field exporter and a continuous crop tool.
+- [Fixed the comparison](EIGHT_METHODS.md) before accessing PHerc0841 CT, then saved six views over 1,083 windows before reading ink classes. Released [full-canvas overlays](EIGHT.md), a [seven-area atlas](EIGHT_VIEW.md), separate controls and the largest field-level losses.
+- Added [a four-scroll comparison](EIGHT_COMPARISON.md) distinguishing the earlier monitored and exploratory evidence from the PHerc0841 test.
+
 ## [2.10.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.10.0) · 25 December 2026
 
 - Transferred [an independent PHerc0009B fine surface](NINE_GRID.md) to December while preserving the annotation canvas. Added a complete TIFXYZ grid, a small Villa example and checked exports for all 78 study fields.

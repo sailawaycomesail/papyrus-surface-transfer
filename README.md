@@ -1,8 +1,26 @@
 # Reuse traced papyrus surfaces on the December CT scans
 
-A surface traced in one reconstruction can miss its sheet by tens of voxels in another reconstruction of the same scan. This project moves the surface into the new volume while preserving its UV layout. Researchers can **load 94 existing surfaces on five scrolls**, convert another grid on any of **13 scan pairs**, or follow published ink coordinates on **PHerc0139, PHerc0814 and PHerc0009B**.
+A surface traced in one reconstruction can miss its sheet by tens of voxels in another reconstruction of the same scan. This project moves the surface into the new volume while preserving its UV layout. Researchers can **load 94 existing surfaces on five scrolls**, convert another grid on any of **13 scan pairs**, or follow published ink coordinates on **PHerc0139, PHerc0814, PHerc0009B and PHerc0841**.
 
 [Try PHerc0814](REPLICA.md) · [Match w016](CROSS.md) · [Get the grids](USAGE.md#download-a-scroll) · [Find a complete patch](INSPECTION.md) · [Render a TIFF](RENDER.md) · [Inspect 2,873 CT sites](PROSPECTIVE.md) · [Test an ink detector](INK_TRANSFER.md)
+
+## Compare isolated and overlapping predictions on PHerc0841
+
+[Download the starter kit · 17.4 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.11.0/results/eight/kit.zip) · [Open the offline atlas · 8 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.11.0/results/eight/view.html) · [Try three Villa fields · 2.1 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.11.0/results/eight/examples.zip) · [Get the full grids · 15.1 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.11.0/results/eight/grids.zip)
+
+A detector can break a stroke at the edge of a tile. The [new crop tool](EIGHT_QUICKSTART.md) looks beyond that edge and returns the original tiles, a continuous map, the CT stack and a way to trace every accepted response into the scan. It preserves the ink coordinates of **three PHerc0841 surfaces** on a second acquisition. [Open the full-size TIFF overlays](EIGHT.md#try-the-full-size-overlays) or [export your own region](EIGHT_QUICKSTART.md#follow-the-model-back-to-the-ct).
+
+**Look at A1, then C2.** The stroke in A1 continues across a former tile boundary. Much of C2 still disappears. On this scroll we fixed the comparison before reading the CT and saved the predictions before opening the ink classes. With the same model and transferred CT, average precision rose from **0.508 to 0.572** at 3,655,473 matched locations. All seven areas improved. The original fine scan still scored higher.
+
+![All seven PHerc0841 areas, with published marks, isolated and overlapping scores on the transferred surface, and the fine reference](results/eight/atlas.png)
+
+**What changes in practice?** Overlap helped rank ink. Weighting the centers of overlapping windows removed most of the visible grid. In a [follow-up check](EIGHT.md#follow-up-controls-and-local-failures), equal weights and center weights had nearly identical pooled average precision. Score jumps at the old tile boundaries were **13.35×** the nearby change with equal weights and **1.02×** with center weights. Average precision still fell in **68 of 184** fields containing both classes. [See the largest losses](results/eight/controls.png) and [reproduce the study](EIGHT_METHODS.md).
+
+### The same comparison on four scrolls
+
+![Isolated predictions, overlapping predictions and their signed differences on four real CT crops, with the full evaluation-set average precision for each scroll](results/eight/comparison.png)
+
+These rows have different evidence behind them. The first two reuse regions monitored during detector development. The third was exploratory. Only the last tested this question on a new scroll with a fixed protocol. [Check the crop selection, denominators and eight AP values](EIGHT_COMPARISON.md). The comparisons use an existing model and windowing method. They show agreement with known marks and do not establish new text.
 
 ## Follow published ink marks into a new reconstruction
 

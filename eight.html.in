@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>PHerc0841 · Prediction atlas</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--paper:#f7f7f1;--ink:#17342f;--soft:#51655e;--teal:#006c61;--rust:#98431d;--line:#cdd7cd;--card:#fffefa;--green:#e0eee7;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.47 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}
+main{width:100%;max-width:1310px;margin:auto;padding:0 clamp(12px,2.6vw,36px) 30px}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+button,select,input,output,code{font:inherit;color:inherit}
+button,select{min-height:39px;max-width:100%;min-width:0;border-radius:6px;border:1px solid #abbcb2;background:var(--card);font-weight:570;padding:6px 11px;font-size:14px}
+button:hover,select:hover{background:#e8f2eb;border-color:#659488}
+button,select,summary,label{cursor:pointer;touch-action:manipulation}
+button:disabled{cursor:default;opacity:.48}
+input[type=checkbox]{margin:0;accent-color:var(--teal);width:17px;height:17px;flex:none}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+[hidden]{display:none!important}
+small,.muted,footer{color:var(--soft);font-size:13px;line-height:1.45}
+.eyebrow{color:var(--soft);font-size:11px;font-weight:690;text-transform:uppercase;letter-spacing:.095em}
+h1{font:normal 30px/1.15 Georgia,serif;letter-spacing:-.02em}
+h1 span{font-size:.78em;color:var(--soft);white-space:nowrap}
+h1 span::before{content:"· "}
+h2,h3{font-size:16px;line-height:1.3;font-weight:650;letter-spacing:-.01em}
+header,.brand,.row,.nav,.actions,.legend,.legend span,figcaption,.toggles,.toggles label,.mode,.stat-head,.bar{display:flex;gap:8px;align-items:center}
+.row,header,.bar,figcaption,.stat-head,.legend{justify-content:space-between}
+header{padding:22px 0 18px;gap:20px;border-bottom:1px solid var(--line)}
+.brand{gap:13px}
+.logo{width:46px;flex:none;color:var(--teal)}
+.brand .eyebrow{margin-bottom:3px}
+.nav{gap:6px;width:384px;max-width:100%}
+.nav button{font-size:19px;padding:4px 12px;min-height:42px}
+#area{flex:1;width:0;font-size:15px;min-height:42px}
+#failure{padding:15px 0;color:var(--rust)}
+#synthetic{padding:8px 15px;background:#ffe0aa;margin-top:12px;color:#68390d}
+section,aside,div,nav,article,figure,output,details{min-width:0}
+.layout{display:grid;grid-template-columns:minmax(196px, .6fr) minmax(0,2.5fr);gap:clamp(20px,2.5vw,36px);align-items:start;padding:22px 0 24px}
+aside{grid-column:1;grid-row:1}
+.workspace{grid-column:2;grid-row:1}
+aside>p{margin:7px 0}
+#areas h3{font:600 13px/1.25 var(--mono);margin:18px 0 6px;color:var(--soft)}
+.areaButton{display:grid;grid-template-columns:minmax(0,1fr) 54px 54px;width:100%;gap:4px;padding:7px 5px;text-align:left;font-size:14px;background:none;border:1px solid transparent;border-bottom-color:var(--line);min-height:39px;align-items:center;border-radius:4px;font-weight:485}
+.areaButton.active{background:var(--green);border-color:#a5c7b9;color:#114a42;font-weight:680}
+.areaButton span:not(:first-child){font:600 13px var(--mono);text-align:right}
+#listMetric{display:grid;grid-template-columns:54px 54px;gap:4px;text-align:right;padding-right:6px}
+.loss{color:var(--rust)}
+.gain{color:var(--teal)}
+#decline{width:100%;margin-top:14px;color:var(--rust)}
+#areaNote{margin:10px 0 0}
+#key:empty{display:none}
+#help{border-top:1px solid var(--line);margin-top:16px;padding-top:11px}
+.tools{display:grid;grid-template-columns:minmax(100px,1fr) minmax(155px,1.2fr) minmax(210px,1.5fr);gap:12px;align-items:end}
+.control{display:grid;gap:4px;font-size:12px;color:var(--soft);font-weight:610}
+.control select{width:100%;color:var(--ink);font-size:15px;padding:6px 8px}
+.mode{background:#e4e9e1;border-radius:7px;padding:3px;gap:0}
+.mode button{border:1px solid transparent;color:var(--soft);min-height:33px;background:none;font-size:13px;flex:1;padding:4px 8px;border-radius:5px;white-space:nowrap}
+.mode button[aria-pressed=true]{background:var(--card);color:var(--ink);border-color:#c3cfc5;box-shadow:0 1px 2px #14291512}
+.mode button:hover{color:var(--teal)}
+#modebar{display:flex;flex-direction:column;gap:4px}
+#modebar span{font-size:12px;color:var(--soft);font-weight:610}
+.plots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:17px}
+figcaption{font-weight:660;font-size:15px;margin-bottom:6px}
+figcaption small{font-size:12px;font-weight:490;text-align:right}
+.frame{background:#111c24;border-radius:6px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.image{position:relative;flex:none;max-width:100%}
+canvas{display:block;width:100%;height:100%;image-rendering:pixelated;touch-action:manipulation;cursor:crosshair}
+canvas:focus-visible{outline:3px solid #faeb99;outline-offset:-4px}
+.target{display:block;position:absolute;transform:translate(-50%,-50%);width:19px;height:19px;box-shadow:0 0 0 1px #152b31,inset 0 0 0 1px #152b31;border:1.5px solid white;border-radius:50%;pointer-events:none}
+.legend{font-size:12px;flex-wrap:wrap;margin:9px 0 12px;gap:6px 15px;color:var(--soft)}
+.legend span{gap:5px}
+.chip{width:12px;height:12px;display:inline-block;border-radius:2px;flex:none}
+.ramp{display:inline-block;height:9px;width:100px;max-width:25vw;border-radius:3px;background:linear-gradient(90deg,#16243a,#205c6a,#289987,#b9d978,#fff1ad)}
+.ramp.diff{background:linear-gradient(90deg,#ff9b58,#26323e,#6ce6ca)}
+.toggles{flex-wrap:wrap;gap:4px 17px}
+.toggles label{font-size:14px;min-height:34px}
+.bar{gap:5px 14px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:9px}
+#gateJump{font-size:13px;min-height:34px;color:var(--teal)}
+#explanation{margin:5px 0 13px}
+.readout{display:grid;grid-template-columns:1.15fr 1fr 1fr 1fr;gap:8px;background:var(--card);border:1px solid var(--line);padding:13px 15px;border-radius:7px}
+.readout dt{color:var(--soft);font-size:12px;font-weight:580}
+.readout dd{font:600 14px/1.55 var(--mono);margin-top:2px}
+#cellInfo{grid-column:1/-1;border-top:1px solid var(--line);padding-top:8px;font-size:13px;overflow-wrap:anywhere}
+.summary{margin-top:18px}
+.stat-head{margin-bottom:5px;flex-wrap:wrap}
+.stat-head .mode{width:149px}
+table{border-collapse:collapse;width:100%;table-layout:fixed;line-height:1.25;text-align:right}
+th,td{padding:8px 5px;border-bottom:1px solid var(--line);font-size:14px}
+thead th{font-size:12px;color:var(--soft);font-weight:600}
+th:first-child{text-align:left;width:26%;font-weight:560;padding-left:0}
+td{font-family:var(--mono)}
+td:last-child{font-weight:620}
+#scope{margin-top:8px}
+summary{font-size:14px;color:var(--teal);font-weight:630;padding:4px 0}
+details p{margin:7px 0}
+#export{margin-top:10px}
+#command{display:block;overflow-wrap:anywhere;user-select:all;font:13px/1.55 var(--mono);padding:8px 11px;border-radius:4px;background:#e7ebe3}
+#notes{padding:7px 0;border-block:1px solid var(--line)}
+#notes div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:27px;font-size:14px}
+footer{margin-top:12px}
+footer details{margin-top:5px}
+@media(max-width:1010px){
+ .layout{grid-template-columns:1fr;gap:22px;padding-top:16px}
+ aside{grid-row:2;grid-column:1;border-top:1px solid var(--line);padding-top:15px}
+ .workspace{grid-row:1;grid-column:1}
+ #areas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+ #decline{max-width:280px}
+ .nav{width:335px}
+ h1{font-size:27px}
+ .logo{width:39px}
+}
+@media(max-width:780px){
+ header{flex-direction:column;align-items:stretch;gap:12px;padding:14px 0}
+ .nav{width:100%}
+ .tools{grid-template-columns:minmax(120px,1fr) minmax(160px,1.35fr);gap:8px 10px}
+ #modebar{grid-column:1/-1}
+ #modebar span{display:none}
+ .plots{margin-top:12px;gap:7px}
+ .readout{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:11px}
+ #notes div{grid-template-columns:1fr}
+ #areas{column-gap:9px}
+ .areaButton{font-size:12px;padding:6px 2px;grid-template-columns:minmax(0,1fr) 49px 49px}
+ #areas h3{font-size:12px}
+ .areaButton span:not(:first-child){font-size:12px}
+}
+@media(max-width:575px){
+ #areas{grid-template-columns:1fr;gap:0}
+ #areas h3{margin-top:13px}
+ .areaButton{grid-template-columns:minmax(0,1fr) 54px 54px;padding-inline:5px}
+ .areaButton,.areaButton span:not(:first-child){font-size:14px}
+ .legend{font-size:11px;gap:6px 10px;margin:8px 0}
+ .ramp{width:70px}
+ .toggles{gap:1px 11px}
+ .toggles label{font-size:13px;gap:5px}
+ .control select{font-size:14px;padding:5px}
+ .bar{padding-top:5px}
+ .readout dd{font-size:13px}
+ #area{font-size:14px}
+ figcaption{font-size:14px;display:block}
+ figcaption small{display:block;text-align:left;font-size:11px}
+ th:first-child{width:23%}
+ th,td{font-size:12px;padding:7px 2px}
+ thead th{font-size:11px}
+ #scope{font-size:12px}
+ .stat-head h2{font-size:15px}
+ .stat-head .mode{width:125px}
+}
+@media(max-width:390px){
+ main{padding-inline:10px}
+ .brand{gap:8px}
+ .brand .eyebrow{font-size:10px}
+ h1{font-size:24px}
+ h1 span{display:block;font-size:17px;margin-top:1px}
+ h1 span::before{content:""}
+ .logo{width:34px}
+ .nav button{padding-inline:8px}
+ #area{font-size:13px}
+ .mode button{padding:4px 5px;font-size:12px}
+ .tools{grid-template-columns:1fr 1.32fr;gap:8px}
+ .control select{font-size:13px;padding:4px}
+ .legend{font-size:11px}
+ th,td{font-size:11px}
+ .stat-head .mode{width:113px}
+ #metrics td:nth-child(2),#metrics th:nth-child(2){width:22%}
+}
+</style>
+</head>
+<body>
+<main>
+<header id="top">
+<div class="brand">
+<svg class="logo" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><rect x="4" y="8" width="29" height="27" rx="3"/><rect x="15" y="15" width="29" height="26" rx="3"/><path d="M15 23L23 15M15 31L31 15M20 35L33 22M28 35L33 30" stroke="#a95125"/></svg>
+<div><div class="eyebrow">Surface transfer &nbsp; / &nbsp; Context study</div><h1>PHerc0841 <span>Prediction atlas</span></h1></div>
+</div>
+<nav class="nav" aria-label="Select a support area"><button id="prev" aria-label="Previous area" title="Previous area [">←</button><select id="area" aria-label="Segment and area"></select><button id="next" aria-label="Next area" title="Next area ]">→</button></nav>
+</header>
+<noscript>Open the saved page in a browser with JavaScript enabled.</noscript>
+<div id="synthetic" hidden>Synthetic fixture · for testing only</div>
+<div id="failure" role="status">Reading the embedded maps…</div>
+<div class="layout">
+<aside>
+<div class="row"><h2>All areas</h2><span class="eyebrow" id="listMetric"><span>Δ AP</span><span>Δ AUC</span></span></div>
+<p class="muted">Overlap minus fixed, within each connected area.</p>
+<div id="areas"></div>
+<button id="decline">Next decline</button>
+<p class="muted" id="areaNote"></p>
+<details id="help"><summary>Keyboard and touch</summary><p class="muted">Point or tap on either map. With a map focused, use arrow keys to move one cell or hold Shift for eight. Use [ and ] for areas, G for the field grid and M for marks.</p></details>
+</aside>
+<div class="workspace">
+<section aria-label="Compare predictions">
+<div class="tools">
+<label class="control">Rendering<select id="method"></select></label>
+<label class="control">Ranking support<select id="panel"><option value="primary">Guard accepted</option><option value="common">All six valid</option></select></label>
+<div id="modebar"><span>Right map</span><div class="mode" id="views" role="group" aria-label="Right map">
+<button data-view="overlap" aria-pressed="true">Overlap</button>
+<button data-view="change" aria-pressed="false">Change</button>
+<button data-view="marks" aria-pressed="false">Marks</button>
+<button data-view="gates" aria-pressed="false">Excluded</button>
+</div></div>
+</div>
+<div class="plots">
+<figure><figcaption>Fixed <small>128-pixel stride</small></figcaption><div class="frame"><div class="image"><canvas id="fixed" tabindex="0" aria-label="Fixed detector scores"></canvas><span class="target"></span></div></div></figure>
+<figure><figcaption><span id="rightTitle">Overlap</span> <small id="rightSub">64-pixel stride</small></figcaption><div class="frame"><div class="image"><canvas id="right" tabindex="0" aria-label="Overlap comparison map"></canvas><span class="target"></span></div></div></figure>
+</div>
+<div class="legend"><span>Score &nbsp; 0 <i class="ramp"></i> 1</span><span id="key"></span><span><i class="chip" style="background:#8a69ba"></i>Score unavailable</span><span><i class="chip" style="background:#101b22"></i>Outside support</span></div>
+<div class="bar">
+<div class="toggles"><label><input id="marks" type="checkbox">Mark outlines</label><label><input id="grid" type="checkbox">Field grid</label><label><input id="cursor" type="checkbox" checked>Cursor</label><label><input id="zoom" type="checkbox">Field crop</label></div>
+<button id="gateJump">Find exclusion</button>
+</div>
+<p id="explanation" class="muted"></p>
+<dl class="readout">
+<div><dt>Cell start (r, c)</dt><dd id="address"></dd></div>
+<div><dt>Field start</dt><dd id="origin"></dd></div>
+<div><dt>Fixed → overlap ≈</dt><dd id="scores"></dd></div>
+<div><dt>Retained / supervised</dt><dd id="count"></dd></div>
+<div id="cellInfo"></div>
+</dl>
+</section>
+<section class="summary">
+<div class="stat-head"><h2>Paired rankings</h2><div class="mode" role="group" aria-label="Ranking measure"><button data-metric="0" aria-pressed="true">AP</button><button data-metric="1" aria-pressed="false">AUC</button></div></div>
+<table id="metrics" aria-label="Full-resolution ranking results"><thead><tr><th>Scope</th><th>Pixels</th><th>Fixed</th><th>Overlap</th><th>Change</th></tr></thead><tbody id="rows"></tbody></table>
+<p class="muted" id="scope"></p>
+</section>
+<details id="export"><summary>Check this field in the repository</summary>
+<p class="muted">The offline geometry check needs the repository and its Python environment. It reads the registered grid without loading CT. For Raw and Reference, the command checks Guard geometry at the same field address.</p>
+<code id="command"></code></details>
+</div>
+</div>
+<details id="notes"><summary>What the maps and rankings mean</summary>
+<div>
+<p><b>One physical scroll.</b> Seven areas come from three segments of PHerc0841. Each area follows four-connected supervision before geometry gates. Their annotations may be related. Prior training overlap is unresolved.</p>
+<p><b>Rendering.</b> Reference uses the published 2.403 µm scan layers. The other views use a transferred surface on the 9.366 µm scan. Raw is the registered one-pixel render without a safety mask. Native, Wide, Smooth and Guard use one-pixel, wider, globally smoothed and locally guarded directions, respectively.</p>
+<p><b>Fixed versus overlap.</b> The same detector runs on 128 × 128 windows. Fixed uses disjoint windows. Overlap blends predictions at 64-pixel stride. The change map shows score changes. Violet cells on score maps have no retained pixels. An increase can be right or wrong.</p>
+<p><b>Support.</b> The primary comparison uses every supervised Guard-valid center. Select another rendering for a shared comparison where all six are valid. Selecting Guard accepted returns to the primary comparison. Only centers in the intersection of validation and supervision contribute.</p>
+<p><b>Maps.</b> Each cell pools a 4 × 4 block of source addresses belonging to this area. Score colors use the mean over retained centers, rounded to the nearest byte. Changes use the two displayed bytes. A fully excluded block has no score.</p>
+<p><b>Marks.</b> The mark map and pink outlines are coarse silhouettes. A block must contain at least eight supervised centers. A strict majority must be marked. Other areas in the same block never vote. No individual annotation or CT plane is embedded.</p>
+<p><b>Geometry.</b> Restored centers pass Guard and fail Native. Lost centers pass Native and fail Guard. Excluded shows how many centers fail the active support rule in each block. These checks alone cannot establish a reading.</p>
+<p><b>Rankings.</b> Average precision and the area under the ROC curve use original probabilities and labels with exact ties. Pooled ranks combine all retained centers. Equal weighting averages the three segment metrics. Dashes indicate unavailable results. The opening area has the most supervision, with ties resolved by segment and area order.</p>
+</div>
+</details>
+<footer>
+Independent research · OpenAI Codex assistance · Data and derivatives under CC BY-NC 4.0. No external requests.
+<details><summary>Credits and changes</summary>
+<p>Giorgio Angelotti, Stephen Parsons, Sean Johnson, Elian Rafael Dal Prà, Johannes Rudolph, Paul Tafforeau, Alessandro Mirone, Paul Henderson, Hendrik Schilling, Forrest McDonald, David Josey, Youssef Nader, C. Seth Parker, W. Brent Seales. <em>Vesuvius Challenge – CT Scans of Herculaneum Papyri.</em> Vesuvius Challenge. Credit also to the Challenge segmentation, model and annotation contributors.</p>
+<p>Sources and citation at https://scrollprize.org/data. Terms at https://creativecommons.org/licenses/by-nc/4.0/. The project transferred geometry, generated and compared detector predictions and coarsened the visualizations with OpenAI Codex agents. The data providers have not endorsed this work. Keep this notice with any redistribution.</p>
+</details></footer>
+</main>
+<script id="model" type="application/json">@@MODEL@@</script>
+<script id="payload" type="application/octet-stream">@@PAYLOAD@@</script>
+<script>@@APP@@</script>
+</body>
+</html>

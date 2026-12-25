@@ -1,0 +1,924 @@
+{
+  "positive_rule": "uint8 > 0",
+  "segments": {
+    "20260220213127": {
+      "level2_bool_sha256": "60c8e1433d7e7a02d90dda07c9559ebaaf70c18075151506798b1d4b6f3e1989",
+      "level2_raw_sha256": "70f2ceb584788eba5351a0b26aa6396ade03a8a7e8b1022b6b1615b7bd63f6c2",
+      "levels": [
+        {
+          "level": 0,
+          "mismatches_by_stride_and_phase_rc": {
+            "2": {
+              "binary": [
+                [
+                  0,
+                  7339
+                ],
+                [
+                  7309,
+                  10077
+                ]
+              ],
+              "coarse_only": [
+                [
+                  0,
+                  3617
+                ],
+                [
+                  3621,
+                  4973
+                ]
+              ],
+              "fine_only": [
+                [
+                  0,
+                  3722
+                ],
+                [
+                  3688,
+                  5104
+                ]
+              ],
+              "raw": [
+                [
+                  0,
+                  7339
+                ],
+                [
+                  7309,
+                  10077
+                ]
+              ]
+            },
+            "4": {
+              "binary": [
+                [
+                  0,
+                  1829,
+                  3613,
+                  5271
+                ],
+                [
+                  1821,
+                  2498,
+                  3888,
+                  5518
+                ],
+                [
+                  3465,
+                  3840,
+                  4917,
+                  6250
+                ],
+                [
+                  5119,
+                  5401,
+                  6188,
+                  7281
+                ]
+              ],
+              "coarse_only": [
+                [
+                  0,
+                  915,
+                  1796,
+                  2628
+                ],
+                [
+                  899,
+                  1222,
+                  1930,
+                  2754
+                ],
+                [
+                  1718,
+                  1864,
+                  2456,
+                  3108
+                ],
+                [
+                  2552,
+                  2669,
+                  3066,
+                  3611
+                ]
+              ],
+              "fine_only": [
+                [
+                  0,
+                  914,
+                  1817,
+                  2643
+                ],
+                [
+                  922,
+                  1276,
+                  1958,
+                  2764
+                ],
+                [
+                  1747,
+                  1976,
+                  2461,
+                  3142
+                ],
+                [
+                  2567,
+                  2732,
+                  3122,
+                  3670
+                ]
+              ],
+              "raw": [
+                [
+                  0,
+                  1829,
+                  3613,
+                  5271
+                ],
+                [
+                  1821,
+                  2498,
+                  3888,
+                  5518
+                ],
+                [
+                  3465,
+                  3840,
+                  4917,
+                  6250
+                ],
+                [
+                  5119,
+                  5401,
+                  6188,
+                  7281
+                ]
+              ]
+            }
+          },
+          "positive": 6164683,
+          "positive_outside_supervision": 763690,
+          "shape_rc": [
+            16460,
+            18560
+          ],
+          "support": {
+            "intersection": {
+              "negative": 18933274,
+              "pixels": 24334267,
+              "positive": 5400993
+            },
+            "supervision": {
+              "negative": 18933274,
+              "pixels": 24334267,
+              "positive": 5400993
+            },
+            "validation": {
+              "negative": 211433717,
+              "pixels": 217598400,
+              "positive": 6164683
+            }
+          },
+          "value_counts": {
+            "0": 299332917,
+            "255": 6164683
+          }
+        },
+        {
+          "level": 1,
+          "mismatches_by_stride_and_phase_rc": {
+            "2": {
+              "binary": [
+                [
+                  0,
+                  3613
+                ],
+                [
+                  3465,
+                  4917
+                ]
+              ],
+              "coarse_only": [
+                [
+                  0,
+                  1796
+                ],
+                [
+                  1718,
+                  2456
+                ]
+              ],
+              "fine_only": [
+                [
+                  0,
+                  1817
+                ],
+                [
+                  1747,
+                  2461
+                ]
+              ],
+              "raw": [
+                [
+                  0,
+                  3613
+                ],
+                [
+                  3465,
+                  4917
+                ]
+              ]
+            }
+          },
+          "positive": 1541095,
+          "positive_outside_supervision": 190901,
+          "shape_rc": [
+            8230,
+            9280
+          ],
+          "support": {
+            "intersection": {
+              "negative": 4733393,
+              "pixels": 6083587,
+              "positive": 1350194
+            },
+            "supervision": {
+              "negative": 4733393,
+              "pixels": 6083587,
+              "positive": 1350194
+            },
+            "validation": {
+              "negative": 52858505,
+              "pixels": 54399600,
+              "positive": 1541095
+            }
+          },
+          "value_counts": {
+            "0": 74833305,
+            "255": 1541095
+          }
+        },
+        {
+          "level": 2,
+          "mismatches_by_stride_and_phase_rc": {},
+          "positive": 385260,
+          "positive_outside_supervision": 47733,
+          "shape_rc": [
+            4115,
+            4640
+          ],
+          "support": {
+            "intersection": {
+              "negative": 1183352,
+              "pixels": 1520879,
+              "positive": 337527
+            },
+            "supervision": {
+              "negative": 1183352,
+              "pixels": 1520879,
+              "positive": 337527
+            },
+            "validation": {
+              "negative": 13214640,
+              "pixels": 13599900,
+              "positive": 385260
+            }
+          },
+          "value_counts": {
+            "0": 18708340,
+            "255": 385260
+          }
+        }
+      ],
+      "sources": {
+        "PHerc0841/segments/20260220213127-w00/ink-labels/2.403um-volume-20260319124803/20260918/inklabels.zarr/0/c/0/0": {
+          "bytes": 63141,
+          "sha256": "ff35237379ec79eacb51db27cbfbb9fab984ae4e32d921fa7de932d8d4599226"
+        },
+        "PHerc0841/segments/20260220213127-w00/ink-labels/2.403um-volume-20260319124803/20260918/inklabels.zarr/1/c/0/0": {
+          "bytes": 25351,
+          "sha256": "a2bf8e7caa05406887fc9ffa20738b747104e96ef044e77037316a5dc24b0bf2"
+        },
+        "PHerc0841/segments/20260220213127-w00/ink-labels/2.403um-volume-20260319124803/20260918/inklabels.zarr/2/c/0/0": {
+          "bytes": 10381,
+          "sha256": "a358449405e494e5aeb8906e0793f8dec741a60dbb26fa4bc58d05c6220a7923"
+        }
+      },
+      "support_sha256": "4a2ff6a744b947c07d280b7258dcf52b5cf9cbdea08a5954d993bc4f0be3b16b"
+    },
+    "20260220214732": {
+      "level2_bool_sha256": "d3a539cffb16fbb2471499e8ee4eaf324805368131007635c0642a40459895a7",
+      "level2_raw_sha256": "e5fa8e95acedfef7af2ccae8842b7667a49d7d03c148fcc54b7a913c9a600106",
+      "levels": [
+        {
+          "level": 0,
+          "mismatches_by_stride_and_phase_rc": {
+            "2": {
+              "binary": [
+                [
+                  0,
+                  6315
+                ],
+                [
+                  5992,
+                  8160
+                ]
+              ],
+              "coarse_only": [
+                [
+                  0,
+                  3087
+                ],
+                [
+                  2977,
+                  4020
+                ]
+              ],
+              "fine_only": [
+                [
+                  0,
+                  3228
+                ],
+                [
+                  3015,
+                  4140
+                ]
+              ],
+              "raw": [
+                [
+                  0,
+                  6315
+                ],
+                [
+                  5992,
+                  8160
+                ]
+              ]
+            },
+            "4": {
+              "binary": [
+                [
+                  0,
+                  1602,
+                  3068,
+                  4491
+                ],
+                [
+                  1548,
+                  2037,
+                  3197,
+                  4522
+                ],
+                [
+                  2917,
+                  3221,
+                  4017,
+                  5095
+                ],
+                [
+                  4206,
+                  4468,
+                  5037,
+                  5929
+                ]
+              ],
+              "coarse_only": [
+                [
+                  0,
+                  773,
+                  1517,
+                  2215
+                ],
+                [
+                  753,
+                  984,
+                  1594,
+                  2212
+                ],
+                [
+                  1423,
+                  1591,
+                  2008,
+                  2502
+                ],
+                [
+                  2079,
+                  2211,
+                  2496,
+                  2958
+                ]
+              ],
+              "fine_only": [
+                [
+                  0,
+                  829,
+                  1551,
+                  2276
+                ],
+                [
+                  795,
+                  1053,
+                  1603,
+                  2310
+                ],
+                [
+                  1494,
+                  1630,
+                  2009,
+                  2593
+                ],
+                [
+                  2127,
+                  2257,
+                  2541,
+                  2971
+                ]
+              ],
+              "raw": [
+                [
+                  0,
+                  1602,
+                  3068,
+                  4491
+                ],
+                [
+                  1548,
+                  2037,
+                  3197,
+                  4522
+                ],
+                [
+                  2917,
+                  3221,
+                  4017,
+                  5095
+                ],
+                [
+                  4206,
+                  4468,
+                  5037,
+                  5929
+                ]
+              ]
+            }
+          },
+          "positive": 4841555,
+          "positive_outside_supervision": 9055,
+          "shape_rc": [
+            18080,
+            18400
+          ],
+          "support": {
+            "intersection": {
+              "negative": 10108457,
+              "pixels": 14940957,
+              "positive": 4832500
+            },
+            "supervision": {
+              "negative": 10108457,
+              "pixels": 14940957,
+              "positive": 4832500
+            },
+            "validation": {
+              "negative": 213313245,
+              "pixels": 218154800,
+              "positive": 4841555
+            }
+          },
+          "value_counts": {
+            "0": 327830445,
+            "255": 4841555
+          }
+        },
+        {
+          "level": 1,
+          "mismatches_by_stride_and_phase_rc": {
+            "2": {
+              "binary": [
+                [
+                  0,
+                  3068
+                ],
+                [
+                  2917,
+                  4017
+                ]
+              ],
+              "coarse_only": [
+                [
+                  0,
+                  1517
+                ],
+                [
+                  1423,
+                  2008
+                ]
+              ],
+              "fine_only": [
+                [
+                  0,
+                  1551
+                ],
+                [
+                  1494,
+                  2009
+                ]
+              ],
+              "raw": [
+                [
+                  0,
+                  3068
+                ],
+                [
+                  2917,
+                  4017
+                ]
+              ]
+            }
+          },
+          "positive": 1210314,
+          "positive_outside_supervision": 2262,
+          "shape_rc": [
+            9040,
+            9200
+          ],
+          "support": {
+            "intersection": {
+              "negative": 2527137,
+              "pixels": 3735189,
+              "positive": 1208052
+            },
+            "supervision": {
+              "negative": 2527137,
+              "pixels": 3735189,
+              "positive": 1208052
+            },
+            "validation": {
+              "negative": 53328386,
+              "pixels": 54538700,
+              "positive": 1210314
+            }
+          },
+          "value_counts": {
+            "0": 81957686,
+            "255": 1210314
+          }
+        },
+        {
+          "level": 2,
+          "mismatches_by_stride_and_phase_rc": {},
+          "positive": 302552,
+          "positive_outside_supervision": 559,
+          "shape_rc": [
+            4520,
+            4600
+          ],
+          "support": {
+            "intersection": {
+              "negative": 631809,
+              "pixels": 933802,
+              "positive": 301993
+            },
+            "supervision": {
+              "negative": 631809,
+              "pixels": 933802,
+              "positive": 301993
+            },
+            "validation": {
+              "negative": 13332123,
+              "pixels": 13634675,
+              "positive": 302552
+            }
+          },
+          "value_counts": {
+            "0": 20489448,
+            "255": 302552
+          }
+        }
+      ],
+      "sources": {
+        "PHerc0841/segments/20260220214732-auto_grown_20260220144552896/ink-labels/2.403um-volume-20260319124803/20260918/inklabels.zarr/0/c/0/0": {
+          "bytes": 57328,
+          "sha256": "6eecdb5006fa66dd6e885eaadf6af26c4f01ddf70d2cc9172d938d950744d795"
+        },
+        "PHerc0841/segments/20260220214732-auto_grown_20260220144552896/ink-labels/2.403um-volume-20260319124803/20260918/inklabels.zarr/1/c/0/0": {
+          "bytes": 21719,
+          "sha256": "08a5d8c0fff29d1ef55fa87fd123cd78a566d2626905bbb80341d43bfc9c02ac"
+        },
+        "PHerc0841/segments/20260220214732-auto_grown_20260220144552896/ink-labels/2.403um-volume-20260319124803/20260918/inklabels.zarr/2/c/0/0": {
+          "bytes": 9327,
+          "sha256": "ad4bb33598db4c4f49b3028fb766024fe1b0063e8dc240579b091e1053bb096e"
+        }
+      },
+      "support_sha256": "4a2ff6a744b947c07d280b7258dcf52b5cf9cbdea08a5954d993bc4f0be3b16b"
+    },
+    "20260221022814": {
+      "level2_bool_sha256": "8dfb570aaccf3616da020fbda3605e4062520adef04de0b1a50525d855cbc2ac",
+      "level2_raw_sha256": "bb948177699d45029a53453c9906cef90d01ad864d8022286ed30ac76bf51931",
+      "levels": [
+        {
+          "level": 0,
+          "mismatches_by_stride_and_phase_rc": {
+            "2": {
+              "binary": [
+                [
+                  0,
+                  5883
+                ],
+                [
+                  5545,
+                  8336
+                ]
+              ],
+              "coarse_only": [
+                [
+                  0,
+                  2933
+                ],
+                [
+                  2771,
+                  4137
+                ]
+              ],
+              "fine_only": [
+                [
+                  0,
+                  2950
+                ],
+                [
+                  2774,
+                  4199
+                ]
+              ],
+              "raw": [
+                [
+                  0,
+                  5883
+                ],
+                [
+                  5545,
+                  8336
+                ]
+              ]
+            },
+            "4": {
+              "binary": [
+                [
+                  0,
+                  1524,
+                  2914,
+                  4257
+                ],
+                [
+                  1387,
+                  2165,
+                  3302,
+                  4526
+                ],
+                [
+                  2749,
+                  3206,
+                  4120,
+                  5233
+                ],
+                [
+                  4004,
+                  4328,
+                  5153,
+                  6172
+                ]
+              ],
+              "coarse_only": [
+                [
+                  0,
+                  763,
+                  1460,
+                  2112
+                ],
+                [
+                  695,
+                  1058,
+                  1645,
+                  2271
+                ],
+                [
+                  1367,
+                  1595,
+                  2050,
+                  2617
+                ],
+                [
+                  1994,
+                  2158,
+                  2573,
+                  3063
+                ]
+              ],
+              "fine_only": [
+                [
+                  0,
+                  761,
+                  1454,
+                  2145
+                ],
+                [
+                  692,
+                  1107,
+                  1657,
+                  2255
+                ],
+                [
+                  1382,
+                  1611,
+                  2070,
+                  2616
+                ],
+                [
+                  2010,
+                  2170,
+                  2580,
+                  3109
+                ]
+              ],
+              "raw": [
+                [
+                  0,
+                  1524,
+                  2914,
+                  4257
+                ],
+                [
+                  1387,
+                  2165,
+                  3302,
+                  4526
+                ],
+                [
+                  2749,
+                  3206,
+                  4120,
+                  5233
+                ],
+                [
+                  4004,
+                  4328,
+                  5153,
+                  6172
+                ]
+              ]
+            }
+          },
+          "positive": 4464854,
+          "positive_outside_supervision": 58022,
+          "shape_rc": [
+            14660,
+            19100
+          ],
+          "support": {
+            "intersection": {
+              "negative": 15033237,
+              "pixels": 19440069,
+              "positive": 4406832
+            },
+            "supervision": {
+              "negative": 15033237,
+              "pixels": 19440069,
+              "positive": 4406832
+            },
+            "validation": {
+              "negative": 203837146,
+              "pixels": 208302000,
+              "positive": 4464854
+            }
+          },
+          "value_counts": {
+            "0": 275541146,
+            "255": 4464854
+          }
+        },
+        {
+          "level": 1,
+          "mismatches_by_stride_and_phase_rc": {
+            "2": {
+              "binary": [
+                [
+                  0,
+                  2914
+                ],
+                [
+                  2749,
+                  4120
+                ]
+              ],
+              "coarse_only": [
+                [
+                  0,
+                  1460
+                ],
+                [
+                  1367,
+                  2050
+                ]
+              ],
+              "fine_only": [
+                [
+                  0,
+                  1454
+                ],
+                [
+                  1382,
+                  2070
+                ]
+              ],
+              "raw": [
+                [
+                  0,
+                  2914
+                ],
+                [
+                  2749,
+                  4120
+                ]
+              ]
+            }
+          },
+          "positive": 1116193,
+          "positive_outside_supervision": 14502,
+          "shape_rc": [
+            7330,
+            9550
+          ],
+          "support": {
+            "intersection": {
+              "negative": 3758352,
+              "pixels": 4860043,
+              "positive": 1101691
+            },
+            "supervision": {
+              "negative": 3758352,
+              "pixels": 4860043,
+              "positive": 1101691
+            },
+            "validation": {
+              "negative": 50959307,
+              "pixels": 52075500,
+              "positive": 1116193
+            }
+          },
+          "value_counts": {
+            "0": 68885307,
+            "255": 1116193
+          }
+        },
+        {
+          "level": 2,
+          "mismatches_by_stride_and_phase_rc": {},
+          "positive": 279041,
+          "positive_outside_supervision": 3618,
+          "shape_rc": [
+            3665,
+            4775
+          ],
+          "support": {
+            "intersection": {
+              "negative": 939577,
+              "pixels": 1215000,
+              "positive": 275423
+            },
+            "supervision": {
+              "negative": 939577,
+              "pixels": 1215000,
+              "positive": 275423
+            },
+            "validation": {
+              "negative": 12739834,
+              "pixels": 13018875,
+              "positive": 279041
+            }
+          },
+          "value_counts": {
+            "0": 17221334,
+            "255": 279041
+          }
+        }
+      ],
+      "sources": {
+        "PHerc0841/segments/20260221022814-auto_grown_20260220174252405/ink-labels/2.403um-volume-20260319124803/20260918/inklabels.zarr/0/c/0/0": {
+          "bytes": 51989,
+          "sha256": "f021bf82f3481111421a01b6daf19e825dccaa35d896b2a4dc17dac264fb4bd6"
+        },
+        "PHerc0841/segments/20260221022814-auto_grown_20260220174252405/ink-labels/2.403um-volume-20260319124803/20260918/inklabels.zarr/1/c/0/0": {
+          "bytes": 23889,
+          "sha256": "e7b8140d3081ab47738b226562f9e0c162359892e0bce725e8b5d1d05886c7ce"
+        },
+        "PHerc0841/segments/20260221022814-auto_grown_20260220174252405/ink-labels/2.403um-volume-20260319124803/20260918/inklabels.zarr/2/c/0/0": {
+          "bytes": 9547,
+          "sha256": "c13e30f051b5e2e22ce2b76468544a227af14443197f2695bd7ef338210c9299"
+        }
+      },
+      "support_sha256": "4a2ff6a744b947c07d280b7258dcf52b5cf9cbdea08a5954d993bc4f0be3b16b"
+    }
+  },
+  "source_base": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/"
+}

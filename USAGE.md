@@ -1,5 +1,9 @@
 # Transfer and inspect a surface
 
+## Start with PHerc0841
+
+[Download the small kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.11.0/results/eight/kit.zip) and follow [the quick start](EIGHT_QUICKSTART.md). The included examples open without a model. To look beyond those areas, [choose a surface and load its full-size TIFFs](EIGHT.md#try-the-full-size-overlays), [inspect the offline atlas](EIGHT_VIEW.md) or [export a new CT field](EIGHT_GRID.md). These three grids connect two acquisitions and are separate from the five-scroll December reconstruction bundles.
+
 ## Locate an ink comparison on PHerc0009B
 
 Start with [the three validation areas](NINE.md) for the independent fine surface on volume `20261223152530`. [Download the grid or export one CT field](NINE_GRID.md), [review every field offline](NINE_VIEW.md) or [open the score TIFFs](NINE_MAPS.md). These coordinates belong to segment `20250919125754`. Use the level-2 canvas and keep the masks. The broader five-scroll collection below retains its original grids.
@@ -34,7 +38,7 @@ Each ZIP contains TIFXYZ directories, a manifest of source paths and checksums, 
 
 ## Install
 
-For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.10.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.10.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
+For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.11.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.11.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
 
 ```sh
 uv venv --python 3.14 .venv
