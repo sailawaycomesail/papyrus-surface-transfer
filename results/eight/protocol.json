@@ -1,0 +1,12 @@
+{
+  "contexts": "All original windows and all stride 64 windows assembled from complete 64-square quadrants of this same roster. Hann outer product scaled to maximum one, floor 0.001, normalize by available weight per pixel. Apply fixed gates to each context. No padding beyond roster.",
+  "detector": "Unmodified public seed 42 step 75000 hybrid checkpoint. CPU float32, single orientation, batch one. Reuse identical within-window inputs. No training, recalibration or selection on outcomes.",
+  "orientation": "Use the published direction only. Stop if direct stack correlation is no higher than reversed depth for any of the three separate pilots.",
+  "policy": "Reject any missing, nonfinite or unplanned input before class access. Lock all predictions and validity bits before class payloads. No manual holdout or text claim. Keep null rankings and omissions visible.",
+  "population": "Three PHerc0841 segments on one roll. Take all nonempty original level-2 validation AND supervision tiles. No class-dependent selection. Transferred labels, model history incompletely known.",
+  "primary": "Pooled AP on every supervised guard-accepted center. Subtract isolated guard from overlapped guard. Equal-segment mean AP difference also required. Publish both including harms. Ties grouped by exact float32 score.",
+  "question": "Does stride-64 Hann context improve guarded donor average precision relative to isolated 128-square inference on another scroll?",
+  "secondary": "AUROC, common intersection of six views, unmasked registered vs guard, restored and lost coverage, 8-pixel fixed window edge vs interior, per segment and original four-connected area, omit each segment in turn. No independence or significance claim.",
+  "views": "Historical 2.403 micrometer layers, slices 13 through 96 averaged four at a time. Forward r2 on the same UV at 9.612 micrometer pitch. One 9.366 micrometer donor scan. A zero denotes invalid geometry only where the validity bit is false.",
+  "visuals": "Show all seven original support areas and each segment, including negative cases. First field of each segment for examples. Any additional analysis is exploratory."
+}

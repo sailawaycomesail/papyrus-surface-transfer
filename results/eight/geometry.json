@@ -1,0 +1,203 @@
+{
+  "archive": {
+    "bytes": 15867753,
+    "sha256": "c92d9332f63556fb0891ac642a9a3425b428c92cec5a13b67f0f4a3c88ef1417"
+  },
+  "control_rc": "(global_rc + 0.5) / 5",
+  "donor": "20250821151531",
+  "donor_voxel_um": 9.366,
+  "fine": "20260319124803",
+  "grid_sources_sha256": "46c2a7cddee1cf2fd8f72e5ac860f62f5d2eae522f612461088c50777b531e3b",
+  "native": {
+    "20260220213127": {
+      "fine_excluded_negative_z": 6789,
+      "max_error_voxels": 0.00197769,
+      "median_pitch_rc_um": [
+        9.5946611,
+        9.5435293
+      ],
+      "missing": 2401,
+      "queries": 26411,
+      "villa_commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+      "windows": 11
+    },
+    "20260220214732": {
+      "fine_excluded_negative_z": 7231,
+      "max_error_voxels": 0.00186637,
+      "median_pitch_rc_um": [
+        9.5608276,
+        9.538643
+      ],
+      "missing": 2401,
+      "queries": 26411,
+      "villa_commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+      "windows": 11
+    },
+    "20260221022814": {
+      "fine_excluded_negative_z": 0,
+      "max_error_voxels": 0.00193269,
+      "median_pitch_rc_um": [
+        9.5638339,
+        9.5527209
+      ],
+      "missing": 2401,
+      "queries": 26411,
+      "villa_commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+      "windows": 11
+    }
+  },
+  "nominal_pitch_um": 9.612,
+  "sample": "PHerc0841",
+  "segments": {
+    "20260220213127": {
+      "bbox": [
+        [
+          1755.4647216796875,
+          2431.489501953125,
+          12629.7646484375
+        ],
+        [
+          4465.6865234375,
+          4875.07373046875,
+          16243.28515625
+        ]
+      ],
+      "canvas_rc": [
+        4115,
+        4640
+      ],
+      "folder": "PHerc0841-20260220213127-on-20250821151531.tifxyz",
+      "hole_mask_sha256": "0da26ddb69c4a44fa6c23fce96ab592a88a359eb33659478c4c157cee475a63b",
+      "holes": 211183,
+      "orientation": {
+        "cells": 550737,
+        "minimum_cosine": 0.999985068,
+        "nonpositive": 0
+      },
+      "outside_fine": 6789,
+      "outside_fine_file": "flags/20260220213127-outside-fine.tif",
+      "roundtrip_fine_voxels_p50_p95_max": [
+        0.00160655,
+        0.00523963,
+        0.00980295
+      ],
+      "scale": [
+        0.2,
+        0.2
+      ],
+      "shape_rc": [
+        823,
+        928
+      ],
+      "source_xyz_sha256": "afe7f78e3d057312451328ca23ee905541d39cb978b50a439f9d4f616d1d83f1",
+      "t2_exact_vertices": 36829,
+      "t2_shape_rc": [
+        211,
+        238
+      ],
+      "t2_signed_z": 536,
+      "valid": 552561,
+      "xyz_sha256": "6b4c9d5644e33b5941573594176bef61215b44189e7711e6fa09cf09ec755df7"
+    },
+    "20260220214732": {
+      "bbox": [
+        [
+          1760.8902587890625,
+          2449.494140625,
+          12626.326171875
+        ],
+        [
+          4900.9091796875,
+          4869.6669921875,
+          16230.466796875
+        ]
+      ],
+      "canvas_rc": [
+        4520,
+        4600
+      ],
+      "folder": "PHerc0841-20260220214732-on-20250821151531.tifxyz",
+      "hole_mask_sha256": "658ee25384a50671c27bb58f8a9a68fa7439bd43b29275045f90482b35e4d852",
+      "holes": 277194,
+      "orientation": {
+        "cells": 552584,
+        "minimum_cosine": 0.999988768,
+        "nonpositive": 0
+      },
+      "outside_fine": 7231,
+      "outside_fine_file": "flags/20260220214732-outside-fine.tif",
+      "roundtrip_fine_voxels_p50_p95_max": [
+        0.00160958,
+        0.00522832,
+        0.00992718
+      ],
+      "scale": [
+        0.2,
+        0.2
+      ],
+      "shape_rc": [
+        904,
+        920
+      ],
+      "source_xyz_sha256": "7e88249546414d925d7155adcca5f7bae3236255c73ac279ef74a73cdceec5aa",
+      "t2_exact_vertices": 37027,
+      "t2_shape_rc": [
+        232,
+        236
+      ],
+      "t2_signed_z": 568,
+      "valid": 554486,
+      "xyz_sha256": "06996d3ff7e28b38de6d92f57b8df4a63680b12cf365d1d9fad66f8b996d4cb2"
+    },
+    "20260221022814": {
+      "bbox": [
+        [
+          1732.97802734375,
+          2400.125244140625,
+          12989.998046875
+        ],
+        [
+          4399.77001953125,
+          4890.11962890625,
+          16257.408203125
+        ]
+      ],
+      "canvas_rc": [
+        3665,
+        4775
+      ],
+      "folder": "PHerc0841-20260221022814-on-20250821151531.tifxyz",
+      "hole_mask_sha256": "1d278156ad4f9e92b8f6bb1a5021ab8939b59a51033e63980e5770e312e9971d",
+      "holes": 177481,
+      "orientation": {
+        "cells": 520755,
+        "minimum_cosine": 0.999975137,
+        "nonpositive": 0
+      },
+      "outside_fine": 0,
+      "outside_fine_file": "flags/20260221022814-outside-fine.tif",
+      "roundtrip_fine_voxels_p50_p95_max": [
+        0.00153895,
+        0.00491395,
+        0.00922305
+      ],
+      "scale": [
+        0.2,
+        0.2
+      ],
+      "shape_rc": [
+        733,
+        955
+      ],
+      "source_xyz_sha256": "fe167a3811bac5e23cc59bd6ea16de5679ba128963cdae6b2e150a73e45b75e6",
+      "t2_exact_vertices": 34875,
+      "t2_shape_rc": [
+        188,
+        245
+      ],
+      "t2_signed_z": 0,
+      "valid": 522534,
+      "xyz_sha256": "9836c50085012db1ccc606f6e648dd035ae5de8deb1b9a54646aa787a1886ee8"
+    }
+  }
+}
