@@ -1,0 +1,42 @@
+{
+  "case": "pherc0139-w016",
+  "segment": "20250108000004-w029_2025010827",
+  "source_sha256": "b543fa6da3e65939a6bd50581cbb5f02a88886037fab05a09e26ac6cf4ba2e54",
+  "validation_bounds_rc_inclusive": [
+    [
+      4944,
+      1803
+    ],
+    [
+      5424,
+      3954
+    ]
+  ],
+  "n_tiles": 23,
+  "n_logical_chunks": 9405,
+  "n_unique_objects": 104,
+  "training_supervision": 500381,
+  "training_marked_ink": 116584,
+  "validation_training_overlap": 0,
+  "total_marked_ink": 157837,
+  "min_chebyshev_distance": 128,
+  "array_sha256": {
+    "origin_rc": "a81dbcae215ea31f10c625849f0fa4df63bea0e1a785de0a2110eac0fc6243d8",
+    "truth": "8aef99af838b8950591214b3fe2c8a2729a80bb2e0cf0ce4fd3df9838ab8b728",
+    "strict_truth": "aea8791987b576a2afe889a202cb3cafa4467f64c31bdf3eec6db1a52394b5ce"
+  },
+  "validation": {
+    "pixels": 178146,
+    "marked_ink": 41253,
+    "background": 136893,
+    "nonempty_tiles": 23,
+    "two_class_tiles": 12
+  },
+  "conservative": {
+    "pixels": 56085,
+    "marked_ink": 15300,
+    "background": 40785,
+    "nonempty_tiles": 12,
+    "two_class_tiles": 6
+  }
+}

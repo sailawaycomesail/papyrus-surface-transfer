@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-12-25",
+  "source": "https://huggingface.co/buckets/scrollprize/datasets/tree/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0139-w016",
+  "dataset_card": "https://huggingface.co/buckets/scrollprize/datasets/tree/ink_9um",
+  "case": "pherc0139-w016",
+  "segment": "20250108000004-w029_2025010827",
+  "scan": "20260102150214",
+  "level": 2,
+  "origin_rc_file_sha256": "dd2bc97dd06cf6d7f414c4a34e476379eb472a5de3403c67d252b4d704b781e9",
+  "shape_zyx": [
+    21,
+    7020,
+    7220
+  ],
+  "chunk_shape_zyx": [
+    21,
+    128,
+    128
+  ],
+  "annotation_channel": 10,
+  "resolution_um_zyx": [
+    9.596,
+    9.596,
+    9.596
+  ],
+  "credit": "Vesuvius Challenge ink annotation contributors and the scrollprize 9 µm alignment and validation team.",
+  "attribution": "https://scrollprize.org/data#how-to-cite",
+  "redistribution": "These pins contain no pixel arrays. Obtain the masks from the source. See W016_LABELS.md for rights and scope.",
+  "arrays": {
+    "validation_mask": {
+      "chunk_count": 3135,
+      "unique_content_count": 23,
+      "index_sha256": "87ecfc1e0120aacbdb2910c7eaaf90ddeebb9e636da3f81cb3cb94b531253371",
+      "object_hashes_sha256": "96cdb5ef694b313e326a3db4f0cd680d9b6048749dc098cd40bc4fd123569256",
+      "metadata_sha256": {
+        ".zattrs": "bdc7461f474c5ed9c8695990ac0630500acacec1bf844ae91349f900a006bf29",
+        ".zgroup": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959",
+        "0/.zarray": "f900b09820f9797697e1d4c7b92cc0001b0bb94aff66ce0ceba913e1c7e8536b"
+      }
+    },
+    "supervision_mask": {
+      "chunk_count": 3135,
+      "unique_content_count": 40,
+      "index_sha256": "c0a0a9af3aa4731e335f338b6675e6965c704b4bfeae0bc01226ea6916b7087e",
+      "object_hashes_sha256": "6fe48b24e5cbc92d2a2e413578298754316fe4083bd76e01558e0085f00add20",
+      "metadata_sha256": {
+        ".zattrs": "bdc7461f474c5ed9c8695990ac0630500acacec1bf844ae91349f900a006bf29",
+        ".zgroup": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959",
+        "0/.zarray": "f900b09820f9797697e1d4c7b92cc0001b0bb94aff66ce0ceba913e1c7e8536b"
+      }
+    },
+    "inklabels": {
+      "chunk_count": 3135,
+      "unique_content_count": 44,
+      "index_sha256": "01d65fa4981e675684ead3f38658585b82bb010e0672ac5fb4158de737798f68",
+      "object_hashes_sha256": "798b0007bcace2ceed1675e0c1fd90c503a55f294d3a2e2d41547960fcc509d8",
+      "metadata_sha256": {
+        ".zattrs": "bdc7461f474c5ed9c8695990ac0630500acacec1bf844ae91349f900a006bf29",
+        ".zgroup": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959",
+        "0/.zarray": "f900b09820f9797697e1d4c7b92cc0001b0bb94aff66ce0ceba913e1c7e8536b"
+      }
+    }
+  }
+}

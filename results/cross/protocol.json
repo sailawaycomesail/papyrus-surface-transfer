@@ -1,0 +1,22 @@
+{
+  "question": "Can the w016 pooled UV coordinates drive an inspection-ready surface and 21-plane crops in the December CT, and how much agreement survives each change of scan?",
+  "geometry": {
+    "method": "Start with the 2.399 um traced XYZ grid. Apply the published revision 2 calibration including its nonlinear correction, round the historical 9.362 um vertices to float32, then apply the existing smooth December transfer. Keep every valid supported vertex. Five pooled pixels per cell. Report counts, holes, extents and independent reader equality.",
+    "views": ["pooled", "previous", "unchanged", "axial", "affine", "smooth"],
+    "depth": "Public XY level 2, source Z indices 13 through 96 in groups of four, rounded to nearest even. Render the coarse scans once per pooled plane at its mean physical offset, with bilinear surface interpolation, local unit normals and trilinear CT sampling.",
+    "primary": "Median whole-stack CT correlation to previous for smooth versus unchanged across all distributed survey sites with denominators. Count paired changes. Include all failures and every comparator.",
+    "secondary": "Measure agreement with the actual historical pooled surface volume, and repeat with reversed depth. Inspect XY sections and mean planes 9 through 11 at every site. The historical cross-resolution step is distinct from the same-acquisition December step."
+  },
+  "selection": {
+    "labels": "All 23 aligned tiles touching the published online validation mask, adjacent tiles retained. Earlier data processing included class counts. Report all 178146 validation pixels, the subset at Chebyshev distance at least 128 from training labels, the 10 tiles separate from recorded native CT requests and earlier surface footprints, their intersection, and the two disjoint UV neighborhoods split at column 3000. No external holdout claim.",
+    "survey": "Independent of label evaluation. Stratify complete 128-pixel lattice tiles into eight by eight regions. Visit each stratum in row-major order, preferring its nearest midpoint and breaking ties by row then column. Reject incomplete interpolation, prior CT chunk positions, and boxes with less than 12 empty integer planes on all axes. Include all validation footprints and earlier survey choices in exclusions. No class or intensity selection. Record all 54 accepted locations and 10 empty strata.",
+    "scope": "This is one scroll, one surface, one monitored validation case. Subsets overlap. Adjacent tiles and individual pixels are not independent trials. Prior exclusions cover documented local requests only. No retraining, model selection, depth sweep, threshold search, or post-measurement site changes."
+  },
+  "detector": {
+    "model": "scrollprize/ink_9um 7109667e2607db1b90c37c8b09cb876ea7fe7bb1 hybrid_3d2d-seed42/step-075000.pth",
+    "sha256": "e635558ae6a1a807a7e5ec1e83adfd45bc3c0ac53883ea43f1d4e085d62a9cab",
+    "evaluation": "Center 17 planes. One patch per CPU batch. Robust joint normalization then mean of eight inverse-aligned XY dihedral logits without reversing depth. All-zero crops unavailable. No blending between adjacent sites. Apply the same detector to all views.",
+    "primary": "Pooled average precision for smooth versus unchanged over the whole published validation mask. With missing supervised predictions do not give a complete estimate.",
+    "secondary": "Pooled ROC area, mean within-tile ROC area across two-class tiles, by-tile results, region and exclusion sensitivity, and correlations. Use a circular 64-pixel shift in both axes as a location control. Preserve lower-performing baselines and all unfavorable results. These are annotations, not independent transcriptions."
+  }
+}
