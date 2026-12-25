@@ -18,7 +18,7 @@ Each ZIP contains TIFXYZ directories, a manifest of source paths and checksums, 
 
 ## Install
 
-For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.4.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.4.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
+For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.5.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.5.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
 
 ```sh
 uv venv --python 3.14 .venv
@@ -30,6 +30,8 @@ python transfer.py list
 ```
 
 ## Pick a workflow
+
+**Trace a detector score back to the CT.** [Open a 26-plane example or select a location](EARLIER.md). The export includes the XYZ coordinates of each point on the surface. Read saved scores for any of 428 complete windows or [run the detector locally](EARLIER.md#sample-another-location). The examples and score browser work offline without installing anything.
 
 **Match PHerc0814 case 46527.** Use the [2,130 × 3,455 pooled grid](REPLICA.md#open-a-patch) to export a 21-plane TIFF and support mask from a zero-based annotation position. The [three-way comparison](REPLICA_METHODS.md#compare-corrections) renders a rectangle with the axial, affine and smooth transfers on common support.
 

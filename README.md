@@ -4,6 +4,16 @@ A surface traced in one reconstruction can miss its sheet by tens of voxels in a
 
 [Try PHerc0814](REPLICA.md) · [Match w016](CROSS.md) · [Get the grids](USAGE.md#download-a-scroll) · [Find a complete patch](INSPECTION.md) · [Render a TIFF](RENDER.md) · [Inspect 2,873 CT sites](PROSPECTIVE.md) · [Test an ink detector](INK_TRANSFER.md)
 
+## Follow a detector score back to the CT
+
+[Download the offline score browser · 246 KiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.5.0/results/earlier/review.html) · [PHerc0814 example · 4.53 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.5.0/results/earlier/46527.zip) · [PHerc0139 example · 4.23 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.5.0/results/earlier/w016.zip)
+
+Pick a cell in the browser to see its original annotation coordinates and copy a command that exports the corresponding **26 CT planes, XYZ locations and raw scores**. Each example ZIP opens offline. In the PHerc0814 example below, follow the crossing fibers in the top row and the traced sheet in orange. Keeping the old coordinates places the trace in a gap. Both corrections bring the fibers back into view.
+
+![The same PHerc0814 surface, physical slice and detector map using earlier, unchanged, axial and smooth coordinates](results/earlier/46527.png)
+
+The 2024 detector predates the catalogued scans of both scrolls. Across **428 windows**, smooth transfer improved median CT alignment in all four study groups. Ink average precision rose from 0.320 to 0.530 on the PHerc0814 validation region and fell in the other three groups. [Try the export, inspect PHerc0139 and see all results](EARLIER.md).
+
 ## Transfer the same ink coordinates on two scrolls
 
 [Download the PHerc0814 Villa grid · 1.67 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.4.0/results/replica/PHerc0814-46527.zip) · [Explore 24 sites offline](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.4.0/results/replica/review.html) · [Render a patch with its support mask](REPLICA.md#open-a-patch)

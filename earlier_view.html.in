@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>PHerc0139 and PHerc0814 · 2024 detector maps</title>
+<style>
+:root{--paper:#f5f2eb;--ink:#182e32;--muted:#46605f;--teal:#09695e;--line:#b9c9c3;--wash:#e3e9e1;--orange:#e57631}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1250px;padding:26px 30px;margin:auto}h1,h2,h3,p,figure{margin:0}h1{font:600 clamp(28px,3.2vw,42px)/1.09 Georgia,serif;letter-spacing:-.6px}
+h2{font-size:20px;font-weight:710}h2 span{font-weight:490;color:var(--muted);font-size:15px}h3{font-size:15px}a,strong{color:var(--teal)}
+header,.toolbar,.band,.line,nav,.cluster,.jump,.buttons,.control,.key{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header,.toolbar,.band,.line{justify-content:space-between}.eyebrow{font-size:12px;font-weight:780;letter-spacing:1.7px;color:var(--teal);margin-bottom:6px}
+#intro{margin:11px 0 17px;max-width:94ch}.hint,figcaption,.cluster,.groupname{font-size:13px;color:var(--muted)}.toolbar{border-block:1px solid var(--line);padding:10px 0}
+button,select,input{border:1px solid #acbeb7;border-radius:7px;color:var(--ink);font:inherit;min-height:39px;padding:6px 11px;background:#fffdf8}
+#choice{display:flex;align-items:center;gap:6px;cursor:pointer;margin-right:5px}#borders{min-height:0;accent-color:#09695e;width:17px;height:17px;margin:0}button,select{cursor:pointer}button:hover,select:hover{border-color:var(--teal)}button:disabled{color:#78908a;cursor:default}
+:focus-visible{outline:3px solid #ba5f29;outline-offset:2px}button[aria-pressed=true]{color:white;background:#155d54;border-color:#155d54}
+.buttons{gap:4px;border-radius:10px;background:#e1e7df;padding:4px}.buttons button{font-size:14px;line-height:1.3;border:none;min-height:36px;font-weight:620}.buttons button[aria-pressed=false]{background:none}
+nav{gap:5px}nav button{font-size:14px;font-weight:590}.control{gap:5px}.control button{font-size:19px;line-height:1;min-width:40px;padding:5px 9px}.control #zoom{font-size:14px;min-width:65px}
+.band{margin:12px 0 19px;gap:8px;font-size:13px}.band p{max-width:64ch}.key{gap:12px;flex-wrap:nowrap}
+.swatch{width:14px;height:14px;display:inline-block;vertical-align:middle;border:1px solid #b8c0b8;margin-right:5px}.empty,.view{background-color:#e6e6dc;background-image:repeating-linear-gradient(-45deg,transparent 0 4px,#d8dcd2 4px 5px)}
+#ramp{width:175px;height:11px;border-radius:3px}.ticks{display:flex;justify-content:space-between;font-size:11px;margin-top:2px}
+.scrolls{display:grid;grid-template-columns:minmax(0,1.36fr) minmax(0,1fr);gap:30px}.sheet{min-width:0;border-top:3px solid #25695f;padding-top:11px}
+.line{gap:4px}.cluster{gap:9px}.line+.line{margin:11px 0}.view{position:relative;width:100%;overflow:auto;overscroll-behavior:contain;border-radius:4px;outline:1px solid #b4c1b9}
+canvas{display:block;image-rendering:pixelated;cursor:crosshair;touch-action:manipulation}.map{max-width:none}.view:focus-within{outline:2px solid var(--teal)}
+figcaption{margin:7px 0 13px;line-height:1.45}.navpad{gap:6px;display:flex;min-width:0;flex:1}.navpad button{padding:3px 8px;min-width:39px;line-height:1.1;font-size:19px}.navpad select{padding:5px;min-width:0;max-width:310px;flex:1;font-size:14px}
+.info{border-top:1px solid var(--line);padding-top:13px;margin-top:13px}.mini{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin:9px 0 12px}
+.mini button{padding:4px;border-radius:5px;border:1px solid transparent;background:transparent;color:inherit;min-width:0;font-size:12px;line-height:1.65;text-align:center}
+.mini button:hover{border-color:#7eaaa0}.mini button[aria-pressed=true]{border-color:#085950;box-shadow:0 0 0 1px #085950;background:#e0eae1;color:#154940}
+.mini canvas{width:100%;margin:3px 0;aspect-ratio:1}.mini b{font-size:13px;font-weight:700}.mini span{letter-spacing:-.2px}
+.box{padding:11px 12px;border-radius:6px;background:var(--wash);font-size:14px}.box p+p{margin-top:4px}
+.big{font:bold 19px/1.1 ui-monospace,monospace;color:#135b53}.datum{font-size:13px;overflow-wrap:anywhere}
+.jump{margin-top:12px;gap:6px}.jump input{width:80px;min-width:0;background:#fffdf9;text-align:right;font-size:15px}.jump button{font-size:14px}.jump label{font-size:13px}.jump label input{margin-left:5px}.message{font-size:13px;color:#8c361f;min-height:0}
+.command{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:9px;margin:10px 0;padding:8px 0;border-top:1px solid var(--line)}
+code{font-size:12px;overflow-wrap:anywhere;user-select:all;cursor:text}.command button{font-size:13px;min-height:35px}
+.details{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:18px 0 20px;margin-top:14px;font-size:14px}
+.details p{margin-top:6px;max-width:73ch;color:var(--muted)}footer{border-top:1px solid var(--line);font-size:12px;color:var(--muted);padding-top:13px}
+details{margin-top:8px}summary{cursor:pointer;font-weight:600}details p{margin-top:5px}
+#status:empty,.message:empty{display:none}[hidden]{display:none!important}
+@media(max-width:1130px){.scrolls{gap:22px;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}.mini{gap:3px}.mini button{padding:3px}.mini span{font-size:11px}.mini b{font-size:12px}.band p{max-width:49ch}}
+@media(max-width:980px){main{padding:21px 18px}.mini{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.mini span{font-size:13px}.mini b{font-size:14px}.mini canvas{max-width:100px;margin:3px auto}.band p{max-width:100%}.jump input{width:69px}}
+@media(max-width:800px){.scrolls{grid-template-columns:1fr;gap:22px}.mini{grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}.mini span{font-size:12px}.mini b{font-size:13px}.details{grid-template-columns:1fr;gap:16px}.buttons{flex:1;min-width:320px}.buttons button{flex:1}.toolbar nav{flex:1;min-width:min(100%,510px)}.toolbar nav button{flex:1}}
+@media(max-width:600px){main{padding:16px 12px}.buttons{min-width:0;width:100%;flex:auto}.buttons button{padding-inline:4px;font-size:13px}.eyebrow{font-size:11px}.toolbar nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));min-width:100%}nav button{font-size:14px;padding:4px 5px}.toolbar{gap:9px}.toolbar .control{margin-left:auto}.band{margin:9px 0 15px}.band p{font-size:13px}#intro{font-size:14px;margin:11px 0 12px}.key{width:100%;justify-content:space-between;gap:7px;font-size:12px}#ramp{width:clamp(115px,40vw,174px)}.mini{grid-template-columns:repeat(3,minmax(0,1fr))}.mini button{padding:3px}.mini span{font-size:13px}.mini canvas{max-width:100%}.box,.details{font-size:13px}.jump input{font-size:16px;width:65px;padding:4px;margin-left:0}.jump button{font-size:13px;padding:5px 7px}.navpad select{font-size:14px}.groupname{flex-basis:100%;margin-top:4px}.cluster{gap:6px;font-size:12px}.line h2{font-size:18px}.line h2 span{font-size:14px}.info{margin-top:10px}#choice{font-size:13px}.datum{font-size:12px}}
+</style></head>
+<body><main>
+<header><div><div class="eyebrow">2024 TIMESFORMER &nbsp; / &nbsp; SURFACE TRANSFER</div><h1>Compare detector responses</h1></div>
+<div class="buttons" role="group" aria-label="Window group">
+<button id="both" aria-pressed="true">All windows</button><button id="validation" aria-pressed="false">Validation</button><button id="separate" aria-pressed="false">Separate</button></div></header>
+<p id="intro">Select a location to compare scores from six CT inputs at the same surface coordinates. Each window shows the detector’s original 4 × 4 output. Brighter cells show stronger responses. These scores cannot confirm writing.</p>
+<div class="toolbar">
+<nav id="methods" aria-label="CT input for both maps"></nav>
+<div class="control"><label id="choice" for="borders"><input id="borders" type="checkbox" checked> Block edges</label>
+<button id="out" aria-label="Zoom out">−</button><button id="zoom" aria-label="Fit both maps">Fit</button><button id="in" aria-label="Zoom in">+</button></div></div>
+<div class="band"><p id="meaning" class="hint"></p>
+<div class="key"><span>Sigmoid</span><div><div id="ramp"></div><div class="ticks"><span>0</span><span>0.25</span><span>0.5</span><span>0.75</span><span>1</span></div></div><span><i class="swatch empty"></i>No score</span></div></div>
+<p id="status" role="alert"></p><div id="scrolls" class="scrolls"></div>
+<div class="details">
+<section><h3>What each cell represents</h3>
+<p>The fixed 2024 model reads 26 CT planes at 64 × 64 pixels. Each of its 16 logits covers 16 × 16 detector pixels, or 126.56 µm per side at nominal pitch. The displayed values are uncalibrated. Every map uses the same sigmoid transformation for color. Readouts give raw logits. The colors do not represent calibrated probabilities.</p>
+<p>Rows increase downwards, columns to the right. Indices start at zero. Ranges include both endpoints on the original 9.596 µm pooled UV canvas. The command uses the pooled pixel nearest the middle of the selected cell.</p>
+<p>Run the copied command from the project directory using a new output folder. Rendering the CT, XYZ lookup and verified score map needs the project files and cached data or a connection. Exploring this page needs neither.</p></section>
+<section><h3>Which windows are included?</h3>
+<p>Validation windows touch the published validation region. Separate windows come from the supervision region, with neighboring validation windows and shared CT positions excluded according to the study plan. Nearby windows can still be related. The two scrolls have different UV layouts.</p>
+<p>Every included window has full geometric support in every view. The maps show all 16 outputs per window, including cells with no annotated center. Hatching shows areas outside the displayed selection. No annotations or model weights are embedded.</p>
+<p>Click or tap a cell on a large map or in a 4 × 4 block. Use the arrow keys on a focused map to select adjacent cells. The window menus and coordinate fields also work without a pointer.</p></section></div>
+<footer>
+CT and geometry from the <a href="https://scrollprize.org/data" rel="noreferrer">Vesuvius Challenge</a> contributors · Derived research data under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="noreferrer">CC BY-NC 4.0</a> · Original software MIT · Automated research by OpenAI Codex without independent human verification.
+<details><summary>Detector, data and modifications</summary>
+<p>Youssef Nader’s GP Scroll 1 TimeSformer, distributed as <a href="https://huggingface.co/scrollprize/timesformer_GP_scroll1" rel="noreferrer">scrollprize/timesformer_GP_scroll1</a>, December 2024. The fixed model was applied to newly rendered CT stacks. Inputs differ by scan, coordinate mapping or depth sign. Outputs remain on the model’s native 4 × 4 grid.</p>
+<p>Giorgio Angelotti, Stephen Parsons, Sean Johnson, Elian Rafael Dal Prà, Johannes Rudolph, Paul Tafforeau, Alessandro Mirone, Paul Henderson, Hendrik Schilling, Forrest McDonald, David Josey, Youssef Nader, C. Seth Parker and W. Brent Seales. <i>Vesuvius Challenge – CT Scans of Herculaneum Papyri.</i> Segmentation and support masks by the Vesuvius Challenge contributors.</p>
+<p>PHerc0139 · w016 · 20250108000004-w029_2025010827 · Earlier 20250728140407 · December 20261223220525.<br>PHerc0814 · 46527 · 20260226000000-46527_2um_try2 · Earlier 20250804134230 · December 20261223201937.</p></details>
+</footer><noscript>Enable JavaScript to inspect the embedded scores.</noscript>
+</main>
+<template id="sheet">
+<section class="sheet">
+<div class="line"><h2></h2><div class="cluster"></div></div>
+<div class="line"><div class="navpad"><button class="prev" aria-label="Previous window">←</button><select aria-label="Model window, row and column"></select><button class="next" aria-label="Next window">→</button></div>
+<div class="groupname"></div></div>
+<figure><div class="view"><canvas class="map" tabindex="0" role="img"></canvas></div><figcaption></figcaption></figure>
+<section class="info"><div class="line"><h3></h3><span class="hint"></span></div>
+<div class="mini"></div>
+<div class="box" aria-live="polite"><div class="line"><b class="method"></b><span class="big"></span></div>
+<p class="extent"></p><p class="datum"></p></div>
+<form class="jump"><label>Row<input type="number" min="0" step="1" required name="row" inputmode="numeric"></label><label>Column<input min="0" step="1" required type="number" name="column" inputmode="numeric"></label><button>Find UV</button></form>
+<div class="message" role="status"></div>
+<div class="command"><code tabindex="0"></code><button class="copy">Copy</button></div></section>
+</section>
+</template>
+<script>
+"use strict";
+const data=/*MAPS*/{};
+const $=id=>document.getElementById(id),methods=Object.keys(data.names),address=data.addresses;
+const meanings={
+ previous:"Previous 9.362 µm reconstruction, sampled on its original grid.",
+ unchanged:"December CT sampled at the earlier coordinates, with no correction.",
+ axial:"December CT with a constant XY shift and linear correction along Z.",
+ affine:"December CT with a fitted three-dimensional affine transformation.",
+ smooth:"December CT sampled with a smooth displacement fitted to CT landmarks.",
+ opposite:"Smooth transfer with the depth direction negated before sampling."
+};
+const colors=[[17,30,49],[29,63,86],[30,103,119],[37,143,144],[94,179,155],[189,212,136],[255,227,128],[255,247,202]];
+const states=[];
+let method="smooth",group="both",zoom=1;
+const sigmoid=x=>1/(1+Math.exp(-x));
+function color(x){
+ const t=sigmoid(x)*(colors.length-1),i=Math.min(Math.floor(t),colors.length-2);
+ return "rgb("+colors[i].map((v,k)=>Math.round(v+(colors[i+1][k]-v)*(t-i))).join(",")+")"
+}
+function decode(encoded){
+ const s=atob(encoded),b=Uint8Array.from(s,c=>c.charCodeAt(0)),v=new DataView(b.buffer);
+ return Float32Array.from({length:s.length/4},(_,i)=>v.getFloat32(i*4,true))
+}
+function make(tag,text){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e}
+function mark(button,active){button.setAttribute("aria-pressed",String(active))}
+function selectText(el){const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r)}
+function rect(ctx,x,y,w,h,size){
+ ctx.strokeStyle="#10212a";ctx.lineWidth=size*2;ctx.strokeRect(x,y,w,h);
+ ctx.strokeStyle="#ff8e46";ctx.lineWidth=size;ctx.strokeRect(x,y,w,h)
+}
+function at(canvas,event,nr,nc){
+ const r=canvas.getBoundingClientRect();
+ const cell=(p,n)=>Math.max(0,Math.min(n-1,Math.floor(p*n)));
+ return [cell((event.clientY-r.top)/r.height,nr),cell((event.clientX-r.left)/r.width,nc)]
+}
+function createSheet(panel){
+ const el=$("sheet").content.firstElementChild.cloneNode(true),get=s=>el.querySelector(s);
+ el.id="case-"+panel.case;$("scrolls").append(el);
+ const blocks=panel.blocks,idx=new Map(blocks.map((b,i)=>[b.join(","),i])),scores={};
+ for(const k of methods)scores[k]=decode(panel.scores[k]);
+ const area=get(".view"),map=get(".map"),select=get("select"),form=get("form");
+ get("h2").append(panel.sample+" ",make("span"," / "+panel.case));
+ map.setAttribute("aria-label",panel.sample+" detector map. Click a cell or use arrow keys.");
+ const state={panel,el,get,scores,i:0,r:1,c:1,ids:[],idx};
+ const message=t=>{get(".message").textContent=t};
+ const visible=i=>i!==undefined&&(group==="both"||(group==="validation")===(i<panel.nval));
+ const current=(m=method)=>scores[m][state.i*16+state.r*4+state.c];
+ const small={};
+ function renderMini(m){
+  const {canvas,btn,number}=small[m],ctx=canvas.getContext("2d");
+  mark(btn,method===m);number.textContent=current(m).toFixed(3);
+  btn.title=data.names[m]+" · logit "+current(m).toPrecision(9);
+  for(let i=0;i<16;i++){
+   ctx.fillStyle=color(scores[m][state.i*16+i]);ctx.fillRect((i%4)*50,Math.floor(i/4)*50,50,50)
+  }
+  rect(ctx,state.c*50+3,state.r*50+3,44,44,5)
+ }
+ function draw(center=false){
+  const {ids,lo,dim}=state;
+  const width=area.clientWidth;
+  const step=Math.max(3,Math.ceil(width*2/(dim[1]*4)));
+  const block=step*4;
+  const plotWidth=width*zoom;
+  const plotHeight=plotWidth*dim[0]/dim[1];
+  map.width=block*dim[1];map.height=block*dim[0];
+  map.style.width=plotWidth+"px";map.style.height=plotHeight+"px";
+  area.style.height=Math.ceil(width*dim[0]/dim[1])+"px";
+  const ctx=map.getContext("2d");
+  for(const id of ids){
+   const [r,c]=blocks[id],x=(c-lo[1])*block,y=(r-lo[0])*block;
+   for(let i=0;i<16;i++){
+    ctx.fillStyle=color(scores[method][16*id+i]);
+    ctx.fillRect(x+(i%4)*step,y+Math.floor(i/4)*step,step,step)
+   }
+   if($("borders").checked){ctx.strokeStyle="rgba(8,30,36,.5)";ctx.lineWidth=1;ctx.strokeRect(x+.5,y+.5,block-1,block-1)}
+  }
+  const [r,c]=blocks[state.i],x=(c-lo[1])*block,y=(r-lo[0])*block;
+  rect(ctx,x+1,y+1,block-2,block-2,Math.min(3,step/2));
+  ctx.strokeStyle="#fff";ctx.lineWidth=1.5;ctx.strokeRect(x+state.c*step+0.5,y+state.r*step+0.5,step-1,step-1);
+  if(center){
+   area.scrollTop=(r-lo[0]+.5)*plotHeight/dim[0]-area.clientHeight/2;
+   area.scrollLeft=(c-lo[1]+.5)*plotWidth/dim[1]-width/2
+  }
+ }
+ function update(center=false,clear=true){
+  if(clear)message("");select.value=state.i;
+  const [r,c]=blocks[state.i],rr=address[4*r+state.r],cc=address[4*c+state.c];
+  get(".groupname").textContent=state.i<panel.nval?"Validation":"Separate";
+  get("h3").textContent="Window "+r+", "+c;
+  get(".info .hint").textContent="Local cell "+state.r+", "+state.c;
+  get(".method").textContent=data.names[method]+" · raw logit";
+  get(".big").textContent=current().toPrecision(9);
+  get(".extent").textContent="UV rows "+rr[0]+"–"+rr[1]+" · columns "+cc[0]+"–"+cc[1];
+  get(".datum").textContent="Cell center (row, column) · "+rr[2]+", "+cc[2];
+  form.elements.row.value=rr[2];form.elements.column.value=cc[2];
+  get("code").textContent="python ink_patch.py "+panel.case+" "+rr[2]+" "+cc[2]+" patch-"+panel.case+"-"+rr[2]+"-"+cc[2]+"-"+method+" --view "+method+" --published";
+  get(".copy").textContent="Copy";
+  for(const m of methods)renderMini(m);
+  draw(center)
+ }
+ function filter(){
+  state.ids=blocks.map((_,i)=>i).filter(visible);
+  const ids=state.ids,coords=ids.map(i=>blocks[i]);
+  state.lo=[0,1].map(k=>Math.min(...coords.map(b=>b[k])));
+  state.dim=[0,1].map(k=>Math.max(...coords.map(b=>b[k]))-state.lo[k]+1);
+  if(!visible(state.i))state.i=ids[0];
+  select.replaceChildren(...ids.map((id,i)=>new Option((i+1)+" / "+ids.length+" · "+blocks[id].join(", "),id)));
+  get(".cluster").textContent=ids.length+" windows · "+(16*ids.length).toLocaleString("en-US")+" cells";
+  const [a,b]=state.lo,[h,w]=state.dim;
+  get("figcaption").textContent="Window rows "+a+"–"+(a+h-1)+" · columns "+b+"–"+(b+w-1)+". Orange outlines the selection.";
+  update(true)
+ }
+ function choose(br,bc,r,c,center){
+  const id=idx.get(br+","+bc);
+  if(!visible(id)){
+   message(id===undefined?"No scored window at that location.":"That window is hidden by the group filter.");
+   return false
+  }
+  state.i=id;state.r=r;state.c=c;update(center);return true
+ }
+ function shift(n){
+  const ids=state.ids;state.i=ids[(ids.indexOf(state.i)+n+ids.length)%ids.length];update(true)
+ }
+ map.onclick=e=>{
+  const [r,c]=at(map,e,state.dim[0]*4,state.dim[1]*4);
+  choose(state.lo[0]+(r>>2),state.lo[1]+(c>>2),r%4,c%4,false)
+ };
+ map.onkeydown=e=>{
+  const step={ArrowLeft:[0,-1],ArrowRight:[0,1],ArrowUp:[-1,0],ArrowDown:[1,0]}[e.key];
+  if(!step)return;e.preventDefault();
+  const [r,c]=blocks[state.i],u=4*r+state.r+step[0],v=4*c+state.c+step[1];
+  choose(u>>2,v>>2,u%4,v%4,true)
+ };
+ get(".prev").onclick=()=>shift(-1);get(".next").onclick=()=>shift(1);
+ select.onchange=()=>{state.i=Number(select.value);update(true)};
+ form.onsubmit=e=>{
+  e.preventDefault();
+  const vals=[form.elements.row,form.elements.column].map(x=>Number(x.value));
+  const [r,c]=vals.map(v=>Math.floor((2*v+1)*9596/(2*16*7910)));
+  if(!vals.every(v=>Number.isSafeInteger(v)&&v>=0&&v<=10000)){message("Use nonnegative integer UV coordinates inside this scroll.");return}
+  if(choose(Math.floor(r/4),Math.floor(c/4),r%4,c%4,true))message("Located pooled pixel "+vals.join(", ")+". The command uses its cell center.")
+ };
+ get(".copy").onclick=async()=>{
+  const code=get("code"),cmd=code.textContent;
+  try{await navigator.clipboard.writeText(cmd);if(cmd===code.textContent)get(".copy").textContent="Copied"}
+  catch{selectText(code);message("Command selected. Use your device’s Copy action.")}
+ };
+ for(const k of methods){
+  const btn=make("button"),canvas=make("canvas"),number=make("b");
+  canvas.width=canvas.height=200;canvas.setAttribute("aria-hidden","true");
+  btn.append(make("span",data.names[k]),canvas,number);
+  btn.onclick=e=>{
+   if(e.target===canvas){[state.r,state.c]=at(canvas,e,4,4)}
+   change(k)
+  };
+  get(".mini").append(btn);small[k]={btn,canvas,number}
+ }
+ Object.assign(state,{filter,update,draw,current,select,area,map});
+ return state
+}
+function change(k){
+ method=k;
+ for(const name of methods)mark($("method-"+name),name===method);
+ $("meaning").textContent=meanings[k];
+ for(const s of states)s.update()
+}
+function filter(k){
+ group=k;
+ for(const id of ["both","validation","separate"])mark($(id),group===id);
+ for(const s of states)s.filter()
+}
+function magnify(z){
+ zoom=Math.max(1,Math.min(8,z));
+ $("out").disabled=zoom===1;$("in").disabled=zoom===8;
+ $("zoom").textContent=zoom===1?"Fit":zoom+"× · Fit";
+ for(const s of states)s.draw(true)
+}
+function start(){
+ $("ramp").style.background="linear-gradient(to right,"+colors.map(c=>"rgb("+c.join(",")+")").join(",")+")";
+ for(const k of methods){
+  const b=make("button",data.names[k]);b.id="method-"+k;
+  b.onclick=()=>change(k);$("methods").append(b)
+ }
+ for(const k of ["both","validation","separate"])$(k).onclick=()=>filter(k);
+ for(const p of data.panels)states.push(createSheet(p));
+ $("out").onclick=()=>magnify(zoom/2);$("zoom").onclick=()=>magnify(1);$("in").onclick=()=>magnify(zoom*2);
+ $("borders").onchange=()=>states.forEach(s=>s.draw());
+ filter("both");change("smooth");magnify(1);
+ window.addEventListener("resize",()=>magnify(zoom));
+ document.body.dataset.loaded="yes"
+}
+try{start()}catch(e){$("status").textContent="Unable to display embedded maps. "+e.message;document.body.dataset.loaded="error";throw e}
+</script></body></html>

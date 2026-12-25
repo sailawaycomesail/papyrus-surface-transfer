@@ -1,5 +1,11 @@
 # Release history
 
+## [2.5.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.5.0) · 25 December 2026
+
+- Added [two ready-to-open CT patches](EARLIER.md), a coordinate lookup for each sample and a command that exports matched stacks from either scroll. The [offline viewer](results/earlier/review.html) links all 41,088 raw scores to their windows and pooled UV coordinates.
+- Tested a December 2024 TimeSformer on 428 windows in six conditions. The weights predate the catalogued acquisitions on both scrolls. Smooth transfer improved median CT correlation in all four groups. Ink average precision rose in the PHerc0814 validation region and fell in the other three groups.
+- Added [replay instructions](EARLIER_METHODS.md), checks against the upstream implementation, controlled normal reversal and a full list of excluded windows. Preserved every earlier study and tag.
+
 ## [2.4.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.4.0) · 25 December 2026
 
 - Added the [PHerc0814 46527 grid and offline CT viewer](REPLICA.md) for a second physical scroll. All 24 separate survey patches improved over unchanged coordinates.
