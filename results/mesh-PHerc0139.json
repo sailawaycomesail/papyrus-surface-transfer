@@ -1,0 +1,1310 @@
+{
+  "attribution": "Vesuvius Challenge public segment grids, transformed to the named reconstruction.",
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "sample": "PHerc0139",
+  "old_id": "20250728140407",
+  "new_id": "20261223220525",
+  "matrix": [
+    [
+      1.0001722362528827,
+      4.805873179338579e-05,
+      9.193529337709988e-05,
+      -0.9861209273864301
+    ],
+    [
+      -1.7993301116805097e-05,
+      0.9998878219648882,
+      -5.836547245938511e-05,
+      2.9007848057298444
+    ],
+    [
+      -0.00014694808440657506,
+      4.774061284993411e-06,
+      1.002628807756851,
+      -1.149069087990517
+    ]
+  ],
+  "target_shape_zyx": [
+    20975,
+    6624,
+    6624
+  ],
+  "source_shape_zyx": [
+    20974,
+    6621,
+    6621
+  ],
+  "n_grids": 38,
+  "n_source_vertices": 4210060,
+  "n_mapped_vertices": 4210060,
+  "n_outside": 0,
+  "n_holes": 663996,
+  "n_outside_source": 0,
+  "n_outside_target_only": 0,
+  "n_below_fit_z": 159391,
+  "n_above_fit_z": 0,
+  "n_outside_fit_hull": 261636,
+  "source_fit_z_range": [
+    2207.5,
+    19679.5
+  ],
+  "fraction_outside_fit_z": 0.03785955544576562,
+  "fraction_outside_fit_hull": 0.06214543260666119,
+  "max_inverse_roundtrip_voxels": 0.0005836033075552753,
+  "grids": [
+    {
+      "segment": "20250108000000",
+      "source": "PHerc0139/segments/20250108000000-w025_2025010863/mesh/20250108000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20250108000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        354,
+        331
+      ],
+      "n_source_vertices": 97807,
+      "n_mapped_vertices": 97807,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 19367,
+      "max_inverse_roundtrip_voxels": 0.0005452945057959694,
+      "bbox": [
+        [
+          1922.6356201171875,
+          2327.884521484375,
+          1535.6864013671875
+        ],
+        [
+          4229.4814453125,
+          4463.154296875,
+          8237.26171875
+        ]
+      ],
+      "n_below_fit_z": 7503,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.07671230075556965,
+      "n_outside_fit_hull": 7876,
+      "fraction_outside_fit_hull": 0.08052593372662488
+    },
+    {
+      "segment": "20250108000001",
+      "source": "PHerc0139/segments/20250108000001-w026_2025010854/mesh/20250108000001-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20250108000001-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        362,
+        356
+      ],
+      "n_source_vertices": 111436,
+      "n_mapped_vertices": 111436,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 17436,
+      "max_inverse_roundtrip_voxels": 0.0005388944910944853,
+      "bbox": [
+        [
+          1906.6785888671875,
+          2255.80615234375,
+          1576.41259765625
+        ],
+        [
+          4240.14599609375,
+          4492.6767578125,
+          8531.97265625
+        ]
+      ],
+      "n_below_fit_z": 8223,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.07379123443052514,
+      "n_outside_fit_hull": 8653,
+      "fraction_outside_fit_hull": 0.07764995154169209
+    },
+    {
+      "segment": "20250108000002",
+      "source": "PHerc0139/segments/20250108000002-w027_2025010845/mesh/20250108000002-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20250108000002-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        356,
+        355
+      ],
+      "n_source_vertices": 107318,
+      "n_mapped_vertices": 107318,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 19062,
+      "max_inverse_roundtrip_voxels": 0.0005516390421779395,
+      "bbox": [
+        [
+          1890.516357421875,
+          2266.28662109375,
+          1605.6939697265625
+        ],
+        [
+          4268.06005859375,
+          4501.2607421875,
+          8512.3046875
+        ]
+      ],
+      "n_below_fit_z": 7062,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.06580443168899905,
+      "n_outside_fit_hull": 7534,
+      "fraction_outside_fit_hull": 0.0702025755232114
+    },
+    {
+      "segment": "20250108000003",
+      "source": "PHerc0139/segments/20250108000003-w028_2025010836/mesh/20250108000003-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20250108000003-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        353,
+        358
+      ],
+      "n_source_vertices": 107710,
+      "n_mapped_vertices": 107710,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 18664,
+      "max_inverse_roundtrip_voxels": 0.0005373343865064886,
+      "bbox": [
+        [
+          1870.3997802734375,
+          2261.445068359375,
+          1635.578369140625
+        ],
+        [
+          4283.80078125,
+          4512.33544921875,
+          8485.810546875
+        ]
+      ],
+      "n_below_fit_z": 6481,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.06017082907808003,
+      "n_outside_fit_hull": 7048,
+      "fraction_outside_fit_hull": 0.06543496425587225
+    },
+    {
+      "segment": "20250108000004",
+      "source": "PHerc0139/segments/20250108000004-w029_2025010827/mesh/20250108000004-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20250108000004-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        351,
+        361
+      ],
+      "n_source_vertices": 107846,
+      "n_mapped_vertices": 107846,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 18865,
+      "max_inverse_roundtrip_voxels": 0.0005358849501177394,
+      "bbox": [
+        [
+          1841.017578125,
+          2232.517333984375,
+          1675.2232666015625
+        ],
+        [
+          4298.7685546875,
+          4536.19775390625,
+          8475.775390625
+        ]
+      ],
+      "n_below_fit_z": 6046,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.05606142091500844,
+      "n_outside_fit_hull": 6655,
+      "fraction_outside_fit_hull": 0.06170836192348349
+    },
+    {
+      "segment": "20250108000005",
+      "source": "PHerc0139/segments/20250108000005-w030_2025010818/mesh/20250108000005-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20250108000005-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        347,
+        363
+      ],
+      "n_source_vertices": 108164,
+      "n_mapped_vertices": 108164,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 17797,
+      "max_inverse_roundtrip_voxels": 0.0005492309745946136,
+      "bbox": [
+        [
+          1828.976806640625,
+          2220.879150390625,
+          1711.7353515625
+        ],
+        [
+          4325.43310546875,
+          4550.80859375,
+          8481.24609375
+        ]
+      ],
+      "n_below_fit_z": 5673,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.05244813431455937,
+      "n_outside_fit_hull": 6331,
+      "fraction_outside_fit_hull": 0.05853148922007322
+    },
+    {
+      "segment": "20250223000000",
+      "source": "PHerc0139/segments/20250223000000-w059_2025022312/mesh/20250223000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20250223000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        351,
+        487
+      ],
+      "n_source_vertices": 148432,
+      "n_mapped_vertices": 148432,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 22505,
+      "max_inverse_roundtrip_voxels": 0.00040627591660471216,
+      "bbox": [
+        [
+          1306.2171630859375,
+          1678.2919921875,
+          1516.545654296875
+        ],
+        [
+          4862.5390625,
+          5035.32958984375,
+          8161.51171875
+        ]
+      ],
+      "n_below_fit_z": 10518,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.07086073083971112,
+      "n_outside_fit_hull": 24944,
+      "fraction_outside_fit_hull": 0.16805001616902016
+    },
+    {
+      "segment": "20250831000000",
+      "source": "PHerc0139/segments/20250831000000-w040_2025083102/mesh/20250831000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20250831000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        311,
+        388
+      ],
+      "n_source_vertices": 104980,
+      "n_mapped_vertices": 104980,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 15688,
+      "max_inverse_roundtrip_voxels": 0.0004999139416890068,
+      "bbox": [
+        [
+          1671.4429931640625,
+          2140.1171875,
+          2529.109619140625
+        ],
+        [
+          4555.47021484375,
+          4684.8515625,
+          8307.3154296875
+        ]
+      ],
+      "n_below_fit_z": 0,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.0,
+      "n_outside_fit_hull": 132,
+      "fraction_outside_fit_hull": 0.0012573823585444847
+    },
+    {
+      "segment": "20251226000000",
+      "source": "PHerc0139/segments/20251226000000-w055_2025122611/mesh/20251226000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20251226000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        375,
+        507
+      ],
+      "n_source_vertices": 163091,
+      "n_mapped_vertices": 163091,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 27034,
+      "max_inverse_roundtrip_voxels": 0.0005577913290615725,
+      "bbox": [
+        [
+          1344.5552978515625,
+          1787.69921875,
+          1727.8140869140625
+        ],
+        [
+          4797.08056640625,
+          5012.80419921875,
+          8544.1025390625
+        ]
+      ],
+      "n_below_fit_z": 7539,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.04622572674151241,
+      "n_outside_fit_hull": 19215,
+      "fraction_outside_fit_hull": 0.1178176600793422
+    },
+    {
+      "segment": "20260108000000",
+      "source": "PHerc0139/segments/20260108000000-w041_2026010816/mesh/20260108000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260108000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        301,
+        390
+      ],
+      "n_source_vertices": 103619,
+      "n_mapped_vertices": 103619,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 13771,
+      "max_inverse_roundtrip_voxels": 0.0005033480103737883,
+      "bbox": [
+        [
+          1639.2633056640625,
+          2127.643310546875,
+          2577.75927734375
+        ],
+        [
+          4575.73583984375,
+          4682.6552734375,
+          8233.869140625
+        ]
+      ],
+      "n_below_fit_z": 0,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.0,
+      "n_outside_fit_hull": 62,
+      "fraction_outside_fit_hull": 0.0005983458632104151
+    },
+    {
+      "segment": "20260112000000",
+      "source": "PHerc0139/segments/20260112000000-w043_2026011217/mesh/20260112000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260112000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        297,
+        395
+      ],
+      "n_source_vertices": 104559,
+      "n_mapped_vertices": 104559,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 12756,
+      "max_inverse_roundtrip_voxels": 0.00048535998750719867,
+      "bbox": [
+        [
+          1628.0682373046875,
+          2114.30126953125,
+          2631.4326171875
+        ],
+        [
+          4607.59326171875,
+          4718.82568359375,
+          8221.5888671875
+        ]
+      ],
+      "n_below_fit_z": 0,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.0,
+      "n_outside_fit_hull": 9,
+      "fraction_outside_fit_hull": 8.607580409146989e-05
+    },
+    {
+      "segment": "20260115000000",
+      "source": "PHerc0139/segments/20260115000000-w044_2026011522/mesh/20260115000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260115000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        294,
+        397
+      ],
+      "n_source_vertices": 104730,
+      "n_mapped_vertices": 104730,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 11988,
+      "max_inverse_roundtrip_voxels": 0.0004093055306021732,
+      "bbox": [
+        [
+          1593.531982421875,
+          2102.824951171875,
+          2660.116943359375
+        ],
+        [
+          4617.07763671875,
+          4729.416015625,
+          8188.2041015625
+        ]
+      ],
+      "n_below_fit_z": 0,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.0,
+      "n_outside_fit_hull": 0,
+      "fraction_outside_fit_hull": 0.0
+    },
+    {
+      "segment": "20260115000001",
+      "source": "PHerc0139/segments/20260115000001-w056_2026011514/mesh/20260115000001-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260115000001-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        349,
+        474
+      ],
+      "n_source_vertices": 145447,
+      "n_mapped_vertices": 145447,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 19979,
+      "max_inverse_roundtrip_voxels": 0.0005612669445322304,
+      "bbox": [
+        [
+          1334.247314453125,
+          1777.4913330078125,
+          1758.628662109375
+        ],
+        [
+          4810.6474609375,
+          5013.78662109375,
+          8462.5234375
+        ]
+      ],
+      "n_below_fit_z": 6658,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.045776124636465514,
+      "n_outside_fit_hull": 17603,
+      "fraction_outside_fit_hull": 0.12102690327060717
+    },
+    {
+      "segment": "20260126000000",
+      "source": "PHerc0139/segments/20260126000000-w045_2026012619/mesh/20260126000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260126000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        291,
+        401
+      ],
+      "n_source_vertices": 104044,
+      "n_mapped_vertices": 104044,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 12647,
+      "max_inverse_roundtrip_voxels": 0.00041091461696149786,
+      "bbox": [
+        [
+          1588.43408203125,
+          2093.385498046875,
+          2718.392822265625
+        ],
+        [
+          4660.935546875,
+          4750.18505859375,
+          8171.41748046875
+        ]
+      ],
+      "n_below_fit_z": 0,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.0,
+      "n_outside_fit_hull": 0,
+      "fraction_outside_fit_hull": 0.0
+    },
+    {
+      "segment": "20260127000000",
+      "source": "PHerc0139/segments/20260127000000-w057_2026012713/mesh/20260127000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260127000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        369,
+        476
+      ],
+      "n_source_vertices": 154927,
+      "n_mapped_vertices": 154927,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 20717,
+      "max_inverse_roundtrip_voxels": 0.0005582624103856599,
+      "bbox": [
+        [
+          1326.9544677734375,
+          1700.757080078125,
+          1434.296875
+        ],
+        [
+          4823.67236328125,
+          5022.9697265625,
+          8447.9765625
+        ]
+      ],
+      "n_below_fit_z": 13188,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.08512396160772492,
+      "n_outside_fit_hull": 25734,
+      "fraction_outside_fit_hull": 0.16610403609441865
+    },
+    {
+      "segment": "20260130000000",
+      "source": "PHerc0139/segments/20260130000000-w031_2026013019/mesh/20260130000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260130000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        344,
+        365
+      ],
+      "n_source_vertices": 108504,
+      "n_mapped_vertices": 108504,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 17056,
+      "max_inverse_roundtrip_voxels": 0.0005538438057968718,
+      "bbox": [
+        [
+          1807.1649169921875,
+          2212.97265625,
+          1729.3094482421875
+        ],
+        [
+          4347.03759765625,
+          4563.7158203125,
+          8460.880859375
+        ]
+      ],
+      "n_below_fit_z": 5219,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.04809960923099609,
+      "n_outside_fit_hull": 5942,
+      "fraction_outside_fit_hull": 0.05476295804762958
+    },
+    {
+      "segment": "20260203000000",
+      "source": "PHerc0139/segments/20260203000000-w032_2026020303/mesh/20260203000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260203000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        345,
+        370
+      ],
+      "n_source_vertices": 110535,
+      "n_mapped_vertices": 110535,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 17115,
+      "max_inverse_roundtrip_voxels": 0.0005382677219422078,
+      "bbox": [
+        [
+          1789.97119140625,
+          2198.50830078125,
+          1729.68505859375
+        ],
+        [
+          4378.1884765625,
+          4580.64013671875,
+          8465.4853515625
+        ]
+      ],
+      "n_below_fit_z": 5171,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.04678156240104944,
+      "n_outside_fit_hull": 5951,
+      "fraction_outside_fit_hull": 0.053838150811960014
+    },
+    {
+      "segment": "20260206000000",
+      "source": "PHerc0139/segments/20260206000000-w042_2026020613/mesh/20260206000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260206000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        291,
+        383
+      ],
+      "n_source_vertices": 99050,
+      "n_mapped_vertices": 99050,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 12403,
+      "max_inverse_roundtrip_voxels": 0.00041142175165538906,
+      "bbox": [
+        [
+          1670.7862548828125,
+          2149.240234375,
+          2670.6455078125
+        ],
+        [
+          4582.3837890625,
+          4686.72119140625,
+          8197.6416015625
+        ]
+      ],
+      "n_below_fit_z": 0,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.0,
+      "n_outside_fit_hull": 0,
+      "fraction_outside_fit_hull": 0.0
+    },
+    {
+      "segment": "20260206000001",
+      "source": "PHerc0139/segments/20260206000001-w047_2026020613/mesh/20260206000001-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260206000001-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        284,
+        410
+      ],
+      "n_source_vertices": 103731,
+      "n_mapped_vertices": 103731,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 12709,
+      "max_inverse_roundtrip_voxels": 0.0004063445538681991,
+      "bbox": [
+        [
+          1557.824951171875,
+          2061.96533203125,
+          2799.409423828125
+        ],
+        [
+          4711.125,
+          4777.13427734375,
+          8134.9697265625
+        ]
+      ],
+      "n_below_fit_z": 0,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.0,
+      "n_outside_fit_hull": 0,
+      "fraction_outside_fit_hull": 0.0
+    },
+    {
+      "segment": "20260206000002",
+      "source": "PHerc0139/segments/20260206000002-w054_2026020617/mesh/20260206000002-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260206000002-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        372,
+        542
+      ],
+      "n_source_vertices": 170876,
+      "n_mapped_vertices": 170876,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 30748,
+      "max_inverse_roundtrip_voxels": 0.000555627845719781,
+      "bbox": [
+        [
+          1360.9794921875,
+          1805.8658447265625,
+          1765.173583984375
+        ],
+        [
+          4780.94677734375,
+          4984.13134765625,
+          8489.529296875
+        ]
+      ],
+      "n_below_fit_z": 6940,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.0406142465881692,
+      "n_outside_fit_hull": 17060,
+      "fraction_outside_fit_hull": 0.09983847936515368
+    },
+    {
+      "segment": "20260210000000",
+      "source": "PHerc0139/segments/20260210000000-w058_2026021020/mesh/20260210000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260210000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        365,
+        480
+      ],
+      "n_source_vertices": 152261,
+      "n_mapped_vertices": 152261,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 22939,
+      "max_inverse_roundtrip_voxels": 0.0005598257593617137,
+      "bbox": [
+        [
+          1315.64794921875,
+          1679.2698974609375,
+          1476.8260498046875
+        ],
+        [
+          4837.13427734375,
+          5043.86572265625,
+          8397.8017578125
+        ]
+      ],
+      "n_below_fit_z": 11409,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.07493054688987988,
+      "n_outside_fit_hull": 24420,
+      "fraction_outside_fit_hull": 0.16038250110008473
+    },
+    {
+      "segment": "20260215000000",
+      "source": "PHerc0139/segments/20260215000000-w024_2026021572/mesh/20260215000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260215000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        345,
+        322
+      ],
+      "n_source_vertices": 92317,
+      "n_mapped_vertices": 92317,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 18773,
+      "max_inverse_roundtrip_voxels": 0.0003601460319878679,
+      "bbox": [
+        [
+          1946.064453125,
+          2367.28857421875,
+          1596.1910400390625
+        ],
+        [
+          4189.67724609375,
+          4444.0263671875,
+          8192.134765625
+        ]
+      ],
+      "n_below_fit_z": 6410,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.06943466533791176,
+      "n_outside_fit_hull": 6719,
+      "fraction_outside_fit_hull": 0.07278182783236024
+    },
+    {
+      "segment": "20260219000000",
+      "source": "PHerc0139/segments/20260219000000-w033_2026021913/mesh/20260219000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260219000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        345,
+        373
+      ],
+      "n_source_vertices": 112113,
+      "n_mapped_vertices": 112113,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 16572,
+      "max_inverse_roundtrip_voxels": 0.00054479790878284,
+      "bbox": [
+        [
+          1769.7601318359375,
+          2186.95556640625,
+          1750.2294921875
+        ],
+        [
+          4383.91357421875,
+          4604.78271484375,
+          8443.853515625
+        ]
+      ],
+      "n_below_fit_z": 5279,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.04708642173521358,
+      "n_outside_fit_hull": 6113,
+      "fraction_outside_fit_hull": 0.054525344964455505
+    },
+    {
+      "segment": "20260219000001",
+      "source": "PHerc0139/segments/20260219000001-w048_2026021912/mesh/20260219000001-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260219000001-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        278,
+        414
+      ],
+      "n_source_vertices": 103596,
+      "n_mapped_vertices": 103596,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 11496,
+      "max_inverse_roundtrip_voxels": 0.0004053108583055394,
+      "bbox": [
+        [
+          1559.43994140625,
+          2046.332763671875,
+          2856.982421875
+        ],
+        [
+          4720.5595703125,
+          4799.7578125,
+          8105.03369140625
+        ]
+      ],
+      "n_below_fit_z": 0,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.0,
+      "n_outside_fit_hull": 22,
+      "fraction_outside_fit_hull": 0.000212363411714738
+    },
+    {
+      "segment": "20260220000000",
+      "source": "PHerc0139/segments/20260220000000-w053_2026022021/mesh/20260220000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260220000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        362,
+        504
+      ],
+      "n_source_vertices": 158195,
+      "n_mapped_vertices": 158195,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 24253,
+      "max_inverse_roundtrip_voxels": 0.0005633164738531849,
+      "bbox": [
+        [
+          1374.4886474609375,
+          1827.291259765625,
+          1811.9866943359375
+        ],
+        [
+          4763.19873046875,
+          4965.5,
+          8433.091796875
+        ]
+      ],
+      "n_below_fit_z": 5924,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.037447454091469386,
+      "n_outside_fit_hull": 14257,
+      "fraction_outside_fit_hull": 0.09012294952432125
+    },
+    {
+      "segment": "20260227000000",
+      "source": "PHerc0139/segments/20260227000000-w052_2026022705/mesh/20260227000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260227000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        374,
+        475
+      ],
+      "n_source_vertices": 159516,
+      "n_mapped_vertices": 159516,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 18134,
+      "max_inverse_roundtrip_voxels": 0.0005836033075552753,
+      "bbox": [
+        [
+          1394.57666015625,
+          1762.75732421875,
+          1477.8609619140625
+        ],
+        [
+          4749.873046875,
+          4948.90185546875,
+          8426.6171875
+        ]
+      ],
+      "n_below_fit_z": 12482,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.0782492038416209,
+      "n_outside_fit_hull": 19633,
+      "fraction_outside_fit_hull": 0.12307856265202237
+    },
+    {
+      "segment": "20260302000000",
+      "source": "PHerc0139/segments/20260302000000-w039_2026030210/mesh/20260302000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260302000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        416,
+        375
+      ],
+      "n_source_vertices": 99510,
+      "n_mapped_vertices": 99510,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 56490,
+      "max_inverse_roundtrip_voxels": 0.0005022125373027946,
+      "bbox": [
+        [
+          1706.2177734375,
+          2199.99267578125,
+          1705.877197265625
+        ],
+        [
+          5251.66455078125,
+          5287.58056640625,
+          8269.048828125
+        ]
+      ],
+      "n_below_fit_z": 158,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.0015877801226007436,
+      "n_outside_fit_hull": 515,
+      "fraction_outside_fit_hull": 0.005175359260375842
+    },
+    {
+      "segment": "20260302000001",
+      "source": "PHerc0139/segments/20260302000001-w050_2026030220/mesh/20260302000001-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260302000001-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        258,
+        189
+      ],
+      "n_source_vertices": 43682,
+      "n_mapped_vertices": 43682,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 5080,
+      "max_inverse_roundtrip_voxels": 0.00036033856727668524,
+      "bbox": [
+        [
+          1469.680908203125,
+          2235.312255859375,
+          3002.247314453125
+        ],
+        [
+          3312.47900390625,
+          4730.80078125,
+          7943.72900390625
+        ]
+      ],
+      "n_below_fit_z": 0,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.0,
+      "n_outside_fit_hull": 0,
+      "fraction_outside_fit_hull": 0.0
+    },
+    {
+      "segment": "20260303000000",
+      "source": "PHerc0139/segments/20260303000000-w034_2026030317/mesh/20260303000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260303000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        342,
+        375
+      ],
+      "n_source_vertices": 111701,
+      "n_mapped_vertices": 111701,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 16549,
+      "max_inverse_roundtrip_voxels": 0.0005415786352822906,
+      "bbox": [
+        [
+          1764.16015625,
+          2183.454345703125,
+          1785.5740966796875
+        ],
+        [
+          4401.611328125,
+          4626.60595703125,
+          8441.642578125
+        ]
+      ],
+      "n_below_fit_z": 4557,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.04079641184949105,
+      "n_outside_fit_hull": 5447,
+      "fraction_outside_fit_hull": 0.04876411133293346
+    },
+    {
+      "segment": "20260306000000",
+      "source": "PHerc0139/segments/20260306000000-w038_2026030608/mesh/20260306000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260306000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        301,
+        362
+      ],
+      "n_source_vertices": 94194,
+      "n_mapped_vertices": 94194,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 14768,
+      "max_inverse_roundtrip_voxels": 0.0004889638011720168,
+      "bbox": [
+        [
+          1723.404541015625,
+          2222.28564453125,
+          2632.128662109375
+        ],
+        [
+          4497.7490234375,
+          4618.357421875,
+          8239.4033203125
+        ]
+      ],
+      "n_below_fit_z": 0,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.0,
+      "n_outside_fit_hull": 0,
+      "fraction_outside_fit_hull": 0.0
+    },
+    {
+      "segment": "20260306000001",
+      "source": "PHerc0139/segments/20260306000001-w051_2026030600/mesh/20260306000001-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260306000001-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        368,
+        467
+      ],
+      "n_source_vertices": 156361,
+      "n_mapped_vertices": 156361,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 15495,
+      "max_inverse_roundtrip_voxels": 0.0005500711238678602,
+      "bbox": [
+        [
+          1400.9547119140625,
+          1784.9228515625,
+          1524.1632080078125
+        ],
+        [
+          4740.37060546875,
+          4917.39404296875,
+          8404.3974609375
+        ]
+      ],
+      "n_below_fit_z": 11407,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.07295297420712325,
+      "n_outside_fit_hull": 17867,
+      "fraction_outside_fit_hull": 0.1142676242797117
+    },
+    {
+      "segment": "20260310000000",
+      "source": "PHerc0139/segments/20260310000000-w037_2026031015/mesh/20260310000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260310000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        298,
+        350
+      ],
+      "n_source_vertices": 89514,
+      "n_mapped_vertices": 89514,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 14786,
+      "max_inverse_roundtrip_voxels": 0.00039930211776363346,
+      "bbox": [
+        [
+          1745.73291015625,
+          2241.513427734375,
+          2688.413818359375
+        ],
+        [
+          4467.373046875,
+          4596.8701171875,
+          8195.52734375
+        ]
+      ],
+      "n_below_fit_z": 0,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.0,
+      "n_outside_fit_hull": 0,
+      "fraction_outside_fit_hull": 0.0
+    },
+    {
+      "segment": "20260311000000",
+      "source": "PHerc0139/segments/20260311000000-w023_202603112281/mesh/20260311000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260311000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        337,
+        310
+      ],
+      "n_source_vertices": 87408,
+      "n_mapped_vertices": 87408,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 17062,
+      "max_inverse_roundtrip_voxels": 0.0003626932485806569,
+      "bbox": [
+        [
+          1984.575439453125,
+          2403.848876953125,
+          1669.8282470703125
+        ],
+        [
+          4150.8310546875,
+          4422.47021484375,
+          8158.4345703125
+        ]
+      ],
+      "n_below_fit_z": 5544,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.06342668863261944,
+      "n_outside_fit_hull": 5774,
+      "fraction_outside_fit_hull": 0.06605802672524254
+    },
+    {
+      "segment": "20260316000000",
+      "source": "PHerc0139/segments/20260316000000-w036_2026031607/mesh/20260316000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260316000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        291,
+        339
+      ],
+      "n_source_vertices": 84160,
+      "n_mapped_vertices": 84160,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 14489,
+      "max_inverse_roundtrip_voxels": 0.0003891474780071837,
+      "bbox": [
+        [
+          1764.76953125,
+          2269.653076171875,
+          2766.162109375
+        ],
+        [
+          4460.80517578125,
+          4581.80078125,
+          8158.5732421875
+        ]
+      ],
+      "n_below_fit_z": 0,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.0,
+      "n_outside_fit_hull": 0,
+      "fraction_outside_fit_hull": 0.0
+    },
+    {
+      "segment": "20260317000000",
+      "source": "PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260317000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        283,
+        255
+      ],
+      "n_source_vertices": 60865,
+      "n_mapped_vertices": 60865,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 11300,
+      "max_inverse_roundtrip_voxels": 0.00037966859294703685,
+      "bbox": [
+        [
+          1785.4556884765625,
+          2288.72216796875,
+          2831.347412109375
+        ],
+        [
+          4421.9208984375,
+          4576.3330078125,
+          8100.31494140625
+        ]
+      ],
+      "n_below_fit_z": 0,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.0,
+      "n_outside_fit_hull": 0,
+      "fraction_outside_fit_hull": 0.0
+    },
+    {
+      "segment": "20260318000000",
+      "source": "PHerc0139/segments/20260318000000-w049_20260318/mesh/20260318000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260318000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        275,
+        457
+      ],
+      "n_source_vertices": 112939,
+      "n_mapped_vertices": 112939,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 12736,
+      "max_inverse_roundtrip_voxels": 0.00041768725359623865,
+      "bbox": [
+        [
+          1493.8795166015625,
+          2036.7662353515625,
+          2896.2861328125
+        ],
+        [
+          4726.46484375,
+          4816.6494140625,
+          8114.4580078125
+        ]
+      ],
+      "n_below_fit_z": 0,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.0,
+      "n_outside_fit_hull": 120,
+      "fraction_outside_fit_hull": 0.0010625204756549995
+    },
+    {
+      "segment": "20260325000000",
+      "source": "PHerc0139/segments/20260325000000-w046_20260325/mesh/20260325000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260325000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        291,
+        402
+      ],
+      "n_source_vertices": 104361,
+      "n_mapped_vertices": 104361,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 12621,
+      "max_inverse_roundtrip_voxels": 0.0004133108204755306,
+      "bbox": [
+        [
+          1589.0418701171875,
+          2093.342529296875,
+          2718.408935546875
+        ],
+        [
+          4660.70556640625,
+          4749.72607421875,
+          8171.45068359375
+        ]
+      ],
+      "n_below_fit_z": 0,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.0,
+      "n_outside_fit_hull": 0,
+      "fraction_outside_fit_hull": 0.0
+    },
+    {
+      "segment": "20260422000000",
+      "source": "PHerc0139/segments/20260422000000-title_2026042222_zmid_flatboi/mesh/20260422000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "output": "meshes/PHerc0139/20260422000000-on-20261223220525.tifxyz",
+      "shape_uv_rows_cols": [
+        87,
+        261
+      ],
+      "n_source_vertices": 20561,
+      "n_mapped_vertices": 20561,
+      "n_outside": 0,
+      "n_outside_source": 0,
+      "n_outside_target_only": 0,
+      "n_holes": 2146,
+      "max_inverse_roundtrip_voxels": 0.0005419587125292681,
+      "bbox": [
+        [
+          2779.2412109375,
+          2880.670654296875,
+          9129.5986328125
+        ],
+        [
+          4294.94189453125,
+          3918.81640625,
+          10838.9833984375
+        ]
+      ],
+      "n_below_fit_z": 0,
+      "n_above_fit_z": 0,
+      "fraction_outside_fit_z": 0.0,
+      "n_outside_fit_hull": 0,
+      "fraction_outside_fit_hull": 0.0
+    }
+  ]
+}

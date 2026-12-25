@@ -1,0 +1,973 @@
+{
+  "bits": {
+    "1": "retained",
+    "2": "in source fit hull",
+    "4": "source L5 nonzero",
+    "8": "target L5 nonzero"
+  },
+  "samples": [
+    {
+      "sample": "PHerc0139",
+      "old_id": "20250728140407",
+      "new_id": "20261223220525",
+      "counts": {
+        "retained": 4210060,
+        "inside_hull": 3948424,
+        "both_nonzero": 4201795,
+        "all_checks": 3942763
+      },
+      "grids": [
+        {
+          "segment": "20250108000000",
+          "grid": "meshes/PHerc0139/20250108000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20250108000000.png",
+          "retained": 97807,
+          "inside_hull": 89931,
+          "both_nonzero": 97801,
+          "all_checks": 89931
+        },
+        {
+          "segment": "20250108000001",
+          "grid": "meshes/PHerc0139/20250108000001-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20250108000001.png",
+          "retained": 111436,
+          "inside_hull": 102783,
+          "both_nonzero": 111435,
+          "all_checks": 102783
+        },
+        {
+          "segment": "20250108000002",
+          "grid": "meshes/PHerc0139/20250108000002-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20250108000002.png",
+          "retained": 107318,
+          "inside_hull": 99784,
+          "both_nonzero": 107318,
+          "all_checks": 99784
+        },
+        {
+          "segment": "20250108000003",
+          "grid": "meshes/PHerc0139/20250108000003-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20250108000003.png",
+          "retained": 107710,
+          "inside_hull": 100662,
+          "both_nonzero": 107710,
+          "all_checks": 100662
+        },
+        {
+          "segment": "20250108000004",
+          "grid": "meshes/PHerc0139/20250108000004-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20250108000004.png",
+          "retained": 107846,
+          "inside_hull": 101191,
+          "both_nonzero": 107846,
+          "all_checks": 101191
+        },
+        {
+          "segment": "20250108000005",
+          "grid": "meshes/PHerc0139/20250108000005-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20250108000005.png",
+          "retained": 108164,
+          "inside_hull": 101833,
+          "both_nonzero": 108164,
+          "all_checks": 101833
+        },
+        {
+          "segment": "20250223000000",
+          "grid": "meshes/PHerc0139/20250223000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20250223000000.png",
+          "retained": 148432,
+          "inside_hull": 123488,
+          "both_nonzero": 143916,
+          "all_checks": 119950
+        },
+        {
+          "segment": "20250831000000",
+          "grid": "meshes/PHerc0139/20250831000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20250831000000.png",
+          "retained": 104980,
+          "inside_hull": 104848,
+          "both_nonzero": 104980,
+          "all_checks": 104848
+        },
+        {
+          "segment": "20251226000000",
+          "grid": "meshes/PHerc0139/20251226000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20251226000000.png",
+          "retained": 163091,
+          "inside_hull": 143876,
+          "both_nonzero": 162973,
+          "all_checks": 143758
+        },
+        {
+          "segment": "20260108000000",
+          "grid": "meshes/PHerc0139/20260108000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260108000000.png",
+          "retained": 103619,
+          "inside_hull": 103557,
+          "both_nonzero": 103619,
+          "all_checks": 103557
+        },
+        {
+          "segment": "20260112000000",
+          "grid": "meshes/PHerc0139/20260112000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260112000000.png",
+          "retained": 104559,
+          "inside_hull": 104550,
+          "both_nonzero": 104559,
+          "all_checks": 104550
+        },
+        {
+          "segment": "20260115000000",
+          "grid": "meshes/PHerc0139/20260115000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260115000000.png",
+          "retained": 104730,
+          "inside_hull": 104730,
+          "both_nonzero": 104730,
+          "all_checks": 104730
+        },
+        {
+          "segment": "20260115000001",
+          "grid": "meshes/PHerc0139/20260115000001-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260115000001.png",
+          "retained": 145447,
+          "inside_hull": 127844,
+          "both_nonzero": 145268,
+          "all_checks": 127674
+        },
+        {
+          "segment": "20260126000000",
+          "grid": "meshes/PHerc0139/20260126000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260126000000.png",
+          "retained": 104044,
+          "inside_hull": 104044,
+          "both_nonzero": 104044,
+          "all_checks": 104044
+        },
+        {
+          "segment": "20260127000000",
+          "grid": "meshes/PHerc0139/20260127000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260127000000.png",
+          "retained": 154927,
+          "inside_hull": 129193,
+          "both_nonzero": 154059,
+          "all_checks": 128839
+        },
+        {
+          "segment": "20260130000000",
+          "grid": "meshes/PHerc0139/20260130000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260130000000.png",
+          "retained": 108504,
+          "inside_hull": 102562,
+          "both_nonzero": 108504,
+          "all_checks": 102562
+        },
+        {
+          "segment": "20260203000000",
+          "grid": "meshes/PHerc0139/20260203000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260203000000.png",
+          "retained": 110535,
+          "inside_hull": 104584,
+          "both_nonzero": 110535,
+          "all_checks": 104584
+        },
+        {
+          "segment": "20260206000000",
+          "grid": "meshes/PHerc0139/20260206000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260206000000.png",
+          "retained": 99050,
+          "inside_hull": 99050,
+          "both_nonzero": 99050,
+          "all_checks": 99050
+        },
+        {
+          "segment": "20260206000001",
+          "grid": "meshes/PHerc0139/20260206000001-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260206000001.png",
+          "retained": 103731,
+          "inside_hull": 103731,
+          "both_nonzero": 103731,
+          "all_checks": 103731
+        },
+        {
+          "segment": "20260206000002",
+          "grid": "meshes/PHerc0139/20260206000002-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260206000002.png",
+          "retained": 170876,
+          "inside_hull": 153816,
+          "both_nonzero": 170801,
+          "all_checks": 153754
+        },
+        {
+          "segment": "20260210000000",
+          "grid": "meshes/PHerc0139/20260210000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260210000000.png",
+          "retained": 152261,
+          "inside_hull": 127841,
+          "both_nonzero": 150349,
+          "all_checks": 126422
+        },
+        {
+          "segment": "20260215000000",
+          "grid": "meshes/PHerc0139/20260215000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260215000000.png",
+          "retained": 92317,
+          "inside_hull": 85598,
+          "both_nonzero": 92317,
+          "all_checks": 85598
+        },
+        {
+          "segment": "20260219000000",
+          "grid": "meshes/PHerc0139/20260219000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260219000000.png",
+          "retained": 112113,
+          "inside_hull": 106000,
+          "both_nonzero": 112113,
+          "all_checks": 106000
+        },
+        {
+          "segment": "20260219000001",
+          "grid": "meshes/PHerc0139/20260219000001-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260219000001.png",
+          "retained": 103596,
+          "inside_hull": 103574,
+          "both_nonzero": 103596,
+          "all_checks": 103574
+        },
+        {
+          "segment": "20260220000000",
+          "grid": "meshes/PHerc0139/20260220000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260220000000.png",
+          "retained": 158195,
+          "inside_hull": 143938,
+          "both_nonzero": 158195,
+          "all_checks": 143938
+        },
+        {
+          "segment": "20260227000000",
+          "grid": "meshes/PHerc0139/20260227000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260227000000.png",
+          "retained": 159516,
+          "inside_hull": 139883,
+          "both_nonzero": 159229,
+          "all_checks": 139883
+        },
+        {
+          "segment": "20260302000000",
+          "grid": "meshes/PHerc0139/20260302000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260302000000.png",
+          "retained": 99510,
+          "inside_hull": 98995,
+          "both_nonzero": 99229,
+          "all_checks": 98995
+        },
+        {
+          "segment": "20260302000001",
+          "grid": "meshes/PHerc0139/20260302000001-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260302000001.png",
+          "retained": 43682,
+          "inside_hull": 43682,
+          "both_nonzero": 43682,
+          "all_checks": 43682
+        },
+        {
+          "segment": "20260303000000",
+          "grid": "meshes/PHerc0139/20260303000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260303000000.png",
+          "retained": 111701,
+          "inside_hull": 106254,
+          "both_nonzero": 111701,
+          "all_checks": 106254
+        },
+        {
+          "segment": "20260306000000",
+          "grid": "meshes/PHerc0139/20260306000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260306000000.png",
+          "retained": 94194,
+          "inside_hull": 94194,
+          "both_nonzero": 94194,
+          "all_checks": 94194
+        },
+        {
+          "segment": "20260306000001",
+          "grid": "meshes/PHerc0139/20260306000001-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260306000001.png",
+          "retained": 156361,
+          "inside_hull": 138494,
+          "both_nonzero": 156339,
+          "all_checks": 138494
+        },
+        {
+          "segment": "20260310000000",
+          "grid": "meshes/PHerc0139/20260310000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260310000000.png",
+          "retained": 89514,
+          "inside_hull": 89514,
+          "both_nonzero": 89514,
+          "all_checks": 89514
+        },
+        {
+          "segment": "20260311000000",
+          "grid": "meshes/PHerc0139/20260311000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260311000000.png",
+          "retained": 87408,
+          "inside_hull": 81634,
+          "both_nonzero": 87408,
+          "all_checks": 81634
+        },
+        {
+          "segment": "20260316000000",
+          "grid": "meshes/PHerc0139/20260316000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260316000000.png",
+          "retained": 84160,
+          "inside_hull": 84160,
+          "both_nonzero": 84160,
+          "all_checks": 84160
+        },
+        {
+          "segment": "20260317000000",
+          "grid": "meshes/PHerc0139/20260317000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260317000000.png",
+          "retained": 60865,
+          "inside_hull": 60865,
+          "both_nonzero": 60865,
+          "all_checks": 60865
+        },
+        {
+          "segment": "20260318000000",
+          "grid": "meshes/PHerc0139/20260318000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260318000000.png",
+          "retained": 112939,
+          "inside_hull": 112819,
+          "both_nonzero": 112939,
+          "all_checks": 112819
+        },
+        {
+          "segment": "20260325000000",
+          "grid": "meshes/PHerc0139/20260325000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260325000000.png",
+          "retained": 104361,
+          "inside_hull": 104361,
+          "both_nonzero": 104361,
+          "all_checks": 104361
+        },
+        {
+          "segment": "20260422000000",
+          "grid": "meshes/PHerc0139/20260422000000-on-20261223220525.tifxyz",
+          "mask": "support/PHerc0139/20260422000000.png",
+          "retained": 20561,
+          "inside_hull": 20561,
+          "both_nonzero": 20561,
+          "all_checks": 20561
+        }
+      ],
+      "probe_checks": [
+        {
+          "segment": "20260311000000",
+          "row_col": [
+            186,
+            90
+          ],
+          "flags": 15,
+          "measurable": true
+        },
+        {
+          "segment": "20260422000000",
+          "row_col": [
+            82,
+            208
+          ],
+          "flags": 15,
+          "measurable": true
+        },
+        {
+          "segment": "20260210000000",
+          "row_col": [
+            9,
+            107
+          ],
+          "flags": 13,
+          "measurable": true
+        },
+        {
+          "segment": "20260127000000",
+          "row_col": [
+            350,
+            105
+          ],
+          "flags": 15,
+          "measurable": true
+        },
+        {
+          "segment": "20250223000000",
+          "row_col": [
+            62,
+            328
+          ],
+          "flags": 15,
+          "measurable": true
+        },
+        {
+          "segment": "20260115000001",
+          "row_col": [
+            333,
+            265
+          ],
+          "flags": 15,
+          "measurable": true
+        },
+        {
+          "segment": "20251226000000",
+          "row_col": [
+            298,
+            427
+          ],
+          "flags": 15,
+          "measurable": true
+        },
+        {
+          "segment": "20260306000001",
+          "row_col": [
+            108,
+            24
+          ],
+          "flags": 15,
+          "measurable": true
+        },
+        {
+          "segment": "20260220000000",
+          "row_col": [
+            85,
+            199
+          ],
+          "flags": 15,
+          "measurable": true
+        }
+      ]
+    },
+    {
+      "sample": "PHerc0814",
+      "old_id": "20250804134230",
+      "new_id": "20261223201937",
+      "counts": {
+        "retained": 1605619,
+        "inside_hull": 1524709,
+        "both_nonzero": 1604743,
+        "all_checks": 1524709
+      },
+      "grids": [
+        {
+          "segment": "20250925161630",
+          "grid": "meshes/PHerc0814/20250925161630-on-20261223201937.tifxyz",
+          "mask": "support/PHerc0814/20250925161630.png",
+          "retained": 90591,
+          "inside_hull": 85729,
+          "both_nonzero": 90564,
+          "all_checks": 85729
+        },
+        {
+          "segment": "20250925182632",
+          "grid": "meshes/PHerc0814/20250925182632-on-20261223201937.tifxyz",
+          "mask": "support/PHerc0814/20250925182632.png",
+          "retained": 94978,
+          "inside_hull": 91047,
+          "both_nonzero": 94968,
+          "all_checks": 91047
+        },
+        {
+          "segment": "20250925204843",
+          "grid": "meshes/PHerc0814/20250925204843-on-20261223201937.tifxyz",
+          "mask": "support/PHerc0814/20250925204843.png",
+          "retained": 133796,
+          "inside_hull": 117020,
+          "both_nonzero": 133555,
+          "all_checks": 117020
+        },
+        {
+          "segment": "20250925212701",
+          "grid": "meshes/PHerc0814/20250925212701-on-20261223201937.tifxyz",
+          "mask": "support/PHerc0814/20250925212701.png",
+          "retained": 33729,
+          "inside_hull": 32792,
+          "both_nonzero": 33725,
+          "all_checks": 32792
+        },
+        {
+          "segment": "20250925222237",
+          "grid": "meshes/PHerc0814/20250925222237-on-20261223201937.tifxyz",
+          "mask": "support/PHerc0814/20250925222237.png",
+          "retained": 51343,
+          "inside_hull": 51056,
+          "both_nonzero": 51343,
+          "all_checks": 51056
+        },
+        {
+          "segment": "20250926051122",
+          "grid": "meshes/PHerc0814/20250926051122-on-20261223201937.tifxyz",
+          "mask": "support/PHerc0814/20250926051122.png",
+          "retained": 236432,
+          "inside_hull": 224996,
+          "both_nonzero": 236300,
+          "all_checks": 224996
+        },
+        {
+          "segment": "20250926165636",
+          "grid": "meshes/PHerc0814/20250926165636-on-20261223201937.tifxyz",
+          "mask": "support/PHerc0814/20250926165636.png",
+          "retained": 124177,
+          "inside_hull": 107658,
+          "both_nonzero": 123935,
+          "all_checks": 107658
+        },
+        {
+          "segment": "20250926203608",
+          "grid": "meshes/PHerc0814/20250926203608-on-20261223201937.tifxyz",
+          "mask": "support/PHerc0814/20250926203608.png",
+          "retained": 101852,
+          "inside_hull": 94836,
+          "both_nonzero": 101852,
+          "all_checks": 94836
+        },
+        {
+          "segment": "20250928235953",
+          "grid": "meshes/PHerc0814/20250928235953-on-20261223201937.tifxyz",
+          "mask": "support/PHerc0814/20250928235953.png",
+          "retained": 252993,
+          "inside_hull": 242334,
+          "both_nonzero": 252959,
+          "all_checks": 242334
+        },
+        {
+          "segment": "20250928235954",
+          "grid": "meshes/PHerc0814/20250928235954-on-20261223201937.tifxyz",
+          "mask": "support/PHerc0814/20250928235954.png",
+          "retained": 13235,
+          "inside_hull": 13235,
+          "both_nonzero": 13235,
+          "all_checks": 13235
+        },
+        {
+          "segment": "20250929040153",
+          "grid": "meshes/PHerc0814/20250929040153-on-20261223201937.tifxyz",
+          "mask": "support/PHerc0814/20250929040153.png",
+          "retained": 40621,
+          "inside_hull": 38802,
+          "both_nonzero": 40602,
+          "all_checks": 38802
+        },
+        {
+          "segment": "20250930083742",
+          "grid": "meshes/PHerc0814/20250930083742-on-20261223201937.tifxyz",
+          "mask": "support/PHerc0814/20250930083742.png",
+          "retained": 96291,
+          "inside_hull": 92354,
+          "both_nonzero": 96168,
+          "all_checks": 92354
+        },
+        {
+          "segment": "20251001060526",
+          "grid": "meshes/PHerc0814/20251001060526-on-20261223201937.tifxyz",
+          "mask": "support/PHerc0814/20251001060526.png",
+          "retained": 96829,
+          "inside_hull": 95327,
+          "both_nonzero": 96785,
+          "all_checks": 95327
+        },
+        {
+          "segment": "20260225160055",
+          "grid": "meshes/PHerc0814/20260225160055-on-20261223201937.tifxyz",
+          "mask": "support/PHerc0814/20260225160055.png",
+          "retained": 8891,
+          "inside_hull": 8891,
+          "both_nonzero": 8891,
+          "all_checks": 8891
+        },
+        {
+          "segment": "20260226000000",
+          "grid": "meshes/PHerc0814/20260226000000-on-20261223201937.tifxyz",
+          "mask": "support/PHerc0814/20260226000000.png",
+          "retained": 175568,
+          "inside_hull": 175568,
+          "both_nonzero": 175568,
+          "all_checks": 175568
+        },
+        {
+          "segment": "20260226110425",
+          "grid": "meshes/PHerc0814/20260226110425-on-20261223201937.tifxyz",
+          "mask": "support/PHerc0814/20260226110425.png",
+          "retained": 13206,
+          "inside_hull": 13206,
+          "both_nonzero": 13206,
+          "all_checks": 13206
+        },
+        {
+          "segment": "20260226113324",
+          "grid": "meshes/PHerc0814/20260226113324-on-20261223201937.tifxyz",
+          "mask": "support/PHerc0814/20260226113324.png",
+          "retained": 13634,
+          "inside_hull": 13634,
+          "both_nonzero": 13634,
+          "all_checks": 13634
+        },
+        {
+          "segment": "20260226121302",
+          "grid": "meshes/PHerc0814/20260226121302-on-20261223201937.tifxyz",
+          "mask": "support/PHerc0814/20260226121302.png",
+          "retained": 13742,
+          "inside_hull": 13742,
+          "both_nonzero": 13742,
+          "all_checks": 13742
+        },
+        {
+          "segment": "20260226123353",
+          "grid": "meshes/PHerc0814/20260226123353-on-20261223201937.tifxyz",
+          "mask": "support/PHerc0814/20260226123353.png",
+          "retained": 13711,
+          "inside_hull": 12482,
+          "both_nonzero": 13711,
+          "all_checks": 12482
+        }
+      ],
+      "probe_checks": [
+        {
+          "segment": "20251001060526",
+          "row_col": [
+            86,
+            1023
+          ],
+          "flags": 15,
+          "measurable": true
+        },
+        {
+          "segment": "20260225160055",
+          "row_col": [
+            112,
+            61
+          ],
+          "flags": 15,
+          "measurable": true
+        },
+        {
+          "segment": "20250926165636",
+          "row_col": [
+            3,
+            1306
+          ],
+          "flags": 1,
+          "measurable": false
+        },
+        {
+          "segment": "20250925204843",
+          "row_col": [
+            186,
+            1196
+          ],
+          "flags": 15,
+          "measurable": true
+        },
+        {
+          "segment": "20250930083742",
+          "row_col": [
+            26,
+            335
+          ],
+          "flags": 1,
+          "measurable": false
+        },
+        {
+          "segment": "20250926051122",
+          "row_col": [
+            209,
+            1092
+          ],
+          "flags": 15,
+          "measurable": true
+        },
+        {
+          "segment": "20250925212701",
+          "row_col": [
+            171,
+            26
+          ],
+          "flags": 15,
+          "measurable": true
+        },
+        {
+          "segment": "20260226123353",
+          "row_col": [
+            4,
+            10
+          ],
+          "flags": 15,
+          "measurable": true
+        },
+        {
+          "segment": "20250926203608",
+          "row_col": [
+            108,
+            375
+          ],
+          "flags": 15,
+          "measurable": true
+        }
+      ]
+    },
+    {
+      "sample": "PHerc0009B",
+      "old_id": "20250521125136",
+      "new_id": "20261223152530",
+      "counts": {
+        "retained": 1190668,
+        "inside_hull": 727394,
+        "both_nonzero": 1127627,
+        "all_checks": 724693
+      },
+      "grids": [
+        {
+          "segment": "20250510172639",
+          "grid": "meshes/PHerc0009B/20250510172639-on-20261223152530.tifxyz",
+          "mask": "support/PHerc0009B/20250510172639.png",
+          "retained": 48723,
+          "inside_hull": 28140,
+          "both_nonzero": 45960,
+          "all_checks": 28140
+        },
+        {
+          "segment": "20250510172804",
+          "grid": "meshes/PHerc0009B/20250510172804-on-20261223152530.tifxyz",
+          "mask": "support/PHerc0009B/20250510172804.png",
+          "retained": 57583,
+          "inside_hull": 36604,
+          "both_nonzero": 57320,
+          "all_checks": 36575
+        },
+        {
+          "segment": "20250511200236",
+          "grid": "meshes/PHerc0009B/20250511200236-on-20261223152530.tifxyz",
+          "mask": "support/PHerc0009B/20250511200236.png",
+          "retained": 38085,
+          "inside_hull": 18472,
+          "both_nonzero": 35215,
+          "all_checks": 18472
+        },
+        {
+          "segment": "20250919064353",
+          "grid": "meshes/PHerc0009B/20250919064353-on-20261223152530.tifxyz",
+          "mask": "support/PHerc0009B/20250919064353.png",
+          "retained": 60668,
+          "inside_hull": 43361,
+          "both_nonzero": 60463,
+          "all_checks": 43351
+        },
+        {
+          "segment": "20250919123506",
+          "grid": "meshes/PHerc0009B/20250919123506-on-20261223152530.tifxyz",
+          "mask": "support/PHerc0009B/20250919123506.png",
+          "retained": 82109,
+          "inside_hull": 46158,
+          "both_nonzero": 77480,
+          "all_checks": 46158
+        },
+        {
+          "segment": "20250919124722",
+          "grid": "meshes/PHerc0009B/20250919124722-on-20261223152530.tifxyz",
+          "mask": "support/PHerc0009B/20250919124722.png",
+          "retained": 67403,
+          "inside_hull": 47061,
+          "both_nonzero": 65106,
+          "all_checks": 47016
+        },
+        {
+          "segment": "20250919124917",
+          "grid": "meshes/PHerc0009B/20250919124917-on-20261223152530.tifxyz",
+          "mask": "support/PHerc0009B/20250919124917.png",
+          "retained": 51876,
+          "inside_hull": 26856,
+          "both_nonzero": 50196,
+          "all_checks": 26856
+        },
+        {
+          "segment": "20250919125302",
+          "grid": "meshes/PHerc0009B/20250919125302-on-20261223152530.tifxyz",
+          "mask": "support/PHerc0009B/20250919125302.png",
+          "retained": 51179,
+          "inside_hull": 35477,
+          "both_nonzero": 50953,
+          "all_checks": 35477
+        },
+        {
+          "segment": "20250919125605",
+          "grid": "meshes/PHerc0009B/20250919125605-on-20261223152530.tifxyz",
+          "mask": "support/PHerc0009B/20250919125605.png",
+          "retained": 65874,
+          "inside_hull": 40214,
+          "both_nonzero": 65534,
+          "all_checks": 40214
+        },
+        {
+          "segment": "20250919125754",
+          "grid": "meshes/PHerc0009B/20250919125754-on-20261223152530.tifxyz",
+          "mask": "support/PHerc0009B/20250919125754.png",
+          "retained": 87961,
+          "inside_hull": 56119,
+          "both_nonzero": 77709,
+          "all_checks": 55182
+        },
+        {
+          "segment": "20250919130642",
+          "grid": "meshes/PHerc0009B/20250919130642-on-20261223152530.tifxyz",
+          "mask": "support/PHerc0009B/20250919130642.png",
+          "retained": 61113,
+          "inside_hull": 47314,
+          "both_nonzero": 61040,
+          "all_checks": 47314
+        },
+        {
+          "segment": "20250919131352",
+          "grid": "meshes/PHerc0009B/20250919131352-on-20261223152530.tifxyz",
+          "mask": "support/PHerc0009B/20250919131352.png",
+          "retained": 84371,
+          "inside_hull": 49290,
+          "both_nonzero": 76769,
+          "all_checks": 48711
+        },
+        {
+          "segment": "20250919131642",
+          "grid": "meshes/PHerc0009B/20250919131642-on-20261223152530.tifxyz",
+          "mask": "support/PHerc0009B/20250919131642.png",
+          "retained": 41710,
+          "inside_hull": 22405,
+          "both_nonzero": 39780,
+          "all_checks": 22078
+        },
+        {
+          "segment": "20250919132115",
+          "grid": "meshes/PHerc0009B/20250919132115-on-20261223152530.tifxyz",
+          "mask": "support/PHerc0009B/20250919132115.png",
+          "retained": 96342,
+          "inside_hull": 60990,
+          "both_nonzero": 89364,
+          "all_checks": 60237
+        },
+        {
+          "segment": "20250919133208",
+          "grid": "meshes/PHerc0009B/20250919133208-on-20261223152530.tifxyz",
+          "mask": "support/PHerc0009B/20250919133208.png",
+          "retained": 66447,
+          "inside_hull": 40589,
+          "both_nonzero": 61926,
+          "all_checks": 40589
+        },
+        {
+          "segment": "20250919135433",
+          "grid": "meshes/PHerc0009B/20250919135433-on-20261223152530.tifxyz",
+          "mask": "support/PHerc0009B/20250919135433.png",
+          "retained": 92886,
+          "inside_hull": 37228,
+          "both_nonzero": 83098,
+          "all_checks": 37228
+        },
+        {
+          "segment": "20250919135915",
+          "grid": "meshes/PHerc0009B/20250919135915-on-20261223152530.tifxyz",
+          "mask": "support/PHerc0009B/20250919135915.png",
+          "retained": 66876,
+          "inside_hull": 43629,
+          "both_nonzero": 63577,
+          "all_checks": 43608
+        },
+        {
+          "segment": "20250919140325",
+          "grid": "meshes/PHerc0009B/20250919140325-on-20261223152530.tifxyz",
+          "mask": "support/PHerc0009B/20250919140325.png",
+          "retained": 69462,
+          "inside_hull": 47487,
+          "both_nonzero": 66137,
+          "all_checks": 47487
+        }
+      ],
+      "probe_checks": [
+        {
+          "segment": "20250919140325",
+          "row_col": [
+            185,
+            70
+          ],
+          "flags": 15,
+          "measurable": true
+        },
+        {
+          "segment": "20250919132115",
+          "row_col": [
+            343,
+            40
+          ],
+          "flags": 5,
+          "measurable": false
+        },
+        {
+          "segment": "20250919131352",
+          "row_col": [
+            3,
+            44
+          ],
+          "flags": 9,
+          "measurable": false
+        },
+        {
+          "segment": "20250919135433",
+          "row_col": [
+            79,
+            336
+          ],
+          "flags": 1,
+          "measurable": false
+        },
+        {
+          "segment": "20250919133208",
+          "row_col": [
+            321,
+            171
+          ],
+          "flags": 9,
+          "measurable": false
+        },
+        {
+          "segment": "20250919125754",
+          "row_col": [
+            251,
+            10
+          ],
+          "flags": 9,
+          "measurable": false
+        },
+        {
+          "segment": "20250919125302",
+          "row_col": [
+            4,
+            160
+          ],
+          "flags": 13,
+          "measurable": true
+        },
+        {
+          "segment": "20250510172804",
+          "row_col": [
+            157,
+            282
+          ],
+          "flags": 15,
+          "measurable": true
+        },
+        {
+          "segment": "20250510172639",
+          "row_col": [
+            41,
+            9
+          ],
+          "flags": 9,
+          "measurable": true
+        }
+      ]
+    }
+  ]
+}

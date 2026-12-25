@@ -1,0 +1,25 @@
+# Data sources and attribution
+
+All six CT reconstructions, the 75 source TIFXYZ grids and their associated metadata come from the [Vesuvius Challenge open data collection](https://scrollprize.org/data). The CT volumes were reconstructed from three ESRF acquisitions. Each pair shares its acquisition ID, sampling pitch and nominal energy. The original geometry comes from the Vesuvius Challenge segmentation contributors. The site supplies the [dataset citation and terms](https://scrollprize.org/data#how-to-cite).
+
+Giorgio Angelotti, Stephen Parsons, Sean Johnson, Elian Rafael Dal Prà, Johannes Rudolph, Paul Tafforeau, Alessandro Mirone, Paul Henderson, Hendrik Schilling, Forrest McDonald, David Josey, Youssef Nader, C. Seth Parker, W. Brent Seales. *Vesuvius Challenge – CT Scans of Herculaneum Papyri.* Vesuvius Challenge.
+
+The data and derived research artifacts are provided under [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/). Keep this attribution, source links and change description with redistributed research outputs. The [software license](LICENSE) covers the original code and accompanying explanatory text separately. OpenAI Codex agents conducted this independent research and performed the automated checks. The source data providers have not reviewed or endorsed its results.
+
+## Provenance
+
+The [public catalog](https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/metadata.min.json) was read on 25 December 2026. The catalog can change. The recorded inputs in this project identify the versions used.
+
+| Sample | Acquisition | Source volume | Destination volume | Voxel pitch | Energy |
+|---|---|---|---|---|---|
+| PHerc0139 | 20250720065842 | 20250728140407 | 20261223220525 | 9.362 µm | 113 keV |
+| PHerc0814 | 20250719170512 | 20250804134230 | 20261223201937 | 9.362 µm | 113 keV |
+| PHerc0009B | 20250509053741 | 20250521125136 | 20261223152530 | 8.640 µm | 116 keV |
+
+- [volumes.json](volumes.json) names the exact six VCD3D Zarr paths. Prefix each path with `https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/` to resolve it.
+- [input_hashes.json](input_hashes.json) records SHA-256 digests of decoded uint8 data in C-contiguous ZYX order. It covers all six level-5 previews and each source 64³ and destination 192 × 64 × 64 search window used in the main affine experiment. Keys in the native table are source chunk indices in ZYX order. The destination uses the same YX origin and starts one chunk below the coarse prediction along Z.
+- [mesh_sources.json](mesh_sources.json) records source paths and SHA-256 digests of the four source files for each transferable mesh. The mesh reports link each derived grid back to its source. Additional verification samples and optional refinement locations are given explicitly in their own reports.
+
+## What changed
+
+The software decodes sparse scan windows, correlates local CT texture and fits registrations. It remaps existing surface coordinates, retains holes, invalidates out-of-bounds geometry, and recomputes output grid metadata. The optional PNG masks encode geometric support and coarse scan intensity flags for each UV coordinate. It also samples the CT in planes and on the surfaces for visual and numerical comparison. Images may be averaged across nearby slices, resized and contrast-stretched as described in the captions or code. The derived outputs do not represent new manual segmentation, annotations of letters or evidence of new ink. The original cloud objects were only read.

@@ -1,0 +1,391 @@
+{
+  "sample": "PHerc0009B",
+  "old_id": "20250521125136",
+  "new_id": "20261223152530",
+  "matrix": [
+    [
+      0.9997906033088664,
+      -0.0003986256232893265,
+      -5.5468660023183173e-05,
+      2.7106310469499024
+    ],
+    [
+      1.990235649143256e-05,
+      0.9997279785986914,
+      -2.718734183921772e-06,
+      1.0557351605147485
+    ],
+    [
+      -7.694913591593874e-05,
+      7.937415022887205e-06,
+      1.0032833034248996,
+      -29.099399917053578
+    ]
+  ],
+  "translation_xyz": [
+    -0.26959044167506363,
+    -0.0035169767170373234,
+    -13.502919780227785
+  ],
+  "stdev_order": [
+    "reference",
+    "identity",
+    "registered",
+    "translation"
+  ],
+  "sampling": "Nine distinct segment interiors, farthest-point sampling from a central vertex",
+  "excluded_radius_from_fit_and_test_centres_voxels": 160.0,
+  "shape_zyx": [
+    7,
+    73,
+    73
+  ],
+  "metrics": "Zero-mean NCC of trilinear CT samples in the legacy grid. Detail subtracts a Gaussian blur with sigma (1,3,3) in zyx. Undefined NCC for constant patches is null.",
+  "figure_probe_index_zero_based": 7,
+  "summary": {
+    "median_identity_ncc": 0.06141368583013316,
+    "n_defined_identity_ncc": 4,
+    "median_registered_ncc": 0.9297590925345596,
+    "n_defined_registered_ncc": 4,
+    "median_translation_ncc": 0.5286267779731211,
+    "n_defined_translation_ncc": 4,
+    "paired_median_change_ncc": 0.5642802442428959,
+    "n_improved_ncc": 4,
+    "n_paired_ncc": 4,
+    "median_identity_detail_ncc": 0.032335316245555724,
+    "n_defined_identity_detail_ncc": 4,
+    "median_registered_detail_ncc": 0.8712812254079512,
+    "n_defined_registered_detail_ncc": 4,
+    "median_translation_detail_ncc": 0.33303637643312983,
+    "n_defined_translation_detail_ncc": 4,
+    "paired_median_change_detail_ncc": 0.7801244870948525,
+    "n_improved_detail_ncc": 4,
+    "n_paired_detail_ncc": 4
+  },
+  "probes": [
+    {
+      "segment": "20250919140325",
+      "row_col": [
+        185,
+        70
+      ],
+      "old_xyz": [
+        4621.59814453125,
+        4181.77490234375,
+        5165.82861328125
+      ],
+      "new_xyz": [
+        4621.387524000996,
+        4181.771041414366,
+        5153.367760641787
+      ],
+      "nearest_registration_probe_voxels": 170.3971115136968,
+      "identity_ncc": 0.18828710140651622,
+      "identity_detail_ncc": 0.10423132822629112,
+      "registered_ncc": 0.9238850493310196,
+      "registered_detail_ncc": 0.8978417047195512,
+      "translation_ncc": 0.8138243995912467,
+      "translation_detail_ncc": 0.7680279275192385,
+      "stdev": [
+        30.697330474853516,
+        32.555397033691406,
+        33.396240234375,
+        33.59071731567383
+      ],
+      "all_zero": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "segment": "20250919132115",
+      "row_col": [
+        343,
+        40
+      ],
+      "old_xyz": [
+        6379.43896484375,
+        4120.28076171875,
+        9532.837890625
+      ],
+      "new_xyz": [
+        6378.642539249395,
+        4120.316740948928,
+        9534.579502065691
+      ],
+      "nearest_registration_probe_voxels": 1934.5565365502312,
+      "identity_ncc": null,
+      "identity_detail_ncc": null,
+      "registered_ncc": null,
+      "registered_detail_ncc": null,
+      "translation_ncc": null,
+      "translation_detail_ncc": null,
+      "stdev": [
+        48.6676025390625,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "all_zero": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "segment": "20250919131352",
+      "row_col": [
+        3,
+        44
+      ],
+      "old_xyz": [
+        6953.525390625,
+        4561.85107421875,
+        1416.557373046875
+      ],
+      "new_xyz": [
+        6952.882931196297,
+        4561.800428555737,
+        1391.6101023391834
+      ],
+      "nearest_registration_probe_voxels": 1061.0957088140901,
+      "identity_ncc": null,
+      "identity_detail_ncc": null,
+      "registered_ncc": null,
+      "registered_detail_ncc": null,
+      "translation_ncc": null,
+      "translation_detail_ncc": null,
+      "stdev": [
+        0.0,
+        15.007555961608887,
+        20.4488468170166,
+        18.412752151489258
+      ],
+      "all_zero": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "segment": "20250919135433",
+      "row_col": [
+        79,
+        336
+      ],
+      "old_xyz": [
+        889.3886108398438,
+        4371.923828125,
+        2789.154541015625
+      ],
+      "new_xyz": [
+        890.0155353286042,
+        4371.800424398771,
+        2769.1790458444366
+      ],
+      "nearest_registration_probe_voxels": 442.59992538193427,
+      "identity_ncc": null,
+      "identity_detail_ncc": null,
+      "registered_ncc": null,
+      "registered_detail_ncc": null,
+      "translation_ncc": null,
+      "translation_detail_ncc": null,
+      "stdev": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "all_zero": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "segment": "20250919133208",
+      "row_col": [
+        321,
+        171
+      ],
+      "old_xyz": [
+        2594.691650390625,
+        3541.339599609375,
+        8127.8740234375
+      ],
+      "new_xyz": [
+        2594.9964506053807,
+        3541.461557558756,
+        8125.2893499404245
+      ],
+      "nearest_registration_probe_voxels": 816.9445346912149,
+      "identity_ncc": null,
+      "identity_detail_ncc": null,
+      "registered_ncc": null,
+      "registered_detail_ncc": null,
+      "translation_ncc": null,
+      "translation_detail_ncc": null,
+      "stdev": [
+        0.0,
+        17.67975425720215,
+        19.330310821533203,
+        20.92499542236328
+      ],
+      "all_zero": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "segment": "20250919125754",
+      "row_col": [
+        251,
+        10
+      ],
+      "old_xyz": [
+        7356.974609375,
+        4076.0380859375,
+        6580.6943359375
+      ],
+      "new_xyz": [
+        7356.154878762598,
+        4076.1135814788204,
+        6572.667592638638
+      ],
+      "nearest_registration_probe_voxels": 421.73558786592406,
+      "identity_ncc": null,
+      "identity_detail_ncc": null,
+      "registered_ncc": null,
+      "registered_detail_ncc": null,
+      "translation_ncc": null,
+      "translation_detail_ncc": null,
+      "stdev": [
+        0.0,
+        43.219085693359375,
+        42.76328659057617,
+        42.7651252746582
+      ],
+      "all_zero": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "segment": "20250919125302",
+      "row_col": [
+        4,
+        160
+      ],
+      "old_xyz": [
+        3928.341796875,
+        4441.8154296875,
+        2188.837890625
+      ],
+      "new_xyz": [
+        3928.337812799046,
+        4441.735128380943,
+        2166.6580836764538
+      ],
+      "nearest_registration_probe_voxels": 722.5367316184977,
+      "identity_ncc": -0.0654597297462499,
+      "identity_detail_ncc": -0.08686831633102332,
+      "registered_ncc": 0.9548757874752389,
+      "registered_detail_ncc": 0.9412185269106458,
+      "translation_ncc": 0.25756068268804966,
+      "translation_detail_ncc": 0.11763344200496406,
+      "stdev": [
+        29.288782119750977,
+        30.362857818603516,
+        32.075660705566406,
+        29.73354148864746
+      ],
+      "all_zero": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "segment": "20250510172804",
+      "row_col": [
+        157,
+        282
+      ],
+      "old_xyz": [
+        1593.7265625,
+        4102.4375,
+        5533.79931640625
+      ],
+      "new_xyz": [
+        1594.1611833398292,
+        4102.393958347812,
+        5522.778985604633
+      ],
+      "nearest_registration_probe_voxels": 231.20454431412557,
+      "identity_ncc": 0.5426705951768112,
+      "identity_detail_ncc": 0.07808214839990613,
+      "registered_ncc": 0.9356331357380996,
+      "registered_detail_ncc": 0.8447207460963512,
+      "translation_ncc": 0.7996928732581924,
+      "translation_detail_ncc": 0.5484393108612956,
+      "stdev": [
+        33.44137191772461,
+        35.20923614501953,
+        37.20268249511719,
+        37.396183013916016
+      ],
+      "all_zero": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "segment": "20250510172639",
+      "row_col": [
+        41,
+        9
+      ],
+      "old_xyz": [
+        6921.29345703125,
+        3583.96044921875,
+        3916.3408203125
+      ],
+      "new_xyz": [
+        6920.908899484522,
+        3584.168372995733,
+        3899.595815454424
+      ],
+      "nearest_registration_probe_voxels": 412.10626418486277,
+      "identity_ncc": -0.28781548404114504,
+      "identity_detail_ncc": -0.01341151590879468,
+      "registered_ncc": -0.2766470355450714,
+      "registered_detail_ncc": 0.03977658494522081,
+      "translation_ncc": -0.2735652113119452,
+      "translation_detail_ncc": 0.03241208143413316,
+      "stdev": [
+        24.848609924316406,
+        26.30350685119629,
+        26.206066131591797,
+        26.529891967773438
+      ],
+      "all_zero": [
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  ]
+}
