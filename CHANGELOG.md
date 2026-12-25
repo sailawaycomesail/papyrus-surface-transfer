@@ -1,5 +1,11 @@
 # Release history
 
+## [2.2.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.2.0) · 25 December 2026
+
+- Released [59 disjoint PHerc0139 evaluation patches](INK_TRANSFER.md) with five CT views each, shared supervision, scores, ten held-out CNN weight files and an offline browser. Each fold excludes the entire test segment.
+- Added [selection replay](INK_SELECTION.md), [a reusable rank evaluator](INK_METRICS.md), spatial controls and a check of the archived source layers. The smooth transfer improved texture agreement on every patch. Ink metrics were mixed.
+- Kept the earlier 40 patches as development data and preserved the original transfers, masks, tags and results.
+
 ## [2.1.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.1.0) · 25 December 2026
 
 - Tested the original coverage rules on [2,215 primary sites and 658 extra sites](PROSPECTIVE.md) across all 94 grids. Published the fixed plan, source and target window hashes, failures and an offline browser with six CT sections per site. All original transfers and masks are unchanged.

@@ -18,7 +18,7 @@ Each ZIP contains TIFXYZ directories, a manifest of source paths and checksums, 
 
 ## Install
 
-For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.1.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.1.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
+For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.2.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.2.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
 
 ```sh
 uv venv --python 3.14 .venv
@@ -30,6 +30,8 @@ python transfer.py list
 ```
 
 ## Pick a workflow
+
+**Test an ink model.** Start with one [paired test segment](INK_TRANSFER.md#download-a-test-segment) or open `results/ink_transfer/views/index.html` offline. The [score evaluator](INK_METRICS.md) needs no neural-network framework. To replay the ten fitted models, use the separate [Python 3.12 environment](INK_TRANSFER.md#reproduce-or-compare-a-new-detector).
 
 **Find a patch and sample its layers.** The [atlas](INSPECTION.md), the patch plan and verification of the supplied [example stack](RENDER.md) all work offline. Run the last command to fetch only the CT chunks needed to render your own copy. Use a new output directory.
 
@@ -82,5 +84,6 @@ Use a separate copy of the repository. Some commands write to `results/`. The or
 3. Recreate the [3,760-site validation](VALIDATION.md) and [conservative masks](COVERAGE.md).
 4. Recreate the [native label experiment](INK.md) and [paired crops](LABELS.md).
 5. Replay the [two-way CT study](PROSPECTIVE.md#reproduce), [mask-edge experiment](FAILURE.md), [control window checks](INSPECTION.md) and [depth stacks](RENDER.md).
+6. Recompute [ink model scores and controls](INK_TRANSFER.md#reproduce-or-compare-a-new-detector) or [check the patch selection](INK_SELECTION.md).
 
 The [data terms and credits](DATA.md) apply to every scan-derived file.

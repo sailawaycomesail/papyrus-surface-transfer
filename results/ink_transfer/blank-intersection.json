@@ -1,0 +1,22 @@
+{
+  "sample": "PHerc0139",
+  "candidate_sha256": "c2b2f5a956230c0ee8cc346432a96b9fb8e930fb8d5fee28e0ff10a0031caafd",
+  "source_npz_sha256": "5aa60ff9228cb7f7b6e748a6dd808099e93812cd4e116531019b09161675ef25",
+  "source_mask_shape_zyx": [
+    328,
+    104,
+    104
+  ],
+  "source_mask_flagged": 255729,
+  "scope": "Union of CT indices across all candidates after public exclusions, before the possible-blank veto. Other indices were not evaluated for this projection.",
+  "candidate_count": 2370,
+  "union_chunk_count": 2261,
+  "possible_blank_chunks_zyx": [],
+  "segment_order": [
+    "20250831000000",
+    "20260108000000",
+    "20260115000000",
+    "20260302000000",
+    "20260317000000"
+  ]
+}

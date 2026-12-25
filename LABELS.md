@@ -1,5 +1,7 @@
 # Use the PHerc0139 annotations on the December CT
 
+For a ready-made evaluation set, [download 59 separate patches](INK_TRANSFER.md) with matched source and December CT, labels and convolutional model scores. Keep these test locations out of any training data extracted from the larger canvases below.
+
 **Use the [five label-compatible grids and masks](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.0.0/results/labels/PHerc0139-native-UV-on-20261223220525.zip) for supervised work.** Each geometry preserves the UV pixels of the 18 September annotations. The [94-grid release](USAGE.md) uses current geometries, including five replacements whose dimensions differ. These five historical versions describe the same segments.
 
 The [archive manifest](results/labels/manifest.json) pairs each TIFXYZ with one lossless, single-channel PNG. Read the raw integer values. Most image viewers display the two supervised classes as nearly identical shades of black.
