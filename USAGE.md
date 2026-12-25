@@ -1,5 +1,9 @@
 # Transfer and inspect a surface
 
+## Render a curved patch
+
+[Export a checked CT stack](RAYS.md) on the December physical-pitch canvas or [sample a March PHerc0814 field](RAY_FINE.md) at 2.399 µm. The two tools use different depth offsets and UV coordinates. Inspect the validity mask with the stack. A missing ray can be adjacent to a usable grid vertex.
+
 ## Choose the right pixel spacing
 
 - To keep existing UV annotations, use the original-scale transfers in the table below.
@@ -26,7 +30,7 @@ Each ZIP contains TIFXYZ directories, a manifest of source paths and checksums, 
 
 ## Install
 
-For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.8.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.8.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
+For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.9.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.9.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
 
 ```sh
 uv venv --python 3.14 .venv

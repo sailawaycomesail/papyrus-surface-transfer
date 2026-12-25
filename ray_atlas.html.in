@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Depth ray atlas · Herculaneum papyri</title>
+<style>
+*{box-sizing:border-box}
+:root{font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums;color:#163738;background:#f5f4ef;--accent:#006b61;--muted:#486465;--ink:#163738;--line:#c7d4cf;--rust:#a1381f}
+body{margin:auto;max-width:1232px;padding:19px 28px 28px}
+h1,h2,h3,p,figure{margin:0}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.15;letter-spacing:-.025em}
+h1{font-size:clamp(2rem,4.5vw,3.15rem)}
+h2{font-size:clamp(1.65rem,3vw,2rem)}
+h3{font-size:1rem;line-height:1.3}
+p,small{color:var(--muted)}
+p{font-size:.94rem}
+a{color:var(--accent)}
+input,button,select,textarea{background:white;color:var(--ink);border:1px solid #a5bab3;padding:7px 10px;border-radius:6px;font:inherit;font-size:.91rem;min-height:40px;max-width:100%;min-width:0}
+button,select,summary{cursor:pointer}
+button{font-weight:600}
+button:hover,select:hover{border-color:var(--accent);background:#edf7f4}
+:focus-visible{outline:3px solid #d78029;outline-offset:3px}
+button:disabled{opacity:.45;cursor:default}
+button[aria-pressed=true],button.solid{color:white;background:var(--accent);border-color:var(--accent)}
+label,summary{font-size:.87rem;font-weight:650}
+label>input,label>select{font-weight:450}
+header,.flex,.row,.switch,.legend,.nav,footer,form{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row,footer{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding-bottom:11px;color:var(--muted);font-size:.85rem}
+.tag{font-size:.75rem;font-weight:750;text-transform:uppercase;letter-spacing:.115em;color:var(--accent)}
+.intro{margin:18px 0 17px}
+.intro p{margin-top:.4rem}
+nav{padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:white}
+.filters{display:grid;grid-template-columns:1fr 1.75fr 1.55fr 1.1fr auto;align-items:end;gap:12px}
+.filters select,.filters input,.nav select{display:block;width:100%;margin-top:4px}
+.nav{gap:8px;margin-top:12px}
+.nav select{margin:0;flex:1}
+.nav button{min-width:43px}
+#count{font-size:.89rem;color:var(--muted);min-width:99px;text-align:right}
+#empty{padding:18px 0 12px}
+#empty p{color:var(--rust)}
+section{margin-top:24px}
+#name{font-size:1.14rem;overflow-wrap:anywhere}
+#extent,.minor,.note{font-size:.84rem}
+.switch{gap:5px}
+.switch button{font-size:.87rem;min-height:38px}
+.legend{gap:5px 17px;font-size:.82rem;color:#385656;margin:10px 0}
+.legend span{display:inline-flex;gap:6px;align-items:center}
+i.swatch{display:inline-block;width:12px;height:12px;border-radius:2px;border:1px solid #17373533}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+article,.paper{background:white;border:1px solid var(--line);border-radius:10px;padding:13px;min-width:0}
+article:last-child{border-color:#4f988b}
+article .number{font-size:.83rem;color:var(--muted);padding:2px 0 9px}
+.map{position:relative;background:#e2eae7;line-height:0}
+canvas{width:100%;aspect-ratio:1;cursor:crosshair;image-rendering:pixelated;touch-action:manipulation}
+.mark{position:absolute;pointer-events:none;transform:translate(-50%,-50%);width:13px;height:13px;border:2px solid #112d32;border-radius:50%;box-shadow:inset 0 0 0 1.5px white,0 0 0 1.5px white}
+.map:before,.map:after{content:"";position:absolute;pointer-events:none;background:#183d4040}
+.map:before{width:1px;left:var(--x);top:0;bottom:0}
+.map:after{height:1px;top:var(--y);left:0;right:0}
+.state{font-weight:620;font-size:.88rem;padding-top:8px;min-height:1.45rem}
+.inspect{background:#e6eeea;border-radius:8px;padding:12px 14px;margin-top:11px}
+.inspect label,.inspect .minor{color:#345956}
+.inspect input{width:5.4rem;margin-left:5px}
+.inspect .row+.row{border-top:1px solid #c9d9d3;margin-top:11px;padding-top:10px}
+.flex.small,form{gap:7px}
+#spot{max-width:15rem}
+#coords,#point{font:normal .85rem/1.5 ui-monospace,monospace}
+#coords{color:#345956}
+#hint{margin:8px 0 0}
+#focus-result{min-width:7rem;color:var(--muted);font-size:.84rem}
+#origin{font-size:.94rem}
+#profile{padding-top:21px;border-top:1px solid var(--line)}
+#trace-intro{margin:7px 0 12px}
+.comparison{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.34fr);gap:12px}
+.comparison figure{display:flex;flex-direction:column;justify-content:space-between}
+svg{display:block;width:100%;height:auto;font-family:system-ui,sans-serif;overflow:visible}
+figcaption{font-size:.82rem;color:var(--muted)}
+#section-note{margin-top:10px}
+#section-info{margin:9px 0;font-weight:550;color:var(--ink)}
+#native-name{color:var(--rust)}
+#compare-name{color:var(--accent)}
+#jump{font-size:.85rem}
+#compare{margin-left:6px}
+#meters{margin-top:.5rem}
+.tablebox{margin-top:12px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:white}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{padding:6px 14px;border-bottom:1px solid #dce5e1;text-align:right}
+th:first-child{text-align:left}
+tbody th{font-weight:500}
+thead{background:#e3eee9}
+td:last-child,thead th:last-child{font-weight:650;color:#065b55}
+tr:last-child>*{border-bottom:none}
+.mininames{display:none}
+#render{margin-top:20px}
+#command{font-family:ui-monospace,monospace;width:100%;margin:9px 0;font-size:.88rem;display:block;line-height:1.5;resize:vertical}
+#copy-result{font-size:.84rem}
+footer{font-size:.8rem;color:var(--muted);border-top:1px solid var(--line);margin-top:20px;padding-top:15px}
+details p{font-size:.86rem;margin-top:8px;max-width:93ch}
+details{margin:14px 0}
+[hidden]{display:none!important}
+@media(max-width:940px){
+body{padding:16px}
+.filters{grid-template-columns:1fr 1.2fr 1fr}
+#clear{justify-self:start}
+.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.comparison{grid-template-columns:1fr 1fr}
+.comparison figure:last-child{grid-column:1/-1}
+.comparison figure:last-child svg{max-width:610px;margin:auto}
+}
+@media(max-width:630px){
+body{padding:13px 11px}
+header{gap:4px;font-size:.76rem}
+nav{padding:9px}
+.filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.filters>*{min-width:0}
+.filters label:nth-child(2){grid-column:1/-1;grid-row:2}
+#clear{width:100%}
+#site{flex-basis:100%;order:-1}
+#count{margin-left:auto}
+label,select,input,button{font-size:.88rem}
+button,select,input{min-height:43px}
+article,.paper{padding:9px 8px}
+article h3{font-size:.91rem}
+article .number,.state,.minor,.note,#extent{font-size:.78rem}
+.cards,.comparison{gap:7px}
+#name{font-size:.98rem}
+.switch{width:100%;display:grid;grid-template-columns:repeat(3,1fr)}
+.switch button{padding:6px 3px;font-size:.82rem;min-height:43px}
+.legend{font-size:.78rem;gap:5px 11px}
+.inspect{padding:10px 8px}
+.inspect input{width:4.3rem;padding:5px;margin-left:3px}
+#spot{max-width:100%;flex:1}
+#jump-controls{width:100%}
+#focus-result{width:100%}
+#viewport{font-size:.8rem}
+.comparison figure{grid-column:1/-1}
+.comparison figure svg{width:100%;max-width:415px;margin:auto}
+table{font-size:clamp(.69rem,2.75vw,.8rem)}
+td,th{padding:7px 3px;overflow-wrap:anywhere}
+th:first-child{width:27%}
+.fullnames{display:none}
+.mininames{display:inline}
+#command{font-size:.81rem;height:6em}
+.filters input,.filters select{padding:6px 5px;width:100%;min-width:0}
+.filters label{overflow-wrap:anywhere}
+#site,#spot{font-size:.84rem}
+}
+@media(max-width:360px){
+.filters{grid-template-columns:minmax(0,1fr)}
+.filters label:nth-child(2){grid-row:auto}
+#site{font-size:.77rem}
+#clear{min-height:38px}
+}
+</style>
+</head>
+<body>
+<header><span class="tag">Herculaneum &nbsp;/&nbsp; December scans</span><span id="summary"></span></header>
+<main>
+<div class="intro"><h1>Depth ray atlas</h1>
+<p>Compare four ways to sample either side of a papyrus surface. Find local orientation failures and see which pixels each method masks.</p></div>
+<nav aria-label="Find a field">
+<div class="filters">
+<label>Scroll<select id="sample"><option value="">All scrolls</option></select></label>
+<label>Show fields<select id="filter">
+<option value="all">All fields</option><option value="bad">Native corner fails</option><option value="retained">Guard still has failures</option><option value="between">Missed at recorded depths</option>
+<option value="restored">Guard restores pixels</option><option value="new">Guard newly masks pixels</option><option value="clean">No native rejections</option>
+</select></label>
+<label>Order by<select id="sort"><option value="native">Native failures</option><option value="minimum">Lowest native J</option><option value="guard">Guard failures</option><option value="restored">Restored pixels</option><option value="new">New masks</option><option value="id">Segment ID</option></select></label>
+<label>Segment ID<input id="search" placeholder="Any digits" inputmode="numeric" autocomplete="off"></label>
+<button id="clear">Clear</button>
+</div>
+<div id="navigation" class="nav">
+<button id="prev" aria-label="Previous field">←</button>
+<select id="site" aria-label="Selected field"></select>
+<button id="next" aria-label="Next field">→</button>
+<span id="count" aria-live="polite"></span>
+</div>
+<div id="empty" hidden><p>No matching field. Clear the filters to see all fields.</p></div>
+</nav>
+<noscript>Enable JavaScript locally to inspect the embedded geometry.</noscript>
+<div id="body" hidden>
+<section id="maps">
+<div class="row">
+<div><h2 id="name"></h2><p id="extent"></p></div>
+<div class="switch" role="group" aria-label="Map type">
+<button id="corners" aria-pressed="true">Orientation</button>
+<button id="mask" aria-pressed="false">Pixel masks</button>
+<button id="movement" aria-pressed="false">Movement</button>
+</div></div>
+<div class="legend" id="legend"></div>
+<div class="cards" id="cards"></div>
+<div class="inspect">
+<div class="row">
+<div><div id="point" aria-live="polite"></div><div id="coords"></div></div>
+<div class="flex small"><form id="go">
+<label>Row<input type="number" id="row" required step="1"></label><label>Col<input type="number" id="col" required step="1"></label>
+<button>Go</button></form>
+<label>Zoom <select id="zoom"><option value="1">Fit</option><option value="2">2×</option><option value="4">4×</option><option value="8">8×</option></select></label></div>
+</div>
+<div class="row">
+<div class="flex small" id="jump-controls">
+<select id="spot" aria-label="Feature to locate">
+<option value="minimum">Lowest native corner</option>
+<option value="native">Native corner failure</option>
+<option value="guard">Guard corner failure</option>
+<option value="guardReject">Guard rejects quad</option>
+<option value="between">Between depths only</option>
+<option value="restored">Restored by guard</option>
+<option value="new">Newly masked by guard</option>
+<option value="edge">Exterior veto only</option>
+<option value="moved">Moved by guard</option>
+</select>
+<button id="back" aria-label="Previous match">↑</button><button id="forward" aria-label="Next match">↓</button>
+<output id="focus-result"></output></div>
+<span id="viewport" class="minor"></span>
+</div>
+</div>
+<p class="minor" id="hint"></p>
+</section>
+<section id="profile">
+<div class="row">
+<h2>Lowest native corner</h2>
+<div class="flex small"><label>Compare with<select id="compare"><option value="guard">Local guard</option><option value="wide">Wide tangent</option><option value="smooth">Gaussian</option></select></label>
+<button id="jump">Locate on maps ↑</button></div>
+</div>
+<p id="trace-intro"></p>
+<div class="comparison">
+<figure class="paper"><h3 id="native-name">Native rays</h3><div id="fig0"></div><figcaption id="read0"></figcaption></figure>
+<figure class="paper"><h3 id="compare-name"></h3><div id="fig1"></div><figcaption id="read1"></figcaption></figure>
+<figure class="paper"><h3>Signed corner determinant</h3><div id="chart"></div><figcaption id="chart-note"></figcaption></figure>
+</div>
+<div class="row" id="meters">
+<div class="flex small"><label>Plane <select id="depth" aria-label="Inspect depth"><option value="min">Native minimum</option><option value="zero">Zero offset</option></select></label><button id="minus" aria-label="Previous plane">−</button><button id="plus" aria-label="Next plane">+</button></div>
+<p id="section-info"></p>
+</div>
+<p class="minor" id="section-note">The left-to-right direction follows the native ray at the marked corner. Both projections use the same scale. Lines can appear to cross in a projection. The determinant uses all three coordinates. Zero marks a singular corner and negative values indicate reversed orientation.</p>
+</section>
+<section id="numbers">
+<div class="row"><h2>Field measurements</h2><button id="export">Save field JSON ↓</button></div>
+<p class="minor">Each field has 16,129 interior quads and 16,384 pixels. The first two rows count quads with a nonpositive corner before masking. Movement includes all pixels, even those masked.</p>
+<div class="tablebox"><table id="metrics"><thead></thead><tbody></tbody></table></div>
+<p class="minor">Native and wide use centered tangents at radii of one and four pixels. Gaussian smooths directions across the whole field. The local guard changes directions near risky cells with a one-voxel movement cap.</p>
+<p class="minor">A positive corner check alone cannot establish safety throughout a cell. The stricter 16-way bound determines rejection. A masked pixel touches a rejected quad, including the ring just outside the field. Restored and newly masked counts use native rays as the baseline.</p>
+</section>
+<section id="render" class="paper">
+<div class="row"><h3>Render this field from the December scan</h3><button id="copy" class="solid">Copy command</button></div>
+<textarea rows="2" id="command" aria-label="Render command" readonly></textarea>
+<p id="copy-result" role="status"></p>
+<p class="minor" id="origin"></p>
+</section>
+</div>
+<details><summary>Scope, sources and data terms</summary>
+<p>The atlas uses frozen fields on 93 of the 94 selected surfaces. One has no eligible field. Coordinates are zero-based on a canvas targeting 9.596 µm per pixel. The local spacing varies. The field plots show geometry only. These tests cannot establish global separation, correct sheet identity, scan coverage or writing.</p>
+<p id="attribution">The source grids and tomographic reconstructions are from the <a href="https://scrollprize.org/data" rel="noreferrer">Vesuvius Challenge</a>. Giorgio Angelotti, Stephen Parsons, Sean Johnson, Elian Rafael Dal Prà, Johannes Rudolph, Paul Tafforeau, Alessandro Mirone, Paul Henderson, Hendrik Schilling, Forrest McDonald, David Josey, Youssef Nader, C. Seth Parker and W. Brent Seales. <i>Vesuvius Challenge – CT Scans of Herculaneum Papyri.</i> Vesuvius Challenge.</p>
+<p>Transferred coordinates, ray comparisons and masks by OpenAI Codex agents. No human verification is claimed. Derived data are licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="noreferrer">CC BY-NC 4.0</a>. See DATA.md and RAY_ATLAS.md in the project for the change description and reproduction steps.</p>
+</details>
+<footer><span>Vesuvius Challenge data · CC BY-NC 4.0</span><span>Geometry only · runs offline</span></footer>
+</main>
+<script id="model" type="application/json">@@CATALOG@@</script>
+<script>@@APP@@</script>
+</body>
+</html>

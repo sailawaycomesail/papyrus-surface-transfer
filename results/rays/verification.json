@@ -1,0 +1,33 @@
+{
+  "fields": 279,
+  "fields_sha256": "c6b8a0c83fd8305f4247c25fe8c6c5970f6a88168ef5514ea7424280467ed133",
+  "freeze_sha256": "b87868930de3fba6f4083536ec00c331e71e2ca3e1095d833ae74052325efc6b",
+  "grids": 94,
+  "grids_with_fields": 93,
+  "halo_only_rejections": {
+    "guard": 45,
+    "native": 430,
+    "smooth": 18,
+    "wide": 50
+  },
+  "max_absolute_difference": {
+    "depth": 1.7763568394002505e-15,
+    "direction": 4.440892098500626e-16,
+    "halo_xyz": 0.0,
+    "lower": 1.845586183879533e-12,
+    "minimum": 4.994695768090196e-10,
+    "peak": 4.997040559118204e-10,
+    "square_sum": 4.995399649487808e-10,
+    "surface": 8.970602038971265e-14,
+    "xyz": 0.0
+  },
+  "methods": [
+    "native",
+    "wide",
+    "smooth",
+    "guard"
+  ],
+  "quads_per_method": 4499991,
+  "rays_per_method": 4571136,
+  "scans": 5
+}

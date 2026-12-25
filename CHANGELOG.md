@@ -1,5 +1,11 @@
 # Release history
 
+## [2.9.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.9.0) · 25 December 2026
+
+- Added [checked CT rendering](RAYS.md) and a [standalone local correction](RAY_GUARD.md) for depth rays, retaining the zero surface and masking unresolved cells.
+- Compared four methods in [279 fixed fields](RAY_METHODS.md) across five scrolls. Added an [offline atlas](RAY_ATLAS.md), five downloadable CT exports, matching scanner sections and [native Villa tests](RAY_VILLA.md) of interpolation next to holes.
+- Released [a 2.399 µm renderer](RAY_FINE.md) and seven new PHerc0814 fields with original layer replay, offline CT comparisons and downloadable grid and stack exports.
+
 ## [2.8.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.8.0) · 25 December 2026
 
 - Added a [standalone TIFXYZ pitch tool](PITCH_TOOL.md) and [native Villa checks](PITCH_VILLA.md) for 94 grids on five scrolls. The six coarsest rasters already had [nearly four voxels per pixel](PITCH_PAIRS.md) before the transfer.

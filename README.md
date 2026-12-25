@@ -4,6 +4,18 @@ A surface traced in one reconstruction can miss its sheet by tens of voxels in a
 
 [Try PHerc0814](REPLICA.md) · [Match w016](CROSS.md) · [Get the grids](USAGE.md#download-a-scroll) · [Find a complete patch](INSPECTION.md) · [Render a TIFF](RENDER.md) · [Inspect 2,873 CT sites](PROSPECTIVE.md) · [Test an ink detector](INK_TRANSFER.md)
 
+## Follow curved surfaces through depth
+
+[Try five Villa exports · 3.44 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.9.0/results/rays/examples.zip) · [Find a bend in the offline atlas · 9.62 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.9.0/results/rays/atlas.html) · [Explore seven fine CT fields · 30.7 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.9.0/results/rays/fine.html) · [Render your own patch](RAYS.md)
+
+Neighboring sampling rays can cross even when the traced surface looks intact. The new renderer adjusts their directions near a bend, keeps the zero surface fixed and marks remaining gaps. Across **279 fields on five scrolls**, the number of cells with a local orientation reversal fell from **39,638 to 4,372** before masking. The correction moved 17% of rays, by at most one voxel at the farthest depth.
+
+![Five real December CT patches showing excluded rays in orange for three direction rules and the same surface traced in green on a scanner XY slice](results/rays/sections.png)
+
+These are the five strongest reductions, one per scroll. Orange marks exclusions under the same depth test in every column. A simpler four-pixel tangent kept more area overall but moved some endpoints by 4.86 voxels. [All results and failures](RAY_METHODS.md) include 34 newly excluded rays under the local correction. The test checks local geometry. It cannot establish sheet identity or ink.
+
+For a second acquisition, [compare direct PHerc0814 sampling with supplied layers](results/rays/comparison.png). Open the seven-field viewer offline and select **Jump to a restored ray** to inspect a specific correction. Export a 21-plane stack, directions, masks and a dense grid. [Read the Villa interoperability note](RAY_VILLA.md) before interpolating across holes.
+
 ## Match the physical spacing of a surface
 
 [Save an offline comparison · 5.47 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.8.0/results/pitch/20260225160055.html) · [Download six Villa grids · 803 KiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.8.0/results/pitch/grids.zip) · [Check your grid](PITCH_TOOL.md) · [Export a CT stack](PITCH_PATCH.md) · [See all 21 fields](PITCH.md)

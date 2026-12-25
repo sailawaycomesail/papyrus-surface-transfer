@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Seven fields · PHerc0814 at 2.399 µm</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--mint:#89e5ca;--line:#35423f;--dim:#afbfba;--amber:#ffc372}
+body{background:#101817;color:#f1f5ed;font:16px/1.45 system-ui,sans-serif;margin:0}
+main{width:min(100%,940px);padding:24px 20px 36px;margin:auto}
+header,.bar,.tools,.line,footer{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;justify-content:space-between}
+header{padding-bottom:16px;border-bottom:1px solid var(--line)}
+.kicker,dt{font:bold 12px/1.3 ui-monospace,monospace;letter-spacing:.09em;color:var(--mint);text-transform:uppercase}
+h1{font:500 clamp(27px,4.8vw,41px)/1.17 Georgia,serif;letter-spacing:-.025em;margin:6px 0 0}
+select,button{border:1px solid #51645f;color:inherit;border-radius:7px;background:#1b2927;font:inherit;padding:9px 11px;max-width:100%;cursor:pointer;min-height:42px}
+button:hover,select:hover{border-color:var(--mint)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+#download{color:#102420;background:var(--mint);font-weight:650;border-color:transparent}
+label{display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+input{accent-color:var(--mint);margin:0}
+input[type=range]{display:block;min-width:50px;width:100%;height:35px;cursor:pointer}
+input[type=checkbox]{height:18px;width:18px}
+.bar{margin:15px 0 6px;display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:10px}
+.bar button{padding:5px 12px;font-size:20px}
+#offset{min-width:142px;text-align:right;color:var(--mint);font:600 15px ui-monospace,monospace}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}
+figure{margin:0;min-width:0}
+figcaption{font-size:16px;font-weight:620;margin-bottom:7px}
+.muted,small,footer,p,#status{color:var(--dim)}
+small{display:block;font-size:13px;font-weight:400}
+canvas{display:block;cursor:crosshair;touch-action:none;width:100%;background:#22322e;image-rendering:pixelated}
+.strip{margin-top:5px;aspect-ratio:5.4}
+.tools,.line,p,footer{font-size:14px}
+.tools{justify-content:start;margin:12px 0}
+#inspect{font:14px/1.55 ui-monospace,monospace;color:var(--mint);display:block;white-space:pre-wrap}
+.panel{background:#1a2624;padding:12px 15px;margin:12px 0;border-left:3px solid var(--mint)}
+p{margin:7px 0}
+dl{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+dt{color:var(--dim);font-size:11px;letter-spacing:.03em}
+dd{margin:3px 0 0;font-size:21px;font-variant-numeric:tabular-nums}
+footer{margin-top:16px;padding-top:15px;border-top:1px solid var(--line)}
+#fit{max-width:100%;overflow-wrap:anywhere}
+#find{color:var(--amber)}
+#note{color:var(--amber)}
+button:disabled{opacity:.48;cursor:default}
+@media(max-width:620px){
+ main{padding:16px 12px 25px}
+ .pair{gap:7px}
+ figcaption{font-size:14px}
+ small{font-size:12px}
+ .bar{grid-template-columns:auto 1fr auto;gap:7px}
+ #offset{grid-row:1;grid-column:1/-1;text-align:center}
+ dl{grid-template-columns:repeat(2,1fr)}
+ .tools{gap:10px 14px}
+ select{font-size:16px;width:100%}
+ header>div:last-child{width:100%}
+ .panel{padding:10px}#inspect{font-size:13px}
+}
+</style></head>
+<body><main>
+<header>
+<div><div class="kicker">PHerc0814 · March CT · <span style="text-transform:none">2.399 µm</span></div><h1>Seven fields at full depth</h1></div>
+<div><label for="site" class="kicker">Segment</label><br><select id="site" aria-label="Choose a segment"></select></div>
+</header>
+<div class="bar">
+<button id="minus" aria-label="Previous plane">−</button>
+<input id="depth" aria-label="Signed depth in voxels" type="range" min="-10" max="10" value="0" step="1">
+<button id="plus" aria-label="Next plane">+</button>
+<output for="depth" id="offset"></output>
+</div>
+<div class="line"><span id="fit"></span><span id="window"></span></div>
+<div class="pair">
+<figure><figcaption><span id="before"></span><small id="ref"></small></figcaption>
+<canvas width="256" height="256" id="left" tabindex="0" aria-label="Left CT plane. Arrow keys move the cursor."></canvas>
+<canvas width="256" height="21" class="strip" id="leftStrip" aria-label="Left depth strip"></canvas></figure>
+<figure><figcaption>Guarded CT<small>256 × 256 · direct</small></figcaption>
+<canvas width="256" height="256" id="right" tabindex="0" aria-label="Right CT plane. Arrow keys move the cursor."></canvas>
+<canvas width="256" height="21" class="strip" id="rightStrip" aria-label="Right depth strip"></canvas></figure>
+</div>
+<div class="tools">
+<label><input type="checkbox" id="native">Compare native rays</label>
+<label><input type="checkbox" id="linear" checked>Bilinear enlargement</label>
+<label><input type="checkbox" id="raw">Full gray range</label>
+<label><input type="checkbox" id="cursor" checked>Cursor</label>
+</div>
+<div class="panel"><output id="inspect"></output><p id="note"></p></div>
+<p>Tap either image or use its arrow keys. The strips show the selected row through depth, from −10 at the top to +10 below. Tap a strip to change plane. XYZ gives the surface position in March voxels.</p>
+<div class="tools">
+<button id="find">Inspect a restored ray</button>
+<button id="zero">Reset view</button>
+<button id="download">Save guarded field ↓ ZIP</button>
+</div>
+<div role="status" id="status"></div>
+<dl>
+<div><dt>Native reversals</dt><dd id="reversed"></dd></div>
+<div><dt>Guard reversals</dt><dd id="after"></dd></div>
+<div><dt>Rays moved</dt><dd id="moved"></dd></div>
+<div><dt>Restored rays</dt><dd id="restored"></dd></div>
+</dl>
+<p id="evidence"></p>
+<p>The first view compares supplied layers with direct CT sampling from the same acquisition. Six fields have four times as many samples per axis. The control keeps the original density. Native mode isolates the effect of changing ray directions at fixed dense positions. Amber marks rays excluded by the geometry test. A reversal counts a grid cell with a nonpositive corner Jacobian anywhere in the depth interval, before masking. Local orientation does not establish sheet identity or readable ink.</p>
+<p>Every ZIP includes all 21 guarded planes, the surface image, XYZ, signed directions, two validity masks, a dense TIFXYZ grid, source details and credits. Display settings never alter the measurements.</p>
+<footer><span>Vesuvius Challenge · scan derivatives under CC BY-NC 4.0</span><span>v2.9.0 · Codex-assisted · offline</span></footer>
+</main>
+<script>@@WRITER@@</script>
+<script id="data" type="application/json">@@MODEL@@</script>
+<script>@@APP@@</script>
+</body></html>
