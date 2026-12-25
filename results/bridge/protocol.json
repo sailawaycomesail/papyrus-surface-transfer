@@ -1,0 +1,988 @@
+{
+  "candidate_count": 1327,
+  "donor": "20261223152530",
+  "donor_chunks": 1481,
+  "endpoints": "Report correct, wrong and abstaining on all 32 input folders and fixed file order baseline. Compare volume NCC before and after. Count accepted mismatches using next reference cyclically, same field with 16-pixel sideways misplacement, and depth-symmetrized reference. No selection on results.",
+  "fields": [
+    {
+      "flip": true,
+      "grid": "03daf9e522b3f5a1da44022bec9e2d5f2180851837e36d25570a9bcdac077b23",
+      "grid_start": [
+        125,
+        969
+      ],
+      "hi_xyz": [
+        2289,
+        4417,
+        2561
+      ],
+      "lo_xyz": [
+        2073,
+        4350,
+        2351
+      ],
+      "local_rc": [
+        15,
+        19
+      ],
+      "minimum_prior": 2816,
+      "origin": [
+        640,
+        4864
+      ],
+      "other_reference": 1
+    },
+    {
+      "flip": false,
+      "grid": "7ac9121477b664e16dda5199790be6e133ecd686d031debd8eedc86e8c308ccb",
+      "grid_start": [
+        73,
+        22
+      ],
+      "hi_xyz": [
+        7395,
+        4894,
+        2299
+      ],
+      "lo_xyz": [
+        7181,
+        4768,
+        2083
+      ],
+      "local_rc": [
+        19,
+        18
+      ],
+      "minimum_prior": 1920,
+      "origin": [
+        384,
+        128
+      ],
+      "other_reference": 2
+    },
+    {
+      "flip": true,
+      "grid": "ffc774ad433be18c51585bb0f58a131872d1dbe969426500ba17c6bffdd17ecb",
+      "grid_start": [
+        457,
+        22
+      ],
+      "hi_xyz": [
+        7403,
+        4443,
+        4343
+      ],
+      "lo_xyz": [
+        7197,
+        4334,
+        4127
+      ],
+      "local_rc": [
+        19,
+        18
+      ],
+      "minimum_prior": 1920,
+      "origin": [
+        2304,
+        128
+      ],
+      "other_reference": 3
+    },
+    {
+      "flip": false,
+      "grid": "e0a14e90a2eceff2a6cf189fca5e99957f7cbf3b0131e3c423c376eab8f04a8c",
+      "grid_start": [
+        841,
+        22
+      ],
+      "hi_xyz": [
+        7457,
+        4124,
+        6418
+      ],
+      "lo_xyz": [
+        7240,
+        4061,
+        6201
+      ],
+      "local_rc": [
+        19,
+        18
+      ],
+      "minimum_prior": 1920,
+      "origin": [
+        4224,
+        128
+      ],
+      "other_reference": 4
+    },
+    {
+      "flip": false,
+      "grid": "a72f5de3421ca2f7c99f24b6f34f435b8f434e632af8d057c6ebcc029e5889a8",
+      "grid_start": [
+        483,
+        969
+      ],
+      "hi_xyz": [
+        2352,
+        4100,
+        4482
+      ],
+      "lo_xyz": [
+        2128,
+        4015,
+        4272
+      ],
+      "local_rc": [
+        17,
+        19
+      ],
+      "minimum_prior": 1792,
+      "origin": [
+        2432,
+        4864
+      ],
+      "other_reference": 5
+    },
+    {
+      "flip": false,
+      "grid": "f3e440d947e819b7bef2f413df1ca39e0310459c45ce91ae040d21cdcc049405",
+      "grid_start": [
+        125,
+        688
+      ],
+      "hi_xyz": [
+        3756,
+        4836,
+        2633
+      ],
+      "lo_xyz": [
+        3552,
+        4699,
+        2416
+      ],
+      "local_rc": [
+        15,
+        16
+      ],
+      "minimum_prior": 1408,
+      "origin": [
+        640,
+        3456
+      ],
+      "other_reference": 6
+    },
+    {
+      "flip": true,
+      "grid": "5ea894b88cabe9a17397b8be49ac1fd8368e7f943424936ccd7068648398dc31",
+      "grid_start": [
+        406,
+        688
+      ],
+      "hi_xyz": [
+        3792,
+        4711,
+        4136
+      ],
+      "lo_xyz": [
+        3588,
+        4583,
+        3914
+      ],
+      "local_rc": [
+        18,
+        16
+      ],
+      "minimum_prior": 1408,
+      "origin": [
+        2048,
+        3456
+      ],
+      "other_reference": 7
+    },
+    {
+      "flip": false,
+      "grid": "fc2790bd6fd074cdac74f9e2c665422fe1db4b1d34e97e9dda9618851b292ddb",
+      "grid_start": [
+        1123,
+        22
+      ],
+      "hi_xyz": [
+        7489,
+        4101,
+        7949
+      ],
+      "lo_xyz": [
+        7273,
+        3984,
+        7750
+      ],
+      "local_rc": [
+        17,
+        18
+      ],
+      "minimum_prior": 1920,
+      "origin": [
+        5632,
+        128
+      ],
+      "other_reference": 8
+    },
+    {
+      "flip": true,
+      "grid": "9dac4023686ef3c75dbcf524471f0a87988bf2ef5e10008990c68481c78f7e73",
+      "grid_start": [
+        688,
+        816
+      ],
+      "hi_xyz": [
+        3201,
+        4125,
+        5601
+      ],
+      "lo_xyz": [
+        3003,
+        4015,
+        5386
+      ],
+      "local_rc": [
+        16,
+        16
+      ],
+      "minimum_prior": 1024,
+      "origin": [
+        3456,
+        4096
+      ],
+      "other_reference": 9
+    },
+    {
+      "flip": true,
+      "grid": "843bb573b535c9d3d18b459314eed343929db26f3b531fd0a6d4e398f6b5fb14",
+      "grid_start": [
+        790,
+        227
+      ],
+      "hi_xyz": [
+        6325,
+        4131,
+        6162
+      ],
+      "lo_xyz": [
+        6106,
+        4052,
+        5943
+      ],
+      "local_rc": [
+        18,
+        17
+      ],
+      "minimum_prior": 1024,
+      "origin": [
+        3968,
+        1152
+      ],
+      "other_reference": 10
+    },
+    {
+      "flip": true,
+      "grid": "e76b9130f49e3389730e12de547d66c039220c5d3d8fc9c4dcc1c526d5ca1d21",
+      "grid_start": [
+        22,
+        329
+      ],
+      "hi_xyz": [
+        5712,
+        4781,
+        2028
+      ],
+      "lo_xyz": [
+        5496,
+        4730,
+        1809
+      ],
+      "local_rc": [
+        18,
+        19
+      ],
+      "minimum_prior": 896,
+      "origin": [
+        128,
+        1664
+      ],
+      "other_reference": 11
+    },
+    {
+      "flip": true,
+      "grid": "54b1d4fe454cb1cced59b179f73d86eaaa2efa3f5f70b6abce4a2d27b5e174ee",
+      "grid_start": [
+        201,
+        201
+      ],
+      "hi_xyz": [
+        6429,
+        4583,
+        2979
+      ],
+      "lo_xyz": [
+        6214,
+        4510,
+        2763
+      ],
+      "local_rc": [
+        19,
+        19
+      ],
+      "minimum_prior": 1024,
+      "origin": [
+        1024,
+        1024
+      ],
+      "other_reference": 12
+    },
+    {
+      "flip": false,
+      "grid": "92281c5fc42adfcd9ef51308ef1954aff316dc9a49393f09b8bd046dbcf19bad",
+      "grid_start": [
+        253,
+        22
+      ],
+      "hi_xyz": [
+        7411,
+        4659,
+        3260
+      ],
+      "lo_xyz": [
+        7196,
+        4541,
+        3054
+      ],
+      "local_rc": [
+        15,
+        18
+      ],
+      "minimum_prior": 1920,
+      "origin": [
+        1280,
+        128
+      ],
+      "other_reference": 13
+    },
+    {
+      "flip": false,
+      "grid": "592c338c8410e2ce2f232f621b60f6956ecd566d8cd003e0a69aae6190f0aa0d",
+      "grid_start": [
+        304,
+        867
+      ],
+      "hi_xyz": [
+        2835,
+        4461,
+        3546
+      ],
+      "lo_xyz": [
+        2632,
+        4326,
+        3337
+      ],
+      "local_rc": [
+        16,
+        17
+      ],
+      "minimum_prior": 2048,
+      "origin": [
+        1536,
+        4352
+      ],
+      "other_reference": 14
+    },
+    {
+      "flip": false,
+      "grid": "b9c55e1f19703fe8acb13ac7a93c1ac1068557d34e74f7ce189bf28fdb212766",
+      "grid_start": [
+        381,
+        201
+      ],
+      "hi_xyz": [
+        6441,
+        4376,
+        3934
+      ],
+      "lo_xyz": [
+        6222,
+        4298,
+        3722
+      ],
+      "local_rc": [
+        15,
+        19
+      ],
+      "minimum_prior": 1024,
+      "origin": [
+        1920,
+        1024
+      ],
+      "other_reference": 15
+    },
+    {
+      "flip": true,
+      "grid": "b7210ff2f2ae9e9bac7cadc648f0715542f35943f98c682e5379956a062147c9",
+      "grid_start": [
+        381,
+        381
+      ],
+      "hi_xyz": [
+        5449,
+        4394,
+        3951
+      ],
+      "lo_xyz": [
+        5235,
+        4326,
+        3738
+      ],
+      "local_rc": [
+        15,
+        15
+      ],
+      "minimum_prior": 896,
+      "origin": [
+        1920,
+        1920
+      ],
+      "other_reference": 16
+    },
+    {
+      "flip": false,
+      "grid": "1803ac0a41b1490c57bc74e83c37c722f358c46bf26d64aac6706ec4b0f0ad4b",
+      "grid_start": [
+        560,
+        201
+      ],
+      "hi_xyz": [
+        6448,
+        4199,
+        4897
+      ],
+      "lo_xyz": [
+        6233,
+        4126,
+        4686
+      ],
+      "local_rc": [
+        16,
+        19
+      ],
+      "minimum_prior": 1024,
+      "origin": [
+        2816,
+        1024
+      ],
+      "other_reference": 17
+    },
+    {
+      "flip": true,
+      "grid": "6ad73462937da1027b6ba2a0c763d05f28836fbfaa9506036a4e856e4a09d9f7",
+      "grid_start": [
+        637,
+        22
+      ],
+      "hi_xyz": [
+        7404,
+        4402,
+        5318
+      ],
+      "lo_xyz": [
+        7183,
+        4266,
+        5116
+      ],
+      "local_rc": [
+        15,
+        18
+      ],
+      "minimum_prior": 1920,
+      "origin": [
+        3200,
+        128
+      ],
+      "other_reference": 18
+    },
+    {
+      "flip": false,
+      "grid": "b44abcfa5a94abc71c86eddc23e36ffcdb77eb2bffa532db85b0a4f7cd6b9c5a",
+      "grid_start": [
+        765,
+        406
+      ],
+      "hi_xyz": [
+        5347,
+        4341,
+        6039
+      ],
+      "lo_xyz": [
+        5135,
+        4228,
+        5831
+      ],
+      "local_rc": [
+        15,
+        18
+      ],
+      "minimum_prior": 896,
+      "origin": [
+        3840,
+        2048
+      ],
+      "other_reference": 19
+    },
+    {
+      "flip": false,
+      "grid": "81ba2f0730c66beefe7c0e1a83fe395b16959e9c40c35cbb34e2b408d3eab38e",
+      "grid_start": [
+        969,
+        201
+      ],
+      "hi_xyz": [
+        6485,
+        4125,
+        7141
+      ],
+      "lo_xyz": [
+        6268,
+        4069,
+        6923
+      ],
+      "local_rc": [
+        19,
+        19
+      ],
+      "minimum_prior": 1024,
+      "origin": [
+        4864,
+        1024
+      ],
+      "other_reference": 20
+    },
+    {
+      "flip": true,
+      "grid": "0e7d467398051e93629d23862f50283fb68278a9a8595b358a2b02b275c40430",
+      "grid_start": [
+        355,
+        534
+      ],
+      "hi_xyz": [
+        4633,
+        4606,
+        3846
+      ],
+      "lo_xyz": [
+        4413,
+        4538,
+        3634
+      ],
+      "local_rc": [
+        17,
+        18
+      ],
+      "minimum_prior": 768,
+      "origin": [
+        1792,
+        2688
+      ],
+      "other_reference": 21
+    },
+    {
+      "flip": false,
+      "grid": "111a923ba5be68dabcba3d82d8e77ddb38df3740c29a0bae8d6d6bb21defa9a2",
+      "grid_start": [
+        560,
+        560
+      ],
+      "hi_xyz": [
+        4488,
+        4498,
+        4947
+      ],
+      "lo_xyz": [
+        4287,
+        4389,
+        4733
+      ],
+      "local_rc": [
+        16,
+        16
+      ],
+      "minimum_prior": 768,
+      "origin": [
+        2816,
+        2816
+      ],
+      "other_reference": 22
+    },
+    {
+      "flip": false,
+      "grid": "42157a74dae6c1fd55e5b34a611341f72015687374ef10082f0a80691134579e",
+      "grid_start": [
+        637,
+        969
+      ],
+      "hi_xyz": [
+        2387,
+        3982,
+        5317
+      ],
+      "lo_xyz": [
+        2168,
+        3927,
+        5104
+      ],
+      "local_rc": [
+        15,
+        19
+      ],
+      "minimum_prior": 1280,
+      "origin": [
+        3200,
+        4864
+      ],
+      "other_reference": 23
+    },
+    {
+      "flip": false,
+      "grid": "02fa82f5e5ec9df3388c729f9e9a087a279fad543e5586efc6eaf508e53165fb",
+      "grid_start": [
+        790,
+        969
+      ],
+      "hi_xyz": [
+        2398,
+        3877,
+        6156
+      ],
+      "lo_xyz": [
+        2181,
+        3814,
+        5940
+      ],
+      "local_rc": [
+        18,
+        19
+      ],
+      "minimum_prior": 896,
+      "origin": [
+        3968,
+        4864
+      ],
+      "other_reference": 24
+    },
+    {
+      "flip": true,
+      "grid": "c543c027f9f7472162bb56299183163a92a2247e5cede01858ae2a5a28494ba7",
+      "grid_start": [
+        944,
+        969
+      ],
+      "hi_xyz": [
+        2413,
+        3816,
+        7003
+      ],
+      "lo_xyz": [
+        2192,
+        3759,
+        6789
+      ],
+      "local_rc": [
+        16,
+        19
+      ],
+      "minimum_prior": 768,
+      "origin": [
+        4736,
+        4864
+      ],
+      "other_reference": 25
+    },
+    {
+      "flip": true,
+      "grid": "9527171941e195851a7781454cc186e5df21f6346e4e9c0e734dd18c583ac599",
+      "grid_start": [
+        1097,
+        969
+      ],
+      "hi_xyz": [
+        2460,
+        3751,
+        7859
+      ],
+      "lo_xyz": [
+        2232,
+        3692,
+        7632
+      ],
+      "local_rc": [
+        19,
+        19
+      ],
+      "minimum_prior": 768,
+      "origin": [
+        5504,
+        4864
+      ],
+      "other_reference": 26
+    },
+    {
+      "flip": false,
+      "grid": "f51af76d4d348a1aa33266b0201be41861750ef3c23fe69dfae22fa43b86ccf1",
+      "grid_start": [
+        1123,
+        176
+      ],
+      "hi_xyz": [
+        6636,
+        4129,
+        7985
+      ],
+      "lo_xyz": [
+        6427,
+        4051,
+        7771
+      ],
+      "local_rc": [
+        17,
+        16
+      ],
+      "minimum_prior": 1152,
+      "origin": [
+        5632,
+        896
+      ],
+      "other_reference": 27
+    },
+    {
+      "flip": true,
+      "grid": "4616b23f17f54816b31c5303c1abc1891ffb0ec031a6b5cbdc7d6aa026d5c1fc",
+      "grid_start": [
+        1174,
+        816
+      ],
+      "hi_xyz": [
+        3326,
+        3758,
+        8216
+      ],
+      "lo_xyz": [
+        3100,
+        3592,
+        8018
+      ],
+      "local_rc": [
+        18,
+        16
+      ],
+      "minimum_prior": 768,
+      "origin": [
+        5888,
+        4096
+      ],
+      "other_reference": 28
+    },
+    {
+      "flip": false,
+      "grid": "fdda4a52210ce996a9171a5802bed93d527ae6df617cd149a7c8d3055811b60b",
+      "grid_start": [
+        73,
+        150
+      ],
+      "hi_xyz": [
+        6698,
+        4800,
+        2300
+      ],
+      "lo_xyz": [
+        6477,
+        4696,
+        2090
+      ],
+      "local_rc": [
+        19,
+        18
+      ],
+      "minimum_prior": 1280,
+      "origin": [
+        384,
+        768
+      ],
+      "other_reference": 29
+    },
+    {
+      "flip": true,
+      "grid": "7d191b3c7bd5cfbf60c22451621258537936525a33085a357d19532f697ef07c",
+      "grid_start": [
+        99,
+        534
+      ],
+      "hi_xyz": [
+        4587,
+        4621,
+        2446
+      ],
+      "lo_xyz": [
+        4366,
+        4579,
+        2230
+      ],
+      "local_rc": [
+        17,
+        18
+      ],
+      "minimum_prior": 640,
+      "origin": [
+        512,
+        2688
+      ],
+      "other_reference": 30
+    },
+    {
+      "flip": true,
+      "grid": "9b5fbd31dda563040f0695669098bad2660387f4fe74675ad50634e531a617d5",
+      "grid_start": [
+        125,
+        816
+      ],
+      "hi_xyz": [
+        3109,
+        4697,
+        2594
+      ],
+      "lo_xyz": [
+        2893,
+        4498,
+        2394
+      ],
+      "local_rc": [
+        15,
+        16
+      ],
+      "minimum_prior": 2048,
+      "origin": [
+        640,
+        4096
+      ],
+      "other_reference": 31
+    },
+    {
+      "flip": true,
+      "grid": "cd6c828cccb15c15942dcb779d3b199e18523f5837d7408ca2102d97a1bd1e84",
+      "grid_start": [
+        227,
+        534
+      ],
+      "hi_xyz": [
+        4610,
+        4629,
+        3148
+      ],
+      "lo_xyz": [
+        4393,
+        4560,
+        2931
+      ],
+      "local_rc": [
+        17,
+        18
+      ],
+      "minimum_prior": 640,
+      "origin": [
+        1152,
+        2688
+      ],
+      "other_reference": 0
+    }
+  ],
+  "limit": "New fields of a previously examined scan. Existing sign convention is the target. No new reading, independent labels, model holdout or statistical independence is implied.",
+  "method": "Bicubic. Compare forwards and complementary source indices. Require 64 rays and pairs, profile correlation at least 0.50, winning margin at least 0.20 and four-pixel spatial correlation at least 0.20. Otherwise abstain.",
+  "prior_fields": 81,
+  "question": "Can one centered CPU Villa render be put into the known row-cross-column order using only the aligned reference intensities?",
+  "recipe": {
+    "forward": [
+      1,
+      5,
+      9,
+      13,
+      17,
+      21,
+      25,
+      29,
+      33,
+      37,
+      41,
+      45,
+      49,
+      53,
+      57,
+      61,
+      65,
+      69,
+      73,
+      77,
+      81
+    ],
+    "max_float_offset_error_um": 3.3569335897709607e-06,
+    "num_slices": 82,
+    "reverse": [
+      80,
+      76,
+      72,
+      68,
+      64,
+      60,
+      56,
+      52,
+      48,
+      44,
+      40,
+      36,
+      32,
+      28,
+      24,
+      20,
+      16,
+      12,
+      8,
+      4,
+      0
+    ],
+    "slice_step": 0.2778935185185185,
+    "target_um": [
+      -94.8395,
+      -85.2355,
+      -75.6315,
+      -66.0275,
+      -56.4235,
+      -46.8195,
+      -37.2155,
+      -27.6115,
+      -18.0075,
+      -8.4035,
+      1.2005,
+      10.8045,
+      20.4085,
+      30.0125,
+      39.6165,
+      49.2205,
+      58.8245,
+      68.4285,
+      78.0325,
+      87.6365,
+      97.2405
+    ],
+    "voxel_um": 8.64
+  },
+  "reference": "21 pooled level-2 planes from the 2.401 micrometer historical surface. No ink labels.",
+  "sample": "PHerc0009B",
+  "segment": "20250919125754",
+  "selection": "Geometry only. Complete stencil and 3-control padding. At least 384 pixels from 78 study and 3 pilot origins. No donor cube shared with the 78-field study or between selected boxes. Greedy maximin distance to prior and selected origins.",
+  "villa": "54e1f07ad8097953035351f4b1db834ee1d59c99"
+}
