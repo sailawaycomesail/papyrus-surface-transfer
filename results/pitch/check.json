@@ -1,0 +1,626 @@
+{
+  "freeze_sha256": "e85ca45187f17b529463e28060cf7c90c3b9f3fab191117b7fc561cad0988246",
+  "study_sha256": "57eb56d94f390459030632f856fe23c9a9d44be1efb264db67bf4a1510af24c7",
+  "totals": {
+    "ct_bytes": 30670899,
+    "reference_bytes": 7225344,
+    "restored_bytes": 21676032,
+    "original_chunks": 338,
+    "december_chunks": 462,
+    "distinct_positions": 462,
+    "prior": 55,
+    "prior_in_earlier_index": 55,
+    "prior_by_flag": {
+      "old_payload": 31,
+      "december_payload": 55,
+      "old_possible_fill": 0,
+      "december_possible_fill": 0,
+      "prior_and_prospective": 53,
+      "validation_and_survey": 0,
+      "earlier_detector_and_examples": 2,
+      "historical_ink": 0
+    },
+    "sites": 21,
+    "correlations": 630,
+    "disjoint_box_positions": 993,
+    "sites_without_prior_hits": 6
+  },
+  "summary": {
+    "six": {
+      "aligned": {
+        "count": 18,
+        "higher": 18,
+        "tied": 0,
+        "median": 0.921239212,
+        "median_change": 0.050273556
+      },
+      "native": {
+        "count": 18,
+        "higher": 0,
+        "tied": 18,
+        "median": 0.874614457,
+        "median_change": 0.0
+      },
+      "measured": {
+        "count": 18,
+        "higher": 18,
+        "tied": 0,
+        "median": 0.922907215,
+        "median_change": 0.052762254
+      },
+      "cubic": {
+        "count": 18,
+        "higher": 0,
+        "tied": 0,
+        "median": 0.867151407,
+        "median_change": -0.008971081
+      },
+      "unchanged": {
+        "count": 18,
+        "higher": 0,
+        "tied": 0,
+        "median": 0.022845788,
+        "median_change": -0.841184849
+      },
+      "previous": {
+        "count": 18,
+        "higher": 17,
+        "tied": 0,
+        "median": 0.894642205,
+        "median_change": 0.02754644
+      }
+    },
+    "clean": {
+      "aligned": {
+        "count": 6,
+        "higher": 6,
+        "tied": 0,
+        "median": 0.912621276,
+        "median_change": 0.055615992
+      },
+      "native": {
+        "count": 6,
+        "higher": 0,
+        "tied": 6,
+        "median": 0.857637303,
+        "median_change": 0.0
+      },
+      "measured": {
+        "count": 6,
+        "higher": 6,
+        "tied": 0,
+        "median": 0.915428045,
+        "median_change": 0.059073828
+      },
+      "cubic": {
+        "count": 6,
+        "higher": 0,
+        "tied": 0,
+        "median": 0.851054794,
+        "median_change": -0.006635887
+      },
+      "unchanged": {
+        "count": 6,
+        "higher": 0,
+        "tied": 0,
+        "median": 0.015120797,
+        "median_change": -0.841184849
+      },
+      "previous": {
+        "count": 6,
+        "higher": 5,
+        "tied": 0,
+        "median": 0.877926943,
+        "median_change": 0.022520218
+      }
+    },
+    "control": {
+      "aligned": {
+        "count": 3,
+        "higher": 0,
+        "tied": 0,
+        "median": 0.957627351,
+        "median_change": -0.003452531
+      },
+      "native": {
+        "count": 3,
+        "higher": 0,
+        "tied": 3,
+        "median": 0.960763464,
+        "median_change": 0.0
+      },
+      "measured": {
+        "count": 3,
+        "higher": 1,
+        "tied": 0,
+        "median": 0.960043016,
+        "median_change": -0.000720448
+      },
+      "cubic": {
+        "count": 3,
+        "higher": 0,
+        "tied": 0,
+        "median": 0.958378686,
+        "median_change": -0.002751383
+      },
+      "unchanged": {
+        "count": 3,
+        "higher": 0,
+        "tied": 0,
+        "median": -0.034434586,
+        "median_change": -0.99519805
+      },
+      "previous": {
+        "count": 3,
+        "higher": 0,
+        "tied": 0,
+        "median": 0.95486015,
+        "median_change": -0.007444972
+      }
+    }
+  },
+  "sites": {
+    "20250928235954-1": {
+      "ct_bytes": 1404228,
+      "reference_bytes": 344064,
+      "restored_bytes": 1032192,
+      "original_chunks": 14,
+      "december_chunks": 19,
+      "distinct_positions": 19,
+      "prior": 3,
+      "restored_sha256": {
+        "native": "820e62d430ffd3c73e1e64b5507113b4d0e2b6d05f4ee9d4b32f5a314f6cac1f",
+        "cubic": "e14223a815879b8e1a950f18fe060c38045e19207c3a8801991e8e6f0c254555",
+        "measured": "80e39667b7ecb814df55965b95dea45666cc0f043df4fc1bf05e85f88cfca7d8"
+      },
+      "correlations": {
+        "aligned": 0.936522637,
+        "native": 0.920716442,
+        "measured": 0.940340133,
+        "cubic": 0.913239378,
+        "unchanged": 0.035819095,
+        "previous": 0.938299539
+      }
+    },
+    "20250928235954-2": {
+      "ct_bytes": 1406916,
+      "reference_bytes": 344064,
+      "restored_bytes": 1032192,
+      "original_chunks": 14,
+      "december_chunks": 20,
+      "distinct_positions": 20,
+      "prior": 4,
+      "restored_sha256": {
+        "native": "81121f636eb3167acbcdc4335730d05b5034a2087f86f358b3d2c38f95ecac03",
+        "cubic": "5aa147444c94b6337a86142861bb65c56f62c6dd1d76016238f779f088dd4cfa",
+        "measured": "492b576bf77e22b07ee8fcd6d48a4ecaa67b76b7f3e79a6a5da1f0954cd9e7bd"
+      },
+      "correlations": {
+        "aligned": 0.898794038,
+        "native": 0.839294741,
+        "measured": 0.90063876,
+        "cubic": 0.830211919,
+        "unchanged": 0.065766721,
+        "previous": 0.893402471
+      }
+    },
+    "20250928235954-3": {
+      "ct_bytes": 1410402,
+      "reference_bytes": 344064,
+      "restored_bytes": 1032192,
+      "original_chunks": 17,
+      "december_chunks": 26,
+      "distinct_positions": 26,
+      "prior": 6,
+      "restored_sha256": {
+        "native": "c3b957cc1213a8f74b2504b5abcab89012b7ef02a6648f5463e0b27d2bb54622",
+        "cubic": "b09d2dd534f476bb30fc2db6142b9eafb61d119dd6884c460e173774042d4a9c",
+        "measured": "e4212b16ab6738886656b25de7ee122fff54e8ca98007d02c9e920cfe8b99b5d"
+      },
+      "correlations": {
+        "aligned": 0.916276261,
+        "native": 0.867538624,
+        "measured": 0.919886349,
+        "cubic": 0.856823284,
+        "unchanged": 0.013693095,
+        "previous": 0.900652826
+      }
+    },
+    "20260225160055-1": {
+      "ct_bytes": 1415841,
+      "reference_bytes": 344064,
+      "restored_bytes": 1032192,
+      "original_chunks": 15,
+      "december_chunks": 22,
+      "distinct_positions": 22,
+      "prior": 0,
+      "restored_sha256": {
+        "native": "fbbeb09880e3d6c2dad2c0f35c83d8ece2052461513f62d5d7426e05ed032a8b",
+        "cubic": "a332fac9d7e4ad1b99ae66d481174b4861467b1a57cd9402ba36ea7389bf4753",
+        "measured": "21102d9f31b70c3665218f22f99cb4b4665feb145be8ee6e9bb95e85bd8575f8"
+      },
+      "correlations": {
+        "aligned": 0.905555394,
+        "native": 0.850208777,
+        "measured": 0.910455481,
+        "cubic": 0.841349438,
+        "unchanged": 0.015021398,
+        "previous": 0.871097026
+      }
+    },
+    "20260225160055-2": {
+      "ct_bytes": 1413111,
+      "reference_bytes": 344064,
+      "restored_bytes": 1032192,
+      "original_chunks": 15,
+      "december_chunks": 26,
+      "distinct_positions": 26,
+      "prior": 0,
+      "restored_sha256": {
+        "native": "4ff03b2a61143ec44d64e7919c7115ff6fb59b49e1fa39946d1da0f0ded7bfd2",
+        "cubic": "e628f609268921ba821f67129d501a044a9d1f95ee020bb7888d604c534fc11e",
+        "measured": "2df38e220e1a4659af6279ed62d0a55e1aed0cec949baa42f6f268af77ede57a"
+      },
+      "correlations": {
+        "aligned": 0.899116622,
+        "native": 0.809871421,
+        "measured": 0.89885855,
+        "cubic": 0.80224078,
+        "unchanged": 0.015220197,
+        "previous": 0.873174073
+      }
+    },
+    "20260225160055-3": {
+      "ct_bytes": 1412334,
+      "reference_bytes": 344064,
+      "restored_bytes": 1032192,
+      "original_chunks": 18,
+      "december_chunks": 23,
+      "distinct_positions": 23,
+      "prior": 0,
+      "restored_sha256": {
+        "native": "b141d7f362e4f8ad12e824b312d8b28d3839cf6b41ee053e81dfedbea5ae7530",
+        "cubic": "febec9ecd0080c01aaf036692ae524df09bd67c10a2a550a31900910c2852b17",
+        "measured": "1f7d5051d3d7a9ecc1b4aa69f0f48a022f48eb23e31cb3964349a80dcc491492"
+      },
+      "correlations": {
+        "aligned": 0.919687158,
+        "native": 0.865065829,
+        "measured": 0.92040061,
+        "cubic": 0.86076015,
+        "unchanged": 0.017883509,
+        "previous": 0.886766964
+      }
+    },
+    "20260226000000-1": {
+      "ct_bytes": 1772400,
+      "reference_bytes": 344064,
+      "restored_bytes": 1032192,
+      "original_chunks": 20,
+      "december_chunks": 27,
+      "distinct_positions": 27,
+      "prior": 3,
+      "restored_sha256": {
+        "native": "678e0e6e4a8f01865f5380ea2715c643c77e6a7d75061e32f31311970d74f0c9",
+        "cubic": "d255173b5277aae1d8ee38a4763c0e0c8ecbeb6bc03cfd88007255850c1e9cac",
+        "measured": "a23b99cc88c5093db61871510d132782e5f9f00d1fd8beb577adc13e732d5b99"
+      },
+      "correlations": {
+        "aligned": 0.944829137,
+        "native": 0.948281668,
+        "measured": 0.946614224,
+        "cubic": 0.945530285,
+        "unchanged": 0.020981439,
+        "previous": 0.939502958
+      }
+    },
+    "20260226000000-2": {
+      "ct_bytes": 1772463,
+      "reference_bytes": 344064,
+      "restored_bytes": 1032192,
+      "original_chunks": 21,
+      "december_chunks": 27,
+      "distinct_positions": 27,
+      "prior": 4,
+      "restored_sha256": {
+        "native": "4dd511ee6a6efd767ec3d00ddf0fa6e7fc7adb24f690ef2c6122f3efd7b35838",
+        "cubic": "b6d3159276f2589ef5c47a2d70e199aa94c8d6caaac4f66bb13045e569dba375",
+        "measured": "5963eb79a6c756665df33005977558176064b5084973379765d6137574d6d4c4"
+      },
+      "correlations": {
+        "aligned": 0.958987108,
+        "native": 0.963066825,
+        "measured": 0.963961397,
+        "cubic": 0.959881244,
+        "unchanged": -0.044400384,
+        "previous": 0.955621853
+      }
+    },
+    "20260226000000-3": {
+      "ct_bytes": 1772400,
+      "reference_bytes": 344064,
+      "restored_bytes": 1032192,
+      "original_chunks": 17,
+      "december_chunks": 21,
+      "distinct_positions": 21,
+      "prior": 4,
+      "restored_sha256": {
+        "native": "f6c91d81ae8390de876bfd3dd1b544002330007b8086bf10efcb830861f2d331",
+        "cubic": "698cfa16afb07e6359b54673f07449f2ca5ce9aa19c92458af221d74d82e226a",
+        "measured": "923deaf4d71fbed7d4c6cc9355c442f40cbbd36235ebef1bba76055f7bee56bf"
+      },
+      "correlations": {
+        "aligned": 0.957627351,
+        "native": 0.960763464,
+        "measured": 0.960043016,
+        "cubic": 0.958378686,
+        "unchanged": -0.034434586,
+        "previous": 0.95486015
+      }
+    },
+    "20260226110425-1": {
+      "ct_bytes": 1406916,
+      "reference_bytes": 344064,
+      "restored_bytes": 1032192,
+      "original_chunks": 18,
+      "december_chunks": 23,
+      "distinct_positions": 23,
+      "prior": 3,
+      "restored_sha256": {
+        "native": "0fe2cdb7c2441ea7b905abe8c1484315d7873fadc274e4792536a7191aa957fb",
+        "cubic": "0833d179a06a7224a41396de8702328dee752e06e2c2a71192d3be9ff1fe446e",
+        "measured": "4d841063cc2640893c82ca1a4a766bdeb12b5cabce1aafa6e7cfc5bece890156"
+      },
+      "correlations": {
+        "aligned": 0.949999036,
+        "native": 0.91417142,
+        "measured": 0.952754246,
+        "cubic": 0.906578375,
+        "unchanged": 0.085109989,
+        "previous": 0.932623457
+      }
+    },
+    "20260226110425-2": {
+      "ct_bytes": 1412334,
+      "reference_bytes": 344064,
+      "restored_bytes": 1032192,
+      "original_chunks": 12,
+      "december_chunks": 22,
+      "distinct_positions": 22,
+      "prior": 5,
+      "restored_sha256": {
+        "native": "52cd29aa602d35471af7920a61103d14bac36fac1dd4bf1eec9fd5f323e0b549",
+        "cubic": "5207f686f14a615701429b77fe355eed261b1f58b9d17392937f2f5ec533e776",
+        "measured": "7ee33f4d4dc350ba877a05adfa0f16a980f685413f52ff04e12f4efbaa7cab31"
+      },
+      "correlations": {
+        "aligned": 0.933374683,
+        "native": 0.902815326,
+        "measured": 0.937869265,
+        "cubic": 0.895858094,
+        "unchanged": -0.014983209,
+        "previous": 0.930390059
+      }
+    },
+    "20260226110425-3": {
+      "ct_bytes": 1406160,
+      "reference_bytes": 344064,
+      "restored_bytes": 1032192,
+      "original_chunks": 16,
+      "december_chunks": 21,
+      "distinct_positions": 21,
+      "prior": 5,
+      "restored_sha256": {
+        "native": "df77a0ed7ad6b94bec6a1db4fbd6e50b45f57c80adadbadaf079e2bcb676a02b",
+        "cubic": "54cf48f4ac5774d896c6e00cdede6ae6a6dfdd4d33569e0447df23649e4f5ef2",
+        "measured": "4edc856203fdf6257a2938ce1938449339871dc824117243b5a933d55c75a51b"
+      },
+      "correlations": {
+        "aligned": 0.847380172,
+        "native": 0.792687634,
+        "measured": 0.848423367,
+        "cubic": 0.780785999,
+        "unchanged": 0.033802766,
+        "previous": 0.879133636
+      }
+    },
+    "20260226113324-1": {
+      "ct_bytes": 1407693,
+      "reference_bytes": 344064,
+      "restored_bytes": 1032192,
+      "original_chunks": 14,
+      "december_chunks": 22,
+      "distinct_positions": 22,
+      "prior": 3,
+      "restored_sha256": {
+        "native": "a5b56a27332509fa01ae58d8d7edb3e32869840f35fc07b57a9779cb732ff6f6",
+        "cubic": "e02bc2fa8200c040a2f8a1379d23b7f4963c69cc717e8ec86827abdd927242ca",
+        "measured": "564ab2c85e68faa30bb893814237bcaba91057acf3022f55c3d97973b204eaa7"
+      },
+      "correlations": {
+        "aligned": 0.936901613,
+        "native": 0.911118112,
+        "measured": 0.941953718,
+        "cubic": 0.900476468,
+        "unchanged": 0.136517543,
+        "previous": 0.93863626
+      }
+    },
+    "20260226113324-2": {
+      "ct_bytes": 1410402,
+      "reference_bytes": 344064,
+      "restored_bytes": 1032192,
+      "original_chunks": 15,
+      "december_chunks": 24,
+      "distinct_positions": 24,
+      "prior": 4,
+      "restored_sha256": {
+        "native": "99a1ccde8a2f50419da9cf7756c7046caa97d9e5f412c287c573a484be30b9ef",
+        "cubic": "3f9e191e5cc0244aed0fe383afa30dadc54aec89a1bae074690343af25921eb0",
+        "measured": "25e381bedc2dfdb4268c88764332459728490991c35726e71257ed038127e868"
+      },
+      "correlations": {
+        "aligned": 0.881125377,
+        "native": 0.803271573,
+        "measured": 0.882598734,
+        "cubic": 0.79108675,
+        "unchanged": -0.010389778,
+        "previous": 0.876416746
+      }
+    },
+    "20260226113324-3": {
+      "ct_bytes": 1407693,
+      "reference_bytes": 344064,
+      "restored_bytes": 1032192,
+      "original_chunks": 20,
+      "december_chunks": 20,
+      "distinct_positions": 20,
+      "prior": 5,
+      "restored_sha256": {
+        "native": "4ff65a2e5dd36cd3b21d0c05519317951c0101eb478a757acdc0cf8a9ee2f269",
+        "cubic": "3113cc00bf2ec8220a09cfe2ed4300afadf80f4cda44affa63166ca39f3fc329",
+        "measured": "4a5e11766e2f71f9d558a7f8ceacc739348f7fbddf8dcf9d2acdda7db5b5f192"
+      },
+      "correlations": {
+        "aligned": 0.939517821,
+        "native": 0.887708346,
+        "measured": 0.940885129,
+        "cubic": 0.881080074,
+        "unchanged": -0.04374652,
+        "previous": 0.906040276
+      }
+    },
+    "20260226121302-1": {
+      "ct_bytes": 1407693,
+      "reference_bytes": 344064,
+      "restored_bytes": 1032192,
+      "original_chunks": 14,
+      "december_chunks": 19,
+      "distinct_positions": 19,
+      "prior": 2,
+      "restored_sha256": {
+        "native": "c87429093ae65e409a0212264e26db00a2401d9f4c06708049536ec21de90807",
+        "cubic": "acf7fff7862a7720265a65b5a54cddc9950db245ecf79b9746a5891c6a562935",
+        "measured": "bf61a2b4db2079929b8a924b8182bc693a6cfb65981c6dfacf0bd236decdb819"
+      },
+      "correlations": {
+        "aligned": 0.934894408,
+        "native": 0.889738634,
+        "measured": 0.937890955,
+        "cubic": 0.878183068,
+        "unchanged": 0.030848573,
+        "previous": 0.928668451
+      }
+    },
+    "20260226121302-2": {
+      "ct_bytes": 1407693,
+      "reference_bytes": 344064,
+      "restored_bytes": 1032192,
+      "original_chunks": 14,
+      "december_chunks": 16,
+      "distinct_positions": 16,
+      "prior": 2,
+      "restored_sha256": {
+        "native": "ff5d1cfdb5c096361dd95a8f6b5f5d5b3219cf6ed2dbd0c30b7b9049ce0da279",
+        "cubic": "6c936762ee84c0ae29dbc4df93b734a5d0d2d8767f2fb721e9303afc9bb816e2",
+        "measured": "e3f867f11c41c8972a574ac3fd77a26b747c8a7d61c080a572e786a64c0c1c3c"
+      },
+      "correlations": {
+        "aligned": 0.928565028,
+        "native": 0.890676895,
+        "measured": 0.932561947,
+        "cubic": 0.876128886,
+        "unchanged": 0.037378528,
+        "previous": 0.924814475
+      }
+    },
+    "20260226121302-3": {
+      "ct_bytes": 1406916,
+      "reference_bytes": 344064,
+      "restored_bytes": 1032192,
+      "original_chunks": 12,
+      "december_chunks": 15,
+      "distinct_positions": 15,
+      "prior": 2,
+      "restored_sha256": {
+        "native": "dad3852b4a7d6693d78bdc737802ea5e3a7277b74a4b7330ba6a6a859fd3b8c7",
+        "cubic": "c29d1a380c9f29ae04ff1866225e5fc45c3a131bb68c0b51bfda306e63827966",
+        "measured": "291f1138d7e171fb2f6568ed9eb7c5306921f00d6917e890a96ef87d509bde1c"
+      },
+      "correlations": {
+        "aligned": 0.910263673,
+        "native": 0.876686274,
+        "measured": 0.913320975,
+        "cubic": 0.867252437,
+        "unchanged": 0.069319772,
+        "previous": 0.891013787
+      }
+    },
+    "20260226123353-1": {
+      "ct_bytes": 1404228,
+      "reference_bytes": 344064,
+      "restored_bytes": 1032192,
+      "original_chunks": 14,
+      "december_chunks": 21,
+      "distinct_positions": 21,
+      "prior": 0,
+      "restored_sha256": {
+        "native": "122cd5d6d2da8e98fd07123bd0dff86770b6b80d5111926d0b5bfe1bcce86e95",
+        "cubic": "85223ae6ed219fd05fca430a5cc6b5ee8bf239628d71c6f7d532dfc6fb9a7b09",
+        "measured": "98e43c090901fb0212d0c24b3724968394e0028890a1b1d4811c29aa9f7cce31"
+      },
+      "correlations": {
+        "aligned": 0.922791267,
+        "native": 0.884724099,
+        "measured": 0.92541382,
+        "cubic": 0.879082966,
+        "unchanged": 0.027808067,
+        "previous": 0.882679812
+      }
+    },
+    "20260226123353-2": {
+      "ct_bytes": 1406160,
+      "reference_bytes": 344064,
+      "restored_bytes": 1032192,
+      "original_chunks": 17,
+      "december_chunks": 25,
+      "distinct_positions": 25,
+      "prior": 0,
+      "restored_sha256": {
+        "native": "d90844ac94ce54f507175d1792bc80f37dee2b19f09f1147ca649754aec6b80c",
+        "cubic": "fd9492c34333364ac314da8006c69b771fb9b3c5effb02df3b20c85012f9285d",
+        "measured": "fc2e06b1836b6f536d64c25f3eab4bbf77f7151030d006c1b6dd30ee6d1ab670"
+      },
+      "correlations": {
+        "aligned": 0.884387845,
+        "native": 0.783766006,
+        "measured": 0.88591184,
+        "cubic": 0.767518617,
+        "unchanged": -0.009255221,
+        "previous": 0.856854793
+      }
+    },
+    "20260226123353-3": {
+      "ct_bytes": 1406916,
+      "reference_bytes": 344064,
+      "restored_bytes": 1032192,
+      "original_chunks": 21,
+      "december_chunks": 23,
+      "distinct_positions": 23,
+      "prior": 0,
+      "restored_sha256": {
+        "native": "1b54adf9b2bd59763d55148ed401217a3cc86708b6a5a452f92dd35b41851e52",
+        "cubic": "48c30bb77d20774a7e709000dc54763fd40c5fcab8f5a68d243935466122e47e",
+        "measured": "a1d7da7596ff6e70e3e9e84285d483894ab29f4ad398bb0ca92efbd41116f3d0"
+      },
+      "correlations": {
+        "aligned": 0.928428005,
+        "native": 0.872542639,
+        "measured": 0.930443591,
+        "cubic": 0.867050377,
+        "unchanged": 0.004415279,
+        "previous": 0.895881939
+      }
+    }
+  }
+}

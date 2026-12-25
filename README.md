@@ -4,6 +4,18 @@ A surface traced in one reconstruction can miss its sheet by tens of voxels in a
 
 [Try PHerc0814](REPLICA.md) · [Match w016](CROSS.md) · [Get the grids](USAGE.md#download-a-scroll) · [Find a complete patch](INSPECTION.md) · [Render a TIFF](RENDER.md) · [Inspect 2,873 CT sites](PROSPECTIVE.md) · [Test an ink detector](INK_TRANSFER.md)
 
+## Match the physical spacing of a surface
+
+[Save an offline comparison · 5.47 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.8.0/results/pitch/20260225160055.html) · [Download six Villa grids · 803 KiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.8.0/results/pitch/grids.zip) · [Check your grid](PITCH_TOOL.md) · [Export a CT stack](PITCH_PATCH.md) · [See all 21 fields](PITCH.md)
+
+On six PHerc0814 surfaces, one native output pixel spans about **37 µm**, nearly four CT voxels. Enlarging the image after rendering loses fine texture. Sample the volume directly at about **9.5 µm** to line up the fibers with a second scan. The six downloadable grids keep every stored XYZ coordinate and hole. Open them on December volume `20261223201937`. Keep the original scale for existing pixel annotations.
+
+![A fine-scan reference, enlarged native raster and directly sampled December CT at two PHerc0814 sites, with paired changes at all 21 sites](results/pitch/comparison.png)
+
+The directly sampled CT matched the separate scan more closely at **18 of 18 sites** on the coarse grids. Median stack correlation rose from 0.875 to 0.921. It fell slightly at all three sites on an ordinary-spacing control. Detector maps agreed more closely at 15 of the 18 coarse-grid sites. [Inspect the failures and controls](PITCH.md#what-improves-and-where) before interpreting the scores. This test measures texture and detector consistency. It cannot identify ink.
+
+For another scan, [save the standalone script](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.8.0/pitch.py) and supply the voxel size. In [native Villa sampling tests](PITCH_VILLA.md) on five scrolls, choosing a physical target brought 188 of 188 grid-direction medians within 5% of 9.596 µm, up from 104.
+
 ## Inspect the sheet and export a Villa grid
 
 [Try two fields · 2.91 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.7.0/results/reader/pocket.html) · [Download all six · 44.1 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.7.0/results/reader/reader.html) · [Walk through an example](READER.md) · [Get the Python kit · 24.5 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.7.0/results/reader/kit.zip)

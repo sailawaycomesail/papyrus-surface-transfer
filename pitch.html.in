@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Inspect PHerc0814 · @@SEGMENT@@</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#162f32;--teal:#006a65;--muted:#496468;--sand:#f4f3ed;--border:#c4d1cd;--gold:#ffc66d;font:16px/1.48 system-ui,sans-serif;color:var(--ink);background:var(--sand);font-variant-numeric:tabular-nums}
+body{margin:0 auto;padding:24px 3vw;max-width:1180px}
+header,nav,.row,.bar,.foot,.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row,.bar,.foot,.line{justify-content:space-between}
+header{border-bottom:1px solid var(--border);padding-bottom:14px}
+strong,label,h2,output{font-weight:650}
+header strong,.tag{letter-spacing:.11em;font-size:.76rem;text-transform:uppercase;color:var(--teal)}
+h1{font:normal clamp(1.8rem,4vw,2.8rem)/1.1 Georgia,serif;letter-spacing:-.02em;margin:.42em 0 .16em}
+h2{font-size:1.06rem;margin:0}
+p{margin:.3em 0;color:var(--muted)}
+button,a,select{border-radius:6px;background:white;font:inherit;color:var(--ink);border:1px solid #afc2bf;min-height:42px;padding:8px 14px;text-decoration:none;cursor:pointer;line-height:1.3}
+button[aria-pressed=true],#save{background:var(--teal);border-color:var(--teal);color:white}
+button:hover,a:hover,select:hover{border-color:var(--ink)}
+:focus-visible{outline:3px solid #c87620;outline-offset:2px}
+nav{gap:7px}
+header a{font-size:.9rem;min-height:0;padding:7px 12px}
+.bar{margin:20px 0 12px}
+select{margin-left:8px}
+.line{background:#deebe6;padding:12px 16px;border-radius:8px;margin-bottom:16px}
+input{min-width:80px;flex:1;accent-color:var(--teal);cursor:pointer;height:28px;margin:0}
+#offset{font-family:ui-monospace,monospace;font-size:.9rem;min-width:15ch;text-align:right}
+#compare{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+article{min-width:0;border:1px solid var(--border);border-radius:10px;background:white;padding:14px}
+article p{font-size:.9rem;margin:.1em 0 .7em}
+article:last-child{border-color:var(--teal)}
+.view{position:relative;line-height:0;background:#222}
+canvas{width:100%;height:auto;image-rendering:pixelated;cursor:crosshair;touch-action:manipulation}
+.strip{margin-top:6px}
+.view::after,.view::before{content:"";position:absolute;z-index:1;pointer-events:none;background:var(--gold);box-shadow:0 0 0 1px #16181855}
+.view::after{top:0;bottom:0;width:1px;left:var(--col)}
+.view::before{left:0;right:0;height:1px;top:var(--row)}
+.strip::before{top:var(--plane)}
+.metric{color:var(--muted);font-size:.84rem;padding-top:10px}
+.metric b{color:var(--ink);font-weight:650}
+#position{font: .94rem/1.6 ui-monospace,monospace;color:var(--ink);display:block;overflow-wrap:anywhere}
+.foot{padding:14px 0 16px;border-bottom:1px solid var(--border)}
+.foot p{font-size:.9rem}
+section{max-width:85ch;margin:18px 0}
+details{font-size:.93rem;margin:18px 0}
+summary{font-weight:600;cursor:pointer}
+pre{white-space:pre-wrap;font:.81rem/1.5 system-ui;overflow-wrap:anywhere}
+#status{color:var(--teal);font-weight:600}
+@media(max-width:800px){body{padding:16px 12px}#compare{gap:7px}article{padding:8px}article p,.metric{font-size:.77rem}h2{font-size:1rem}header{gap:7px}nav{font-size:.94rem}}
+@media(max-width:600px){#compare{grid-template-columns:1fr}article{padding:14px}article p,.metric{font-size:.93rem}h2{font-size:1.1rem}.bar{margin-top:12px}nav{width:100%}nav button{flex:1;padding:8px 6px;min-height:46px}.line{gap:8px;padding:9px 10px}.line input{order:3;flex-basis:100%}#save{width:100%}select{max-width:72vw}}
+</style>
+<header><strong>Surface transfer &nbsp; / &nbsp; PHerc0814</strong><a href="@@GRID@@" rel="noreferrer">@@ACTION@@ ↗</a></header>
+<main>
+<h1>What changes with pixel spacing?</h1>
+<p>@@SEGMENT@@ &nbsp;·&nbsp; @@CLASS@@ &nbsp;·&nbsp; Three fields from the same papyrus surface</p>
+<div class="bar">
+<label>Field<select id="site" aria-label="Field"></select></label>
+<nav aria-label="Map and display options"><button id="score" aria-pressed="false">Detector scores</button><button id="raw" aria-pressed="false">Raw gray</button><button id="reset">Reset</button></nav>
+</div>
+<div class="line">
+<label for="depth">CT plane <output id="plane"></output> / 20</label>
+<input id="depth" type="range" min="0" max="20" step="1" value="10">
+<output id="offset"></output>
+</div>
+<div id="compare"></div>
+<div class="foot">
+<div><output id="position"></output><p id="history"></p></div>
+<button id="save">Export matched patch ↓</button>
+</div>
+<p id="status" role="status"></p>
+<section>
+<h2>Read the same point in two scans</h2>
+<p id="hint"></p>
+<p>Tap a map or use its arrow keys to move the linked crosshairs. The strip shows all 21 CT depths along the selected row, with plane 0 at the top. Tap the strip to choose a column and depth.</p>
+<p>Each <i>r</i> compares the entire CT stack or detector map with the fine reference. The two December panels use the same transferred surface. Only their sampling changes. The quoted spacing averages the two axis medians across a segment.</p>
+<p>The fine reference pools four layers per plane from the 2.399 µm acquisition at pyramid level @@LEVEL@@. Matched centers use (index + ½) × @@STEP@@ in control coordinates. XYZ locates the zero-offset surface in December volume 20261223201937. Plane 10 is 1.1995 µm away.</p>
+<p>Export includes the matched stack, plane 10, XYZ, scores, a dense Villa grid, metadata and source credits. All values are original samples before display adjustments. No information leaves this page when you inspect or export a field.</p>
+</section>
+<details><summary>Sources, credits and license</summary><pre id="credits"></pre></details>
+<p>Vesuvius Challenge data · CC BY-NC 4.0 · Independent Codex-assisted analysis · v2.8.0</p>
+</main>
+<noscript>Enable JavaScript locally to inspect the embedded arrays.</noscript>
+<template id="panel"><article>
+<h2></h2><p></p>
+<div class="view"><canvas width="128" height="128" tabindex="0"></canvas></div>
+<div class="view strip"><canvas width="128" height="21"></canvas></div>
+<div class="metric"></div>
+</article></template>
+<script type="application/json" id="model">@@MODEL@@</script>
+<script type="application/octet-stream" id="payload">@@DATA@@</script>
+<script>@@WRITER@@</script>
+<script>const spacing = ["2.399 µm scan · pooled", "@@NATIVE@@ µm · resampled", "@@ALIGNED@@ µm · direct"];</script>
+<script>@@APP@@</script>
+</html>

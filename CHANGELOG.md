@@ -1,5 +1,12 @@
 # Release history
 
+## [2.8.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.8.0) · 25 December 2026
+
+- Added a [standalone TIFXYZ pitch tool](PITCH_TOOL.md) and [native Villa checks](PITCH_VILLA.md) for 94 grids on five scrolls. The six coarsest rasters already had [nearly four voxels per pixel](PITCH_PAIRS.md) before the transfer.
+- Released [six PHerc0814 grids](PITCH_GRIDS.md) and a [centered patch exporter](PITCH_PATCH.md). Seven [offline comparisons](PITCH.md) include CT, detector scores, dense grid downloads and data credits.
+- Compared 21 fixed sites against a separate scan. CT agreement rose at all 18 coarse-grid sites and fell at all three controls. The [protocol and replay](PITCH_METHODS.md) include prior exposure, negative cases and an independent numerical check.
+- Kept the earlier reader ZIP unchanged. Its builder now uses the archived v2.7.0 citation.
+
 ## [2.7.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.7.0) · 25 December 2026
 
 - Added [two offline CT readers](READER.md) with 21 normal planes, linked scores, 51 native XY slices, CSV bookmarks and rectangular TIFF and TIFXYZ downloads. The Villa CPU library checked 43 grids.

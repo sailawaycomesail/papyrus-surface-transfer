@@ -1,5 +1,13 @@
 # Transfer and inspect a surface
 
+## Choose the right pixel spacing
+
+- To keep existing UV annotations, use the original-scale transfers in the table below.
+- To sample six coarser PHerc0814 surfaces on the fine scan's layer canvas, [get the matched grids](PITCH_GRIDS.md), [compare the CT offline](PITCH.md) or [export a centered 21-plane stack](PITCH_PATCH.md). Keep old pixel indices separate from the new ones.
+- For any TIFXYZ grid with a known isotropic voxel size, [measure its physical pitch](PITCH_TOOL.md). The script needs only NumPy and tifffile.
+
+The [portable reader kit](READER_KIT.md) remains the exact v2.7.0 download. Its builder uses the [archived citation](results/reader/kit-citation.cff) to reproduce those bytes. Use [the current citation](CITATION.cff) for the full release.
+
 ## Download a scroll
 
 Each ZIP contains TIFXYZ directories, a manifest of source paths and checksums, and data credits. The listed transfers already use the selected model on the original traced geometry. Open them on the **destination volume**. Keep a separate copy of the source.
@@ -18,7 +26,7 @@ Each ZIP contains TIFXYZ directories, a manifest of source paths and checksums, 
 
 ## Install
 
-For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.7.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.7.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
+For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.8.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.8.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
 
 ```sh
 uv venv --python 3.14 .venv

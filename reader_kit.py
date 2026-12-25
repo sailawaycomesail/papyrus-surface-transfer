@@ -89,6 +89,9 @@ def sources(root):
     contents = {}
     for name in (*FILES, "README.md"):
         src = root / ("READER_KIT.md" if name == "README.md" else name)
+        # The downloadable kit is the immutable v2.7.0 release.
+        if name == "CITATION.cff":
+            src = root / "results" / "reader" / "kit-citation.cff"
         if src.resolve(strict=True) != src or not src.is_file():
             raise ValueError("Expected an ordinary release file for " + name)
         contents[name] = src.read_bytes()
