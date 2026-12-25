@@ -1,0 +1,974 @@
+{
+  "distinct_box_positions": 993,
+  "limit": 3,
+  "segments": {
+    "20250928235954": {
+      "counts": {
+        "blocked": 218,
+        "eligible": 268
+      },
+      "recipe": {
+        "aligned_pitch_rc_um": [
+          9.428962495777412,
+          9.4331552192174
+        ],
+        "aligned_step": 0.05,
+        "level": 0,
+        "measured_step_rc": [
+          0.0508857682077821,
+          0.050863151177936994
+        ],
+        "median_edges_rc_um": [
+          188.57924991554825,
+          188.663104384348
+        ],
+        "native_pitch_rc_um": [
+          36.796142928498604,
+          36.812504861322765
+        ],
+        "native_step_rc": [
+          0.19512296790329306,
+          0.19512296790329306
+        ]
+      },
+      "selected_xyz": "ee3b8e1fa8a71d12c9b6ba506f3484e1a653592a780d3339dd606d8a2347660f",
+      "sites": [
+        {
+          "box_zyx": [
+            [
+              39,
+              40,
+              26
+            ],
+            [
+              43,
+              42,
+              29
+            ]
+          ],
+          "cells_rc": [
+            [
+              12,
+              89
+            ],
+            [
+              20,
+              97
+            ]
+          ],
+          "layer": "PHerc0814/segments/20250928235954-auto_grown_20250928235953722_copy/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/0/0/2/14",
+          "origin_rc": [
+            256,
+            1792
+          ],
+          "positions": 60,
+          "prior_in_box": 15,
+          "ray_counts": [
+            3,
+            19
+          ]
+        },
+        {
+          "box_zyx": [
+            [
+              37,
+              34,
+              36
+            ],
+            [
+              40,
+              36,
+              39
+            ]
+          ],
+          "cells_rc": [
+            [
+              6,
+              127
+            ],
+            [
+              14,
+              135
+            ]
+          ],
+          "layer": "PHerc0814/segments/20250928235954-auto_grown_20250928235953722_copy/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/0/0/1/20",
+          "origin_rc": [
+            128,
+            2560
+          ],
+          "positions": 48,
+          "prior_in_box": 9,
+          "ray_counts": [
+            4,
+            20
+          ]
+        },
+        {
+          "box_zyx": [
+            [
+              41,
+              38,
+              30
+            ],
+            [
+              44,
+              40,
+              33
+            ]
+          ],
+          "cells_rc": [
+            [
+              18,
+              102
+            ],
+            [
+              26,
+              110
+            ]
+          ],
+          "layer": "PHerc0814/segments/20250928235954-auto_grown_20250928235953722_copy/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/0/0/3/16",
+          "origin_rc": [
+            384,
+            2048
+          ],
+          "positions": 48,
+          "prior_in_box": 11,
+          "ray_counts": [
+            6,
+            26
+          ]
+        }
+      ]
+    },
+    "20260225160055": {
+      "counts": {
+        "blocked": 208,
+        "eligible": 172
+      },
+      "recipe": {
+        "aligned_pitch_rc_um": [
+          9.47391627326808,
+          9.460150929731084
+        ],
+        "aligned_step": 0.05,
+        "level": 0,
+        "measured_step_rc": [
+          0.050644314997148526,
+          0.05071800688634879
+        ],
+        "median_edges_rc_um": [
+          189.47832546536156,
+          189.20301859462168
+        ],
+        "native_pitch_rc_um": [
+          36.97157321814746,
+          36.91785452444453
+        ],
+        "native_step_rc": [
+          0.19512296790329306,
+          0.19512296790329306
+        ]
+      },
+      "selected_xyz": "4dc08dd6d522cd6b53483328048debfc7c535bde793ebdc7744339861060930f",
+      "sites": [
+        {
+          "box_zyx": [
+            [
+              62,
+              50,
+              61
+            ],
+            [
+              65,
+              53,
+              63
+            ]
+          ],
+          "cells_rc": [
+            [
+              6,
+              44
+            ],
+            [
+              14,
+              52
+            ]
+          ],
+          "layer": "PHerc0814/segments/20260225160055-auto_grown_20260225160055913/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/0/0/1/7",
+          "origin_rc": [
+            128,
+            896
+          ],
+          "positions": 48,
+          "prior_in_box": 0,
+          "ray_counts": [
+            0,
+            22
+          ]
+        },
+        {
+          "box_zyx": [
+            [
+              82,
+              43,
+              59
+            ],
+            [
+              85,
+              44,
+              62
+            ]
+          ],
+          "cells_rc": [
+            [
+              76,
+              18
+            ],
+            [
+              84,
+              26
+            ]
+          ],
+          "layer": "PHerc0814/segments/20260225160055-auto_grown_20260225160055913/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/0/0/12/3",
+          "origin_rc": [
+            1536,
+            384
+          ],
+          "positions": 32,
+          "prior_in_box": 0,
+          "ray_counts": [
+            0,
+            26
+          ]
+        },
+        {
+          "box_zyx": [
+            [
+              76,
+              47,
+              56
+            ],
+            [
+              79,
+              49,
+              57
+            ]
+          ],
+          "cells_rc": [
+            [
+              57,
+              38
+            ],
+            [
+              65,
+              46
+            ]
+          ],
+          "layer": "PHerc0814/segments/20260225160055-auto_grown_20260225160055913/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/0/0/9/6",
+          "origin_rc": [
+            1152,
+            768
+          ],
+          "positions": 24,
+          "prior_in_box": 0,
+          "ray_counts": [
+            0,
+            23
+          ]
+        }
+      ]
+    },
+    "20260226000000": {
+      "counts": {
+        "blocked": 194,
+        "cached_layer": 45,
+        "eligible": 177
+      },
+      "recipe": {
+        "aligned_pitch_rc_um": [
+          9.642425750267158,
+          9.616546050125208
+        ],
+        "aligned_step": 0.2,
+        "level": 2,
+        "measured_step_rc": [
+          0.19903705247062192,
+          0.19957269377137876
+        ],
+        "median_edges_rc_um": [
+          48.21212875133578,
+          48.082730250626035
+        ],
+        "native_pitch_rc_um": [
+          9.407293650896325,
+          9.382045031395602
+        ],
+        "native_step_rc": [
+          0.19512296790329306,
+          0.19512296790329306
+        ]
+      },
+      "selected_xyz": "b15ba74d4346668c3bf96b85398a17cfb44707f58134ff48ccd92c0aec0dd9db",
+      "sites": [
+        {
+          "box_zyx": [
+            [
+              41,
+              33,
+              44
+            ],
+            [
+              44,
+              35,
+              46
+            ]
+          ],
+          "cells_rc": [
+            [
+              76,
+              588
+            ],
+            [
+              103,
+              615
+            ]
+          ],
+          "layer": "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/3/23",
+          "origin_rc": [
+            384,
+            2944
+          ],
+          "positions": 36,
+          "prior_in_box": 4,
+          "ray_counts": [
+            3,
+            27
+          ]
+        },
+        {
+          "box_zyx": [
+            [
+              41,
+              37,
+              34
+            ],
+            [
+              44,
+              40,
+              37
+            ]
+          ],
+          "cells_rc": [
+            [
+              76,
+              434
+            ],
+            [
+              103,
+              462
+            ]
+          ],
+          "layer": "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/3/17",
+          "origin_rc": [
+            384,
+            2176
+          ],
+          "positions": 64,
+          "prior_in_box": 15,
+          "ray_counts": [
+            4,
+            27
+          ]
+        },
+        {
+          "box_zyx": [
+            [
+              47,
+              33,
+              39
+            ],
+            [
+              50,
+              35,
+              41
+            ]
+          ],
+          "cells_rc": [
+            [
+              153,
+              511
+            ],
+            [
+              180,
+              538
+            ]
+          ],
+          "layer": "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/2/0/6/20",
+          "origin_rc": [
+            768,
+            2560
+          ],
+          "positions": 36,
+          "prior_in_box": 8,
+          "ray_counts": [
+            4,
+            22
+          ]
+        }
+      ]
+    },
+    "20260226110425": {
+      "counts": {
+        "blocked": 225,
+        "eligible": 268
+      },
+      "recipe": {
+        "aligned_pitch_rc_um": [
+          9.461463026961315,
+          9.381905904871742
+        ],
+        "aligned_step": 0.05,
+        "level": 0,
+        "measured_step_rc": [
+          0.050710973412120885,
+          0.05114099468327159
+        ],
+        "median_edges_rc_um": [
+          189.2292605392263,
+          187.6381180974348
+        ],
+        "native_pitch_rc_um": [
+          36.922974930559334,
+          36.61250649496009
+        ],
+        "native_step_rc": [
+          0.19512296790329306,
+          0.19512296790329306
+        ]
+      },
+      "selected_xyz": "b7333e58ad99f8f9621be4e822fdf017202deb92998fd389d5f41fcc222468b3",
+      "sites": [
+        {
+          "box_zyx": [
+            [
+              46,
+              30,
+              44
+            ],
+            [
+              50,
+              33,
+              47
+            ]
+          ],
+          "cells_rc": [
+            [
+              38,
+              159
+            ],
+            [
+              46,
+              167
+            ]
+          ],
+          "layer": "PHerc0814/segments/20260226110425-auto_grown_20260226110425097_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/0/0/6/25",
+          "origin_rc": [
+            768,
+            3200
+          ],
+          "positions": 80,
+          "prior_in_box": 15,
+          "ray_counts": [
+            3,
+            24
+          ]
+        },
+        {
+          "box_zyx": [
+            [
+              40,
+              47,
+              24
+            ],
+            [
+              43,
+              50,
+              26
+            ]
+          ],
+          "cells_rc": [
+            [
+              12,
+              63
+            ],
+            [
+              20,
+              71
+            ]
+          ],
+          "layer": "PHerc0814/segments/20260226110425-auto_grown_20260226110425097_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/0/0/2/10",
+          "origin_rc": [
+            256,
+            1280
+          ],
+          "positions": 48,
+          "prior_in_box": 9,
+          "ray_counts": [
+            5,
+            22
+          ]
+        },
+        {
+          "box_zyx": [
+            [
+              45,
+              41,
+              26
+            ],
+            [
+              48,
+              43,
+              30
+            ]
+          ],
+          "cells_rc": [
+            [
+              31,
+              89
+            ],
+            [
+              39,
+              97
+            ]
+          ],
+          "layer": "PHerc0814/segments/20260226110425-auto_grown_20260226110425097_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/0/0/5/14",
+          "origin_rc": [
+            640,
+            1792
+          ],
+          "positions": 60,
+          "prior_in_box": 20,
+          "ray_counts": [
+            5,
+            21
+          ]
+        }
+      ]
+    },
+    "20260226113324": {
+      "counts": {
+        "blocked": 266,
+        "eligible": 274
+      },
+      "recipe": {
+        "aligned_pitch_rc_um": [
+          9.4182378348043,
+          9.385039725533339
+        ],
+        "aligned_step": 0.05,
+        "level": 0,
+        "measured_step_rc": [
+          0.0509437124455426,
+          0.05112391785563099
+        ],
+        "median_edges_rc_um": [
+          188.364756696086,
+          187.70079451066678
+        ],
+        "native_pitch_rc_um": [
+          36.75429037492199,
+          36.62473610272744
+        ],
+        "native_step_rc": [
+          0.19512296790329306,
+          0.19512296790329306
+        ]
+      },
+      "selected_xyz": "c938f1f9a7ac5975f5a4e8de4916ad5678f23e99138f75cd06cb83a76b955924",
+      "sites": [
+        {
+          "box_zyx": [
+            [
+              41,
+              43,
+              24
+            ],
+            [
+              44,
+              46,
+              25
+            ]
+          ],
+          "cells_rc": [
+            [
+              18,
+              76
+            ],
+            [
+              26,
+              84
+            ]
+          ],
+          "layer": "PHerc0814/segments/20260226113324-auto_grown_20260226113324624_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/0/0/3/12",
+          "origin_rc": [
+            384,
+            1536
+          ],
+          "positions": 32,
+          "prior_in_box": 4,
+          "ray_counts": [
+            3,
+            22
+          ]
+        },
+        {
+          "box_zyx": [
+            [
+              49,
+              42,
+              24
+            ],
+            [
+              52,
+              44,
+              27
+            ]
+          ],
+          "cells_rc": [
+            [
+              44,
+              82
+            ],
+            [
+              52,
+              90
+            ]
+          ],
+          "layer": "PHerc0814/segments/20260226113324-auto_grown_20260226113324624_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/0/0/7/13",
+          "origin_rc": [
+            896,
+            1664
+          ],
+          "positions": 48,
+          "prior_in_box": 5,
+          "ray_counts": [
+            4,
+            24
+          ]
+        },
+        {
+          "box_zyx": [
+            [
+              38,
+              31,
+              40
+            ],
+            [
+              42,
+              32,
+              43
+            ]
+          ],
+          "cells_rc": [
+            [
+              12,
+              146
+            ],
+            [
+              20,
+              154
+            ]
+          ],
+          "layer": "PHerc0814/segments/20260226113324-auto_grown_20260226113324624_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/0/0/2/23",
+          "origin_rc": [
+            256,
+            2944
+          ],
+          "positions": 40,
+          "prior_in_box": 8,
+          "ray_counts": [
+            5,
+            20
+          ]
+        }
+      ]
+    },
+    "20260226121302": {
+      "counts": {
+        "blocked": 265,
+        "eligible": 275
+      },
+      "recipe": {
+        "aligned_pitch_rc_um": [
+          9.423458853432727,
+          9.376333380644011
+        ],
+        "aligned_step": 0.05,
+        "level": 0,
+        "measured_step_rc": [
+          0.05091548734520351,
+          0.05117138869981659
+        ],
+        "median_edges_rc_um": [
+          188.46917706865455,
+          187.5266676128802
+        ],
+        "native_pitch_rc_um": [
+          36.774665187927134,
+          36.59075994563953
+        ],
+        "native_step_rc": [
+          0.19512296790329306,
+          0.19512296790329306
+        ]
+      },
+      "selected_xyz": "a606f871c5c10b284272e44188dd89fcb81c4c99a672b9637ae20f97ae4abd04",
+      "sites": [
+        {
+          "box_zyx": [
+            [
+              58,
+              38,
+              29
+            ],
+            [
+              61,
+              40,
+              31
+            ]
+          ],
+          "cells_rc": [
+            [
+              76,
+              102
+            ],
+            [
+              84,
+              110
+            ]
+          ],
+          "layer": "PHerc0814/segments/20260226121302-auto_grown_20260226121302716_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/0/0/12/16",
+          "origin_rc": [
+            1536,
+            2048
+          ],
+          "positions": 36,
+          "prior_in_box": 6,
+          "ray_counts": [
+            2,
+            19
+          ]
+        },
+        {
+          "box_zyx": [
+            [
+              58,
+              44,
+              24
+            ],
+            [
+              62,
+              47,
+              26
+            ]
+          ],
+          "cells_rc": [
+            [
+              76,
+              76
+            ],
+            [
+              84,
+              84
+            ]
+          ],
+          "layer": "PHerc0814/segments/20260226121302-auto_grown_20260226121302716_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/0/0/12/12",
+          "origin_rc": [
+            1536,
+            1536
+          ],
+          "positions": 60,
+          "prior_in_box": 25,
+          "ray_counts": [
+            2,
+            16
+          ]
+        },
+        {
+          "box_zyx": [
+            [
+              48,
+              57,
+              25
+            ],
+            [
+              52,
+              59,
+              28
+            ]
+          ],
+          "cells_rc": [
+            [
+              44,
+              31
+            ],
+            [
+              52,
+              39
+            ]
+          ],
+          "layer": "PHerc0814/segments/20260226121302-auto_grown_20260226121302716_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/0/0/7/5",
+          "origin_rc": [
+            896,
+            640
+          ],
+          "positions": 60,
+          "prior_in_box": 11,
+          "ray_counts": [
+            2,
+            15
+          ]
+        }
+      ]
+    },
+    "20260226123353": {
+      "counts": {
+        "blocked": 221,
+        "eligible": 241
+      },
+      "recipe": {
+        "aligned_pitch_rc_um": [
+          9.422100209225265,
+          9.404267766241126
+        ],
+        "aligned_step": 0.05,
+        "level": 0,
+        "measured_step_rc": [
+          0.0509228292361212,
+          0.05101938948637311
+        ],
+        "median_edges_rc_um": [
+          188.4420041845053,
+          188.08535532482253
+        ],
+        "native_pitch_rc_um": [
+          36.76936313412544,
+          36.699772750124815
+        ],
+        "native_step_rc": [
+          0.19512296790329306,
+          0.19512296790329306
+        ]
+      },
+      "selected_xyz": "072eb852ba9d4e267fa13a0b7850870c7b8649d20899305cd48ce5424cde9453",
+      "sites": [
+        {
+          "box_zyx": [
+            [
+              32,
+              43,
+              16
+            ],
+            [
+              36,
+              46,
+              17
+            ]
+          ],
+          "cells_rc": [
+            [
+              6,
+              25
+            ],
+            [
+              14,
+              33
+            ]
+          ],
+          "layer": "PHerc0814/segments/20260226123353-auto_grown_20260226123353106/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/0/0/1/4",
+          "origin_rc": [
+            128,
+            512
+          ],
+          "positions": 40,
+          "prior_in_box": 0,
+          "ray_counts": [
+            0,
+            21
+          ]
+        },
+        {
+          "box_zyx": [
+            [
+              45,
+              29,
+              52
+            ],
+            [
+              48,
+              31,
+              55
+            ]
+          ],
+          "cells_rc": [
+            [
+              57,
+              185
+            ],
+            [
+              65,
+              193
+            ]
+          ],
+          "layer": "PHerc0814/segments/20260226123353-auto_grown_20260226123353106/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/0/0/9/29",
+          "origin_rc": [
+            1152,
+            3712
+          ],
+          "positions": 48,
+          "prior_in_box": 0,
+          "ray_counts": [
+            0,
+            25
+          ]
+        },
+        {
+          "box_zyx": [
+            [
+              47,
+              31,
+              34
+            ],
+            [
+              51,
+              33,
+              36
+            ]
+          ],
+          "cells_rc": [
+            [
+              70,
+              95
+            ],
+            [
+              78,
+              103
+            ]
+          ],
+          "layer": "PHerc0814/segments/20260226123353-auto_grown_20260226123353106/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/0/0/11/15",
+          "origin_rc": [
+            1408,
+            1920
+          ],
+          "positions": 45,
+          "prior_in_box": 0,
+          "ray_counts": [
+            0,
+            23
+          ]
+        }
+      ]
+    }
+  },
+  "size": 128
+}
