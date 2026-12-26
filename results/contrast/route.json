@@ -1,0 +1,1400 @@
+{
+  "center_distance_um": 484.5241926344882,
+  "credit": "Vesuvius Challenge contributors, PHerc0343P. CT and surface derivatives, CC BY-NC 4.0. Transfer and review software by OpenAI Codex agents.",
+  "image_sha256": "6ffe32932322610ff9cb13ea1edb3236162b9ff5886bc417f256d2444dd0145d",
+  "segment": "20250511003658",
+  "shared_controls": 10,
+  "sites": {
+    "128": {
+      "center_samples": [
+        31.0,
+        31.0
+      ],
+      "coarse": {
+        "center_rc": [
+          128,
+          78
+        ],
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Section selection, extraction and checks by OpenAI Codex agents.",
+        "level": 0,
+        "pitch_um": 8.64,
+        "planes": {
+          "december": {
+            "anchor": "profile",
+            "center_xyz": [
+              2955.7275390625,
+              2396.00439453125,
+              3081.171630859375
+            ],
+            "header_sha256": "2d0d78b4b9324d942427ea0f14f574e049399486c9edfa6d8cf8b0eaad3cac00",
+            "keys": [
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.-65540",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.14734879-14879878",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.14879879-15025775"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              3080,
+              2369,
+              2929
+            ],
+            "sha256": "93739cd55c7049721dfec6e8ec7afaaa5301282a29d67fceb4a2d4768f46ff0e",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20261223151716",
+            "z": [
+              3080,
+              3081,
+              3082
+            ]
+          },
+          "historical": {
+            "anchor": "historical",
+            "center_xyz": [
+              2955.7431640625,
+              2396.0283203125,
+              3085.751220703125
+            ],
+            "header_sha256": "8b4ef9c53385287f9412318519362d0af381a97bcecc4d15122b8eb888bc842c",
+            "keys": [
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/24/18/22",
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/24/18/23"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              3085,
+              2369,
+              2929
+            ],
+            "sha256": "02884636cb00bf89f4da088fe2de60df78f1fe6f8c99847616372dc01fb82d04",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20250521134555",
+            "z": [
+              3085,
+              3086,
+              3087
+            ]
+          }
+        },
+        "published_field": true,
+        "sample": "PHerc0343P",
+        "segment": "20250511003658",
+        "source_bytes_upper": 4550741,
+        "source_objects": {
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/24/18/22": [
+            2097152,
+            "fcb10af9cf6826e35e8243b4df90f270d4cb458e8e653bb92054cb0cd3273c59"
+          ],
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/24/18/23": [
+            2097152,
+            "cd40d7416fa50606a8ecd3b487965ae0f7237eb83e01c6c079c0572c8107bce4"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.-65540": [
+            65540,
+            "dd5622705e9c53f9fc0a4a92ae68bfc5e72e988c5dfc09910ff05623909f0157"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.14734879-14879878": [
+            145000,
+            "53a7c30d2f8637386af56d40486372c9f66917055b5e280cbf51e0b05c7b82cd"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.14879879-15025775": [
+            145897,
+            "e7f5b7ee684a61e7db7bd5c7bd4ae0046f4c6c30417b5eb0c4d8efde430d1ade"
+          ]
+        },
+        "source_root": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/",
+        "unpublished_keys": []
+      },
+      "edit": "e22d87d7bf821c3a8e1ff406f3ecdaf3ce97ca01d46300c17631746338fee8f4",
+      "field": "92a4eccfd56171f374d92603831f932109a9ae3c3766fc7f5d7e1bd9f7f3f2e9",
+      "files": {
+        "PHerc0343P.vcproj": "95c9e7355e5647357db8e86936c68b251dbe5f28147596410b76ca9dde9a10a1",
+        "ct.zarr/.zarray": "15d65067bb2a991ecf1383c78a0eaaa60583d4f39f57e7c5fa9f1d3783f5ce48",
+        "ct.zarr/.zattrs": "4136abbc148b73b1ccf19a9ccf3a633f85d70d52073044efbea6fc69d08f7581",
+        "ct.zarr/0.0.0": "ee617512858d53a881b6c341af7e1ccf504bdbe51669eeeedfa66bd97b125ae3",
+        "ct.zarr/0.0.1": "9665fa086a993026df062a34f2e8aa1bfc10b5709a4ca4d41ea386cabc944aa0",
+        "ct.zarr/0.0.2": "aa9b17bb13cf345a4496028b984413749d7bcee2ebe36604d1b37130d71dc52c",
+        "ct.zarr/0.0.3": "506ce91c730ec5e44db3487a70992b9c7dd19472f3592ad7a3878264d14d070c",
+        "ct.zarr/0.0.4": "f75e53f19c86f278b0c2a18476bd960266e661404df7b7b92f30de88b75fae6f",
+        "ct.zarr/0.0.5": "12fb166c6abf74250262d5d9317f602e4a94b3075025d119e96ef48bda5a8601",
+        "ct.zarr/0.1.0": "66348c7b095481808627ad669089239d3de99d9457cc27b9c574774a7d0cbdb7",
+        "ct.zarr/0.1.1": "34b5436cbe5432873aa3ea4bcc339a31912a4423d9fcf4014dbc3515ecc8c252",
+        "ct.zarr/0.1.2": "c98d97570171d22f565c936967d01f7e9551a3f5982e148be7a5365ebab5bbb7",
+        "ct.zarr/0.1.3": "44d6bb26535aaafc4331d2cfb74652996d23ff663d003e1c58692e1444a0e29e",
+        "ct.zarr/0.1.4": "684a2c64431fcd8239a571d1b5de9ecfcba30cd007934d83491aa6861cca7af2",
+        "ct.zarr/0.1.5": "1c660a38fd14a38005458636c38b6f2d5433aab86fe15f81396a05304e3eb472",
+        "ct.zarr/0.2.0": "a1bccf5862a34d8ef6de4ef8eb511bc54c31e9d916e847d3bb0631e27f524637",
+        "ct.zarr/0.2.1": "aa170ee69d90fc67ad71e9ff446e0e8bae388755bd010b31409b98e90b2d3735",
+        "ct.zarr/0.2.2": "c550845980bf407b1c68b073a940d201f2b3e018d29259e54d86ea14ed41a448",
+        "ct.zarr/0.2.3": "a16c54b3220da0a7c72689c944ecd8ccfe2f90ffbe46f985195a1817dbbd8f5d",
+        "ct.zarr/0.2.4": "e00e02cf92fba306c91d942c48317074a436c757cad5548f4e429381af4bd62c",
+        "ct.zarr/0.2.5": "2a90f2de42ecdd499f8aef90948625c2b1359e706f82b043243bb4484006460a",
+        "ct.zarr/0.3.0": "bc90fb4fc1b98fc339718ae674bcf92bcca748a000e030f1a5f57712ce6230b0",
+        "ct.zarr/0.3.1": "2e97e2c080bc7fe7afcbeb7c2d684a91bb0892f6abaa196e4917ff641156b33b",
+        "ct.zarr/0.3.2": "4e894c8d778f6d7e705c9893c08d1e6b50495b12d8fcadc0b20c7da848f1a885",
+        "ct.zarr/0.3.3": "5beb5354f7dc6dfd65f1101158f73acf3a0ea12c4fbb0efe72b0f5a27e8bb7a8",
+        "ct.zarr/0.3.4": "fec2cfcb09171044f813e053d875652f6adc38bc230cf3e74f49a454bf8c9f0a",
+        "ct.zarr/0.3.5": "87889d2dece3d6cd30917db054af1813a313376c2ca379811329554052c59e54",
+        "ct.zarr/0.4.0": "41d2713516c4344f1fe69bc93d585be2ebb058d2f5b2159e925d56ce6cd99e54",
+        "ct.zarr/0.4.1": "add742dce6cc7e2986fa56e20299ce6b3f03e14868b880b28765c9078fe767a6",
+        "ct.zarr/0.4.2": "3f7d2566d914f341ea890157b31dcccb757caae5208f2b85f6cac2c4d85eaad4",
+        "ct.zarr/0.4.3": "44690c7f2fd50a224f2667709fd653615471ad8cd9a0918ac6945f2a9320b5e9",
+        "ct.zarr/0.4.4": "96261219c8ce47acb7e57cf826d9243cb295b2fe215d3e6d52776e38f2d281b5",
+        "ct.zarr/0.4.5": "33d81d3188f4d0ff883525fe8b2d99661ecd042d95cefc33947dccc772eee181",
+        "ct.zarr/0.5.0": "b1b5a69c88e32ebefc3013898576e481fb11ef47fe3bbcd5bd8234699d732094",
+        "ct.zarr/0.5.1": "ef393451999c1e9db37ced287953b2b165c0fe228243388fc956fd7f54180856",
+        "ct.zarr/0.5.2": "5232d6cd0c26ca576d40226dc4ff1ae761fd34e3d97bc7170acc61781b16c274",
+        "ct.zarr/0.5.3": "abfabc5028cdfefa2a8285627d8b4dc1a6201cc6f59ab2f5ff7e379354b8a9a6",
+        "ct.zarr/0.5.4": "2c68086f48a9c19119de0750c039cf6ae5e02c093845c04da2bab26997bb6eee",
+        "ct.zarr/0.5.5": "04e5debc8e7b7d8b822b4cab061863e615c4870cc5b4f5b3658a27f11a2aaabb",
+        "ct.zarr/1.0.0": "169c80d427c3f19e33db5becf101aef8731b89c264350789106b128eb5b665ca",
+        "ct.zarr/1.0.1": "39b6e564c79bcfaeabaf2047d3a4a5bdd9cfb0ef4231e15ab6e884f50946f8f0",
+        "ct.zarr/1.0.2": "0f9383fd1d5eaeabe7a47fff08710bf313e58e2a21333cf9da99b9d2f11162f4",
+        "ct.zarr/1.0.3": "c63f9c9d83a84873f983ac07c0b31ca87428746420203ba1890954bd5b377b4c",
+        "ct.zarr/1.0.4": "1915c41a6ec9348eef54e85febae9e9e5122185653f4546bb5fc3f1f56319ab6",
+        "ct.zarr/1.0.5": "390ee6891d0148fb908b8b4892f41631e428a0d12efdd022a512f16b94448dae",
+        "ct.zarr/1.1.0": "7d99e364a3fe0a2b7807a807d068764c9ae2752b18865ec2eefe1f7012530d22",
+        "ct.zarr/1.1.1": "bb9a445c43c344fb46781941ec8a12d88f4f0250a316420012f7ae502c22e39e",
+        "ct.zarr/1.1.2": "d6eea07f96c5d20d9b848aa434141b4488c5172c7c33481d098732fba19f05f5",
+        "ct.zarr/1.1.3": "5fa5fd059620b729c606421c7da71ff6a08190e73fc65f5679e1ae3cf5eadec7",
+        "ct.zarr/1.1.4": "92423206c5bef2d58101806cf705dfdbb43a9ff813f37a2c7fceb010a08124ae",
+        "ct.zarr/1.1.5": "668cd132a155ed86ea2fe95e5d6eb1332cb5937ad9a30c094268eedc6d4e370c",
+        "ct.zarr/1.2.0": "2b15c33941e4027a145e41e3ef7888ad82bfa9515abaa985e249ddff8f5f6576",
+        "ct.zarr/1.2.1": "b24a16cfde43cdf61f2e95ef8aee94bbb7e7e05a058aa6b3654f5560e7badf41",
+        "ct.zarr/1.2.2": "f23c3c6602a811518fc2dfb28818f6dcaceb3a48cd668613b1f467a1dadfdc9b",
+        "ct.zarr/1.2.3": "e6c3f921f1414d77ff1c292b129489ce77fcbc6c0d75b02eb2b808629da72cca",
+        "ct.zarr/1.2.4": "47af0e00967d55035b1862ee96c2a1d25c2b1a22b91d82cde3313ba959161ee9",
+        "ct.zarr/1.2.5": "7b0bb4305efe3da6fba00ab2263bae7c6ba62824275d2fb0a43f6ac7983aa964",
+        "ct.zarr/1.3.0": "5e781f133743998750fa8e06b38c2c32bc25713d80b6edb83d09083cde4d4101",
+        "ct.zarr/1.3.1": "bd4e97c73cfa63f2be4ff10d9efe1b5c95fa74dd7ee49700c6337ee448430568",
+        "ct.zarr/1.3.2": "2758265e204c8bf2d9ba260138f82e71eae4232d0a775337f7f32378f906538a",
+        "ct.zarr/1.3.3": "ff30fcbe108702365a7ea0710fc0667f207f617285b00266c2ed30f0b5355624",
+        "ct.zarr/1.3.4": "d44ac0522b50335ad8f96fcad2dd1a803fad950db1498f8e5a45b158ace7913f",
+        "ct.zarr/1.3.5": "65c0692a47b2608568d7938584ecfb9c8dd35588027c4a4e5d2c9b32174ca577",
+        "ct.zarr/1.4.0": "3dd2f15c6d5bb24c76b682144542a32a462a9860e67979a210e36793fb2a6ccd",
+        "ct.zarr/1.4.1": "a42fe56f2c496fb7ee36ed9c1e8faaf90cf53431523c54c1b4df6134727ee07e",
+        "ct.zarr/1.4.2": "97b64abec6148703347f61e1fa30d499f88a37f0f862fc6e5094b2521aed4707",
+        "ct.zarr/1.4.3": "d18c435bdf875bfd113080cd9827e77aecdd58cf4b871b3336fd21e4174197c4",
+        "ct.zarr/1.4.4": "d18c435bdf875bfd113080cd9827e77aecdd58cf4b871b3336fd21e4174197c4",
+        "ct.zarr/1.4.5": "d2ae416a25d433e3f53a35a1f94f9326ec57daa28d4ca6720d42c37901174387",
+        "ct.zarr/1.5.0": "f8a2ef94f86fbaebc36506db974ed04df299e4d94f99a89dcd39171f5c5c9489",
+        "ct.zarr/1.5.1": "6c1b5d665512c75b9a76d148c8db6fe1327af19539957daa7e4d99bd9da0a55f",
+        "ct.zarr/1.5.2": "3e334eba08feae0d80e621223c474f6e0a9956098800690ab8a73b5ea5b2a375",
+        "ct.zarr/1.5.3": "04e5debc8e7b7d8b822b4cab061863e615c4870cc5b4f5b3658a27f11a2aaabb",
+        "ct.zarr/1.5.4": "21d82d035c3137ce403f6128e4dcbc966d6c98a000698df5ef9a5d6bba4da0bb",
+        "ct.zarr/1.5.5": "7c3a4bd561457c08ba1070e53a702f3112084fd592637ab22dd9477bc53aac99",
+        "ct.zarr/2.0.0": "541c413f261883c6c84b6b801580869511eb454553a83930c4c2e832eb6a4d1f",
+        "ct.zarr/2.0.1": "be0ae3159af5be7e27b1c741d318d990ef6395f7104be2257f7871d01099950a",
+        "ct.zarr/2.0.2": "1334f5844efc6f54e72a320963117bcd94933342c464fee8d75fde68390fff7a",
+        "ct.zarr/2.0.3": "f81df843b20567934ef85b84f6f7e5a44ca747ee6206a24b9cdb4aee2d46c7bf",
+        "ct.zarr/2.0.4": "eed6cc1986b4f74855ef12b35fe9a204835233b22aecb23499754e13329ce9ea",
+        "ct.zarr/2.0.5": "4daf008a668292c23889ea6b06125d1a0c08e26eec7e6382f684da27ebc0fd8d",
+        "ct.zarr/2.1.0": "b34b35dcfb22b1130049578c6b8e8be000aabc1827c73ad29f51c4544964ba47",
+        "ct.zarr/2.1.1": "11c05d3e14b4d07949851d152e6322121a8b1d70685ad8746b6d13e2e5752760",
+        "ct.zarr/2.1.2": "e2cc0f06ad22f16fa7743560f4e90db720a147d1874c889787917b82448c5a27",
+        "ct.zarr/2.1.3": "3d6ff25b01662ea1be9c0870c609e7578f7f0f085aa810f5adaa68b1d39ca11a",
+        "ct.zarr/2.1.4": "f9684d3d1a5756dd7be8210c27a7cca8c5612c99db89b106c5525e10cb5fe122",
+        "ct.zarr/2.1.5": "bc966b2cc3463c0a4dc257ff6f69764a42fe27164e43af53f9354b060be3e114",
+        "ct.zarr/2.2.0": "82087f48e1b47c94f214a8ec39acf09281336a031fee7b7815fa8771a589b673",
+        "ct.zarr/2.2.1": "4b36cf0d10d306fe70d0c4a6e18da721fe99a64e8a7d31dfa9ebdeaa6854752a",
+        "ct.zarr/2.2.2": "19e7f0898675657b2639ebea0e9ba0344a60ed7772f88e6ec5a3037c5d116fb6",
+        "ct.zarr/2.2.3": "286532b79d2f52ab9f94b796b069741c4aacf77805d36afe202780b00d211b61",
+        "ct.zarr/2.2.4": "0a87148556b13b422dfdd854355e3eafff17280c337d36ad1fb20a05e1422e0a",
+        "ct.zarr/2.2.5": "ce279999f6d1a077306c94abe187351b282585d289a80593fd08adf2ed8b6f13",
+        "ct.zarr/2.3.0": "d18c435bdf875bfd113080cd9827e77aecdd58cf4b871b3336fd21e4174197c4",
+        "ct.zarr/2.3.1": "d18c435bdf875bfd113080cd9827e77aecdd58cf4b871b3336fd21e4174197c4",
+        "ct.zarr/2.3.2": "d18c435bdf875bfd113080cd9827e77aecdd58cf4b871b3336fd21e4174197c4",
+        "ct.zarr/2.3.3": "66be649de4a4127431acfba22424eb22d984c0105df0ede608eecbf206b52caa",
+        "ct.zarr/2.3.4": "691955eba527e293249ab8d4ee330ee87b4d12352c7d4df97ec6ef15d8d126dc",
+        "ct.zarr/2.3.5": "9583af6d252000ec1a959508b99eed0abd7d0e58d02cfa242d413870c29bdab8",
+        "ct.zarr/2.4.0": "ef35a50c3d14fa29dc6463291ca1f688bc82fcce8d563bd59d1bee688fe23823",
+        "ct.zarr/2.4.1": "0b90f39f4f0714f9e7dcca147f879196bb254564d210598feeae49fc4a7c7563",
+        "ct.zarr/2.4.2": "47ff0a3ba754e17d79cc66e003c3190dd20abd19642b8c979fea4029a48331a6",
+        "ct.zarr/2.4.3": "d18c435bdf875bfd113080cd9827e77aecdd58cf4b871b3336fd21e4174197c4",
+        "ct.zarr/2.4.4": "64c033e3908b7611a583b6c224a87d04a0d2e0893bc97396ef9798bad9b7cd28",
+        "ct.zarr/2.4.5": "51d935ecb568e7d0f0a712ef3ca1337b2f37440d28e3bb3504f9180dddb45c14",
+        "ct.zarr/2.5.0": "d0e038eb211ed953e30625de53e92948fd58d6dcc9ba3ee7ba40c8eefd82993d",
+        "ct.zarr/2.5.1": "0f4df3dc8238b45a9393cf559aad67f001fdfe6b686461d6d923a8b2eae8a885",
+        "ct.zarr/2.5.2": "d74cc4451c9961a1d91fa1035cc504831d0fc5de1ae4ac5fb4595ec2c96b66b8",
+        "ct.zarr/2.5.3": "04e5debc8e7b7d8b822b4cab061863e615c4870cc5b4f5b3658a27f11a2aaabb",
+        "ct.zarr/2.5.4": "fc9e378022af57537e88f6b25489669982abe46c5e549699a3b2641002eaaa8d",
+        "ct.zarr/2.5.5": "c0c63fe1a86fa09367888bcbc5209722949fa2990911d644508b6dbef5e2766d",
+        "ct.zarr/3.0.0": "9f6f9e9a704172515a21e8093fb9cf003ea4cc92d5395d03250b207009f26530",
+        "ct.zarr/3.0.1": "2194390ff739c02a57c242a2c07e2fb09a9ee5d759cee80b15c8d4bb8c3205c9",
+        "ct.zarr/3.0.2": "a48749e003d7eb5bee9afb99c44222237a6e19d467196228910158dc484f428a",
+        "ct.zarr/3.0.3": "21e72e1c91156ad6b557ecb70c9eab66d8b024769e5814d64f66107f2af3746c",
+        "ct.zarr/3.0.4": "01b1f18207e20edf1a69227046382e6a22b5605941591e4db4da408e7a959b33",
+        "ct.zarr/3.0.5": "0f08d1c61312cd99cb1eae09f7090e1c82577727b9878b45d8a7ec3df3f6b558",
+        "ct.zarr/3.1.0": "180c6e86e7076767c0da65c7994b38a4e7e818178ee398651b68af090aea87c2",
+        "ct.zarr/3.1.1": "71ce8c15cd9672ceb2065ebbb1614bbdc268c1cbb22cace2203e8dc113f2015b",
+        "ct.zarr/3.1.2": "b697c3f03eca880c0e9e413bb6d41a9871ac959ce690662d80b6faeb8422ec2c",
+        "ct.zarr/3.1.3": "fbb005fa6b18ea423fc0b62187a3e2d6a4fdbd8a44702678f4bcb4b9998d763a",
+        "ct.zarr/3.1.4": "625f013dc9331a2db1f716af04f0539cb1c671f00047ffca0f061b993254cb99",
+        "ct.zarr/3.1.5": "e26579ea69633263e84c28bc3b26235069d131952a54c1c0bb44b978596f5b2a",
+        "ct.zarr/3.2.0": "5fbed24818a8f23a08f688baf2cb580e278707dd952e429020939dd924b91643",
+        "ct.zarr/3.2.1": "5319ba51520363b143afdede7d97f9c399dd2ca195c724af88a409766a5fb92f",
+        "ct.zarr/3.2.2": "c3cd42147603e6e13a61357cb94c28729585be7a34497a9f90476bf1b2162aa4",
+        "ct.zarr/3.2.3": "c13355e8235f0bb8ea4df77e4659db235a7c342da83a986d3f56c065040df0db",
+        "ct.zarr/3.2.4": "d2b76810b2ab95149dfe150869dfc7385fe2d2633f4b55e80d09f88898bf3c98",
+        "ct.zarr/3.2.5": "c9e7c70836d91cb238de121712f462fe777a48852e6e97102e566a319f1c1e46",
+        "ct.zarr/3.3.0": "d18c435bdf875bfd113080cd9827e77aecdd58cf4b871b3336fd21e4174197c4",
+        "ct.zarr/3.3.1": "d18c435bdf875bfd113080cd9827e77aecdd58cf4b871b3336fd21e4174197c4",
+        "ct.zarr/3.3.2": "d18c435bdf875bfd113080cd9827e77aecdd58cf4b871b3336fd21e4174197c4",
+        "ct.zarr/3.3.3": "d18c435bdf875bfd113080cd9827e77aecdd58cf4b871b3336fd21e4174197c4",
+        "ct.zarr/3.3.4": "889611d17b6a21ba4963e7f411e1ae309c3eedae13d81fb371422fbad4dd44ad",
+        "ct.zarr/3.3.5": "bd4d0745d97e0867a32e00850fbd4744c50e44e0395b4fa13f166aa1704a60ae",
+        "ct.zarr/3.4.0": "ffad6cdd957de2a2691a220b8de685d86e196713db837803e69ca5d63817698a",
+        "ct.zarr/3.4.1": "8287d2586009fdaafd1e84ac27da0c1c389438efb48da27911e7c0fc32ff6bb3",
+        "ct.zarr/3.4.2": "d03fb792d190478e4f71a8a111dc5faf81bc8e7f8823bbd4271d93de2dc26cf7",
+        "ct.zarr/3.4.3": "d18c435bdf875bfd113080cd9827e77aecdd58cf4b871b3336fd21e4174197c4",
+        "ct.zarr/3.4.4": "aa264558368c84fb4575c0518408b279a8725b28f6cfb0e7fcd3e0520cc77a0c",
+        "ct.zarr/3.4.5": "561b3b711cf6cff09c33b1f3923803680069d8126002320fc4e9474d8d0c9b7f",
+        "ct.zarr/3.5.0": "63366abc72fb42a7c7bd1bc92bb71aabf6a29a2c23816282042193ac21d3d043",
+        "ct.zarr/3.5.1": "04e5debc8e7b7d8b822b4cab061863e615c4870cc5b4f5b3658a27f11a2aaabb",
+        "ct.zarr/3.5.2": "04e5debc8e7b7d8b822b4cab061863e615c4870cc5b4f5b3658a27f11a2aaabb",
+        "ct.zarr/3.5.3": "04e5debc8e7b7d8b822b4cab061863e615c4870cc5b4f5b3658a27f11a2aaabb",
+        "ct.zarr/3.5.4": "086fa5db3f9b8de75fb766e2622fac5745c3ba3c86c027300eb5da0b484710cc",
+        "ct.zarr/3.5.5": "b32c02de3a8c895e23ee692f3ec66d595b05e54f47c5806fd4c67c93bb050558",
+        "ct.zarr/meta.json": "8d010e8c4381f511ec1143f1863027f2884afd473860095aa682ea630933d4c2",
+        "field.json": "92a4eccfd56171f374d92603831f932109a9ae3c3766fc7f5d7e1bd9f7f3f2e9",
+        "local.tifxyz/meta.json": "c342ab7692752d219c6301806fdc44ee8bb47fdedbab6daf10122d4fc8a56476",
+        "local.tifxyz/x.tif": "8ae9fda2639920913de209cd33b9e5b2e94d5abc077125946944b81bcdbccae4",
+        "local.tifxyz/y.tif": "af105d8fde0908042a2f2d2b552b62e5c18efd672612ac2613aa66e9911d5b82",
+        "local.tifxyz/z.tif": "88c448ed9512dd85657c1a8d95a65194243873a67d8610f423fdc17bfb028b88",
+        "parent.tifxyz/meta.json": "1fec07d3edefdfc7c3333c849a7c7c2f4f89f18cc0ea63e50f0548b2666d1bf9",
+        "parent.tifxyz/x.tif": "70c85f2f4286da981d7701818b20e9e37d692635592c390b1dd48cfa56e638da",
+        "parent.tifxyz/y.tif": "70cb666a1711b5ee0053c053a4d4974fe88370bb863e6854462956651d3632ac",
+        "parent.tifxyz/z.tif": "38f85eed83dba3da91c3aa237cac8599d9a1921f216fe9f1e2d651663c6ffdc2",
+        "saved.tifxyz/meta.json": "ff9be7ef4ace53ac2c3e4b92e0cd90017396e709a680e8a21e8a65953713cb8f",
+        "saved.tifxyz/x.tif": "951c84db93faf97c21124dc207b195506cae5cc6eadab4d0dfe7260965f0f839",
+        "saved.tifxyz/y.tif": "9bdabf8de62fde9b35b5abe142b7a674afec7768ab547beb232a210a114a3e33",
+        "saved.tifxyz/z.tif": "aca11e07bf000ab8b2b4c2fd97d7bdfcff4cf0405502f0c81533d1341377fdce",
+        "surfaces.vcobj": "8f8568e43502c7133fbe3f5d226af5c31eee86afcd5c7ae24ff765877f4f5a9c"
+      },
+      "fine": {
+        "plan": {
+          "boxes": [
+            [
+              [
+                12571,
+                5874,
+                8053
+              ],
+              [
+                12827,
+                6242,
+                8437
+              ]
+            ]
+          ],
+          "bytes_upper": 100663537,
+          "chunk_count": 48,
+          "chunks": [
+            128,
+            128,
+            128
+          ],
+          "chunks_zyx": [
+            [
+              98,
+              45,
+              62
+            ],
+            [
+              98,
+              45,
+              63
+            ],
+            [
+              98,
+              45,
+              64
+            ],
+            [
+              98,
+              45,
+              65
+            ],
+            [
+              98,
+              46,
+              62
+            ],
+            [
+              98,
+              46,
+              63
+            ],
+            [
+              98,
+              46,
+              64
+            ],
+            [
+              98,
+              46,
+              65
+            ],
+            [
+              98,
+              47,
+              62
+            ],
+            [
+              98,
+              47,
+              63
+            ],
+            [
+              98,
+              47,
+              64
+            ],
+            [
+              98,
+              47,
+              65
+            ],
+            [
+              98,
+              48,
+              62
+            ],
+            [
+              98,
+              48,
+              63
+            ],
+            [
+              98,
+              48,
+              64
+            ],
+            [
+              98,
+              48,
+              65
+            ],
+            [
+              99,
+              45,
+              62
+            ],
+            [
+              99,
+              45,
+              63
+            ],
+            [
+              99,
+              45,
+              64
+            ],
+            [
+              99,
+              45,
+              65
+            ],
+            [
+              99,
+              46,
+              62
+            ],
+            [
+              99,
+              46,
+              63
+            ],
+            [
+              99,
+              46,
+              64
+            ],
+            [
+              99,
+              46,
+              65
+            ],
+            [
+              99,
+              47,
+              62
+            ],
+            [
+              99,
+              47,
+              63
+            ],
+            [
+              99,
+              47,
+              64
+            ],
+            [
+              99,
+              47,
+              65
+            ],
+            [
+              99,
+              48,
+              62
+            ],
+            [
+              99,
+              48,
+              63
+            ],
+            [
+              99,
+              48,
+              64
+            ],
+            [
+              99,
+              48,
+              65
+            ],
+            [
+              100,
+              45,
+              62
+            ],
+            [
+              100,
+              45,
+              63
+            ],
+            [
+              100,
+              45,
+              64
+            ],
+            [
+              100,
+              45,
+              65
+            ],
+            [
+              100,
+              46,
+              62
+            ],
+            [
+              100,
+              46,
+              63
+            ],
+            [
+              100,
+              46,
+              64
+            ],
+            [
+              100,
+              46,
+              65
+            ],
+            [
+              100,
+              47,
+              62
+            ],
+            [
+              100,
+              47,
+              63
+            ],
+            [
+              100,
+              47,
+              64
+            ],
+            [
+              100,
+              47,
+              65
+            ],
+            [
+              100,
+              48,
+              62
+            ],
+            [
+              100,
+              48,
+              63
+            ],
+            [
+              100,
+              48,
+              64
+            ],
+            [
+              100,
+              48,
+              65
+            ]
+          ],
+          "dtype": "|u1",
+          "format": "pherc0343p-fine-v1",
+          "header_sha256": "5788e44fa88e974ce6b3145bafac31c0feb7bd538b85c2e6fe94d1bccb02495f",
+          "level": 0,
+          "objects": [
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/.zarray",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/45/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/45/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/45/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/45/65",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/46/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/46/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/46/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/46/65",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/47/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/47/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/47/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/47/65",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/48/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/48/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/48/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/48/65",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/45/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/45/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/45/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/45/65",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/46/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/46/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/46/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/46/65",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/47/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/47/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/47/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/47/65",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/48/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/48/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/48/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/48/65",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/45/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/45/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/45/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/45/65",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/46/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/46/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/46/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/46/65",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/47/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/47/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/47/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/47/65",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/48/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/48/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/48/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/48/65"
+          ],
+          "pitch_um": 2.215,
+          "shape_zyx": [
+            20714,
+            13155,
+            13155
+          ]
+        },
+        "sha256": {
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/.zarray": "5788e44fa88e974ce6b3145bafac31c0feb7bd538b85c2e6fe94d1bccb02495f",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/45/62": "a1b48c14d001940a793c05237dfcdd3cef212d73b07c79d734f138a8bf056215",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/45/63": "9774322cee17b416dbb835339033faec005dfef3926be56e5bb314ab37a511c0",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/45/64": "8e594cdb3b061de237154ef4942a49e80e4cbc8f1e958b81c88f9376019dd8e3",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/45/65": "cd5ce14b65963de689c0e4eab8db50b4726dc696e8f5cfd890102c6632cb84ff",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/46/62": "5cb73e64ed8e796b416cdc51304a4a4ae73a6ca5365cd425fb83c16f857513dd",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/46/63": "52fb6f86291bb1c9345092e36608f5309bdd02c2cffb935c3d13bd8723ab67e5",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/46/64": "5f72877248eab245667cc2d6be604869860101b3d8330edd3634c03c1b12eb30",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/46/65": "328e0ae92d3fb42c3b0a3e44f139ffd08feaac66772f9d675558621af53fab6d",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/47/62": "c38d5d6d9c7e101a498bf47cc0006fd88e61d6be4d7f014be849351f7befcec0",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/47/63": "eb603560b8d19ef5b089ec46c204beee12b8fa024c65e9cd4bde7ec450a8c520",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/47/64": "b85ae4a54a497b985cf84dad452aad2d67bfb8a246f543bfa07b41439e421192",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/47/65": "e406260d6e105378081485b5212331c17921259075437ec83ca6dbf1a3886c62",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/48/62": "ef320ac1279596692e674f3d9960ea8930bd638013877ca67fb7c3c4ecbeaf3f",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/48/63": "6a7d6747b4d25489f62ad7e3d2c1aece19dad5f8208d9d8eab81877cf833a3b2",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/48/64": "27e8c80e32b73fa96d6730f43c6e3c5a16f821f36767b80cec5d43d961105a79",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/48/65": "d8c96cc8fc1f9a0dd83ee996a3c83c1e987f9ece7c9954714b584c6287dcd370",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/45/62": "4396b13a1c1693535209e92bb9fd9247439d962193710b17d516bca19d509d10",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/45/63": "4f5a4912225ac379759c130f6c70c277cdbbb90561d3932d9a956255be8d1ce9",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/45/64": "9e43d60e60536e403be4ac0c5cf22374e84ab4d84810b73591c4d28cda7cfb21",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/45/65": "ba1d321f2a4b909cd7e4178ad229beefacb77cf1568391a2710a6b3498e4288f",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/46/62": "9686619f1563d3725e4fda814d72b46f254f5e7099d6ae720d14ca21db3ecb9f",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/46/63": "0780cef961c0735f8d0e01132c702b69272c74a763e21f4f309ad5e2d4d592c4",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/46/64": "bfa9f045aa4fbfb91b788b1f1ac8f7792a9a7648460e98b4b1069aa8b943d47c",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/46/65": "20a6e6cb00271110db5c931e989f549dc0a44c9ff89fa984dd0d1181255ed749",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/47/62": "16e5c1a87e7dc7d6abd744ca04bfcce49919886179d4b45ebee25f26234e40bf",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/47/63": "b3d2e8990c5bcf87474a6df3ef73a7440175ee74fe4c78e49de1c2d7fdcf2e99",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/47/64": "8ea98347fab1fd535188c163f0a56c3b904f929b7aaa1e0b2345be56a61d64fb",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/47/65": "4869daa080636db7babea592684e881312633489f092739c708f83ad91787775",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/48/62": "cc0fc24a2eaf85a433942868d8839937dd2ab4b96ca4f4175dc30ec872c6a031",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/48/63": "3e5154f0f90ff4cfa3c6d857bf5caac4ecc8bcc73095a73558a4df05b900e13a",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/48/64": "eb030c4188f82f6f8f6ae9a84941c5810a4cb336009db0f72b065600630ed2fb",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/98/48/65": "a8a9b62aae7a2d79c6bef6cbe5910b09d5a433dd5f4afd1b735a3cadb9a684cc",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/45/62": "e8bb877702cc4e3c8211609f3aee1b55af0cb9d7ee1380e26d313752633d5625",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/45/63": "a64ef5c601517d27812a8ce242a8d284057861ae00d4c5d8a06cdc61020206a6",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/45/64": "43b6939d235fb84168a7cb8dee5132bb3283101bfc042696c7fe3f5534122533",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/45/65": "1cd767ee6e5ace621a58af04d6feba87b0cb304026f46b1b586811abe1746967",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/46/62": "9b19cd9bdf8408bae169acf9d71a0a4d2d15a30a31925d8a997a37c247512cb4",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/46/63": "0716391c70cefc75eec8da33dbd020fba59f9c97cdb53ff40aa085616ef47cd2",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/46/64": "2dc8c831bf96534b037d462e7c834bef983e9e7d3ecbd2f022999e66fc7a4600",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/46/65": "899129f36212f7244cf727a492382cb84f4ec3baaa2d42584d0cd556330bf7e7",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/47/62": "56f01744135fb1d37b639016760a8e0eaf183cf134ed529f090b9f5119343441",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/47/63": "06def006585cd9c4aceb8d533304dc4e3323882d29d58d99e1a894caf1a7a402",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/47/64": "83a07fde1b79852f77aa672a3198e7444f2c47d1ef3c8b04791a45e1814f2171",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/47/65": "f55f89dc17d9ee044145621dd451d6334d7f158aeb2479a7b9382e7f37ebe21b",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/48/62": "1be998ffe0ece9ab23ba7816f974ea970ecda3b9ec0f35f66083c89153107a85",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/48/63": "41816f1bc1ba4093287be16a603aec6ceb19111c1745672d870f7d87ac2d2d97",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/48/64": "7a1cc58cbf89da50ce6fcdc66838163f7c61622f73c2be575b0e8a84e03ba505",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/48/65": "a6d772749530cf2fcd8684d52f602d2f402ab804aab7d5c792a689a600835609"
+        }
+      },
+      "placement_xyz": {
+        "axial": {
+          "december": "9de31d78e9d02d7974e3fa5afd4e05e609ef0a885a7e15e8c20ffa7f6e654421",
+          "fine": "51c01541a84e7f2a9b750bc67064c688f518b3054b52727c391a76a123676206",
+          "historical": "c166ed968490309c5e4574adb0b4be9c507e110bb9b8e1c1d6000707a73340de"
+        },
+        "profile": {
+          "december": "8bc86aa2faa368e3b0bc07271f9913235e1490fc62a55df1555691d29e9bb45c",
+          "fine": "51c01541a84e7f2a9b750bc67064c688f518b3054b52727c391a76a123676206",
+          "historical": "c166ed968490309c5e4574adb0b4be9c507e110bb9b8e1c1d6000707a73340de"
+        }
+      },
+      "portable_changed": 51962,
+      "push_commands": 48,
+      "raster_sha256": [
+        "79a22e8e1dd5d3bd018aa1074c8f44c92c2bd3c32676afb9e533933c77a2a9c5",
+        "9ddc4c538e0122fb7ba6a8128d22a0eccdb7809b361a751abca790003ea3b834"
+      ],
+      "sections": {
+        "december": "LScmLCIqKy0nJikpKikuLDUvJSsoKxwpMC8nIykbGxoVPmxUJUBMUE0iCRszJQsPGkRfb3d/hi8rLTgxMC4xJyIjKDErLCoyLyUwKS8sLjAzJygzKx4RFSdigUYvNlBaW0gsL0g0GTqJmoiJg4wqKikpJiYsLzI1KiowJSYrKCgnKi02MTExMyYqKB0rIRccPoZ9PxYuWICJeE9KRjlvoG8yQUxhJDAzLC4uLisqMzMsMzMpMiwoLzQ4NS8uKjAnLDAiLSMVIi9SUi4WIS1KaoNuVEM7YoBjGQEDDyQqJycnKSUqLCwxJi0vKi8nKCsxLSkuKCQrJSkuJygnHCQwLCggHSQXJEdja1pQS09ugWg/FQE4MS47MTYuJy8vMS8yLTkyKDApMCwpMi0uNi8nKS0qLCAdKiAnIiApIRMaQ3BcR2Z7fnaIkGxBLSUoMCQrLC42LCYyNzE0KC40KzIyKyspLC0wMCwxLiwsMTQnKiIzKx0cGCFQbFlaZHBwfIiSiC0mKS4wLy0mLDAsMS8wNTI3KywxMSwsIyckJi4pKSYkKCslJCwfLiUdIh4NHlJuYUpQX259ioA1ListNTM4LS01KDAxNDMzNyszMTEpNSknKSwuOTgwMSknKiUrIiEjKSQeFyI6VVhXV0hPYn5tLioqLDQqKiUlKykzKDAvJy0jLy80LTEyMSgvKC8vLjgvKC8yMCggIicnLCAeOVJCS1dTWlJiVi0rLCozKywxKicuNCkwLCMzJywtLi0kIzMtNzAnJiotMSojLSstLyYnJickHSY8PkZTWGRgW1MuJykpMiglNS0sNjI4MiorODQxKyQvLyg1MjMvISIoJyoiHSYpKSkfHysoHyIXEiIrOkRdbmdwNSwrJTAwIy4tKi4jMy4wNi00NysoMCUpMCInMi0tIiIoJSotLiktLyMiKSMiIR8eFRcdP01Jczg0MSYqMiknLyMlJTEuJiUqLiwrKi8jMDMlLSwmLSktKCYzNikkKy4zMiwqJicmJCgqJCwpK0o0LCkpKCksLi8hKy4sMDUuNTcqMicnKy4pJikjLDE0MyswLzAlJy80NDIvLCotJScuJSInHxMKLCsnJScrNz0tHCMoLCUrKSY0JzI2KCMoLSs0Njs3NCwrMyoqLzgsNC4mLTMuLi0rKCEfJCEZFjI1MjEmJS4pJiswKygnKTEsKR8nNykjLjQtNTEwOjQqKigrLCo3KysxMiIqMCwwJSIuKCUkJRwuMCUrKigxKiwtJigiLykwOSgqKTAxMCktNDAsLjcvMjYnJCktMC8xKSkjMzgtMC0tKyIpJS0jLDYoJC4oKSksLCEsMTcxNzwqNDQ9Pz01MjMuNCQjKC4sIScrLC4oLC4wJyEmJyswJiQkJhgoKikrMCkpKisoJCkkHSQpMy8sLTAsNjcyLzUxKTUnKTMvMjU2Lh8vMigpMCwoMSsrMictLSsjKysnKy8pJTMxLTQwMjU/ODYjLzkmIiowLyo2NSMxMycsMjM1LTIuMi8zMSonMDAkLSwpLyYlJyYoLDg1KSEyLy08MCkrLyk1Jis2KicpJykyNTEhKzQpKTIwNzctIzE1NS8sJTIuIy8yMS4pJSYxNjQvMishLi4tMzMsKC8sNCskLzEkMDguMTI8MS0tLCgrLy0wLSQtNi8iLjExKCImNjUrNTQ1MjE0JyonJzIwMy0vMi4vLiUtNzkyISgxLjQsLicpJyUoLjYxMjMzKSs2JCcxLCAtLi4pLTgwMy4nNiowNTY3NzszIycvJzQyNDM0LSktKSk2LigoJiUmKCkpJDAtLSwpOTQuLCkcKDcvJzA1NC8rKjwxMColKCgsMCYfKyk0JygrLiYlMTUsKSsnKDEvKismLiguOjUsHy0yLy0tJicxKiUsLTAtKCgxMy8iKS8xMiQsJiIiMSMiKSoqLCwnLCwpKCo0MCowJiwvKzMoKiwwLS81MSkkJzAyNjMpKi0qKS0wMDEkJjIkMjEsHyoxKComKSwuIikuJSw0LCgpKS4nJC04NC0lIysuJy0vKicuMC8tKzMwLzMyLCglKicnKS8tMSgmLiosKC4uLCQmKC4tLi4qLSk1LC00LTk0MDUyMSkuLiksLzAwKyguLTMpNC4sKjIoJC8tNi8mICk1NDI3MyciKiYvLzA0KCosLy4vMSwyJSozJy0sKi0rMTMtKSssKyw5MS4fKzEyLSs0MDotJSUvMycwLyYqKzIpIywzKiQoJiQyKCQxMzI7NysnJzQ4KissKzAtKiklMSYtKzQzLCkoKygqKSYxNzEjJy4sMykrMC0sLiUkKTAkKywxMiotMS4uKSgoJyUvLyYmKjAyIykZKSwwMiwoLishIS8qMCotLiUvMTgmISctKi0qKionJS0oLi4sMC4tMCsrICUpLColKS8tJSMkKjMsKSo3NC4tNjQ0LTcrLDAsNy43OTsuKS41KioxJSQrIiUfHzIwLDEnMTAsIiksJywtLigsMiw1Mi0pMy4rLTQwLygoISoyKjQxLi0uKS0tKyknIiovLS0rKikuJSYyLDUyOi0gKi4vKjAuIyYoKCwrLi0lKCgkJTIxKioqMComLjEnIy4zLBgfMScoJSoxJCkqMTUxMjI4LTQqHCwvMDAoLiwtIysxJSUqMSIcKTIsKSwtJSkxLjEyKikxJS8kJjIzOCkjLyYqKysqKSQgKjUzJywyJSkwKTMzMSYvJB4oLTkqJSkzKCUxMzMuKiwrKismKCUvJjQxKTEpGyUhKi8nJDIxJSctMi0pMTgxKiIlKCowOjQvMygkHjItMCsgKjEsIyglHiIsJh4nLCQ4Mi4oLiswLSwnKyYlMS4oJikrKjM3JywxKCsjIiswNTUqKis1KC4xJiktJyo3JykyLiomLzAyOygnIjAxLCcnLDkxJTEoHjEwKTAvMTEwMyksKTMpKjoxKCwyMCQrLygnKiImLygxOTk4ODYsLTgtMTIwLC8jJTAqLSUfKSUsKy4zMDIzJywsKi0xJSkxKjMxKyowLTIuJC4uLCopLCsnKCslKS01My4wLzQ3LSssJy8oIC4pJSYsKC0vMSckKSw4LywkJCssMjkzODEqJx4rMCglJCoxJi4xKzElKDUyJyItKzE3KSwvLywuLS0qKy0wIyIlJyosLy0wLygpISgwLC4tJycnMDMkMjcoLCY0MC8uKzQtMS8uMiglLyYlJSwjKTIpJiUuMigjMTk0Ni4hJy8mKC4qITEyJSkvKS03LTAyLDYrNjA2Kys6KjAwMSssJSsmJi4xKyUpKCgrMi4uKS4nLDUwLjoqJDE0Ly0tLCouLzAsKjQpJSwyLTkqKyMeLzE0LTEnMCkuJygwKTQsKi0nLSsnKicyLDMtMCMuIigtLCcxJisxMC4vKiAyJCIhIycxMjMtKjg2LicsJiYaJy4vKyMzMi8uMTosKCkqMC0vHCgnLC0yKjYsLycpISYqKzAoMSYlHiYoLjguLS8zNDItKystKiUkNDAqLy42NCksLCUmMygiNC0nKDElLSkwKS8qLy0vJyIpKjEoLCowKjE6KTMvIykwMiotMDQsJi0oLDEsLy0lJyciJCosJiwvJyYsGisoLDA8Ly4rJSYmIScuKCsmLiQhLSIuKx4iMTImLTMvNDcvKC4rIykqIiQsMCwlNzEoLjInMCUvKS0uMh8nKykpJCYhKjAnHjEzLS8dKCgpLi8uKyszNC8oKi0nKiMoMishMTQvKi4lLzUzMTAqKy8tJS8mKycvMiErIyIoISYyLSYmIC0eKS4lMTIiLjElGSEtKDguJC4xIyQlMS8qICokGycfLCMkKicqKTEuKSkiLTEoKC4oKS8oKCYqISgjJC0oKDQlKCwoLSkwJy42MzM2LDQqKycsJiUsJCwpIyorIyUtOCohIik1KywyLi4tKC4wJyErKS0nKC8tJiooKCoqNS4tLy0tMCYsJSQqLiYoMikoLikoLiMgGx4hLC0tOjYzKzEvJC0pLi0jLyojKjQyLTEqKjIpKzIuKi8wKS4sLDEoKCwmLCwuKy0pJistJyYhMi4nLi4tLColMSwpLCwsJSgsKSAZFztjTDRTV1ZZLQcUIh0MAxZHY2+JhoAvJy41KywxLi4oJC4qKCwqLiUpNS8xNikoLyMpJioeDhwjWm06KTlUZGU7FBdHQBk7jaWDhpGSKiMrJyQiKCozLyksLyYtMCosKTEqLzYsKzEhJyolKR0dIUFoYzgmQWWHe14zRFFBdaJ2MDRLXCAmNCUzMzEoICgsIzIvKzEiNDQ1OTMvKikwKSgyIiYoHiktSUkiFxsuU3CAVTk7NmKAZSICAgkvKispMzApJCgwMSgyMCIqIjMuLDUoJyAlLy4qKSgqJhwnHzIrGiAZHChPcm1MPjdJbIVvQSQINy0oNzMvKys1Lyk6NywwNCsvKCksJTQnLDIsLigqKCkkKCQoKiIaGiQYKU54aFNdZW50iph9Ti8vLDUrJiw2Ny0lNC4nMTAwLy0xLCo3Mi8vLisoLyUpKCotIiYjMC0dGSQqX31nU1dtcHSJlJAuKCcwLSYnKSguIyctLC4yNy4sLygrLywfIDI0LzIoJzEyMygyKDMwJSUjEyZWZ1NIRl11gIeCLSgsMC0oMS8uMikvKi0xNDEnKDMyKzczISUqNzItMSwxKiogMTAqIiooIhsaMkpFS0JASV11WS4qMTIxKisrLysrMCAxKxwiIiIqMSs0NCwrIzMsKDIvNCkrJi0pJyImJi4gFjZWQjlOWUdIX0clJSkuKSksJiopLiooPS8eKCgtLSsvKigvLys1NDIrLTk1LikvLC4oLSEpJhQmUFlCSV1hZFxULysiLSosLy8vLj4vMDEwLjQyNDMjLC4wNjo3Mi4uJSUtLCUlKSgsIi4nKiwjGx86QEZJXHVtdzQuKSwvLSEoMSIvKzgvMTAuMi8wKzs0LzAyMC8vMyohLSYpNDUmJikpICQeHxwWHhQeHjxUTHIzLi8mJTAnHTQqJCo2LC4sLDU1Mik2KCowMy8oJComKDEhLCgrKCYrJycsKSkkJysdJRseHRlFLTIxLjMyMSY0MiQtMSkvLS4zLzUrLC41KCYuKCwyNDYvITEpKyoyMyUqMSwnKiorKywnJRUPEScuMCszLTE1MDEqLTEqLi0sMCw6NSciKC4oKCMtMisnKCktKiwsODkrKTEvKy4pICEfHiIcGxE3LTQyJiw0LCgoKjUyLSwqKi0sMTUwKCY9MigtOT4uKCcmMDUuMDAsLC0sKjEsLCEfLCYoKCYXMSspNSUoNzA6LiIvJCYoKS8sLictKSslMTYuKyw3LiwqICEyMSsuLy4vMS0wIScpLDMnMCoqKyk0ISwsIy0pLjAvKys0MDY2KTEpMS88Mi43LSYkLSsqKSolMi8oLCwuLywkLTErLC8mJCojKCcnNDQ0JiEvMislJxMbLCgtNDEzKSwrODgyKikuJyYxNSszNDEfJTEqLS4tKiwuIi0wJisnKispISUxLiEkJSc1NDMuLzc1ISc0JyctLDEyNSUvNzIpMTcxOy4rLzEvMCspKC4pJCwyLS4vKi8mKjMwKScvNCsjLTQtMTEtNSwrNiktKCcvKTAhHyo6LyorKDYrJSsnKjUtMCsxLiYwKis0MCwlMDY7LCcrKS0uMCsvKiYuLioyLColKCgwOCwzMyoqLSInKyowNC4rKzM2KC4zNCkpMC4vMDU4Ky43OiwtNiYqKTAtKjEqMjklMDQxKSMqLy8tKzIsKCcqLy01NDUtNTUzNyooMy8cKTQzKCoxNDgsKTEqKTUuMTQ1LyIhIzA4LzszKicmKikqMyovKSYvLSklKiYyLishKDkvKiwsKDA2OTI2NCoqKjY2KSgnJywtKCguKCUwMSUrJSwuKSs3My0nLi0pLCwtKzIpLDIuKC02MzIrJy0uKi0xMC8sKygoMTE2LDAyLi0iKSohJTEiIiUrKikpMzAoLCgvLSQpKSAxLiYxJyUoJy0uNDEwKisyNS4sLDAxIiUjJzEzKigwKTExJB0tKywnJikzMy0sJyojLSkhKjAwLiosNTIqIygwLDMtMi8qLC0tNTotMi4rKisuKzErLCs1LSkrLzEsJjQ0My0fIyMvMjErKi0xLyYxOCw3Myg5Oy4wIikoJiotLiwyKDAtMTs4LS81JTAtMTEtMC40MjE3MTMxKi4tMy4qKzAqKicwMTAqKysxNzQxLyUjJi4tKSspLy4yMjgtJisrKSAxLDU6LSkmJikwKigpKCsoKDEuMSoxJygkMiojLjM3PjEtLiMsLTQxJiswMTQqIiszLS0tJCUpLywyJygrKikwNS0vKiktKzA4Ki8mJx4tJiMsLCowLCwuKyohKSozMSMgIiwzNSkrJC4uKi0oLDEpKyEyKScoLjYwKiwvJSgkMS0xKiolKyotMDArKC80Ni4sLCYoKisqIy44KiYnJyoyLiQnHiwwJC8rMyMzMy40NC0xMiw5Ji43NSknLSoaJiglJiEzMis1KionKCEiLSwwLi0mKikzMDAmKyQqLCoxKDImLSElMjEvNS0oLysvLS0yJh0vJSkrJSssNi8mKiIsMDMtKC0yLSUuKy4vKigzKy0qKiksLCY0LzAoLTU1KzMxLyUqMiwpMDEsMSEmIycvKzE4OC4tLCsxJiMrLSowLSgtLSkuLyYfKC4iJi8qKR4kKSciMCsuKy8tMi4qKywqMjgtMiQoKiQnJTIyMSozMyIpMCgiLCwuMTMsMiglKTU1KyonJi4rMjM2KSkpLjAtKissJyU1KiMvMDEnJCguLCMuLCcnLi0pJycsLSsoLCkvLz04LSsoJy8vMjAtJy8qLSktKCQpJyogKC0rOTAtLC8pLConKy0pKjExKy8xKyQrKSkwNDAqKysyLzg4LicuMTYrLCkpKSwsMycqMiY0KiclLDomJSAqJSgtJSszLCQqKiIsLygpMCkjKDApJzQxKSc5KSgmLDEqJCwnIygtLTUkJzkyNzc2KSg3Ki4xLisqJigvKCcpJy4qKCcqLy4xKScwLyQmKywrMCErMC4kIzM6KSUuLh8lJyQ0OzQtJCAiMTQ1NyYrLSErLyYpKiYsKi8tJyohJy8zIyQsMDYxISwvKTE4MTAvNiskJy0kJConLS0pKyYpIywyKyohKi4tKSEnKykrLSsqJyEtJyUsMiIlMDA2KScyMCclKCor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Ki0wKSozJywpNjcuNTIxLi8vOC8wKTExMC0rLy4nJCspNDErLTIqLTMqKCgwLC4pKSsrMTkvMS4mMDk2Px8kLzYwJzU1OS0oLiwnOCssJSwwKTgrJS0tKC0rJi0zKSsuJS0qMS8rNjQuOS4vLjIzMCwtNjspLjQvLScrJisxLi8rIS4uNB4cKSszKy8yKisuMS8uLzcrJjU6MDszKzAoHjU1LjAqKTEwKzAvMiQpKyorKCskKiYwMyw3LychHiErLy8qLiwoMDUrKicsKSgqJSc4LC0qKzE0NjU0KzA1MTM3Ky4dKSonLSAsKC4mLSsmMSMhLDAqNzkvJC4wKCsxJy0vIy04My8nLyksJyEmKS8nLDE5NiYsKjQxLSotNC8lKCQwKy8yLCsmLSgsLzkyKi8tLikfKSEiLCMsMS8wJiwuMjMuMDAvJjAvLjYpODItKSohKS0pLykmLCUiKiw2NjIvMS4uJykwLCkiHykpKC0sMi8qIigsJzI6Nz01MS4pLjhBKTYxKikoLywpLDEoLzIpJC4oLTAwMiwqJyIoLDMyLDEtMCcrMSwpMiwsMi0tMSUnKysrIC0vNysxLDM2KTYuKyYyMS04NS0wLzc6NCkuODElMDAtLzA1KjElLTAvLS8xKjc7KiouKy0rLjAzIjAyLi83MCgzKC4pNTUqMzY0KSMrMjUtLiwsHywzKistOCwzLSwqLC8xOTIrKi4pMzMzNCwsMysyLCktLCwyLSUwMSwsMC0wMiwoKyo0NjAoMSkwNCgsJioeLC0iMC0qLCwuLSc7NCwqKCsmJykmJikuLSgnLiwuKDAuJSUnNScjJS4rLS4rLysmLzMtNC4sKy4oJDElKCAlLjQqKS0kIykoJioyNCwqLSMyLy8rKyIwMikpJjIuNi4vKSsqKTYzNS8uMDErIC0xJyouJTMqNS8lKikzLyUrMDIoKSouLSclLispJSwvKSMtOCsrKy8pLCoqLTIuIiouLSwtNCAiNSwnLiovLTc1JiUqKi0nLCwzLiwgLDIqLiYkKzAuKSMoMjEpNC4qLTI3MywuLyopLysmJTczKy8kHiQrLjEvLzIrLyItLC4nLSomIy8uLzQvNzEyJCIoIioxKzQwLiUlLzM0Mi4zNDIvLy01MykwLiwpMSwrJR8zMjgoMSgmJDYzJiMuKykuKS4mKCYxNSUmKyQqLzUoKS8rKDMzNjMmKiciLS0kKC4uJSgnJSkvNycyLTg3MCIoLDUxMDQtKyo3NSstMzEwLConLSsrJSQoLygqIiYpIyojJi4uKyUlJiYsMCMlMDQpKyI0NS0lJycnJzMzKi8qNTMyNTIrLC0yKi4tKC4vKSwwPS4qKisqICsyKSYsJiAsLSwrMi0tLikjLysrLSctJiM1KyQyNCoiNjAqLzIwMCovJyMsLi41LDIwODIzNDAwMC8rMy0nKSIsLCkoKCgtLC4pJS0rKyYmKiYlJTIuJCsmJSYpJyosMyQmNjQeLywsLjgyMSkjKikuMzQtLSkdMTQsMSolLSErMyIrLygoMCwjJiswKSkrKSsqNDUzKi8mJSs3ICgmLzQyKS4sHisyJiUzLSYxKigsKSUeKDErMiweKy4pNTItLC83NyImLy0vISUuLR8qKiwhLCwzLCwqKC86NB8jLiMlODUoLTEmHisvLDMjJi8eHCwvJC8uKy8sKSomNS8oLyEkLSwfKCguKjEuKS0xLCkyOCwlMDEjLjI0NSQoLyQmLyw0JSkyKS4qKywxNi8nJiQiIzAsMS8oLygrLCslKiksMS8xLiYnKictKy0yICYuLigmKigrJC8uJywyLi85MzIzJC4vKTIuMTMqIyktLS4qLiwlKCkkKC4pJyUoLCwoNzYsMi4lLi8gKCscKCUtNSszOy8sLzEuKyUzMyQqLjIyLSsjMS0mMDEtLDgyLTIrKzUpKyoqMSgrLyQuIyYwMSwuMC0oJzM0Kjg1MC0qIyowISkrLC0xJCQvLTssKTEtMC0tMDYtJSEzLSwqMD0iKTYmNygrLDE1MzYoMDgzMyQuLicoKiwtMyU2MzEsKiMwLyw0KCwtJSkqJB8hGTUpHyotJigsIiosJjUuMy4tMCsvLSwvKjErLDEsKCgtIikqNCkvLyYpMiosMS4wNC4lJSgjKBwzPTQvKyQqMjQnIygkLzMxLysvKyolIiYqJiswKC0nJiozKjAxMCQwJCQoKCQpKS4wKisyKTElJC4tIyYmJSozLCkuJS8sKCEnMCUiLCkoLCgtLygtKyosLSInKy0nKiApLy4iKiUeIyYoLSoxJiwvKSQoNTIuLigjJCcoKTAnMSQnIyclJTMuLDY1Jy0zKzApKysrKykuKyYsISUjICUqJyopLSQoKTAvJSUeKy4hKywkICozNDsqMycrKyMlIiswLictMS00JycrKC4tJSgtKCUoICAbIB0oJSctKicsMTAnJCspJi0pJSopKzAoICwlJygwKyswLysoKzQvKiYmJysr",
+        "historical": "NTMwMS0vMzMvKCYuMC8zMzAwMzMzMS0uMTIvLy8pIyAsSmVbSkpTVlhBLS85NScYIklpeYqNjDc3NTczMTM2MywqLy8uMDExMTQ3NzUzMDE0MDIyMSsjJzxia1VDSFllYEw2OEE7LEd8koeEiI42NTQ1MTAzNzc1MTEzMTEwLzE0ODg4NzA0NjAzMzEvKCg2U21kRDVEYXN1Yk9OTEdulYdbTVVlNDY2MTMyMzEzNzc0NzczNDE1Ojo9OjUvMzQzMjUxLiknLz1UVDYnLT5XbXNnVU1NaoV0QyYfJDQ2NzU4NDEuMjQ3Mzc3MzQyNjg6OjcyLi41Ly8wLy0pJiswOTcqIiIpNlBqa1xRTmB2fGhMMBs4OTk5OTMxMTY3ODg4NTU3NTc1Njc1NDIwNzYxMjEvLSsuLTAuKCcmJSc0UWtmXFxpe4KIhm9PNjM1NTAwMjU7ODU4NzY3NzY1Mzg6NzcxMjY3NTQ2MzI2NjYwLikvLycjJzZYa2RjaXV7hpCOgTIvMDQxMDE0NjYyNTY2ODs7NzQ3ODY2MC0tNDc4NjY0NjYyLTEuMjApJSQkNVRkYF1eZ3OEjYwwLzI0NDI1NzU1MTQ0Njk6NzEyNjc1NzItLjQ5OTs6ODYyLy4zLy4tLSomHyM9UldXWFpgbnx5NDMwMzMxMTAwLi4yMTY1MS0tLjM1NDU0MjAyNTg4Ojs4NjQ0NDIsLTAvLSQhNExOTlRdYGRpYzUzMTMzMTEvLTAzMjE2NTAyMDAwMTIvMDMzMzU1NjQ1OTUyMjIyMDAzMC8mIC1ASUlTXmdqaGc5My8zNjEwMjM1NzY3ODc1NjU1MC4xMDE1Nzc2NDIxLjQwLy0uLy8sMC4tKCMmMTY6Qk1ebnF4ODYzOTg2LzAzMDIzODc2NjU4NTMxNzMwMzY4ODc0LSovLzEyMjAvMDAuLSonJCcoKSowRFNbcjk4Njg2ODAuMjAuMjg3NDI0ODk2NDQyMjU1Njc0My0tMC0wNDMvMzYzMTEuLCooKSorKzExM001NjU0NjczMzYyLjU5NTg1Ojs7OTMwMjQ0MjM0NTU0NDQwMjUzMTU2MzQ2Mi4uLCsuLiwsIh0jNTY2MzMzNzk5MzAyNDI2NDc5ODk1Ly8zNjU1Nzo7NzUxMTI0NjU4NjIyNDMvMC4sKiwsLCcgGTg1NTIwMjc4NzIwMzMyMjEzMjEzNTEtMDc3NTU6PDcxLy8zNDQ2NzUyMjAxNTMvLCovLjAtKSE5NjQyMTEyMzY1MjIwMjM1NzUzMjQ0MjE4OTY0Njk2MDAuLzMzMzY0NTEwNDgzMi0tMC8vLS4pNjYzMjAuMjM0MS8sLzY2Ojs2NTY3ODs4NjY2MDAyMjAvLzEzMC80NDY2Mi8zMzIzMi8vLSwtLjM3NTEuLjE0MTAtJy01Nzg4NTYyNTY8Ozk1MjIvLjMzNDc1My4wMjI1NjIxMzQzNTUyMjAvMDAzMjQvLS4wNjo1MzE2PDgzMzUyLi8zOTY5MjI1NS8yNDQ5NjMvMjIyMjMzMzMvLjUzMzQ0MjMzOTYzMC8zNTU6NzM0PDs4MzE2MTAvMTU0NjAwNTkzMDEzNzczMjE0NjQzMjQvLDEzNTc4NDE3OT01MzIyNjc4ODYuMTg3NDIxNTEyMjM0MzM2NDY3MzAyNDg5NTAyOTgzMzY1Ly8xMzU5Ojs2Ojk6MzIyMjg6OTc0MTE3ODE0ODkzLi4xMTAzNTMzMzEwNDY5Ozg1NTg4MDA1MSwwNTU2OTk6ODY2OjQyNTQ4Ozw3MC8wNjczNzg3MC4uMDEyMjMyMzUxMDEzNjg3NDIzNzMyNDArMjc2NjU5NzUxNTo4NjMxMjY1NC8uLTc3MzIyNDMvMjU1NDEzNDQ1NDEuMzQ1OjcxMTIzNDQvLjE1NjU1ODU0MjQ2Nzc2NDU3NTEyLywwNS4sLDQ4NTc4ODIxLjIzMjIwLjI0ODo1MjIyNDc2MzQzNDY2NTY3NjQ1MjQ2Nzc3NjYzNTQtKzM0MC0yNjc4MTEzMjIzMC0wMjMzNjo6NzIwMjc1MzQ1NTE0NzY2ODY5ODUzNTU0MzEzMzY2MC0wNTQyNzk7Ni8wMzg1NDAyNDc3Njg5Nzk1Mjg6NjMvMjQxMjc0NDU1Ozg3ODUyMjIvMjU6ODIuLjQ2Nzs6OjUvMjQ5ODUzNDQzNTc0NTEzMzc6OTczMDE1NDQ0NDQ0Njk7OTUyMzQwMjY4Ozw0Ly0yMzc2NjMwMDE0NzY2MjQyMDE2NDEyNDg8PDY1MjI1ODY0MzU4NjQzNzMzNTY0MDE2Nzg1MjExMTc1MDMyLy4uMjU0Mi4wMDQzMzUzMjQ3Ozs3NTEyMTMyLjA0Nzg1MjMtNDc3NDE3OjY0MTIwLzA0NzMyMjEtLjE1MzMwMzIzMTIxMTAxNzw4NTI0MC0tLy8wNDg0MjIxMTY3NTM0ODk1NjU2MDIwMjY1MzQ1MzMyNDc1MzMzMS8yLy0sLzc6NTQyNTIuLSwyNjc0MjAyNDE4NjQzMzc1NDY2NDIvLy80NDQ1MjAyMzMzMzIvLzMvMy4uMTM5NjIxMjg6NjMvMzY0Ly4vMTUxMzUzNDMzMzIwMTMyMjAyNTUzNTMwLjM0MC8yNDQ0Ly8rKy8yNzU2NjU4Ozo0MDIyMTAvMTI2LzI1MjE0NTAvMi8xMjMzMzQ4NTc0MjExMjAxNTY3OjIwLCgrLjAxNjQvMzs8NjMzMC4vLzE0Ni00MzAwMzIvMDM0MjAzNTUxMzEwMjAvMC0uMTc1NTc1LiknKy8vLzMzLjA5OzQzNjQwLzExMTI0OTk1NDEwLzQ2NTUyNDMxMS8tLi8uLywtLTI3NTM0NDAsLC8wMy4uMjI0OjczMTIyMjE0MjAxMTk6ODg0MTQ2NjU1MzIyMjI1Ly0yMzYxMzM3OjUwMTQyLzAuMDUxLzM0Mjc3MS8wMjIzNjMxMzc0NDg0MzI0MzAxNTEwMTAzNjIwODs9PDg0Njw4NjYzMTQwMC8xMjAxMzE0MjAxLzIyNDMxMTc4MjA0MjQ3NTExNDczMDQ1MjIyMDc6OTg0MTU6PDg2MTY3MjEwLjEwMTIzNDQvLy4vMjMuLjI6NzIuMTQ2OTg2NDQzMTAzMy8xMzM4NTU0MjAxNTo3NS4zNDUyLywwMTE0NDQyLjEtKzE0Li41NzU1Mzc2MDAyMzEyMjI1NTQxMzc2NjQ4OzYxMTMyNTczMjIzMCssMzIyNDIvLi80LywwNDQ3ODcxMDIyMzQtLjEwLzE0Njc2NDQ4OTc3PDs2MjI2Mjc7NTEyMjEvMDQ2NTIyMS8yNDEwNDg0Njc4MDM0MDQ1Mi0wMTEyNjczNTYzMDMzNjg3NC8xNjQ4ODUyMjMxMjM2Njk2NTM1ODczNTQ0MjU1My8zMTAyMTQxLzIyMzY2NDM2MCsuMTU2NDU0NTs6NjMzMzEvLzI3MjM4Ojo3Njw6NjQxMjQzMDEwMjAyMjM1MS8xNDM1NDY2NzIwLy8xMzY0NjY3OjU1Njc2NjM1NjEzODg5ODM4NjMyMS8xNTMxMTEvNTc3NjUzMzIzMzAyNDU0NzIwMDM3MTExLzE1NzQ1OTo4MzMxMjQyNTYwMzIxMS4uMjg2Mi8wLjU4ODY3NDQyMjAsKS41NDMyNC8tMC4uLiwwNDY1MzU3OTg5NC8xLjMzLS0yNjQvMTY4ODUtLjE0ODg6OTQzMC4vLSouNTUvLzMwLS4uLS0xMTU6NDI1MzU0NjMuMDA0NC8tMzY1MDExNzY1MDExMDMyODYzMzAwMy0tLjEwLi0zMDAwLy0sMDI3OTQyMzQvLS4vLjU2NTg2Mi8zMi8tLjUyLi4qKy0sMTQzMjMyLi8tMDEvLy8vLzAxMjIvLS4wMzUyMzQ1Ly8tMDA1ODo8OTU2NjIwKy0xMy0uLTAwLjAwMC0xMy8qKzE0MTI0NDExMDM0MjAwMTAxMTU3NzAuLi8yNjQ3PDk1NTQ0MiwuMzItNTMyMS8wLi0qLS0pKi0xNTc4NTc0MDI0NDExNDQyMTI1NzcxLTMxNDYzMzY3NDQ3NTUxLzQxLTQ0MS4uLzIzMSwpLDIzMzIxLzI0NzQwMC4wLzAtLCknN1BbVE5SWF5iRSkpNDIlFx9Ia36RkIk1NTQzMTIzNTIvLC4xMzQyMjI1Ojg1NTMyMC0zMjIsKTZGWlZHQ01fbWRIMC47OChAfZaHgoWIMjM0NDIwMDAyMjEyMDA1MTIzNDo5ODk2NzMvNDc0LSk0SFJUSTo6TWh3cVlCQkdCY5WLWkVMXTQ0NzM2NDIwMDIzMzI1NTIxMjk+PDg0Mzc1NDU3MyooMUBERT4uLDVEXHFxWERDRWODekkkHCI3Njc3Ozg1MTQ0NTY1NzQ1MjE2OTs5MS4xMzExMzApJy44NDQxKiUkKjtXb2ZSSUlacn1tUDgjODc3ODs2NTQ7NzU3ODg6OTQzMzU0ODQxLzQxLzIzLiwyNi4sLScnJiUsO1draF5cYnJ/iIZ3VzUyNTgyLjE4OzY0ODc4Ojg2MzIzODk3MjEzMjE2ODQxNzczLi4qLSwmKCw8XG9qZGlxd4KRkocxMDQ2MS8uMjMyMjU0NTc5OjczNDc5Ni4sLzM2OTo2NTc2MzEzMDEvLCsqKjpVYF5dYGVwhIyKMTA2NTEwMTQ0NDEzMTE0NjgzLzI4ODc0LS8yNzY4ODg3Mi8uMjAvKy4uKiImP01PUFVSWWp2dDQ0MzMxMTEzNDEwMTEzMS8tLCsyNzg5NS8vLzU2NTk6OTYxMC8uLC4vMS4oJDRJR0VPWFlhZ2EzMjEzMTA0MjI0NDE0NzUvLi0uMTQ1NTIvMDI5Ojk2Nzs5My4uLzIzMjAwKiMvQ05JT15obG5rNDQyMjQzNTU1NjY0Njo6NjUyNDIvMjQzMjM2Ozk4MzA1Mi8sLC81MjEtLiwkJzNDRkhTZnV7fTc5NDU2NjIzMzAwMjk5NzY2Njc3Mzg3NTYzMzc2NTItLS4uMTExMTAvMDArKCQnLTEvNktZY3k3ODY3NzUrLTMxMDQ7NzU4Nzs6ODY3NDY5NTQ1NDMyMC8rLDIyMTIxMjIvLi0qJygpJykvMjVRMjY4ODk0LjA1MzI0OTQ3NTk6NzUzNjQ3NzY2Njc1NDQxLC4xMjQ1MjEzMzEwLSorKicnKiQcJDE2NjY3NDQ1MzEyMjMxNTQ4NjM3NTMwNjc3NzU4NjIxLCwwMzMyNjUzNDQ0MC8tKygnJywpHxczNjg1NTU5NzIvMjY1NTQwMzAvMzMzMjM3OTUzNjUzLy0uNDUxMDU4NjMxMjEuKygrLSwwMikfNjg2NTI0NzY1MzEzNDQ0MjUzMC8xMzQyNjg0MjQ2NC4tLjAyMTM6OTkzMjU2Ly4sMDExMjMuKTQ1MjQwMjQyNDMvLzM4Nzg6NzQyNDU4NTExMzE0NDIuLjEwLjEzNzc4NzMwNDUzMTIvLS4vLi8zNDU0Ly8xNDIxLCkvNzY2ODc1MjQ3Ojc1MzMzMi4wMTI1MzAxMjU1NTcyLzMzMS8zMS4uLi8wMjAzMS4uMDU4NjQwNTo6NTIzMS8xNTc1NTM2ODQwMTMzNTUyMTEyNDM2MS8wLS4yNDQyMjMzMjgxLy4zNDU2ODc3Nzo7OTUwMS8uLzI0MjIwMTQ2NjIyNDY0Mi8vMTYzMzExMDIyNDU3NjU1Ojc9MzAyNzc1Njc3MjM3NDM0MzMvMDAvNTQyNDQyNTQvMjY2NDQyNDU1MzI1NDI2NTQ0Nzk7OTo5PTc0NjQ1NDQ0NDIyNTUxNDg5MS4tLzMyNDU2NTc1MjQ3OTY1OTk1NzQxNTEvNTY0NjY3OTk4Ojk3MTQzNjY2NjMxMzg4Njk4NTEvLjEzMzEyNDU3NTEzMjI1NTc0MzY0MjMyMjU2Nzg3Ojk3NTg5ODExMjM2NTc0MzE1NTU2MjIzMDM2NjMwMTMyNTYwMDIxMzc4MjI0NDQxLjAyMzQ2Nzo4MzMzODg1NDMzNzc0MzEvMDUyMTEzNTU3OTcxMTEzMS8yLS8zMzQ1MzIxMjM2NTM2NzUzNjU3OTU2NjM0MzIzNTY3MjIzLy0yNDQyMTY5OjYyMzQyMi8tMDEyNTU0NTUyMjQzNDU1ODg0MzU3OTo1Ojk3NDIyMzQ2ODU2NzEuMTQ1NTg6PTkyLjA2NzQxMjM1NTY3Nzc5NTQ5NzU1MTE1NTM1Nzc7NTo5ODc3NzU2NTs4Ozw4MjEzNDo+Ozw5MjI2OzczMjM0NjU2Nzc1NTU3Ojs4NTMzNTQ0NjczNTU2Nzk3NTQzMzQ5Ozs/OzEtLTA3ODUzMjIyODgzMjE0MzUzNDY0MzQ2ODk5OjY1Nzg2NjY3NjU0MTExMzQzMjQ2Nzg6OTUvKykzNDQ0MS8uLzY5NjMxMS8zMzA1MS8wMzg6ODo2NTMzNDExNDM0MzMxLjQ1MzEyNTg2NjQ1MCwtMjU1MzEvLzAzODQ0MjEvMTAxMjAtLjQ7Ojc3OTAtLzEvLzI0MjMzMDY2NjQwLzI1MzY2NjMyMDM0NDQyMjExMTI0NzQvMTQxMTMvLi84OTQyMzUxLTAwMjAwMDEzMzI1NzY1NC4xMTU3NTY2Mi8wMzY1NDIuMDEyNDc3LjA2MTEwMjEzOzgxLjA0NzIzMjMzLSstNDU2MzQ3NjMvLjA0NjI4NjIxMjc4Nzc0MDAxMTAyNzUzNTEtKi4zNjg4OTUyMzY2MzEyLy0rLzMzNjIyNDQvLzExNDYzNjUzMTE1OTg3NDQ1NDQwLzU2Mzc0MCssLjEwMjg2MzQ6OTMxNDItLjM0NTYxNDQyMTU2MjQ0MjIzNDQ0NDQyMzQzMzExLzE0NDEyNC8qKS0tLTE3NTU2PjwzLzEyMjI2NjIxMjg4NTY0NTQ1NTIzNDQxMTMyMDIwLi0tLy0wNjUwMjAuKywuLC4xMzEzNTs5Mi0uMTEyOTUxMDA3Nzg5NTM2NDUzNTMwMDMxMjI0MjIzMzIxNjc0MjQyMTExLS4xMTAvLy81NS0vLzAuMTYzMDM0MzA1NDIyNDQ0MzYwLzM1NDUzMzY4OTo3NDU5Njc4NTAzMDIwLzEvLzAvMzIuMDAxLjEwLzA1ODIvNDMyMjIxMjU2MC42ODIyMzA1Pjo4Mi00OTo7OjUyMS4yMjAyLi0wMzc0LzAwLjAvLC0wNTgxLjM0MzQ3NTU0MzEwMzUwMTI0ODg2NzMtMzU2NTgxMDAxMC8uMC0xNTY4NC0xMC4yMy8vMzg1MjI3NjMxMTQyMDIxMzQyMTM4NzY1Nz04MTQ0MjU6NTEyMS0qLzAxNTMzNTAuMzIxNDUzNDU2MTA1ODc2LS4xMS8zNTc3NDM0OTc1NTk8ODM1Ni42OjgzMTIxMTA2Nzc1NjYxMTMyMjU4NjY0NC8wNDM0Mi8tMDIxMzU2NDM2NDM0MzMzNDU0NzYuMjY1NDE0MDExNzk5OTo3Nzc2NjMzNTY2NjMzNzUxMjM0LjAyMjIzNDQ2OTUxMjIyMzM4OTo6NjE0NjQzMi8wMDQ4Nzs+OTc8OTczLzU3MjIyNTc2NjI1NS4wNTUyMzQ3OjgzMjEvMDI4NTc4NjcwNDc1NjY1NDIzODc4OzoyNTc1NDIxNTQvMTMxMDQ1OTMxNDMzMzEyNDQyLzIvLzA0Ni4vMy4xMDM0NTg5ODIzNTY0Mzk3MTEzMzEyMDg6NTEwLzE0OTkzMTIvLS4uLS4tNTMuLy8sLTEtLi4rMTM0NDI0Njc1NzMvMzI2NzEwMzMzMzQ6Ojo1MTEzNjs7NjQ0MS0pLCwsLDU3MzEvLS8zMzEtMDAzNjIwMzMzMTEvLDAxNzYwMDAxNDQ0NTc1NDQyMzM4NDY1MjMvLS8tMC8yMzEuLzEzNTYxLS8wMzYyMDI0Ly4uLy81NTg3MzIvMjMyLjA1Mi8vLS4xLy80My4vMDExLzIxMTMyLi40NDU0MTAwLzE2Njc2MzAxMTIwNDU3PToyNDQ0NCwvMDErLS4xMS4uLzAqLjIvLS80NDQzNTQyMzE1NDMzMTAvMzY5ODUzMTEwLzIvNDk2MTQ1NzYwMDIxLTEwMTEvLS8vKy0sKSwvMjQ0NTY2NjExMzMwNDYyMTAxNjQzMS4xMTMwMDI2NzU0ODY1MS4wMC81Mi8rLCs0NS8sLTA0NTIzMy0vMzYyLzItKi4xMS0uN1BdUU9YXWBnaUcqKDIzKB4hSWyAjoqINTQ1MjExNTIuLS0tMzQ1Mzc1Njc2NTQzMCwrNDUwMDlQV1JHQkhUa3dlRjAtOzorQn2WiXx7gjAyNTYzMS4rLzMwMDI0NzM4ODc4NzY2NzgxLjU4NDAzTFlNQTUxOVFue29VQUNDP12RjF4/QVM0NTk3NjMvMjEyMzExNzc0NzQ2Ozc2MzU3NDM5OjUsKz5OQzctJys1R2J3dFlDPD5egoBSKBwdOjg5Ojo4NDQ2NDIxMTU4NjMuNDs7ODMxNDIxNTY0KygyPDYvLComKSs8X3VoVkpJWG9/dVdAJjo4Nzo8Ojk2OTcyMzQ3PDc1MzM3Nzk2MzEzLy8zNC0pMTQtLC8sKikkKj9YaGplY19nd4iKfV8zMTQ4NTQ2ODg1MjY2OD87NzQ0Njc4NzI0MjMvMzY1MTMzMTAuLS4rJScqOlRrbWhpZ26Ek5SHMTI2NTMxMDM0MTM2NzU5PDg1NDU4OjcwMDA0Njo6Ojk3NTIxMC8vLi8tKSo8WWRfX19nd4aMhTg1NzUxLi4xNTQxNDIwNDc3MzAxOTo5NDAyMjU4ODo8NzMuLC4tLiwuLywmLkZMTlFWV2JxeHI3NjQ0MS4uMTcyLzIyMjQ2MS0rLzM2OjcyMC4yNDU6Ojk0Li4sKi0tLTAuKik1RENFUV1jaWpgMjM0NTMxMzU0MTA0NjY5NS0sLjEzNDc1MTAxNjc2Nzg7NzIvLS0xMjExLywnMEFPTVBebHN1bTM0NDU1NTU2NDIxNzg5OTYyMTMyMjQ4NTIzNTs1MjMzNTIwMDMzOTQwMC0rJSYzSVRSWWx7goI2NjI2NjMxMjUyMTQ6OjY2NjY4NDQ4Ozg5NTQ7NDEzLy8yMTEyNDg1MjAtKSclJzA9O0FTY29/MzU2ODk1LC81NjU5Ozg2ODU2NjY3Nzg7Ozc0NjMzMzIyLi8zMC80MjMxLSwuLCgoKykrMjg+Vy0wNzs7NSwtMjQ1NDk3NjU0NDMzNTg3OTs4OTY3NDMvKyotMzIyNTQyMzQxMS4tLSsoJiglICktMDY6OjMuMTMxMjI2NTMyNTQwMzU2NDU5OjozNDU0MSoqLjU0Mzc2MzU0NTItLS0rKiksJx4bNDQ6Ojk0NTczLzEzNjYwLjIyMDEzNDMzNzo1MjU1MjAvLzE0MDI0NjY0MjEvLCssLS4vMzMoITk6ODg1MzU2NDMwMjQyMS4xMjAtNDc1MzU3NDY2NjMxNDEwLi4yODY3NTMyLywuLy8uMzU2LSk4ODEwMDExMjIyMC8zNDY0ODc0MjU2NDIzMjU3NzQxMTIxMTAxMjc3NDUyMDQzMTEwMDQwLi4vNjQyLi8xMTIwMDAvMTc3Njg4NzQ1NzQyNDIyNDIvLjEyNTMyMTM1ODUyLjE2MzEsLy8wMCwtMTQxMzAwMjM3NjU0MDQ4OTYyMTMzNTYyMTMzMTUyMDA0MDIzLy8wMTczMS0vMzEyMjQ1MzMyMjA4MzQyNTc3Ozo3NjQ1ODc3Mi8yMjMxLy8wMjQ0NDQ1NzU1NDEvMTA0MjMwLjI0ODk5ODY0Njk0Ozg1NTc2NTc5NjMyMzE1NzMwMTEyMDExMjU1NTQyMTY4OTUyMzQzMi81NjI1ODY1NDg4Nzk6Nz06Njc1MzEzNDQ0MzMyMTM1NTIuLjMzMzU1NjY2NjU2NzszMzg4NDQxNDcxMTQ1NDQ3PDk4ODo4ODMzMjMyNDU0NTY4NDI0NDQzLywxMzMwMjQ0Nzk1NDI0NDQ0MjA1NTU0MTM0NTg5OT85Nzc5NTQuMDMyMzY3Njg1MzIyMzIxMy8uMjc1MjI1NTc3MjQ0MTEzNTMyNDQxMTAxMTQ2MzY8NzQ2NDc2MS8yNDMyMzM0MTAzMzM2MjExLzI3MzM0MzIwMCwxMzAzMzU3MzEwMjQzNTU0MzMzNzczNzg2NTEuMTY2NTIyMCorLzI1ODQ2OjY0MjAyMzIuLzAvMTAyMTIzMjMyMjM4Ojg2NjY1NTc5NDQ3ODUzMTU4OTY4OTYsKi8vMTY4Ozw3NDIwMTIzMzQyMTAyNjQzNjY0NjU1ODYxMzY2NjY2ODQzNTo4OTk3OTY4Oj4+ODAwMDI7Ozc4Ojg4NzMxNDY4NTQxNjo4Nzc1Nzw7NjU0Mzc3NzY3NDQ1NDM7OjczNTc2OT8+Pj00Ly0uMzo3NDU1Nzo0LzE1NzQ2NDU3NjUzNDg7Ozk1NjY3OTo3NjMzNTIwNDY3MzU3Njg6Ojs4MiwoMDE4OTMxMDM1MzQzMTExMjMwMjEvLzE3Nzk8ODQzMTc3NTMwMzIxMjE2NTEyMDA0MzU1NTIsKjAzNjc1MjEzMjY1NTIyLi8xMTAzMCwxODU2Nzk0LzAzMTAwMjMyMzE1NjQzMS4uNDQ1MzU0MS8wMjM1NDUzMjE0NDQ0MzE1NjMxMjExNjYyMjAxMS8zNDEqKywwNTUwNjYzNTMtLjI3OjY4NzMxMDAxNDM1MTAvMTQ1NTEuMjMyMjMzNDg4NjAsLzMxNDQyLCgpLTc2MjYyMzQxLS0wNjc1OjgzMjIzNDY1NjIxMC4wMzYzLzMzMS4vMTY0NzgzMDA0NTQzMSsoKjA1NDg3NDYzLi8wNDU1NTg4My8wNDg5NjU3NzY0MTM1NTEzMi4uLy8xMDI1Njc3NzUyMTMvKy8zNTY1NDQ0MTI2NzMzMzMzNDQwLzI3NTU1ODYwMC4yMjQvLTEvLS4uLi40Nzc2Oj47NTAvLjEzNTc2MzE5ODU4ODY1NDIxMTI0Ly0wNDMzMDIwLC4sMTU2LS4vLy4yMi0vNjk0MzY4NjIvKy4xMjU2NjE1NDU4Ojg0ODQwMDQ2My4vLzI1NzU0MjIyMDc4NTQ0MjEwMTQzNDM0MzIwMjMwMywtLzAxNDMyNjEtNjgyMzUyLzE2NDEvMDI1Njc2ODY5OTc4NzY4OjUvLywyMzIwLy8xLjMtLjEtLSwvLjAyNTgyLjM1MS8wLy0wNDIxNTYzLzI1NDg4OTQyNjU1OjkzMCwsMTIwMC4vMTAxLS8zMS0sMDEtLzU6MzAzNjMyMjIzMjIyMDU6NC8wMzU3NDYzLzY1MjQ4MS8vLzExLi0sMDM1NDEvMDEvMDQyMDQ4NzU0ODUzMC4vMjE0MjE0NzU1MzQ0NDI3NjM4NzM0NjMyMzEsKy4vMjQwMzMwLzQ1NDMzMTM3ODU0Njk1Mi0pKjMwNDMzNDc2NzUzNjI0Nzk5OTcxNTc4NDEuLC4vMjU2NTc1MDE1NzQ1NzQzMzQxLjA0NjIvLC0yMjIyMjY1NjY0NTYzMTI2Nzo5MTAzNDExMS0xMTQ0NDg6NjU3OjszMzc3NTQ3NTMyMjQzMS0wMzQ0MjIzMzU1MzMxMDExNjg6OTMwMDMxMjIuNDM0NDU7QTk1ODs6NDQ4NzMzNTg2NDMzNzMtLzU3NTU2NzY0MTAwLi8yNzU3ODM0LjEyNDY0NDYzNDY3PD87MDM4OTY1MzQ0LzE0MTAzNjoxLTAzNTQyNTUzMSwuLi8wNDYyNjYyNDAwLzM2Njk0NDc2NDg7Ni4wNDU1NjM1NzIyMjEzNjg2MDAyMS8uLy8uLDQxLC8xLzA0MDMzLzEwMi4vMzQzMDEwMTQ2NzUuLjEwMDM1ODY2NDIzNjY5NTIzNjEtKSssLS01NTIyMC4vNTIyLi0uLjQxMDQ0MC8vLS8wMjg1Ly4vLTA1NjU0MzI0MDIyNS8vNDYzLi0uMDQyMjMyMTEyMzU3MSwuLzE0MzAxNDEuMC4yMjA4NzMyMDIzMzEyMzMyMiwvMjAsLC8wLiwvMDE0My8zMjM1OTk1MzEvLy0yNDc2MjIxMTEyMjEwNj05MS8zMzEyNTMxLiwtMjIvLi4xLSssLS4xNTMyNDY3NTU1MzQzNDIuMDU4NzQ0NTIyNTAsLzY8NzIwMTM0NTMxLS4uLTMxLy8xLywsKykrMDMyMTQ1NjUxMTI1NTg4Ly0xNTUzMzIxMTUyLDA1Nzc2NTMzNDMuLS0y"
+      },
+      "source": "313e515bef49191aa283a1c0dc0640a6a725e97109cf7e8e7d4b42d8a56382fa",
+      "stock": {
+        "base": {
+          "native_zero_differing": 1,
+          "native_zero_max_delta": 1,
+          "sha256": "aa878875602b78748a08bea700516b675986bd78e4c1ebbe1ba41ac675660601"
+        },
+        "stock_zero_changed": 51962,
+        "store_export_stack_identical": true,
+        "stroke": {
+          "native_zero_differing": 4,
+          "native_zero_max_delta": 1,
+          "sha256": "f9ab21d091559d9edf416657dffb706eb4ef53345007b9a7887e85af2adf6dd6"
+        }
+      }
+    },
+    "131": {
+      "center_samples": [
+        123.46322513,
+        141.55687009
+      ],
+      "coarse": {
+        "center_rc": [
+          131,
+          78
+        ],
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Section selection, extraction and checks by OpenAI Codex agents.",
+        "level": 0,
+        "pitch_um": 8.64,
+        "planes": {
+          "december": {
+            "anchor": "profile",
+            "center_xyz": [
+              2953.727294921875,
+              2356.34375,
+              3120.812255859375
+            ],
+            "header_sha256": "2d0d78b4b9324d942427ea0f14f574e049399486c9edfa6d8cf8b0eaad3cac00",
+            "keys": [
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.-65540",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.12386192-12546368",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.12546369-12709144",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.14734879-14879878",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.14879879-15025775"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              3120,
+              2329,
+              2927
+            ],
+            "sha256": "2ea257a3657605b983938ebbdca46126b1a6d763f37ef018f8a5e3af56dcc5de",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20261223151716",
+            "z": [
+              3120,
+              3121,
+              3122
+            ]
+          },
+          "historical": {
+            "anchor": "historical",
+            "center_xyz": [
+              2953.7373046875,
+              2356.3642578125,
+              3125.359130859375
+            ],
+            "header_sha256": "8b4ef9c53385287f9412318519362d0af381a97bcecc4d15122b8eb888bc842c",
+            "keys": [
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/24/18/22",
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/24/18/23"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              3124,
+              2329,
+              2927
+            ],
+            "sha256": "fe120647ca41ecf4e49d1fe5fb92b6b5df47943f62bb568cebabf02d5d0b696f",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20250521134555",
+            "z": [
+              3124,
+              3125,
+              3126
+            ]
+          }
+        },
+        "published_field": false,
+        "sample": "PHerc0343P",
+        "segment": "20250511003658",
+        "source_bytes_upper": 4873694,
+        "source_objects": {
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/24/18/22": [
+            2097152,
+            "fcb10af9cf6826e35e8243b4df90f270d4cb458e8e653bb92054cb0cd3273c59"
+          ],
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/24/18/23": [
+            2097152,
+            "cd40d7416fa50606a8ecd3b487965ae0f7237eb83e01c6c079c0572c8107bce4"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.-65540": [
+            65540,
+            "dd5622705e9c53f9fc0a4a92ae68bfc5e72e988c5dfc09910ff05623909f0157"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.12386192-12546368": [
+            160177,
+            "585f9f3787006fb9f35e5928aa98f7b8a120f0b30a6675d9ca01703cc8e241b3"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.12546369-12709144": [
+            162776,
+            "22739b0dc7be17f7e096e606a9c811bc807c6369d991b87ac5c24a68d1545a64"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.14734879-14879878": [
+            145000,
+            "53a7c30d2f8637386af56d40486372c9f66917055b5e280cbf51e0b05c7b82cd"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.14879879-15025775": [
+            145897,
+            "e7f5b7ee684a61e7db7bd5c7bd4ae0046f4c6c30417b5eb0c4d8efde430d1ade"
+          ]
+        },
+        "source_root": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/",
+        "unpublished_keys": [
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.12386192-12546368",
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.12546369-12709144"
+        ]
+      },
+      "edit": "046c67c8d9e501d65ca46aa3b48e4b7d676fbc84f460f02abc21a4274f5d94ed",
+      "field": "0ed95de41ca5490b46a0f964dd1ade9f7d32159c83964460371345aa9ef6bccc",
+      "files": {
+        "PHerc0343P.vcproj": "b8d26c1d4e1196ed192464441fe234e04a41be24ef453ea0ea79327fcd38deca",
+        "ct.zarr/.zarray": "097dce986b8927d43e843fbc8076a4393446ec91051c2df0a50cfddf58d6f9ca",
+        "ct.zarr/.zattrs": "4136abbc148b73b1ccf19a9ccf3a633f85d70d52073044efbea6fc69d08f7581",
+        "ct.zarr/0.0.0": "659995bf414b584afd52915723f73a66d50efaf8a82dbfb1a1fc1b3900ea8507",
+        "ct.zarr/0.0.1": "9cb99583cf9cfac8e72602fdf0645322c1d7c2df3f3d03a34adce58e42f3163b",
+        "ct.zarr/0.0.2": "7cd478bf1f30a1021769a19041f598f8e206b3a2a5169e05b5b2369812307569",
+        "ct.zarr/0.0.3": "42b5c4a2061c532c8e489b6c2f46baf5b56691732ba37f8237fde1f494f2f044",
+        "ct.zarr/0.0.4": "924b984992ead69ca53587ed129425c7c27ce510f7b46dfc8a3aec0fff11b774",
+        "ct.zarr/0.0.5": "d8f5fbc8b4490c2d4d22e6e42791eb7dce183ea54470d5e6d9462c8b73138466",
+        "ct.zarr/0.0.6": "5606137c086884ef27a923b54ee037e9411c80a054f0db0901fe883176886efd",
+        "ct.zarr/0.1.0": "8628554b2d2d2404d592b8bdd1c0880cecb94c334946e7799e43827b304f7b84",
+        "ct.zarr/0.1.1": "c132bef4a1e35da3d0b39fce5bfc14889637d0a7622b86ccf6a80b3dc6545374",
+        "ct.zarr/0.1.2": "b5cb580824d65d4568e5599a817cc476b7088ea83454fb93f90c81a1d355eb63",
+        "ct.zarr/0.1.3": "0d3cb5aceff2520ca084ebf221731a0e0adf3443758cb07f37656715dddbcd44",
+        "ct.zarr/0.1.4": "176ef540f59572a71783c0f4e1dc96042bbc4fd7ad0fb0d3e4ca3069731dfb0b",
+        "ct.zarr/0.1.5": "52b338f24fbea932d624b4f98df5a8fadb7bbb8b550eaee76475edc08bad66ed",
+        "ct.zarr/0.1.6": "4344edf929f15fb00bedafdc5f7955bf2b2479aee9f108fb59f700e477ac5855",
+        "ct.zarr/0.2.0": "22a4575e6dfde37135e9a2cf03fd004813690713e9b77e1fe23bf1c79b218366",
+        "ct.zarr/0.2.1": "51bc02e8e1a2aeef2933105cad2dd9106bdd7acbfedf61ed5d142dea29a154e2",
+        "ct.zarr/0.2.2": "99440a22bbc6cf6e1edb7b7ca69d0d504237a5e381e9296eb94e5d198f0feaf9",
+        "ct.zarr/0.2.3": "89952f6bba67af16eaba5d3dd2252975a5995b1f2399f8d59a3a3a8fd5dab144",
+        "ct.zarr/0.2.4": "723cf5b726f61807a22b2f3a90522fe55c3f7d8cb5dd0e52cb68abadb1eade42",
+        "ct.zarr/0.2.5": "b540e271dadc25d2e22d98c251c219ac5a32f7703b00dcadf126b24811cba0a2",
+        "ct.zarr/0.2.6": "38e150cc290eba41926e548ad9e3184c29796d130c2ba11047eb86d0c8a08d50",
+        "ct.zarr/1.0.0": "c3fe88eb625e9bcdba303c07fd2b16543c14e42ad0b109d309f83fc2180987c1",
+        "ct.zarr/1.0.1": "d39f7b7998aeaa751fa36ad6319a1dca6ab6550bb903fd02f120acb3d61cd4c9",
+        "ct.zarr/1.0.2": "71b1743635d798cf501798789354c045022aecff426fdd593b0d129fc49366f4",
+        "ct.zarr/1.0.3": "c7e7008c8e30a63d36a22c2d7f0a4b60b1eaa1b9ff438d0dbb59f5e6b9e660aa",
+        "ct.zarr/1.0.4": "9ab9201de2f4c04fa29e3b9bb8615f29c21ddd49ac8818913f6a73b64e081d13",
+        "ct.zarr/1.0.5": "c6182766bcc2a8bbd649481bc58dc517bbe25b15db76006ea528f8830a5d76f6",
+        "ct.zarr/1.0.6": "52192ea085a8505b7e9349fcf99ff4763698f9f69ec70b8bace96769bab4aefd",
+        "ct.zarr/1.1.0": "f0f19faf944a5a12cce7964d3bc78c5bf49c1251fefd44b5f115bb2f97b5e1d4",
+        "ct.zarr/1.1.1": "c16c523e37d6fcd019766b9a02d56a942129e5144bd8eb2df903072422bd46ff",
+        "ct.zarr/1.1.2": "59f529b2066dfaa8b39db55b38e69991e52af83bca406f83aca54210cf6efb23",
+        "ct.zarr/1.1.3": "209709a3b989f8de2fbd300a94e2c375a916cf7f42670ed97eb89c6934be0697",
+        "ct.zarr/1.1.4": "3877d94f3e2976ef69b24ea5430523d177aaf6f7050423a3e53874fc7d06dee3",
+        "ct.zarr/1.1.5": "31aababf19e5a2884730b4c5fc94231df1a3765171741d39444feae2aa57566e",
+        "ct.zarr/1.1.6": "1740dee064b253fe506c39ed51e54d388e3d76da85203cc274c1d70e1ed74613",
+        "ct.zarr/1.2.0": "8681651806ecc7bd1dcf94c6c4a35e54f205f3b66354e9bfba90ad7dfd1aac0e",
+        "ct.zarr/1.2.1": "4c24395f7b4b199248f14c4912f2df0450e98e765cc55ccc38a4f0ee14cccc2e",
+        "ct.zarr/1.2.2": "efca7c729c94e8692cc6253278311b77b3f19793a348804b4c4ef9d826eceeb4",
+        "ct.zarr/1.2.3": "bf6b11783eeee4105a2214e3111312b30ef0daa31137af9c6d0a10f66dd61eb1",
+        "ct.zarr/1.2.4": "68f59c014597ad05521ae024f8c0bde37d4995a109ebea1a53082ebe081f7a01",
+        "ct.zarr/1.2.5": "3f09469f7317f68ce4f3f82649fdcb232009046d24bc93c722f0f3ea75e1ab50",
+        "ct.zarr/1.2.6": "f554e31d23c41e06bbc2528a3aab18418822adcdfacd5611aae9afab8b928d32",
+        "ct.zarr/2.0.0": "c08b4cbe7d38791bd9d2b65350ab487c172559f7c8a0ec70a10a6ccf6e89155c",
+        "ct.zarr/2.0.1": "76f3eea7310cb8ff2ec939accbd10e63a08d5a17bf71dd05a8397df31f69806f",
+        "ct.zarr/2.0.2": "edeaab1368cf0ad77686d39d761821c787c11b56b32cee7127546466019be7ac",
+        "ct.zarr/2.0.3": "b617310b8b19672d3af1228c831424b086c80ab88f909793244f2930ba7508c1",
+        "ct.zarr/2.0.4": "b0e0933552f9786af5ab7b7a6ee6103b86e51e3f9ba17ee1436d0c9ccf7e4890",
+        "ct.zarr/2.0.5": "3a497056350fd19e3b08d6d9bfe95bf4a1b25aa344b6815bf124e3bc996b369b",
+        "ct.zarr/2.0.6": "5c843d8847a8ef4c872684af25dbb9edeeeec5fb114ca98f1570a85f91c0cc5e",
+        "ct.zarr/2.1.0": "933219c107b71f04b62333de996b4f5dc3fc92dea1a878c21fb26cd330016189",
+        "ct.zarr/2.1.1": "c86e385be10746cbdb2d785f49af87a49abe96207f4078dfb9d5baad1115e0f4",
+        "ct.zarr/2.1.2": "79dd3f9754e4829b49572bb40e641ecbb7c69ecb7f47f7d2c848c6c8da972155",
+        "ct.zarr/2.1.3": "627a1f3a3905e10bcce15c6270420da9cfe91eabc4985c3c2555582a98ab93d0",
+        "ct.zarr/2.1.4": "39cbb429affd71bac830f61f709c016c3295c83d79828f235b1eaba53c09de1f",
+        "ct.zarr/2.1.5": "5794590f2acafbc82ce255cebef0949f6d4184e7d60597d18c686e1c14709158",
+        "ct.zarr/2.1.6": "658f4b372937b06b88ad6f8ccb79f9a5b355dab538c85705c3b3c403dada0cc9",
+        "ct.zarr/2.2.0": "400946a1d4ee88ebef81bed7ee27c63c8c2d5d1b20b416baaf43335019f93eb4",
+        "ct.zarr/2.2.1": "4769e8c3a162297b0eb0b59bb52d66d21a9446f1079067fac55a3c0f6a2d105d",
+        "ct.zarr/2.2.2": "1a63f4c4b3dd6e817e5d06f9fd5df74e0e33995738ef88d55c5d70dd0da4df51",
+        "ct.zarr/2.2.3": "b3507b162708f120b763fdd407acbff725ed1a1f95c9ad5028bad46574ad3f6c",
+        "ct.zarr/2.2.4": "cda1a5d44347c51d378c1e426bf7f18b36ad1e93522ebe7ca674cef75cba7336",
+        "ct.zarr/2.2.5": "7e192bf73e5cc15508089c80458c15841c495f3176e3fbdbf9b89b50c6b948f4",
+        "ct.zarr/2.2.6": "18b76a1ca2186167cc8200d13a77547c0df31c3d423bfd7b14d51073bcd3309a",
+        "ct.zarr/3.0.0": "8fdc00d79ead8b814fae8bd175bc5c9f8c4ade79d6a2a611184238063d42cc56",
+        "ct.zarr/3.0.1": "addf7cb4c79e5d9daed6769883bf0bd17a36a3407c1ae5ebd71bf65259cb8622",
+        "ct.zarr/3.0.2": "9a575e56f2c58d6e2e75d567bec4e10dc7f00b3a1d8e4b97bf5b824c07d29dd1",
+        "ct.zarr/3.0.3": "26c36f37a3ba4968ef0c84d97cc0cd8f33de001908194c50f82330b26d7d4e4f",
+        "ct.zarr/3.0.4": "1cdbf4cce0279b17eb72cf75e9a4ae13f194f699a45e1d142cc9ef6c9727f34a",
+        "ct.zarr/3.0.5": "f51a7b5fd6804896db45c4e8e6b1e4d660b410bb8ff28b7597463a15a221acef",
+        "ct.zarr/3.0.6": "a9b80eb168cbec50ccc695760797b6d4ed6b680e887a3e0c34d92882ecd7d16b",
+        "ct.zarr/3.1.0": "34d36c513072f14491da964f10050f6cba02818058fb1a34aa34cee211ad032f",
+        "ct.zarr/3.1.1": "934c25107a53bcdb1995540b9da56ea396db8c6986b36e6296b294979379a5a2",
+        "ct.zarr/3.1.2": "dc7bdc255b9ca59437b90f46bd58d605050fcb2e5723645a153b9ba58d8f2873",
+        "ct.zarr/3.1.3": "ed244cb20c8e46d08478b50b25369c988f03a34ea9e4cc8e8330d65fa17413b2",
+        "ct.zarr/3.1.4": "82612b8c5bed271655a2238bffab803059182af08efb27f8ea2adb2ff1e27716",
+        "ct.zarr/3.1.5": "203363449535f719ab94e86631facdfd45742e773babf4c25be0c153510a3afa",
+        "ct.zarr/3.1.6": "27e2f7a894197d057e5c877df4ec1a896f3cebc5229382850528f31418dc3850",
+        "ct.zarr/3.2.0": "5975c447b2bd6c08c5e3f368060348e468ffc8133a5523060da6f8f24eba4242",
+        "ct.zarr/3.2.1": "be2df125c36caca799054bb6fe162c0ad0f29c7228b22ea9951bfc1df4f3142b",
+        "ct.zarr/3.2.2": "a9404d5d6386edf9af7ded0aad1d852e5ff172dc06ba364f7ed43aecc20ae640",
+        "ct.zarr/3.2.3": "3681aad7014315730df0ced13b9dc5ed75dbf5ef5ec2bb463812e676adeab402",
+        "ct.zarr/3.2.4": "cbaffd7a5f8d7b498bf04bc1a9bf5572e7ff6b82456f45ee0aa3fab6817fb1e6",
+        "ct.zarr/3.2.5": "6df6711c613844434d68f1ec99c28c55a38c280fb1737b4e468fd1d2ba00ae9c",
+        "ct.zarr/3.2.6": "622e6cff918ba5c73c96d5f56478821003ec39a47263ab070e8d33abcdc0f65b",
+        "ct.zarr/4.0.0": "022f183c8e0c22410475e2b21831ecca8163f1a9c5a791618f110e7ca9943d9e",
+        "ct.zarr/4.0.1": "64a04a7cf1d6d775ab92a3bc3a97177e271e1e0c5c3774af232bcd2f98d89e55",
+        "ct.zarr/4.0.2": "017a6a733f74113e9729732968e6865021dcc64cc5e3674f5bba09cc1ce653b8",
+        "ct.zarr/4.0.3": "9d64a38b375ba40065acb33e9cb78cc0a8a7e1c6d778592415c4b0d29e1d6766",
+        "ct.zarr/4.0.4": "02dd7491f2333e96c6c064776135afab57b67af97f9507dfc6ab4162f9def2a9",
+        "ct.zarr/4.0.5": "67d9d7bdca0b9c702f3f7867721abe0c3be3059a43d79c460dabd799bcf56620",
+        "ct.zarr/4.0.6": "3b0a6fc212b565423011730e04599038ea1fbd1d3d969cceada88a8f3ece8066",
+        "ct.zarr/4.1.0": "015f832fc7ce909f0108e9818d8b77353ce265ddf0e0d31bda3940c114d52fa9",
+        "ct.zarr/4.1.1": "326d11d168e6669f2a37def53ecf68e52d6a7b1c598ba58a41e749b7bcbd2e95",
+        "ct.zarr/4.1.2": "e4fa756b04cc0fdaf974d5924a96f66c8b17b6119bd01a9b459b4687bb7c8b36",
+        "ct.zarr/4.1.3": "9d88b6f575a153bfde6da7180608db9a00a306f5e885bb01a66bfabdfedb41f3",
+        "ct.zarr/4.1.4": "12acd97c5ec23340b03642eb766345c648ce7ceaf39778ef398f049418272e8f",
+        "ct.zarr/4.1.5": "633dffd352596f82f19d87273f7085614903c81511096445e68c3daf93d2d388",
+        "ct.zarr/4.1.6": "fce8de95b01ff65cc7fd6d5cece7a661f81e671613c2b2bd57cb8a880e56100c",
+        "ct.zarr/4.2.0": "fce7b8f0f7faa5875556515da30cc61d186c7ba2248930edcb6493a6cc5ff4bf",
+        "ct.zarr/4.2.1": "8fae8d10446875b04002ff04501d6a003f29bf434b53a24368ae0959674ad985",
+        "ct.zarr/4.2.2": "95ef2614b94b83aa665d59630ffe2dfa6258662928dec60a7d56dbb71cae3dbb",
+        "ct.zarr/4.2.3": "7728bcbf4c37b27b0a0fcbfcd66de96aadd6ab4a2db8297e0c627614e4400d83",
+        "ct.zarr/4.2.4": "17c661600a2f823a362f7b111ce75f88c8d89f995060f2cbe93e28558bea56f6",
+        "ct.zarr/4.2.5": "fc6dcf692704ea42057bea661baef175008704fd94f02905811b36b0a5f2a668",
+        "ct.zarr/4.2.6": "5358059983df36d0469fbc162a172450c48b663b5b4b9f582786dc4ae0d99da2",
+        "ct.zarr/5.0.0": "a5afb6a89941528e36825fbcef5ee9e25a1335ba2816d7a7773d1164a51196ac",
+        "ct.zarr/5.0.1": "47894dedbfa09b76607bc20c18fdc69a10876f97063ec03428652d695025720b",
+        "ct.zarr/5.0.2": "0570f6d7a450c19d0733fd88aebd7707bb036fbcc1d71dbcd16c98c42cc504e1",
+        "ct.zarr/5.0.3": "0d8d83591bf291caae23c7c2eae8e9eb370a4287287d7b5b71ec05da1a7e031a",
+        "ct.zarr/5.0.4": "4f9e67e7c1c060f52dd979e1d47b0eda6167bae6b99bfbfc0e73fedf09f2857d",
+        "ct.zarr/5.0.5": "ea7f3576e139d65e7b79a2d7fa29df4e23a4a45c4397f5b86efe0a67ae074347",
+        "ct.zarr/5.0.6": "605c9d13565824245882366ca336ea8ca0102e4bd690a74d796fa3e31595d997",
+        "ct.zarr/5.1.0": "66e29a0dddb50abd056fe7f7edb62512e193e90602f1e57c839e831ae834654a",
+        "ct.zarr/5.1.1": "c61526faf382221c94d555990c187b8d8fc6c488fec77b6d27a00a1a9e54f80e",
+        "ct.zarr/5.1.2": "13575a3542201680abe12d4157fc0b318d90bf73b0639a9bc953a099dd4ae77c",
+        "ct.zarr/5.1.3": "79d450fc8e045e1beb7cff498fada084521c2e0d73bf8eb27f861ca103eda873",
+        "ct.zarr/5.1.4": "211a6607aaec295e804f935e06558d47d0d223082c426239f355bd24ae0463fd",
+        "ct.zarr/5.1.5": "b523a89846ff186400f0d7ef35d5b8bcccad84f29f8d91cf427e076e155081b3",
+        "ct.zarr/5.1.6": "5d58143db007183c3e515c9c0dc3c64368699f23f6d70fa5ce3bbc174dbc51e1",
+        "ct.zarr/5.2.0": "df6d42576887bf250198cadae53ef58334ff0017e95e400f3601e0b505cba8ed",
+        "ct.zarr/5.2.1": "4bf1fb0dec2e857872495ea8ef343204af7c01399ae33ac3d437264bbf1eaf37",
+        "ct.zarr/5.2.2": "7590056b520f381c15e13ba97b30dc25f671faefd61e43315650957046b3ad8d",
+        "ct.zarr/5.2.3": "85bd50dfc0c58b4dac8419e2b2e00b600a45f991e56aa5b6ecf5eaa144c75ac7",
+        "ct.zarr/5.2.4": "ab96b322f42921ad82a882aa16a346a620aac2fcf1304f9944284b5c03a31480",
+        "ct.zarr/5.2.5": "dd5bbdb2445d48c2cb102c638240c55f388e206089de790a34a512eb32a4e7f9",
+        "ct.zarr/5.2.6": "f73260fdd74401e39cba3b3a8918b3d1f4ed050f3bdbea88e2a52a6c5eef8f02",
+        "ct.zarr/meta.json": "b23dd9e414b6ec21adfdbd1510b6de3a5b4cfbe0402f5fc0699aaec3b71ed1d6",
+        "field.json": "0ed95de41ca5490b46a0f964dd1ade9f7d32159c83964460371345aa9ef6bccc",
+        "local.tifxyz/meta.json": "188d79a81afc01696afc228d8d79c26b8b3d101331764b60e1c19db68e2aa309",
+        "local.tifxyz/x.tif": "95eaf36608e91d42f1ebabf7f83d986b41859a4d1dbf82681949953a0bd49984",
+        "local.tifxyz/y.tif": "36aa5b4d8e7141e698e1f16487e3508b514e6e2060c97425212572cf8d2569c7",
+        "local.tifxyz/z.tif": "bc852f0ad1c630a3fb6b781df6c84f0a08129d485ae28dcdf68bc77ab02f9376",
+        "parent.tifxyz/meta.json": "1fec07d3edefdfc7c3333c849a7c7c2f4f89f18cc0ea63e50f0548b2666d1bf9",
+        "parent.tifxyz/x.tif": "70c85f2f4286da981d7701818b20e9e37d692635592c390b1dd48cfa56e638da",
+        "parent.tifxyz/y.tif": "70cb666a1711b5ee0053c053a4d4974fe88370bb863e6854462956651d3632ac",
+        "parent.tifxyz/z.tif": "38f85eed83dba3da91c3aa237cac8599d9a1921f216fe9f1e2d651663c6ffdc2",
+        "saved.tifxyz/meta.json": "827d9c96b92872919fa0f114b215cfff53acee05df226ef5af46c5374047fe84",
+        "saved.tifxyz/x.tif": "9de3e4d217bdf0cfd45881b20ba87a563c58c597e422829bc3e8a2dba0034e18",
+        "saved.tifxyz/y.tif": "bb2111466cc70c124b3e58143b851697fa37ba77d308a6bf0e586cf073c00640",
+        "saved.tifxyz/z.tif": "4d31f652f5f9e22155d790cd9ed12019662703bbedb898cba6481b09c42b7b6c",
+        "surfaces.vcobj": "7fad6573001e877a05045cce0b9a3936c1634b5444085531b19873d86b915f81"
+      },
+      "fine": {
+        "plan": {
+          "boxes": [
+            [
+              [
+                12693,
+                5858,
+                8033
+              ],
+              [
+                13061,
+                6034,
+                8433
+              ]
+            ]
+          ],
+          "bytes_upper": 100663537,
+          "chunk_count": 48,
+          "chunks": [
+            128,
+            128,
+            128
+          ],
+          "chunks_zyx": [
+            [
+              99,
+              45,
+              62
+            ],
+            [
+              99,
+              45,
+              63
+            ],
+            [
+              99,
+              45,
+              64
+            ],
+            [
+              99,
+              45,
+              65
+            ],
+            [
+              99,
+              46,
+              62
+            ],
+            [
+              99,
+              46,
+              63
+            ],
+            [
+              99,
+              46,
+              64
+            ],
+            [
+              99,
+              46,
+              65
+            ],
+            [
+              99,
+              47,
+              62
+            ],
+            [
+              99,
+              47,
+              63
+            ],
+            [
+              99,
+              47,
+              64
+            ],
+            [
+              99,
+              47,
+              65
+            ],
+            [
+              100,
+              45,
+              62
+            ],
+            [
+              100,
+              45,
+              63
+            ],
+            [
+              100,
+              45,
+              64
+            ],
+            [
+              100,
+              45,
+              65
+            ],
+            [
+              100,
+              46,
+              62
+            ],
+            [
+              100,
+              46,
+              63
+            ],
+            [
+              100,
+              46,
+              64
+            ],
+            [
+              100,
+              46,
+              65
+            ],
+            [
+              100,
+              47,
+              62
+            ],
+            [
+              100,
+              47,
+              63
+            ],
+            [
+              100,
+              47,
+              64
+            ],
+            [
+              100,
+              47,
+              65
+            ],
+            [
+              101,
+              45,
+              62
+            ],
+            [
+              101,
+              45,
+              63
+            ],
+            [
+              101,
+              45,
+              64
+            ],
+            [
+              101,
+              45,
+              65
+            ],
+            [
+              101,
+              46,
+              62
+            ],
+            [
+              101,
+              46,
+              63
+            ],
+            [
+              101,
+              46,
+              64
+            ],
+            [
+              101,
+              46,
+              65
+            ],
+            [
+              101,
+              47,
+              62
+            ],
+            [
+              101,
+              47,
+              63
+            ],
+            [
+              101,
+              47,
+              64
+            ],
+            [
+              101,
+              47,
+              65
+            ],
+            [
+              102,
+              45,
+              62
+            ],
+            [
+              102,
+              45,
+              63
+            ],
+            [
+              102,
+              45,
+              64
+            ],
+            [
+              102,
+              45,
+              65
+            ],
+            [
+              102,
+              46,
+              62
+            ],
+            [
+              102,
+              46,
+              63
+            ],
+            [
+              102,
+              46,
+              64
+            ],
+            [
+              102,
+              46,
+              65
+            ],
+            [
+              102,
+              47,
+              62
+            ],
+            [
+              102,
+              47,
+              63
+            ],
+            [
+              102,
+              47,
+              64
+            ],
+            [
+              102,
+              47,
+              65
+            ]
+          ],
+          "dtype": "|u1",
+          "format": "pherc0343p-fine-v1",
+          "header_sha256": "5788e44fa88e974ce6b3145bafac31c0feb7bd538b85c2e6fe94d1bccb02495f",
+          "level": 0,
+          "objects": [
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/.zarray",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/45/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/45/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/45/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/45/65",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/46/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/46/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/46/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/46/65",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/47/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/47/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/47/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/47/65",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/45/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/45/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/45/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/45/65",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/46/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/46/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/46/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/46/65",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/47/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/47/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/47/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/47/65",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/45/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/45/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/45/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/45/65",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/46/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/46/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/46/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/46/65",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/47/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/47/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/47/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/47/65",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/45/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/45/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/45/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/45/65",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/46/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/46/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/46/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/46/65",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/47/62",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/47/63",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/47/64",
+            "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/47/65"
+          ],
+          "pitch_um": 2.215,
+          "shape_zyx": [
+            20714,
+            13155,
+            13155
+          ]
+        },
+        "sha256": {
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/.zarray": "5788e44fa88e974ce6b3145bafac31c0feb7bd538b85c2e6fe94d1bccb02495f",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/45/62": "a1b48c14d001940a793c05237dfcdd3cef212d73b07c79d734f138a8bf056215",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/45/63": "9774322cee17b416dbb835339033faec005dfef3926be56e5bb314ab37a511c0",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/45/64": "8e594cdb3b061de237154ef4942a49e80e4cbc8f1e958b81c88f9376019dd8e3",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/45/65": "cd5ce14b65963de689c0e4eab8db50b4726dc696e8f5cfd890102c6632cb84ff",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/46/62": "5cb73e64ed8e796b416cdc51304a4a4ae73a6ca5365cd425fb83c16f857513dd",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/46/63": "52fb6f86291bb1c9345092e36608f5309bdd02c2cffb935c3d13bd8723ab67e5",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/46/64": "5f72877248eab245667cc2d6be604869860101b3d8330edd3634c03c1b12eb30",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/46/65": "328e0ae92d3fb42c3b0a3e44f139ffd08feaac66772f9d675558621af53fab6d",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/47/62": "c38d5d6d9c7e101a498bf47cc0006fd88e61d6be4d7f014be849351f7befcec0",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/47/63": "eb603560b8d19ef5b089ec46c204beee12b8fa024c65e9cd4bde7ec450a8c520",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/47/64": "b85ae4a54a497b985cf84dad452aad2d67bfb8a246f543bfa07b41439e421192",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/100/47/65": "e406260d6e105378081485b5212331c17921259075437ec83ca6dbf1a3886c62",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/45/62": "afb976682bcf45029e78a3e683ced38c4dc159b7329e3afa9da64bce474ca388",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/45/63": "87cebb61b966a268737bba8e0236acdbdbdd17dc2977b0de75ef197120f68708",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/45/64": "7b8d87746eb2a5d76d51079fcfd09c52a3e0c069cdafec21069a3d9e88b81cf1",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/45/65": "b60af04d3c79e435191030a9c05b4ec73621047f26e1895b9bb3d594da746ad3",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/46/62": "2d02dd3a04440713ae62f952430a0aa57343af1181d1b254a381e9da3b152d6c",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/46/63": "e920f0a2c961c542e33a0afb78565d97d8ed96a68422344c45a68c1db662957f",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/46/64": "6d36738446df493f74294c8bd65503df8d8d87293e8e06400e33b913760a654d",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/46/65": "e4ab26cbef0b0b653319746d93b49d217a4b42fd7533b559cba8de928a002290",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/47/62": "8fc54edb8fce22ed10d52cce39405315119bf155b3c30ebddf676f01603ac6eb",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/47/63": "720aa7d44ff86717c2aae593520c5950c2cd1f8de5d16c678edf13f9f32ab5e7",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/47/64": "7b60176ffb413ea8779f66f49274ffc014c6214436a7a003cc70a3d1dd1497a3",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/101/47/65": "2a841e8416294d7b21d496be9c57fd28cf333106d484e9ab4ffa92352aaa6df0",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/45/62": "713591bf847bff16d30b6bec2e533b1cf006830acccf7ea5b16449ef7c9545ed",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/45/63": "a5f4955b680e0ee0cfbdb48b52baa2cd5967cf4a55f892a810e1f5cff31a4b0a",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/45/64": "70b9908f544d7b301d235f64bde4bcba96aab0fc5004f943717c1af14fb94fa4",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/45/65": "d52c4a4e06192952c1905d492d14ea7e901569407b57a8885e07b9075c460639",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/46/62": "81136826ccb1d2c6019f21219109a73917382c45f5d56ad984d29b40217ae0fd",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/46/63": "6a142e1285e6a21eb43e725dba34ad5ffa1546ea0cfb4a35a384f2511caa4f53",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/46/64": "9ce870b7a7b35eb88d37b339495e6c3f689476e9466e25fab5b524262a24df56",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/46/65": "e47dc1329218dbb641cb3c26245bfb61161897bda7fa3d988989c56d245866f0",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/47/62": "f5f25169bd5d6e205447db3ecdd5bb1181f473f58da3e3fec7264a8e22f78384",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/47/63": "3cc354e141f1b112179d36a8c8d067eb4cb020d9f8b88adbab3784fc9d5edf15",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/47/64": "2a14376174f93ee40d561046f1640d21df6b4c890955b11fb0a90138c6436e49",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/102/47/65": "4105ecefe6cc0af40ef61f22c45b2c3acabe50ef00a3347f6e18fcf9f351b3b1",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/45/62": "e8bb877702cc4e3c8211609f3aee1b55af0cb9d7ee1380e26d313752633d5625",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/45/63": "a64ef5c601517d27812a8ce242a8d284057861ae00d4c5d8a06cdc61020206a6",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/45/64": "43b6939d235fb84168a7cb8dee5132bb3283101bfc042696c7fe3f5534122533",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/45/65": "1cd767ee6e5ace621a58af04d6feba87b0cb304026f46b1b586811abe1746967",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/46/62": "9b19cd9bdf8408bae169acf9d71a0a4d2d15a30a31925d8a997a37c247512cb4",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/46/63": "0716391c70cefc75eec8da33dbd020fba59f9c97cdb53ff40aa085616ef47cd2",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/46/64": "2dc8c831bf96534b037d462e7c834bef983e9e7d3ecbd2f022999e66fc7a4600",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/46/65": "899129f36212f7244cf727a492382cb84f4ec3baaa2d42584d0cd556330bf7e7",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/47/62": "56f01744135fb1d37b639016760a8e0eaf183cf134ed529f090b9f5119343441",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/47/63": "06def006585cd9c4aceb8d533304dc4e3323882d29d58d99e1a894caf1a7a402",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/47/64": "83a07fde1b79852f77aa672a3198e7444f2c47d1ef3c8b04791a45e1814f2171",
+          "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/99/47/65": "f55f89dc17d9ee044145621dd451d6334d7f158aeb2479a7b9382e7f37ebe21b"
+        }
+      },
+      "placement_xyz": {
+        "axial": {
+          "december": "e099d8ff91710e709034691e7258a7cc2c4c2ab86199918090da569d8a2fefc8",
+          "fine": "caa1fa297341f91ebc1e3e81256e0da3cd483d40b53ac066797974bf6f651acc",
+          "historical": "91987034edb8bbd1d27753bdd5fc92dde7124bca444a44a551cb76d355b1c49f"
+        },
+        "profile": {
+          "december": "73ac0b8e936092f5eb266ea540fa5d347e65b68c88e8fe8b92e14ddc150381d4",
+          "fine": "caa1fa297341f91ebc1e3e81256e0da3cd483d40b53ac066797974bf6f651acc",
+          "historical": "91987034edb8bbd1d27753bdd5fc92dde7124bca444a44a551cb76d355b1c49f"
+        }
+      },
+      "portable_changed": 90055,
+      "push_commands": 48,
+      "raster_sha256": [
+        "9dae27d5dd3d04cbcc1443a040b48ef218aeade1fc19675a558718352d599d97",
+        "2dd480f4bfd9ee14d99da48a3ea46dc83f156544e168783db2c076798862e1da"
+      ],
+      "sections": {
+        "december": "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TEg3LS4xKiYlJSYtKigcICwxMiAgGB0iHR8eKyUiIyIgKychIicsKSwuJh0iHR4iIh8aGhwZIi0wKiYkLS8rIyckKyMmLCEmKSYYIBsYIx4iHyUmJS0rICslGR8qKikrJjAlMCkaMi4lICMkJCorLygqJCYuMigyLzEqJi8rGR8rIiMoJCwhJy8pIyEjLi4yHxwsJCAmLSoxKzMrHDMmIigsJScsKCokMCklJighNTYmKColICEmJC4oLCYqMiwmLionJTQ2MSQpLBskKyYnLCw1NSkrJigsMCQuNTA6LzQnKTAsJCUpLjQ1KCInMCQoKTAjICsxLjQqKSsvMzcyMCsoJzE3MiokMTIpLzUyMCgdMC0oNicyLSs4NzImIjAwNTAvJCUpLDAwLzkqKyowMC4oLDo3JSUkJyElMCsqKS8nJTE2MCwrLDQoIzMwLywtLCQoLSsxMDMsLSwrKzAvLCYwKywlLTEwLjAzMygpKCc1NC8sKyojJjAuOj8vLikoMC4sMyYjKikyMS8mLSsrJy4qLi0pHzQzLSswLykhLjMvIicyKywoKysxMi4vLzo6Ni4pKCkpLi8rKjUtLDEpLSY0KjEwLCwwLS0zOCosLDAlKyclLS4vOS8iLSosOTQrJCo3JiAvKzgpJC8kJSojMDQrHiI0MiwhOC8oKi0xKy4vKi4vKCoxJisfKzkoKyolJy43NTYvMS0rMy8sNTU0KjIuJS4nHyglIiwoJCw1LCspKCgoMy0kIx8jKTEsJykrKjEwKi8mIzIzNzEtKzE6NSU0MyYzMiorJyYvLCYnKyYqLiguLDAxLjU1KzMtLSkjLScwJys5MjcoKTYrMS8vLSojKSsmKDMuLiwpKi0xKTMpKC4sLy8rJDc5NjI0NDY1KSUyKCoxLjYnKioyNS82JiozLC8tNS0jKzQsMC8oLCwqLSkoLys0LSwqKjUsLSYyMSkxMSs6OiwpKCYoLiUwMDEsKiYsMiopKjYwIicpLDc4Ki80LCwtKS01KiQzNzEsLCoyNCslLS8uJycqMSorLCYaLi8pNDYuMzcqKDQuKSoyPTYqMDAzNCw1NTE2MC81LSkuMS4zMzItLzorJy8tNTQxLjEqKignJC8rNC4uJS04NCo3Miw0LzAqIiwrLzUoKC0jLTEsMiY1NiktLTYsJjE6LR4tListLS01KyQgKi0kIzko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MDYxLjEqKiotJiwxLDU1MzQqNTMsMywqKC8oJS0iKzItLS42MS8vKC4qMiclJCQsKSosJyo1NzExLCYsLC4pJSgyJiczOzAtKysqJy4tKy0rKCcgJzEvMS8nMjc1LysnKTMtLjIuMTQwLC03MTI3NDAxLikqIyQlMSUmKTEsLTQ1MyovLiIrMC41LCkjKCorMykrNCgtJC4xKjIsIjY1LjAoKxsoNS4nKy4qKyssIS4xLy8zKyIoLTIwMjIrMSwqLy41IiotJTInJzYsKzIsMy4xLCI0MC8xMTMqMTAxKigsJiYoLy4tMzQqKjIpLjI4NyslJSskKSokMisrNiwlJCItKy0uJzQmJSwoKCgtISoqKzYxMSsxNC8xMC0zKCkzLyk7NzAuNDQrLS4kIiUhLS4qJywvKzAyMCgxHyYtJzEnJzMuKiQvKy8xLiojJSwwKi8lMjMuKjQrKzEuKCsqHig2KCkwIy4rKy4tLSwmLzUtMigvKiwwKjEyKyYrMCotLC0qKy8yNSguLDUtLiwvKy80LykrKSYsMDArMjItKiovNykpKCYuMzonMCsrJio2LTIrMDMrKTEwJywzKCsqKCkzLiskJyk1NC4vMSolNCgpKyoxLzE1MzMmKCwtNDIzKDEpLDIvMysnJCgmJyQmKC8qMjE1Mi0rKDMvIy4lJygmKTQ6KDAuJSYvKi0tMC4qMjkzMzInLBwwKiAoKi8uIioyKismJyg7MigkJyQpMjM5MyouJiYfJC4hKywoNDoyPSsnLjk0LTAwMjQwIzAfKy0pMjw0MysoLjUtKzQkKS8rJiwxLyY2NjEyLTAzJiYtIyYnMTIzND8qKTA9MiopJSknLicpKykxJyg4LCsxMC0wKC01LCUjNzwrLjUrNCstMyooLS8qKDIxHzs3JiwvHSsmKTErIyUoIyYvMi0mNCYsNy8rIiEpKyouKS4wKDY1KS4wLisiLTIvNDMxMTEoJygyKi8wMSssLSgqKyw1KiskKC4qIi0rLiwzMSspMysoMy4pMTMtLSwpJi0qJyopKTc2MzAzLzA3NzA6MzEvIjY2KjAzQDAyKCYxKCEnNTQoKRklKjIxLzItLjIpIiggIiwtKCwlLS00NzcvLjcyKDEtLzozKyw3MSsvJigjMy0pMSspJiw3Ly0iIh8xLy4zLjUvJScrLS4pJiMpITIwKzIwKCgoKycsKy8yMSorLysuKjA0KzMwNzg8PTYsLiktLCAnOSsrMSkxLjI1LDUvKS8tLSExNSwqKCstKSUeJyYtJzctIzUpKyoxMi0wKzAy",
+        "historical": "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S01DNjEyMC0rLCsuLComMzdAQTAkHiEmIyUlJygnJiQlKyklKSovKygoJSElISIlKScmJycpMDk7ODMwMzYvLC8xMS8tLS4tNTYpIiIlKyosKywrLC4sKi0qKCsuLy0rLS0rMCwmLSsoKSgpLDEzMzAvLjAyMTEzNDMxMC8rJCcrKCgtLTIwLjEuKysvMDIwKCYsLCkrLDA0MDQxLjEvLS8vLDA1NTUyMi4vMDEwNTQxMjQwLCUnLS4vMC8yNTQwLy8uLzY3MysqLSssLy8yMTA2ODIwMTQ2MS41NTc8Ojg0MjMxMDIzMzU1LSspLS4vLzIwMDMyMTEuLzI5OzYtKysrLTI0MS8vODgyNDY2NC8tNjU2PTs5NzU4NjQxMTQ3NDIuLC8vMTI0MjIwMC0xMTA0Ojw2LSopLDAyMy8vMDM1NDY4NjExMjMyMDY2MzI2NzY1MTM0NjY0MTEvMDE0MzE0MjAuMTM1Njk7ODArLC4zNjMxMTAtMjU1NjgzMzIzMTIzMi8vNTU1MjMyNjQ0MDU0MzAxMTc5NzY0MjIzNzg4NTEvLi8wMjIzNjQwLzI2NDQ0MzIxMjExMDQyMzcyMTA1NTMzMDE2NjM0NTM2ODk0NjYzNTY3OTMuMTEyNjQzMDI2MC80OTs1MzQzMzQxMTMxLjAxMC0wNzUyMzQ0MTIxMjY2MjMyMjEwNDo5NjYyMTQ4NzY1NDM0NzUyNTk7OjczMTIxMDMwLS4vLC8wMzY1NDM1NTEwMDAzMzEvMDMyMjU4NzgyMTI0ODYzMzc5OTg4NzQ2ODY2Mi8yMzM1My8xNDMzNTc5Ojk2NDoxMjMxMjAwMTQ6OTY2NTg3MzExNDIzMzQzODg2NTc1MjU0MzIuMTQ4ODYyMjY6ODg5Oj08NDQ6MDM1NjQvMTU3Ojk4MTQ5NzEvMC4uMzc0MjIxNDQ2NjU1NTUzMDI3ODg1MzE5Ozs5ODg9OjExNC0xMzQ1MjIzNjY6PDUxNTc0KyorLjQ6MzUyLzI0NDc2MjE0NTQ0NTY6OTMyNzg3NTU3OjYyLy8qMTQyMzUwMDY2Nzs5NDg6OTIsLjI1NjM1NDQ5NjY3NTIyNDY6NjQ1Oj03Mzc3ODY3NjkzMS0vMTU0NzY0LzA2NzU8OTk6ODg0MDM1NDMuLzQ0Ojo4NzM3NTIwMzU0Mjc7NTI3NjQyMTI1MSwrMDMxMjg1MzQxMzU2ODY2NS8yNC8yNzUyLS01NDY3NjQyNjY1MjEzNjU3NjMvNDUxLiovMzMuKy00MTA1NDM1My8yMzEzNTErLzQ0NTUyMS4xMzIxMDU2NDg4NzQ1NjU4NTQyMDQyNDMzNTY4Mi4uNTQwMzQyMjAvLi4tMzY1LzEyNDU0MC80NzUxMS80ODs2NzQzNzY3OTQ0MjM3NTY3ODk7PDYyMTc2Njg2MzIwMDEwLzQ4NTAvLjIzMjEwNDM1MjAtMDc8OTgzMjU3OTcxMTAuNDk5ODg+Pj05ODM0NTc3NjM1NTMwMjI2OzUxLi8uLTM0NDMwMzEvLzEyNzY4NjAuMDEuMDEzNDM2NjY1OTs6Ojg1NDU2ODo3MzYyMjQ3Njs2MjMyMzI1NjQwLjAyMDI0NTQ4OTYuLS8vKy0yNzo1NTQyMzM2OTo1NmtpYWdoZGBkcHV3cW9ybGFbVVljcHp7b2Zzj6Gbf1AsISMsLSwsMDhFVWhydXZ8g3ZoYE46Ly9oanB4enVsaHB2cGdtfoqPgW1bWmh3gH5yaHCJnZ59RyEcJiwrKyghJzI+Q0pPXnF4gIZ+a1xTcm5sbmhdUEdIRDw1PlZwh45/ZF9kZ252enpwcIeemmkyGhwkJyolIiEmJyUpKjNBTl9xeXyAfWJMPjgyLiYgHhwcGhwoOE9qb1pTXV5haXKAg3Z3jqGQWykZHSAiISIkJyMeIR4iJy80Qk9YY2w4Jx0cGx4eHhwZHR0aGx4jN0tGP0xZZm1pcoF+fISbpINKJBkYHB8gICAdHSIhISMlHyMpMTc+Ih4aFBYcIikpIiMkIB0hICEvMDA7TGdzamdreYSEjqOcc0UnGRwdHBsaGxseIiIhISMjICEfHCIkIBkYHCcyNS8pKSglKiokKikmLDROYmdmYWqAio2VnpZxSysfFxUXGRsdHx8eHBofIB0ZFBEpMjMtJicnMDs0LC8uLjMwLS0sKSgnLjtTbGplb4WMh4+gmn5aMxsYICQnKikkIyAfHxwVFRASTV5kWEs6LCw7QDw2MS8xLignKSsoJCAhMlloXmJ7jYmBkqOplW1OREdQWl5cVlVOSEQ8NDEqJmuNkoh4VzYxUGhjSTMqKSciIicqJh8aGR5CXVxidYySgn6PqbKnmI6OkJOYl5KSiIWHfnZ0a2NxlpqVjHJSSmuJjWpEMSgjICMnKSYiIyEiN1Vja3yIlJGAf4ydpKilpaako52cnZeboZ6ZnZybgJCHhYV5bGdqc3pyX1NBNCoqLi8sKCotKSMxUGuEjZCUkomBgIOKi4+Pj4mBgoF+fn+BgIuTmJuZgXFnbXVzY1dfc357cmFFOz09PDQvLCETFStQdIeLkpSTioZ/e3t/gYOAenRzamdkZWZnaW6jrZx6YV9yfm5dYnWGgn57bF9dYGRfTT4vHhcbMlVxgYyPj4+LiIJ9e3yDhH9+e3dybWptZGBklaSpknJlbHd0aGhzc2ZebYCDgYOQkIF0Xj8pISU9WGh2gYWHh4eHhHt1e3l3eYCEgoCDhHx7gIeRnJeBbWlqYVdgb2ROTF55hIuVoKShnIxsTDYlM0hTV15peH2CiYqDfHx5c3F3fIKEiYiAf4WDjpGFenNvZlJHTmFdUFVfaXF9h4+VmZeWi3JVQD5KSkE7S2RyeIKIjJKTi3p0c3t9goB7aGhviJOIYVVmbVc9NEBZamhub2ppb3R2e4OLkJSMeWhnamNQQkxdZWlzfICKjYZ3a2xva29uaVtYYnZ7XzAjQ2FfQzdJZ3l5f4WBeHN3dnWAj5WcnpiRjpOJenBub2ZiaW5samZeW1dYWE5KT1JVVl1lUSwQIEppdWtjbnt3doKMiXVpanODkJiVlpmYjoaDf36BiYl/dnp6dnBoXFVXWVhPR0ZQV19ec1Y1NVRveX6BhYqLgH+HjIJlTURafpSLdW11eXpuUUdJWnqPlJCSmJyel4JybWxzcWlrc3l5bY+CcneHhXl4gYODg3p6iJKBXEE4TGx8dFxZYmx9fFYyK0VtgYyUlpqkr6eUh3x4iI+LkZ2gnIuIh359f3NgXGRpbXFvcoOUgEk1QEtVW19dYG55gYRjRERddnt8hYV/f46Kfn16eYKNkZmdlpeXeG5bTUY/MzE8TV9qa250d2A0LkxZVVNVWGFzfn13XUpPbX1+dXRqVlBhbnN4fH95d3+Jhnt6hmBWOycmKjE5PU5lcWhnZFxONTtQXmFhYF1kcXl4a1NCRl9wcGZnXEtQYHN5eX59e3V3fHluZWg6Pzo+Rk1bZWBdam9ramNeV0tMVV5jaWtra3F9em9cUFVdZmlqb25weoSJhH2ChoeGhomCe29oVV1ndHt5dXFkX2FhaHRzdnVwbXJ3eXyAg4KEioqHgHuAgoWGioyRlZeShXdvb3N3f4aMioWEhJGPkJCQi4OBenZ2c3iDi5GQjImJiomQkJCUk4+MiYOCio2FhYeGfn17bl9TTktJTVVfYmRic36koZmVlpKQkpKJgX+Bio+Rj5GVlpOOjY2Ge3JuaGFZUllaUlFUUk1FQDk0Ly4tLSwuMy8qL0ZYg3x2d3p6e3l2cGpudn5+foKHj5GMgXlvYlRNTEhBPTg3My8uLikgHR0cHRoXGCAgISAcExckNDw2MzM4OTs7ODtIXGZiU0lITVBNSUM7MiwoKjIyMTxBPz9AQjwyKy4tKiceGRwfHyQkIyAgISMbFxUWFhcaHyEkMT4+NSceHh4fGxobHBsbGRofHyIuMjU6QUxNT0lNUEc7LSgnKiYpKCYmJycjIiAhJR8cGyIfHiIjIB4ZGx4eHhsaHyMkJCAeICAeJCgoJikyOEBBSVROPzMxMS8uLSsqLC4tKikuMzIrIh4kJyQnJCUlIiQnJygoJiotKywsKSkkJCQoKSknJikpKjI/PzcvLzEzMzIvMDAwMTEtKzAwJiMjJy8sLSwqKyoqLCstKiouLS4yListKy0qKjAuLSwoKCwxNjgzLSstLzI0MjM0MTAuKiUpLSoqLC41NTAxLC0qKzAyMi0qKygqKyoqLS4zMDAzLy4wMS8vMzU0MC4tLSouMC8zNDMuLCooLTQxMjExNTUzMTEvLi42OTkyLSspKyssLS8yNzk2NDEwMzIxMzc4OjY2NTIvLjArLzY3NC8tLDIyMDAyMDAvLzM0MDEyNzo4NS4pLTAwNTAwNDg5NDU4NjUyMTU2ODo4ODU0NTUzLC42OTQzMjAwMjEyNTI0LzEyMzU4Nzg5NTEsKS8zMDUwMDQ0NDQ2PDw2NTQ1ODU3ODMxNDQ1MjAyNjY0MjQzMjIxMTIyMzIxMTQ1OTg5OTcxKiswMzEyMDAwLzIzODs9OTUzNTU0NzQwLzAyNjM2MjQ0NDI0MjUyMzA0ODY0MzMzMjY5OTUyMS4uLzEvMjU0LzE0NTY3NjQzMzEyMzMzMTAzMTQ0ODQyNjM2NTU2Njg0MTY3MzEyNDQ3Ojw3LjAtMjY1MzM2Ni8tNDg5ODUyMjIwLzEyLy4vMTMyNDc2NjQ0ODEwMjM1NDAzMzIvMDU3Ojk5NjAvNTk5NjY0NTc0Mzo8ODk4MzE0Mi8vLCwuLSwwMjI1NzYyMzctLC0vLy8wMTQyMDMzNzg2MjEuMjY2NDA4Ojc3NTQ2ODY0NzEuNDUzMTAuLzIvMDQ1NDM2NDU7MC8wMzMuLzM1Nzg4Njc5NzMzMTM1MzAvMjUxMzEyMjQ1NDUxLjM1ODU2MzM1ODo6OTY1ODU3PDAxNTc2MTE0NTg2NTE2OjcxMTAvMTIzNDQyLjEwMTM2NTc2NTEzNjc3NzUzODo6Ojs4ODo3NjUwNDY0NTQ0MjExMzIxMjc2My8tLjA2ODY3NTIxMDE0NDU1NzY0NjY0NzcyMjk8OTc4OTg4ODAxLDIzMjY4MzEyMDI0NDQ2Nzg2MDEyNjU3Nzg4ODM0NTM1NTQ0Njc3OT0+NDE2Ojo2Nzg4NDIsMiwxNTc3NzMyNjY1OTc5ODQ1NS4xMjM0MTM2Nzo2MzU0OTUxLzI3ODU6PjIvMzg3MjQ4NzAtKi8xMTU5NjQ1MzQ2Njc1NjUvMTMxNDQxNTMwMTY4NC8wNDk2NDIzODcyNDg2MTM3NDAtMTIwLywsMTAvMzU3NjUzMDEyMjExLTEyNTY0MjY2NC8yMTAwMzY5NjQ0NDc1NTU4ODIyMzUyMDAyNTAwLjIzMzQ1NTQxLS0tMDQ1Mi4vMDU1NTExNzczLzExNTc5ODc0Njg4OTg3OTczNTYzMjQ2OTk0NDU1NDc5NDUxLSwsLTA3OjcwLSwvMDAvLTMyMS8xMzI3Ozo6NzcxNTs5NzY0MjQ4NzQ0Nzw6Nzk5NjY4ODQyMjAwLC8zNjo0Mi4rLSovMzEyMDEwMTY1NTc1NTgyKi41NDY0NDQ1NTU0NDY5Ojg5ODc3OTo4NTExMTM0NTU4NjQxMzUyNDczMC8wMDI0NjUyNTUzLiYrLy0xMzU0NDQzMDMzNjo2NTZwdXJycWpqa3Fyc3BqaGNcXFteaXiAfW9mcpWvoHtPKh0gKS0wLzY+SFdnb3N4fX1qZGNUOy8uc3d4eHl3b2lwdXFpcH2KiXpkVFhpfIaGdWh0laehf0kiGSEqLS8rJCcyPkFGTlpqb32MhnBdVHp2cXFxZ11UT0tEPElmf5GQeV5aY2xzfoN9cXaNqKBqMRwcJCotKSUfJScjJyo0P0tedH2BgoBrWkhAPDkxKSAeHh4lM0JddnRgWWlqZmp6iIZ5e5eoi1MoHR8lJiYlIygkHSAiJygtNT5MVmRvQjAiHh4fHh0YGhwcHB8hLDtMSkhbZ2lqbHuKhXyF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Njk3NDMvLC8wLzIxMTg4Nzc5Ozc0NTQ1Njk2MzIvMzUwLS4wMzg0MDMyMTEwMTU1NDMzMjI2OTg2NjUwLy4xMTA0NDQ7OTY3ODo7Nzg1Mjc3NDUxLzMyMC4uMzY3NDEvMzQ0NDM1NzU0MzE0NTo6ODY0MS8tLi8wMzEwNTg1NDg3OTU2NDI0Nzc2MzEuLTAwNDI1NjU0MTY5NjgyMjc3NDY1NjA0OjgyLzAwLi0vLzQ2NTQ4MzE1ODg1NTMxNTY0NTEyMC80NDYzMTg1NjI2OTU3NDI3NzY0MzIyODs7My8vLTAzNTU1Nzg1MzY0NzY4NjQyMjMyMS4uMTAzNjc0NDQ1NjowMTUzMzMyMzQzLzEzNTk8OjUzMTM2Nzo5NTU2NTU7PDc2ODYzNjYyLiosLzAwMTQ2NTY3NTY4LC4wMDEwMDEzMC4zMzQ2NzU1MTU1NDUzODc1MzM0ODw4NDc0MTc5NDAvLi8zMjQ3NjMxNjc5ODAwLjM0MTIzMjI2NzQ0NjQzNjQ2ODQxMjQ1MTExMDE5ODQ1MjE1NjY0NjM0Njg6OTMyMDU5OjkvMTAyNDU1NTIyNTUyMjY0MTIzNDYzMzQ2NTEvLi0yNjU1NzYzNzc2NjY1Njo7Ozg1NDU4Ojk5LjEyMzU1NTIvLzEuMDAzNTIvLzE2ODg1Njc1Li0tMDAyNDg4NTc5NjU1MTQ8Pzo3Nzg4OTcwNCswNDE2NzU0LSwwMDAxNDU4NDAxNTY0Nzk7ODMwMDIvMTMyMjM1PD09OzEwNz06NTU4ODczKjArMTQzNzs2MzAwMzY0ODg1NTQxMDE0NDU4Ozo3NDI2MjM0MC8yNjo6PD0yMDM6OjQxNDUyMCsvMDAzMjY5NTUzMzQ2NDY3My4xNjczNTg0NDI0NTEyNjc3NDIvLzc4Njo6MzEzNjcyMDIyLzAyMi4uMDE3OzYzMzEyNDIyMzIwMDg7NjM4NjMsMDMzNTg3NDIyMzI3NTc7OTczNDQ1NDQ2NDIuMDIuLDI2OTg1Ly0vMjMzNDExLy8yMzIwMTQyMC4wMzk7OTc2NTY5Ozo7PTw4NDc2MzU4Ojk4MTA2Mi40Nzc1MSoqLTM1Njg1MzIuLS8vLS8yMjEwMTQ4Ozo4OTg5Mzc5PD46NTM1NjMyNDY2NjM1Ojo3Njk4MzMuLSoyNjc3MzQxLi8uMTIzMDAxLzM5NjY2NDM1NC0uMjY5NjExNjQxMDI0NDg3Ozw+PTk6NzQyMS4wNjY3ODY2MzQ1NDQ2NDExLy0yNjU2MjMwMS8pKi8xNDMwMjYzMDA2NzU5ODo7"
+      },
+      "source": "3f58fc576f312cad953af591591ee5819dc6ca4aa81d1e7d3be4f636d7c90846",
+      "stock": {
+        "base": {
+          "native_zero_differing": 4,
+          "native_zero_max_delta": 1,
+          "sha256": "bb83632bf2eb47e4c05a8ff9bf53f7c2d88d0c564f2a422ea25c9aa70730500b"
+        },
+        "stock_zero_changed": 90055,
+        "store_export_stack_identical": true,
+        "stroke": {
+          "native_zero_differing": 8,
+          "native_zero_max_delta": 1,
+          "sha256": "fe5e3733c8eb9f660ab6ef4321235c8744dae4f016146bf19def9d7cc26b9d8f"
+        }
+      }
+    }
+  }
+}

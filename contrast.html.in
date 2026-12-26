@@ -1,0 +1,217 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>PHerc0343P · Choose a field with local CT contrast</title>
+<style>
+:root{font:16px/1.45 system-ui,sans-serif;color:#152e31;background:#f7f6ef;--teal:#08665e;--muted:#526566;--hot:#a23916;--dark:#142e32}
+*{box-sizing:border-box}body{max-width:1160px;padding:30px 22px;margin:auto}
+h1{font:normal clamp(32px,4.4vw,53px)/1.08 Georgia,serif;letter-spacing:-.03em;margin:12px 0}
+h2{font-size:1.12rem;line-height:1.2;margin:11px 0}
+p{margin:7px 0}small,.small{font-size:.87rem;color:var(--muted)}.mono{font-variant-numeric:tabular-nums}
+.kicker{font:700 12px/1.6 system-ui;letter-spacing:.1em;color:var(--teal);text-transform:uppercase}
+header{border-bottom:1px solid #aabdb7;padding-bottom:17px}header p{max-width:920px}
+section{padding:18px 0 10px;min-width:0}.content{display:grid;gap:26px;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1.05fr)}
+select,button,input{font:inherit;accent-color:var(--teal)}button,select{cursor:pointer;color:var(--dark)}
+button{border:0;border-radius:4px;min-width:0;padding:0}select{padding:8px;background:white;border:1px solid #809d95;border-radius:5px;width:100%;margin:2px 0 8px}
+.mtx{display:grid;align-items:stretch;gap:3px;text-align:center;max-width:490px;font-size:13px;line-height:1.1;margin:12px 0}
+.mtx>span{display:grid;place-items:center;min-width:0;color:var(--muted);font-size:11px;min-height:17px}
+.mtx button{width:100%;aspect-ratio:1;min-height:22px;touch-action:manipulation;background:#d7e6df;font-weight:600;color:#104e47;position:relative}
+.mtx button.flat{background:#f5c3a2;color:#712600}
+.mtx button.strong{background:#a3431f;color:white}
+.mtx button[aria-pressed=true]{outline:3px solid var(--dark);outline-offset:0;z-index:1}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #3f4fcb!important;outline-offset:1px!important;z-index:3}
+.mtx button.mark:after{position:absolute;right:4px;top:4px;content:'';width:6px;height:6px;border-radius:50%;background:#172c38}
+#slots{max-width:300px;font-size:15px;gap:4px}#slots button{min-height:26px}
+#stat,#reason{border-left:3px solid var(--teal);background:#e6eee9;padding:10px;font-size:14px}
+#stat.hot,#reason.hot{border-color:var(--hot);background:#f8e3d4;color:#602306}
+canvas{image-rendering:pixelated;display:block;width:100%;height:auto;aspect-ratio:1;max-width:310px;cursor:crosshair;touch-action:manipulation}
+#voxel{font:12px/1.65 monospace;min-height:20px;margin:5px 0}
+#slider{flex:1;min-width:0;width:75px}.strip{display:flex;gap:8px;align-items:center;margin:7px 0}.strip button{padding:5px 9px;font-weight:600;background:#dce8e3}.strip button[aria-pressed=true]{background:var(--teal);color:white}
+#axis{font-size:14px}#center{width:30px}#probe{min-height:21px;font-size:14px}#limits{margin:12px 0}
+footer{border-top:1px solid #aabdb7;padding:12px 0 10px;margin-top:14px}strong{color:var(--teal)}
+@media(max-width:920px){.content{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#a{grid-column:1/-1}.mtx{max-width:470px}.content{row-gap:0}}
+@media(max-width:560px){body{padding:16px 12px}.content{display:block}section{border-bottom:1px solid #b8c6c1;padding:16px 0}#slots,.ct{max-width:370px}.mtx{font-size:12px;gap:3px}.mtx>span{font-size:10px}#probe{font-size:13px}footer{border:0;margin-top:0}canvas{max-width:370px}}
+a{color:var(--teal);font-weight:650;text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+h1{font-size:clamp(32px,4.4vw,48px)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0 10px}
+.case{display:grid;grid-template-columns:43% 1fr;align-items:center;text-align:left;gap:16px;padding:10px;background:#e6ece6;outline:1px solid transparent}
+.case[aria-pressed=true]{outline:2px solid #095d57}.case:hover{background:#e0e7df}
+.photo{display:block;position:relative}.photo:before{content:"";display:block;position:absolute;left:46.9767%;right:46.9767%;top:43.299%;bottom:43.299%;outline:1.5px solid #ffd675;box-shadow:0 0 0 2.5px #233}
+.photo canvas{max-width:none;aspect-ratio:215/97;cursor:pointer}.case span{min-width:0}
+.case strong{display:block;font-size:clamp(15px,1.5vw,18px);line-height:1.3}.case small{display:block;color:#395253;margin-top:5px}.case em{font-weight:650;font-style:normal;font-size:15px}.case:first-child strong{color:#893817}
+header p{max-width:100%}#near,#copy{background:var(--teal);color:white;font-weight:650;padding:9px 12px;font-size:14px;margin:8px 0}
+#near[disabled]{background:#dae8e3;color:#17524d;cursor:auto}#nearby{min-height:42px;font-size:14px}
+#go{border-top:1px solid #aabdb7;padding-top:16px;margin-top:7px}#go summary{cursor:pointer;font-size:17px;font-weight:bold}
+#cmd{white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;font:14px/1.6 ui-monospace,monospace;background:#142e32;color:#f7f6ef;padding:13px;user-select:text}
+#budget{font-size:15px;margin-top:12px}#copied{font-size:14px}#traffic{font-size:14px;max-width:840px}
+@media(max-width:880px){.case{display:flex;flex-direction:column;align-items:stretch;gap:10px}.case small{font-size:13px}.photo canvas{width:100%;max-width:100%}#nearby{min-height:0}}
+@media(max-width:560px){.pair{gap:9px}.case{padding:7px}.case em{font-size:13px}.case strong{font-size:15px}.case small{font-size:12px}.kicker{letter-spacing:.055em;font-size:11px}h1{font-size:32px}#cmd{font-size:12px}#map button{min-height:23px}}
+[hidden]{display:none!important}#map.tests{grid-template-columns:1fr!important;gap:5px}#map.tests button{min-height:30px;aspect-ratio:auto;line-height:1.3;font-size:13px;letter-spacing:.02em;text-align:left;padding:4px 10px}#study{font-weight:650;color:var(--teal)}#detail{font-size:14px;color:#384f51;margin-top:10px}
+</style></head><body>
+<header><div class="kicker" style="text-transform:none">PHerc0343P &nbsp; / &nbsp; 2.215 µm FINE CT &nbsp; / &nbsp; 82 FLAGGED FIELDS &nbsp; / &nbsp; 17 FRESH TESTS</div>
+<h1>Where can the scan show a small edit?</h1>
+<p>In <strong>56 of 82</strong> fields flagged for placement disagreement, at least one control sits in a constant 13 × 13 × 13 neighborhood. Checking only the center finds <strong>15</strong>. Select a field, then a control to inspect its original CT bytes.</p>
+<div class="pair" aria-label="Two saved VC3D examples">
+<button id="old" class="case"><span class="photo"><canvas id="cut128" width="215" height="97" aria-label="Fine XY at Z 12698"></canvas></span><span><strong>128, 78 · 9 flat</strong><small>Center before → after</small><em>31.00 → 31.00</em><small>7 placement warnings</small></span></button>
+<button id="new" class="case"><span class="photo"><canvas id="cut131" width="215" height="97" aria-label="Fine XY at Z 12852"></canvas></span><span><strong>131, 78 · 0 flat</strong><small>Center before → after</small><em>123.46 → 141.56</em><small>2 placement warnings</small></span></button></div>
+<p class="small">Select either example. Gold traces the central 13 × 13 region of each native XY slice, window 32–160. These sites are 484.5 µm apart on the same mesh. After 48 pushes in VC3D both centers moved 5.45 µm. The numbers are interpolated point samples.</p>
+<p class="small"><a href="https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.27.0/results/contrast/PHerc0343P-contrast.zip">Download both projects and compare the saved edits</a> · <a href="https://github.com/sailawaycomesail/papyrus-surface-transfer/blob/v2.27.0/CONTRAST.md">Methods</a></p>
+</header>
+<main class="content mono"><section id="a">
+<div class="kicker">01 &nbsp; Field center</div><h2>Flat controls per field</h2>
+<select id="study" aria-label="Study"><option value="0">82 placement warnings</option><option value="1">8 spatially separated tests</option><option value="2">9 tests near flat controls</option></select>
+<select id="seg" aria-label="Surface segment"></select>
+<div class="small" id="scope"></div><div id="map" class="mtx"></div>
+<div id="stat" role="status"></div>
+<button id="near"></button><div id="nearby"></div><div id="detail" hidden></div><p id="guide" class="small">Rows increase downward and columns to the right. Dark orange means at least six flat controls. Blanks were not tested. The nearby search uses grid steps within this map only.</p></section>
+<section><div class="kicker">02 &nbsp; Control</div><h2 id="selected"></h2><p class="small">Each square is one control in this 5 × 5 field.</p>
+<div id="slots" class="mtx"></div>
+<p class="small"><b>31</b> constant &nbsp; <b>+</b> varying<span id="legend"> &nbsp; <b>●</b> geometry flag</span></p>
+<div id="limits"></div><div id="reason"></div>
+</section>
+<section class="ct"><div class="kicker">03 &nbsp; Native voxels</div><h2 id="at"></h2>
+<div class="strip" id="axis"><button>XY</button><button>XZ</button><button>YZ</button><span id="plane"></span></div>
+<canvas aria-label="Native CT, 13 by 13 voxels. Select a voxel to read its value." width="13" height="13" id="slice"></canvas>
+<div class="strip"><span>−6</span><input id="slider" aria-label="Slice offset" type="range" min="-6" max="6" value="0"><span>+6</span><button id="center" aria-label="Reset slice to center">0</button></div>
+<div id="voxel"></div>
+<p id="probe"></p><p class="small">Black 0 to white 255. A flat dark square is a measured slice. First axis right, second down. Select a pixel for its address.</p>
+</section></main>
+<details id="go"><summary id="action">Plan a local check</summary>
+<p id="budget"></p><p id="traffic">Run the first line from the full v2.27.0 checkout to see the plan offline. Run the second line to allow a bounded download. The last line builds the original crop only if you choose to continue. All three commands reuse one cache. A full build still needs the entire crop.</p>
+<pre id="cmd" tabindex="0"></pre><button id="copy">Copy offline plan</button> <span id="copied" role="status"></span>
+<p class="small">Pick a new output folder if you already built this field. Avoiding a constant cube says nothing about correct placement. Distance is measured between center points, while the search uses row and column steps.</p>
+</details>
+<footer>
+<p><strong>Original study.</strong> The 82 overlapping fields were chosen because two December placements disagree. They share 222 distinct controls. The 19 flat controls all lie on one segment. Each stays at 31 under trilinear sampling of that point for any displacement up to four fine voxels. The CT header specifies zero for missing data. These 31s are stored bytes.</p>
+<p><strong>Fresh tests.</strong> All 200 cubes varied at eight spatially separated fields. In nine other fields selected near known flat controls, 13 of 225 cubes were constant. All nine centers varied. The probe matched the full field verdict at each site. These two samples have different selection rules. Neither estimates prevalence elsewhere.</p>
+<p class="small">Variation alone does not establish whether there is papyrus, a permissible edit, or a correct registration. This targeted, retrospective comparison of unedited controls says nothing about untested fields.</p>
+<p class="small">Volume 20260304131111 · level zero · zero-based coordinates · <a href="https://scrollprize.org/data">Vesuvius Challenge contributors</a>, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> · crops and analysis by OpenAI Codex agents · MIT software</p></footer>
+<script>
+'use strict';
+const [fields,controls,origin,limits,examples]=@TABLE@;
+const vox=Uint8Array.from(atob('@CT@'),x=>x.charCodeAt(0)),el=id=>document.getElementById(id),text=(id,v)=>el(id).textContent=v;
+const segs=Array.from(new Set(fields.slice(0,82).map(f=>f[0])));
+let fi=examples[0],slot=12,axis=0,focus=[6,6],address=0;
+const segment=el('seg'),canvas=el('slice'),ctx=canvas.getContext('2d'),slider=el('slider');
+segs.forEach((s,i)=>segment.add(new Option(s,s)));
+const images=Uint8Array.from(atob('@CUTS@'),c=>c.charCodeAt(0));
+for(const [i,id] of ['old','new'].entries()){
+ const button=el(id),c=button.querySelector('canvas'),gc=c.getContext('2d'),data=gc.createImageData(215,97);
+ for(let j=0;j<215*97;j++){
+   const x=images[i*215*97+j],v=Math.round(Math.max(0,Math.min(1,(x-32)/128))*255);
+   data.data.set([v,v,v,255],4*j);
+ }gc.putImageData(data,0,0);button.onclick=()=>drawMap(examples[i]);
+}
+function actions(i){
+ const [s,r,c,flat,,,probe,crop,target,distance]=fields[i],f=fields[target];
+ for(const [j,id] of ['old','new'].entries())el(id).setAttribute('aria-pressed',String(i===examples[j]));
+ const study=fields[i][10]||0;
+ for(const name of ['near','nearby','guide','legend','seg'])el(name).hidden=!!study;
+ el('detail').hidden=!study;
+ if(study)text('detail',s+' · The probe used '+fields[i][11]+' of '+probe+' chunks from an empty cache. The matrix shows all 25 full cube checks, including any skipped on early exit.');
+ el('near').disabled=!flat;
+ text('near',flat?'Inspect nearby field '+f[1]+', '+f[2]+' →':'All 25 cubes contain variation');
+ text('nearby',flat?'The closest tested center with 25 varying cubes is '+distance.toFixed(1)+' µm away. This changes the field.':'Check the placement warnings before accepting a surface edit.');
+ el('near').onclick=()=>pick(target);
+ const arg=s+' '+r+' '+c+' --cache fine-cache',start='python contrast_probe.py '+arg;
+ text('action','Plan a local check for '+s+' · '+r+', '+c);
+ text('budget','With an empty cache, the probe needs at most '+probe+' chunks ('+probe*2+' MiB). The crop needs '+crop+' chunks ('+crop*2+' MiB). Both also use the same 241-byte header.');
+ const line=start+' --plan';
+ text('cmd',line+'\n'+start+' --fetch --max-mib '+(probe*2+1)+'\npython fieldmap_build.py '+arg+' --fetch --max-mib '+(crop*2+1)+' --output field-'+s+'-r'+r+'-c'+c);
+ text('copied','');el('copy').onclick=async()=>{
+  try{await navigator.clipboard.writeText(line);text('copied','Offline plan copied.')}
+  catch{const range=document.createRange();range.setStart(el('cmd').firstChild,0);range.setEnd(el('cmd').firstChild,line.length);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(range);text('copied','First line selected. Use Copy.')}
+ };
+}
+function grid(id,range,draw) {
+ const box=el(id);box.replaceChildren();
+ const [y0,y1,x0,x1]=range;
+ box.style.gridTemplateColumns='24px repeat('+(x1-x0+1)+',minmax(0,1fr))';
+ for(let r=y0-1;r<=y1;r++)for(let c=x0-1;c<=x1;c++) {
+  if(r===y0-1||c===x0-1) {
+   const tag=document.createElement('span');tag.textContent=r===y0-1?(c===x0-1?'':c):r;box.appendChild(tag);continue;
+  }
+  const entry=draw(r,c);
+  if(!entry){box.appendChild(document.createElement('span'));continue}
+  const [label,value,klass,key,title,click]=entry;
+  const btn=document.createElement('button');btn.textContent=label;
+  btn.dataset.key=String(key);btn.title=title;btn.setAttribute('aria-label',title);btn.setAttribute('aria-pressed',String(value));btn.className=klass;btn.onclick=click;box.appendChild(btn);
+ }
+}
+function pick(i) {
+ fi=i;const [s,r,c,k,addresses,ids]=fields[i];segment.value=s;
+ el('map').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.key===i)));
+ text('stat','Field ('+r+', '+c+') · '+k+' of 25 flat · center '+(limits[addresses[12]][0]===limits[addresses[12]][1]?'flat':'varying'));
+ el('stat').className=k?'hot':'';actions(i);
+ grid('slots',[r-2,r+2,c-2,c+2],(y,x)=>{
+  const j=(y-r+2)*5+(x-c+2),[a,b]=limits[addresses[j]],flag=controls[ids[j]][1],isFlat=a===b;
+  return [isFlat?a:'+',false,(isFlat?'flat':'')+(flag?' mark':''),j,'Control '+y+', '+x+(isFlat?' constant ':' range ')+a+(isFlat?'':'–'+b)+(flag?' with geometry flag':''),()=>inspect(j)];
+ });
+ inspect(12);
+}
+function drawMap(i) {
+ const groupID=fields[i][10]||0,box=el('map');el('study').value=String(groupID);
+ box.classList.toggle('tests',!!groupID);
+ if(groupID){
+  box.replaceChildren();
+  text('scope',groupID===1?'Separated from earlier data. All 25 cubes vary at each of the eight sites.':'Selected near known flat controls. Three fields have flat neighbors despite a varying center.');
+  fields.forEach((f,j)=>{
+    if(f[10]!==groupID)return;
+    const b=document.createElement('button');b.dataset.key=String(j);
+    b.textContent=(groupID===1?f[0]+' · ':'')+f[1]+', '+f[2]+'   /   '+f[3]+' flat';
+    b.className=f[3]>=6?'strong':f[3]?'flat':'';
+    b.onclick=()=>pick(j);box.appendChild(b);
+  });pick(i);return;
+ }
+ const s=fields[i][0],group=fields.slice(0,82).filter(f=>f[0]===s),e=group.map(f=>f[1]),d=group.map(f=>f[2]);
+ text('scope',group.filter(f=>f[3]>0).length+' of '+group.length+' fields with a flat neighborhood.');
+ grid('map',[Math.min(...e),Math.max(...e),Math.min(...d),Math.max(...d)],(y,x)=>{
+  const j=fields.findIndex(f=>f[0]===s&&f[1]===y&&f[2]===x);
+  if(j<0)return null;
+  const k=fields[j][3];return [k,i===j,k>=6?'strong':k?'flat':'',j,'Field '+y+', '+x+' has '+k+' flat controls',()=>pick(j)];
+ });
+ pick(i);
+}
+function inspect(j){
+ slot=j;const [,r,c,,ids,ci]=fields[fi];address=ids[j];const [lo,hi]=limits[address];
+ el('slots').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.key===j)));
+ text('selected','Field '+r+', '+c);
+ text('at','Control '+(r+Math.floor(j/5)-2)+', '+(c+j%5-2));
+ const [xyz,flag,corner,integer,motion]=controls[ci[j]];
+ text('limits','13³ range '+lo+'–'+hi+(flag?' · geometry flag':''));
+ el('reason').className=motion==='fixed'?'hot':'';
+ text('reason',motion==='fixed'?'The point sample stays at '+corner[0]+' for any movement up to four voxels.':motion!=='variable'?'The four-voxel motion check is inconclusive.':'Within four voxels, two integer locations give '+integer[0]+' and '+integer[1]+'.');
+ text('probe','Fine XYZ '+xyz.map(x=>x.toFixed(2)).join(', '));
+ slider.value='0';focus=[6,6];plane();
+}
+function offset(x,y){
+ const k=Number(slider.value)+6;
+ return axis===0?[x,y,k]:axis===1?[x,k,y]:[k,x,y];
+}
+function sample(p){return vox[address*2197+p[2]*169+p[1]*13+p[0]]}
+function probe(){
+ const p=offset(...focus),at=p.map((v,i)=>origin[address][i]+v-6);
+ text('voxel','XYZ '+at.join(' ')+' → '+sample(p));
+}
+function plane(){
+ Array.from(el('axis').querySelectorAll('button')).forEach((b,k)=>b.setAttribute('aria-pressed',String(axis===k)));
+ const a=2-axis;
+ text('plane','XYZ'[a]+' '+(origin[address][a]+Number(slider.value)));
+ const im=ctx.createImageData(13,13);
+ for(let y=0;y<13;y++)for(let x=0;x<13;x++){
+  const v=sample(offset(x,y)),b=(13*y+x)*4;
+  im.data.set([v,v,v,255],b);
+ }ctx.putImageData(im,0,0);probe();
+}
+function cursor(e){
+ const b=canvas.getBoundingClientRect();
+ focus=[(e.clientX-b.left)/b.width,(e.clientY-b.top)/b.height].map(v=>Math.max(0,Math.min(12,Math.floor(v*13))));
+ probe();
+}
+canvas.addEventListener('pointerdown',cursor);canvas.addEventListener('pointermove',cursor);
+el('study').onchange=()=>{const id=+el('study').value;drawMap(!id?examples[0]:fields.findIndex(f=>f[10]===id&&(id!==2||f[3]>0)))};
+segment.onchange=()=>drawMap(fields.findIndex(f=>f[0]===segment.value));
+slider.oninput=plane;el('center').onclick=()=>{slider.value=0;focus=[6,6];plane()};
+Array.from(el('axis').querySelectorAll('button')).forEach((b,k)=>b.onclick=()=>{axis=k;plane()});
+drawMap(fi);
+</script></body></html>

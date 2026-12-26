@@ -2,6 +2,18 @@
 
 A point on a flattened image can fall on another sheet if you copy it to a different grid. Here you can find a documented patch, compare it with the original CT, edit it in VC3D and take the change back to the other grids.
 
+## Can the scan show a small edit?
+
+**[Save the offline viewer · 2.07 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.27.0/results/contrast/inspect.html)** · **[Get both VC3D projects · 33.85 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.27.0/results/contrast/PHerc0343P-contrast.zip)** · [Try a saved edit](CONTRAST_QUICK.md)
+
+Open the downloaded HTML. At **128, 78**, the center of the field sits in a block of constant CT. Moving it by 5.45 µm leaves its sampled intensity at 31. Select **131, 78**. The same brush sequence at this nearby site changes the center sample from 123.46 to 141.56. Two placement warnings remain.
+
+![Native XY and before and after surface views on two PHerc0343P fields with the same brush sequence](results/contrast/fields.png)
+
+Select **9 tests near flat controls** in the viewer. Checking the center alone missed all three fields with constant neighbors. A [short scan before building the full crop](CONTRAST_PROBE.md) caught all three. At eight other, spatially separated fields, every control varied. [Read how the sites were selected](CONTRAST.md).
+
+[Look up a field offline](CONTRAST_CATALOG.md) across eight PHerc0343P meshes. Existing CT bytes give 257 warnings and establish variation throughout 140 fields. The remaining 59,285 are unresolved. Fields overlap, and variation cannot tell us which sheet is correct.
+
 ## One edit, two December placements
 
 **[Save the offline comparison · 17.51 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.26.0/results/paired/review.html)** · **[Get the editable project · 46.54 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.26.0/PHerc0343P-paired.zip)** · [Run the starter](PAIRED_QUICK.md)

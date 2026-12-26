@@ -1,5 +1,11 @@
 # Release history
 
+## [2.27.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.27.0) · 26 December 2026
+
+- [Inspect local CT](CONTRAST.md) across 82 overlapping fields and two separate follow-up groups. [Replay both VC3D edits](CONTRAST_QUICK.md) and compare the surface response at a flat center and a nearby varying center.
+- [Check a field before downloading the crop](CONTRAST_PROBE.md). The screen agreed with full-cube decisions on [eight separated fields](CONTRAST_HOLDOUT.md) and [nine targeted fields](CONTRAST_ENRICHED.md). Only the targeted group contained constant cubes.
+- [Reuse existing native samples](CONTRAST_CATALOG.md) at 3,830 addresses. The lookup leaves unavailable controls unknown. It determines a field verdict at 397 of 59,682 eligible centers.
+
 ## [2.26.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.26.0) · 26 December 2026
 
 - [Review both placements](PAIRED.md) for a saved fine edit in a single offline file, inspect CT and download either set of three full grids. A [portable field](PAIRED_QUICK.md) and [two additional desktop trials](PAIRED_TRIAL.md) bring the gallery to 12 revisions at 10 sites.

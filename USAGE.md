@@ -1,5 +1,18 @@
 # Transfer and inspect a surface
 
+## Check local CT before committing to a full field
+
+**[Save the offline viewer · 2.07 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.27.0/results/contrast/inspect.html)** · **[Get both VC3D projects · 33.85 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.27.0/results/contrast/PHerc0343P-contrast.zip)** · [Try a saved edit](CONTRAST_QUICK.md)
+
+Use [the offline catalog](CONTRAST_CATALOG.md) to check known cubes, then [plan a bounded read](CONTRAST_PROBE.md) if you need more evidence. Both commands below are offline. Coordinates are zero-based parent row and column.
+
+```sh
+python contrast_catalog.py --field 20250511003658 123 88
+python contrast_probe.py 20250511003658 123 88 --cache fine-cache --plan
+```
+
+In the viewer choose **9 tests near flat controls**. At (123, 88), the center varies while seven neighbors stay at 31. Compare the [two recorded edits](CONTRAST.md) and inspect both December placements before accepting a change.
+
 ## Check both placements before using a saved stroke
 
 **[Save the offline comparison · 17.51 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.26.0/results/paired/review.html)** · **[Get the editable project · 46.54 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.26.0/PHerc0343P-paired.zip)** · [Run the starter](PAIRED_QUICK.md)
