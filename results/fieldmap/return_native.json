@@ -1,0 +1,101 @@
+{
+  "appimage_sha256": "6ffe32932322610ff9cb13ea1edb3236162b9ff5886bc417f256d2444dd0145d",
+  "center_rc": [
+    93,
+    83
+  ],
+  "changed": 25,
+  "credit": "Vesuvius Challenge and contributors, CC BY-NC 4.0. Automated test and code by OpenAI Codex agents.",
+  "field_sha256": "79523ba823e1212c0fb78a7f4a3dffa6bc69e9e85acf454a485469e02a8b74b5",
+  "format": "fieldmap-native-1",
+  "frames": [
+    {
+      "frame": "historical",
+      "placements": {
+        "axial": {
+          "active_revision_xyz_exact": true,
+          "both_exports_exact": true,
+          "bound_writable_twice": true,
+          "descriptive_uuid_refused": true,
+          "uuid": "2ca949cc-8bc7-5aca-8c6f-9b58e28a3988",
+          "valid_controls": 14274,
+          "xyz_sha256": "b52fa7d7a7d5665d432ad621a8378ddaf13ab586f433362118943838173d7403"
+        },
+        "profile": {
+          "active_revision_xyz_exact": true,
+          "both_exports_exact": true,
+          "bound_writable_twice": true,
+          "descriptive_uuid_refused": true,
+          "uuid": "c2e1bea3-ca85-5267-8f0e-e89d108ee6cf",
+          "valid_controls": 14274,
+          "xyz_sha256": "b52fa7d7a7d5665d432ad621a8378ddaf13ab586f433362118943838173d7403"
+        }
+      },
+      "project_voxel_chunks": 0,
+      "volume": "20250521134555",
+      "voxel_um": 8.64
+    },
+    {
+      "frame": "december",
+      "placements": {
+        "axial": {
+          "active_revision_xyz_exact": true,
+          "both_exports_exact": true,
+          "bound_writable_twice": true,
+          "descriptive_uuid_refused": true,
+          "uuid": "38f266aa-d171-57ff-9f15-cf8866a81804",
+          "valid_controls": 7153,
+          "xyz_sha256": "de781d3fc70f91ddfcbc766f2f1b8a4a9a2ac0e85569ad2f5de377cf3e1a4307"
+        },
+        "profile": {
+          "active_revision_xyz_exact": true,
+          "both_exports_exact": true,
+          "bound_writable_twice": true,
+          "descriptive_uuid_refused": true,
+          "uuid": "7ce73acf-84ff-51d3-8cde-f21a62e702d8",
+          "valid_controls": 7153,
+          "xyz_sha256": "a9f812da1c176a351eefc46b31cc75b6bfbb68a6b32b4679e1498f4e3e0a94c5"
+        }
+      },
+      "project_voxel_chunks": 0,
+      "volume": "20261223151716",
+      "voxel_um": 8.64
+    },
+    {
+      "frame": "fine",
+      "placements": {
+        "axial": {
+          "active_revision_xyz_exact": true,
+          "both_exports_exact": true,
+          "bound_writable_twice": true,
+          "descriptive_uuid_refused": true,
+          "uuid": "310b5592-7c0c-58c5-94a0-3c1991e119f8",
+          "valid_controls": 14274,
+          "xyz_sha256": "85ab5248c47192f63500ee6fcfae534f4faa879b552b4cdc1ead098496be75df"
+        },
+        "profile": {
+          "active_revision_xyz_exact": true,
+          "both_exports_exact": true,
+          "bound_writable_twice": true,
+          "descriptive_uuid_refused": true,
+          "uuid": "60530525-00dd-524e-acca-7e54e4452ac4",
+          "valid_controls": 14274,
+          "xyz_sha256": "85ab5248c47192f63500ee6fcfae534f4faa879b552b4cdc1ead098496be75df"
+        }
+      },
+      "project_voxel_chunks": 12,
+      "volume": "20260304131111",
+      "voxel_um": 2.215
+    }
+  ],
+  "notes": "One new writable project per frame. Volume headers use the source dimensions, ID and pitch. Fine has 12 cached CT chunks at the edit. Historical and December are geometry-only with no voxel chunks. No CT display, sheet or annotation tested.",
+  "pushes": 48,
+  "sample": "PHerc0343P",
+  "segment": "20250511003658",
+  "shape_rc": [
+    172,
+    103
+  ],
+  "source": "examples.zip, 20250511003658/push-48.tifxyz",
+  "vc3d_commit": "54e1f07ad8097953035351f4b1db834ee1d59c99"
+}

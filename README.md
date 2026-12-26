@@ -2,9 +2,21 @@
 
 A point on a flattened image can fall on another sheet if you copy it to a different grid. Here you can find a documented patch, compare it with the original CT, edit it in VC3D and take the change back to the other grids.
 
-**[See a stroke · 4.45 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.24.0/results/fine_field/edit.html)** · **[Get the editable kit · 34.72 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.24.0/results/fine_field/PHerc0343P-fine.zip)** · [Run without a checkout](FINE_QUICK.md) · [Find a PHerc. 343 location](LANDMARKS.md)
+## Choose a field on PHerc0343P
+
+**[Save the offline viewer and planner · 17.28 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.25.0/results/fieldmap/fields.html)** · **[Get the editable starter · 28.78 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.25.0/results/fieldmap/PHerc0343P-fields.zip)** · [Run the example](FIELDMAP_QUICK.md)
+
+Open the saved HTML and choose **48 pushes** on the first mesh. Select **Largest change** to locate the difference on a native XY slice. Switch to **1 push** to see how a smaller edit affects the same patch.
+
+![Before and after a saved edit on the same 2.215 micrometre CT, signed difference and both traces on a native XY section](results/fieldmap/edit.png)
+
+**Plan your own field** checks a control address and estimates the scan download before you start. [59,682 overlapping centers](FIELDMAP_INDEX.md) on eight meshes pass the initial geometry checks. We built and edited **eight** sites on this one fragment. The viewer includes all ten saved edits, including two longer trials at the first site. No stroke has an expert assessment.
+
+The starter runs offline after setup. [Return a stroke](FIELDMAP.md) to three grids and inspect the result on the original CT with `python fieldmap_demo.py --output first-return`. For another location, [build a field from the public scan](FIELDMAP_BUILD.md). The tool checks geometry and data integrity. It cannot tell which sheet to follow or identify ink.
 
 ## Follow one correction through three volumes
+
+**[See a stroke · 4.45 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.24.0/results/fine_field/edit.html)** · **[Get the editable kit · 34.72 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.24.0/results/fine_field/PHerc0343P-fine.zip)** · [Run without a checkout](FINE_QUICK.md) · [Find a PHerc. 343 location](LANDMARKS.md)
 
 Save the brush viewer and open it locally. Choose **December · profile**, then **Largest change**. Tap a surface pixel to see the same XY position in a CT section. Switch to **Fine scan** for a second stroke made on the finer acquisition.
 

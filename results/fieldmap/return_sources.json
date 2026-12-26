@@ -1,0 +1,175 @@
+{
+  "credit": "Vesuvius Challenge contributors, CC BY-NC 4.0. OpenAI Codex agents verified and packaged these comparisons.",
+  "derivation": "Historical controls are original. Fine values below were decoded directly from the official t2 files. Axial and profile use the December clipped variants in the released region kit.",
+  "encoding": "SHA-256 over C-order, little-endian float32 XYZ triples at each [row, column]. Include all (-1,-1,-1) holes.",
+  "format": "fieldmap-parents-1",
+  "grid": {
+    "20250511003658": {
+      "sha256": {
+        "meta.json": "9a205c3d5c974fdf512fe5226a9216fc611ad1e7a76d7fdb1c2a7cf8c877a1fa",
+        "x.tif": "4d40c7b7e61931a8cd3442c2ca1d53d3b531f77b12241a3aaf94116c8825fe0d",
+        "y.tif": "498d1dc2f8445f7fba9c526037d98b9e84384417f0a4b27cd6589943446fa212",
+        "z.tif": "188b2c583cdb2a2342b23e99364f572c83b3984ecc674bf9de3494dcf56031c4"
+      },
+      "shape_rc": [
+        172,
+        103
+      ],
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0343P/segments/20250511003658-tifxyz/mesh/20250511003658-on-20260304131111-2.215um-t2.tifxyz/",
+      "valid": 14274,
+      "xyz_sha256": {
+        "axial": "a49b135800f3107ef1aded770de65cd24e4817754cf78108996c43d4e3baae72",
+        "fine": "5b887a9251020b3499041e9e82f17c9fe3aec185cce8b65624e553fd83f1ba85",
+        "historical": "eedbc1c002a44ae26d08e7b25df87a4214c65159511b0790107344965681979b",
+        "profile": "f0d743be34b24a7cca530f76360170835355096d718988f2418e3292b08cbb6b"
+      }
+    },
+    "20250902170435": {
+      "sha256": {
+        "meta.json": "a77d3ff288754ed9c3136a48e6bf5cecf1597f0661e33ba5c56133cf6e86ace2",
+        "x.tif": "20c6979bfc6d3f2f3562e255bd45f263408a679cb9ee2b9e8d2b7912762ac7ae",
+        "y.tif": "f086e3c81adda943004b98b69b30ed5e8193c4d19875329a381785c12c2ed32a",
+        "z.tif": "ab2fae271f2cb900e350166f616c8568c4576c3eb4661bbb6394a85d9780020e"
+      },
+      "shape_rc": [
+        164,
+        121
+      ],
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0343P/segments/20250902170435--5_b2/mesh/20250902170435-on-20260304131111-2.215um-t2.tifxyz/",
+      "valid": 13504,
+      "xyz_sha256": {
+        "axial": "b9c20e61b1fd100888e09ac3a7386862d0c7c9518c29f19d89e9cad4e33335b2",
+        "fine": "11afb0d43d8bbbb4638204ecc0c6b4665cf1b4627ad2b1d02916afd36c6f983b",
+        "historical": "49c9ea5f88803f34dc1811b0f6a7480b111930d29b53a1c471ef99180a30c128",
+        "profile": "2107a9417c4f3a054291256615b99e9b771a7fa69ec1ccae901d070d761519fa"
+      }
+    },
+    "20250902170441": {
+      "sha256": {
+        "meta.json": "3f0cff64fd8af10845e0ec88192fbde3f9de4e3dc89b57e56466d7eb0cbb8a65",
+        "x.tif": "83c8973296b0418e98bf8a19f2ea8a93aaa3812ad57c61c36c121e1489a0d627",
+        "y.tif": "5c7a64012f6d9a990411c2c9fbce0ccb116a0659d292d89da4a95a7696a2936f",
+        "z.tif": "1b08121ff23544530cfa07224b63954d38c5941b622ff255345896aff433b809"
+      },
+      "shape_rc": [
+        165,
+        126
+      ],
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0343P/segments/20250902170441--4_b2/mesh/20250902170441-on-20260304131111-2.215um-t2.tifxyz/",
+      "valid": 13575,
+      "xyz_sha256": {
+        "axial": "959deeb7496948b49e41062cd53b59e4a1c83376551c7da3c56d1196f40a3dc9",
+        "fine": "5f510fdf94e11994ee16fc31bc206ce2af367e1e714b4f5ea49569098e12b21c",
+        "historical": "16b970fad535c1c0a3f8c02451fa89022d2a68409c3048ca9385ddf69f7f90e2",
+        "profile": "66ec01faf1522208b8eadc6fa51e6ac7eeec63006220f06e4d93a39d20db7001"
+      }
+    },
+    "20250902170447": {
+      "sha256": {
+        "meta.json": "8de93bc8bb9342b8e7ea86c848832f65ee1d1e7e56a626f9b5135e9283cfb528",
+        "x.tif": "70de63501cdbc46f0f068458c2200cad0c793189797dff0558f8d1e41f537510",
+        "y.tif": "a669e74e427e8eb274aa1fa96c76fd903ec6f442fb98dfc293bbac277f777bc9",
+        "z.tif": "5e6885da39d30095368badde8aaf0fe3cb8dcde3305dbc67bdbc361ce1d344dd"
+      },
+      "shape_rc": [
+        178,
+        130
+      ],
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0343P/segments/20250902170447--3_b2/mesh/20250902170447-on-20260304131111-2.215um-t2.tifxyz/",
+      "valid": 15995,
+      "xyz_sha256": {
+        "axial": "0303f055ca61cc4b9e30d75a2ad5ba3d889c2c7862cc7cf77642e90cdcaa3f89",
+        "fine": "9c48dffbac3d193e7796952d27db53fe8c95a23d78703b5d96cb8965442fa634",
+        "historical": "433c497e98af667e41b0b0e4a319769ee4f4e308be9ac883dcc9e1eacf34db38",
+        "profile": "0e1972a42f08a78f4a3eeb7a2eb5b52f005fe7d276e6f4fd42882f133cf127b2"
+      }
+    },
+    "20250902171202": {
+      "sha256": {
+        "meta.json": "87ee0e255e288d9fb6dcb84b04d54be0d9e684badd84d2e25c5f5efb5fe74230",
+        "x.tif": "f7467536b2c3d4a67629f6ad3846179373bf4f2e56198445a7449da37529fdba",
+        "y.tif": "a6299945fa34e8cf052d8b53d24be0bb97ef414af932928233cb79755b37d06d",
+        "z.tif": "2c0140bc5a6a5b162c2de793f076d3c59685ded170ce9b72ddb0f0dff240a94b"
+      },
+      "shape_rc": [
+        172,
+        116
+      ],
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0343P/segments/20250902171202--2_b2/mesh/20250902171202-on-20260304131111-2.215um-t2.tifxyz/",
+      "valid": 13975,
+      "xyz_sha256": {
+        "axial": "0643677b33f77ed46f6273dd4482fa04a1a934f7dd3343777ae4bf6bbe925dd4",
+        "fine": "663f7b406397b01b72b18b512d37a2988b6aec08090eec6c650182fa49496589",
+        "historical": "f49d8535763fbc0258403fc628ab1d751e0c89a8032d5a3edc8006b42aab6074",
+        "profile": "54f8655625145a000c27711abc2ada15de49689c63d5f841c8bf3b5ae7b8e61d"
+      }
+    },
+    "20250902171204": {
+      "sha256": {
+        "meta.json": "38d6a8b1263214482c978eee23e573c0f2c97a7de6fea2e7d91b850a4068d5f7",
+        "x.tif": "8053c95fb2d03b8ccec3cf3ce55df63dfd19629c5b861e286dc4c677d28e1f39",
+        "y.tif": "839f804ff320718e84e748472480d8aecaa92851709ee5c558e2e90671fdf577",
+        "z.tif": "0824ec6d1a0cf1601ea0a8e7aa8ada91b50213f6c00b350cad9c238e8d55c1f4"
+      },
+      "shape_rc": [
+        167,
+        117
+      ],
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0343P/segments/20250902171204--1_b2/mesh/20250902171204-on-20260304131111-2.215um-t2.tifxyz/",
+      "valid": 13919,
+      "xyz_sha256": {
+        "axial": "8642ee7f48cf63054b61caaaf2e913c9af5149a7b133388c3087123070c22b80",
+        "fine": "b7e089c544663789214a0100ba153d938d0f3a51ac7a63568dea4979c94e341e",
+        "historical": "08d07a079dbe2a2228e69af2902a57b570892b76f5f7c1bd9b9435c9772bbac4",
+        "profile": "e69d1d43ab39fc287624302f52b53d1ab64122c0d48a99cca38d59fb9217da0d"
+      }
+    },
+    "20250904233748": {
+      "sha256": {
+        "meta.json": "5174aa0ae1a2eef2672c4b5dffce3139b7d9e5ae37d45149b732c3130c661532",
+        "x.tif": "2767932517e90d8d5ad665b48113be2d0092ad573ea0aa323ff41107ca7a377e",
+        "y.tif": "39b7dedb3bdfc45bc274036b737b530ec788252b580a6bbe754b91e21f7e9f30",
+        "z.tif": "3f511d229695ba2f024f2a7ea8b76a452de16696ea9ca793d6d81ec6f86ba173"
+      },
+      "shape_rc": [
+        181,
+        125
+      ],
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0343P/segments/20250904233748-0_b2/mesh/20250904233748-on-20260304131111-2.215um-t2.tifxyz/",
+      "valid": 15076,
+      "xyz_sha256": {
+        "axial": "43343423551e39a08e06495ba0dfa1494d1bee57bb855a02f8abea8e7b86d998",
+        "fine": "a64539b837595cd9a9736a66a3ac5f4895de65c32f33f711c693ecb574e63261",
+        "historical": "e5a075e4708abbd14d862d0f473709e4d6840911352f8dc0d15c9a7d346ef0e5",
+        "profile": "4de85400dc9dc62b2ae99a019207fd2d27d8a56195c6244157ceb4e078e990ea"
+      }
+    },
+    "20250905172054": {
+      "sha256": {
+        "meta.json": "adde2d620e916ed482880421ed4bef86a9244c1b0f2fd1eda47aae93d20d9a9f",
+        "x.tif": "08120acd0b7bd2004a7815151b4792859b90978bc0e3a48ad924738dc7c11b8b",
+        "y.tif": "4d95492c25226d55aaf54af75dc4f4d0221ef1418a97bdcabb9c5470cc2a4ce8",
+        "z.tif": "e008517077381b83c844467c1a9eae0d12fccafbc15ad4e47d12b1f51a2f211c"
+      },
+      "shape_rc": [
+        151,
+        114
+      ],
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0343P/segments/20250905172054-1_b2/mesh/20250905172054-on-20260304131111-2.215um-t2.tifxyz/",
+      "valid": 11332,
+      "xyz_sha256": {
+        "axial": "1b0c5c92f9d370b0ee5795efaaf0656667b8983014c818316a3d863537655dd5",
+        "fine": "28761ca2792afdb99ba76896f51aad01ed256ea87baa304582a7d62b8f6ea076",
+        "historical": "7cc8f0afeb94b0d2743d340a6a2f884a8e33dd056d53784ef6d1e01fda6eba46",
+        "profile": "09206f883e560cafc46769c7619ecec6dafbf88d3f4f6f8694de6999b6c6cc86"
+      }
+    }
+  },
+  "sample": "PHerc0343P",
+  "transform": {
+    "file": "r2-transform.json",
+    "sha256": "dfefce43bcd99e7d6cd818aefb8a838a1bd267205ed0226c886712fb6d867887",
+    "size": 93331,
+    "source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0343P/transforms/20250521134555-to-20260304131111-r2/fit/transform.json"
+  }
+}

@@ -1,5 +1,9 @@
 # Transfer and inspect a surface
 
+## Choose a fine field on PHerc0343P
+
+Save the [viewer and planner](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.25.0/results/fieldmap/fields.html) and open it locally. Inspect a saved stroke and its XY sections, or choose a control address and see the cost before downloading anything else. The [editable starter](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.25.0/results/fieldmap/PHerc0343P-fields.zip) includes the CT and example for [one offline command](FIELDMAP_QUICK.md). To start elsewhere, [build a new field](FIELDMAP_BUILD.md), [check your return](FIELDMAP_RETURN.md) or [replay the eight sites](FIELDMAP.md#reproduce-the-checks).
+
 ## Edit a small field in either acquisition
 
 Save [the stroke viewer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.24.0/results/fine_field/edit.html) for a quick comparison. The [standalone kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.24.0/results/fine_field/PHerc0343P-fine.zip) includes the projects, CT, example strokes, geometry and command dependencies. Follow [the short instructions](FINE_QUICK.md) inside the ZIP or use the [checkout commands](FINE_FIELD.md). For a separate mesh, [compare all 105 measured cells](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.24.0/results/fine_compare/review.html) and [check the sampling controls](FINE_COMPARE.md).
@@ -113,7 +117,7 @@ Each ZIP contains TIFXYZ directories, a manifest of source paths and checksums, 
 
 ## Install
 
-For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.24.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.24.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
+For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.25.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.25.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
 
 ```sh
 uv venv --python 3.14 .venv

@@ -1,5 +1,11 @@
 # Release history
 
+## [2.25.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.25.0) · 26 December 2026
+
+- [Plan a 5 × 5 edit](FIELDMAP_INDEX.md) on eight PHerc0343P meshes. Of 160,820 historical addresses, 59,682 pass the starting checks. [Estimate and limit downloads](FIELDMAP_BUILD.md), then build a local field.
+- [Inspect ten saved edits](FIELDMAP.md) at eight sites on native CT. Try a [portable example](FIELDMAP_QUICK.md) or return a new stroke through both December placements. [Stock Villa](FIELDMAP_STOCK.md) reproduced all 8,760,960 saved image samples.
+- [Compare four inverse methods](FIELDMAP_COMPARE.md). All tied after storage on 200 single-push controls. Two larger trials reuse the same field. The [return checks](FIELDMAP_RETURN.md) measure numerical consistency and file interoperability. Sheet identity and reading remain open.
+
 ## [2.24.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.24.0) · 26 December 2026
 
 - Added a [standalone PHerc0343P kit](FINE_QUICK.md) with fine CT and both December fields. [Return edits](FINE_FIELD.md) from either acquisition to three coordinate frames. Compare the before and after surfaces at five depths with a [linked CT section](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.24.0/results/fine_field/edit.html).
