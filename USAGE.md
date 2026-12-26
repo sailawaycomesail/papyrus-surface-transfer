@@ -1,5 +1,11 @@
 # Transfer and inspect a surface
 
+## Inspect a position on PHerc0500P2
+
+1. Save the [fragment explorer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.16.0/results/fragment/explore.html), open it locally and select **C**. At row 4416 and column 1088, Mirror reads 86 and Full reads 91. Select **Ungraded** to see how the viewer marks locations without a reference class.
+2. Return to **C**, center a 128-pixel crop and [export the aligned layers](FRAGMENT_VIEW.md). The top left is row 4352 and column 1024. [Reproduce both scores on CPU](FRAGMENT_EXAMPLE.md) with the [one-field kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.16.0/results/fragment/example.zip).
+3. [Download the five full-size TIFFs](FRAGMENT.md), [regrade the results offline](FRAGMENT_SCORES.md) or [run the detector over the full stack](FRAGMENT_REPLAY.md).
+
 ## Inspect or reproduce native Villa results
 
 1. [Download the comparison kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.15.0/results/native/compare.zip), unzip it and open `example.html`. At parent row 366 and column 217, Mirror scores 93 and Weave scores 114. **Save point** records both values. **Download CSV** gives the parent and file coordinates. [Use your own maps](NATIVE_VIEW.md).

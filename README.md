@@ -4,6 +4,16 @@ A surface traced in one reconstruction can miss its sheet by tens of voxels in a
 
 [Try PHerc0814](REPLICA.md) · [Match w016](CROSS.md) · [Get the grids](USAGE.md#download-a-scroll) · [Find a complete patch](INSPECTION.md) · [Render a TIFF](RENDER.md) · [Inspect 2,873 CT sites](PROSPECTIVE.md) · [Test an ink detector](INK_TRANSFER.md)
 
+## Explore the full PHerc0500P2 fragment
+
+[Save the offline explorer · 20.7 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.16.0/results/fragment/explore.html) · [Download the eight-view TIFF](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.16.0/results/fragment/full.tif) · [Run one field on CPU · 2.2 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.16.0/results/fragment/example.zip) · [Get all five maps and the results](FRAGMENT.md)
+
+**The new maps cover 3.46 times as much of the fine scan as the earlier fields.** Inspect 14,024,871 positions with CT signal, including 9,969,831 newly scored locations. Pick a point and export the surrounding CT, detector scores and annotation masks together. Of the positions with signal, **11,194,101 have no reference grade**. A bright response there needs further investigation.
+
+![PHerc0500P2 central CT layer, earlier extent and eight-view detector scores across the fine scan](results/fragment/surface.png)
+
+On 2,809,338 matched annotated positions, average precision rose from **0.7620 with four views to 0.7794 with eight**, at twice the evaluation count. One of four areas and 47 of 119 fields containing both classes got worse. Enlarging the scored surface itself barely changed the ranking. [Check both comparisons](FRAGMENT_SCORES.md) or [rebuild the maps](FRAGMENT_REPLAY.md).
+
 ## Compare Villa ink scores on two scrolls
 
 [Save the offline inspector](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.15.0/results/native/context.html) · [Download the comparison kit · 1.1 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.15.0/results/native/compare.zip) · [See all five areas](NATIVE.md) · [Reproduce the runs](NATIVE_REPLAY.md)

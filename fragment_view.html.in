@@ -1,0 +1,126 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: MIT. Vesuvius Challenge data and derivatives CC BY-NC 4.0. -->
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>PHerc0500P2 · Fine scan explorer</title>
+<style>
+:root{color-scheme:dark;--bg:#0b131c;--panel:#121f2a;--fg:#f0f6f8;--sub:#b3c6d2;--line:#304252;--key:#78e5cc;--hot:#ffe074;--coral:#ffaa82}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);margin:0;font:15px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1500px;margin:auto;padding:22px clamp(14px,3vw,48px)}
+h1,h2,p,figure{margin:0}h1{font:400 clamp(29px,3.2vw,44px)/1.14 Georgia,serif;margin:7px 0}h2{font-size:18px}
+p,.note,footer,details{color:var(--sub)}.note,details,footer{font-size:14px}a,.good{color:var(--key)}.hot{color:var(--hot)}
+b,strong{color:var(--fg)}.eyebrow{color:var(--key);font-weight:690;font-size:13px;letter-spacing:.12em}
+.bar,.row,.group,.controls,.legend,header,figcaption,.probe,.jump,label{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px}
+header,.bar,.row,.controls,figcaption{justify-content:space-between}header{padding-bottom:15px}
+#status{padding:22px 0;font-size:16px}progress{display:block;width:min(500px,95%);accent-color:var(--key);margin:12px 0}
+#inventory{font-size:14px;color:var(--sub);text-align:right}
+button,select,input{background:var(--panel);border-radius:6px;border:1px solid #465d70;color:var(--fg);font:inherit;font-weight:570;min-height:36px;padding:6px 10px}
+label{gap:6px;color:var(--sub);font-size:14px}input{width:90px;font-size:16px;padding:4px 6px}input[type=checkbox]{width:auto;min-height:auto;accent-color:var(--key)}
+button,select,summary{cursor:pointer}button:disabled{opacity:.45;cursor:default}button[aria-pressed=true],button:hover:enabled{color:var(--key);background:#133938;border-color:var(--key)}
+button.main{background:var(--key);color:#071a1c;border-color:var(--key)}button.main:hover:enabled{background:#adf4dd;color:#071a1c}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.controls{border-block:1px solid var(--line);padding:11px 0;margin-bottom:10px}.group{gap:6px}
+#span{min-width:74px;text-align:center;color:var(--fg);font-size:14px}.group .note{margin-right:4px}
+.maps{display:grid;grid-template-columns:.56fr 1fr 1fr;align-items:start;gap:clamp(10px,1.3vw,20px)}
+.map{position:relative;overflow:hidden;aspect-ratio:1;background:#040910;box-shadow:0 0 0 1px var(--line);isolation:isolate}
+#nav .map{aspect-ratio:3470/6190}canvas{display:block;position:absolute;width:100%;height:100%;touch-action:none;cursor:crosshair}
+#locator{position:absolute;border:1.5px solid var(--hot);box-shadow:0 0 0 1px #03111d;pointer-events:none}
+.ring{position:absolute;width:16px;height:16px;transform:translate(-50%,-50%);border:2px solid white;box-shadow:0 0 0 1px black,inset 0 0 0 1px black;border-radius:50%;pointer-events:none}
+.map:focus-within{box-shadow:0 0 0 2px var(--hot)}
+figcaption{font-size:14px;gap:5px;min-height:42px;margin-bottom:6px}figcaption select{font-size:16px;max-width:100%;background:transparent;border-color:var(--line)}option{color:var(--fg);background:var(--bg)}
+figcaption small{font-size:13px;color:var(--sub)}
+#mobileReadout{display:none}
+.probe{border-block:1px solid var(--line);padding:11px 0;gap:5px 18px;margin:14px 0 10px;color:var(--sub);font-size:15px}
+#mark{color:var(--hot)}.extra{display:inline-flex;gap:6px;align-items:center}.legend{gap:7px 20px;margin:9px 0 12px;font-size:14px;color:var(--sub)}
+.ramp{width:92px;height:11px;background:linear-gradient(90deg,#0a1220,#205473,#29928e,#aad381,#ffefa3)}.changes{background:linear-gradient(90deg,#ff995f,#0e1924,#53e6d0)}
+.swatch{width:13px;height:13px;display:inline-block;background:var(--c);outline:1px solid #637280}
+.jump{gap:6px}#error{color:var(--coral);font-size:14px}
+.actions{margin:16px 0;padding:14px 0;border-block:1px solid var(--line)}
+#review{margin-top:10px;max-height:240px;overflow:auto}
+table{border-collapse:collapse;text-align:right;font-size:14px;width:100%}td,th{padding:6px 7px 6px 0;border-bottom:1px solid var(--line)}th{color:var(--sub)}th:first-child,td:first-child{text-align:left}
+table button{font-size:13px;padding:3px 6px;min-height:29px}#exportInfo{margin-top:7px}
+details{margin:18px 0;border-block:1px solid var(--line);padding:12px 0}summary{color:var(--fg);font-weight:570}details p{margin:9px 0;max-width:960px}footer{padding-bottom:22px}
+@media(max-width:1050px){.maps{gap:12px}figcaption small{font-size:12px}#inventory{text-align:left}figcaption{font-size:13px;min-height:38px}figcaption select{font-size:14px;padding:5px}.controls{font-size:14px}button{min-height:35px}}
+@media(max-width:790px){
+ .maps{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px}
+ #nav{grid-column:1/-1;display:grid;grid-template-columns:min(32%,131px) 1fr;column-gap:14px}
+ #nav .map{grid-area:1/1/3/2}#nav figcaption{grid-area:1/2;align-self:end;justify-content:flex-start;gap:7px;margin:0}#mobileReadout{display:block;grid-area:2/2;align-self:start;line-height:1.55;font-size:14px}
+ #inventory,.eyebrow,.note,details,.legend,.probe,footer{font-size:13px}
+ #inventory br{display:none}#inventory br:after{content:" "}.probe{gap:5px 12px}
+ figcaption small{display:none}.controls{gap:10px}.jump input{width:70px}.group{gap:5px}
+ main{padding-top:14px}button,select{padding:5px 8px;font-size:14px}header{padding-bottom:10px}
+ .lens{grid-column:1/-1}.group .note{margin-right:2px}
+ #jumpSlot{grid-area:3/1/4/3}.legend{gap:7px 14px}
+}
+@media(max-width:460px){
+ .eyebrow{font-size:11px}.note,details,.legend,#inventory,footer{font-size:12px}button,select{font-size:13px;min-height:33px;padding:4px 7px}
+ #nav{column-gap:12px}.controls{gap:7px}#span{min-width:56px;font-size:13px}#mobileReadout{font-size:13px}
+ .row,.bar{gap:9px}.jump input{width:60px}.jump,.jump label{gap:4px}.jump label{font-size:13px}
+ figcaption select{font-size:13px}figcaption{margin:0 0 3px}#supportHint{display:none}.ring{height:12px;width:12px}
+ .legend{gap:7px 13px}.ramp{width:68px}.maps{gap:6px 9px}.probe{margin:10px 0;padding:8px 0}
+}
+</style></head>
+<body><main>
+<header>
+<div><div class="eyebrow">PHerc0500P2 &nbsp; / &nbsp; 20250825181859--1</div>
+<h1>Explore the fine scan</h1><p>Follow one position from the CT to both detector maps.</p></div>
+<div id="inventory"></div>
+</header>
+<div id="status"><noscript>This file needs a local browser with JavaScript enabled.</noscript>
+<span id="progressText">Opening the embedded CT and scores…</span><progress id="progress" max="100" value="0"></progress></div>
+<div id="app" hidden>
+<div class="controls">
+<div class="group" id="examples"><span class="note">Go to</span></div>
+<div class="group lens">
+<button id="out" aria-label="Zoom out">−</button><strong id="span" title="Source width of each detail"></strong><button id="in" aria-label="Zoom in">+</button>
+<button id="native">1:1</button><button id="fit">Reset</button>
+<button id="hold" aria-pressed="true">Point held</button>
+</div>
+<div class="group"><label><input id="marks" type="checkbox"> Mark outlines</label></div>
+</div>
+<div class="maps">
+<figure id="nav"><figcaption><select id="overview" aria-label="Overview layer"></select><small>Overview</small></figcaption>
+<div class="map"><canvas id="surface" tabindex="0" aria-label="Overview. Choose a new center"></canvas><div id="locator"></div></div>
+<p id="mobileReadout"></p></figure>
+<figure><figcaption><select id="left" aria-label="Left layer"></select><small id="leftLegend"></small></figcaption>
+<div class="map"><canvas id="a" tabindex="0" aria-label="Left detail image"></canvas><div class="ring" id="ra"></div></div></figure>
+<figure><figcaption><select id="right" aria-label="Right layer"></select><small id="rightLegend"></small></figcaption>
+<div class="map"><canvas id="b" tabindex="0" aria-label="Right detail image"></canvas><div class="ring" id="rb"></div></div></figure>
+</div>
+<div class="probe" id="point" aria-label="Probe values"></div>
+<div class="bar">
+<div class="jump"><label>Row <input id="row" inputmode="numeric"></label><label>Col <input id="col" inputmode="numeric"></label><button id="go">Go</button></div>
+<div class="group"><button id="scorePair">Mirror / Full</button><button id="diffPair">CT / Change</button><button id="resetPair">CT / Full</button><button id="swap">Swap</button></div>
+<button class="main" id="save">Save point</button></div>
+<div id="error" role="alert"></div><p class="note" style="margin-top:10px" id="uv"></p>
+<div class="legend">
+<span class="extra">Score 0 <i class="ramp"></i> 255</span>
+<span class="extra">Full − Mirror &nbsp; ≤ −32 <i class="ramp changes"></i> ≥ +32</span>
+<span class="extra"><i class="swatch" style="--c:#ffe074"></i>Marked</span>
+<span class="extra"><i class="swatch" style="--c:#395771"></i>Unmarked</span>
+<span class="extra"><i class="swatch" style="--c:#232f3c"></i>Ungraded</span>
+<span class="extra"><i class="swatch" style="--c:#050910"></i>No signal</span>
+</div>
+<p class="note">Tap or drag on the overview to choose a neighborhood. Drag a detail to pan. Click or tap to hold a point. With a map focused, use arrows to step, Shift for 16, + or − to zoom and Esc to follow the mouse.</p>
+<div class="actions"><div class="row"><h2>Export a crop</h2>
+<div class="group"><label>Point <select id="anchor"><option value="center">Center</option><option value="corner">Top left</option></select></label><label>Side <select id="size"><option selected>128</option><option>256</option><option>384</option><option>512</option><option>1024</option></select></label>
+<button class="main" id="crop">Download TIFFs · ZIP</button></div></div>
+<p id="exportInfo" class="note"></p></div>
+<div class="row"><h2 id="listTitle">Review list · 0</h2><button id="csv" disabled>Download CSV</button></div>
+<p class="note">Save points to revisit or export their coordinates and values. The list clears when you reload or close this file.</p>
+<div id="review"></div>
+<details><summary>Read the maps and check the coordinates</summary>
+<p>Each pixel is one address on the original level-2 fine surface, with row increasing down and column increasing right. Indices start at zero. Each pooled pixel spans a nominal 8.86 µm. The corresponding control position is (index + 0.5) divided by 5 along each axis. The ink annotations are already placed on this canvas. The listed level-0 bin is the nominal 4 × 4 surface footprint. The supervision pyramid samples its first address.</p>
+<p>The CT image is pooled plane 10. The display spans byte values 25–155. Mirror averages four views of each detector window. Full uses eight including those four. Both score maps share the 0–255 display scale. The change panel shows Full minus Mirror, clipped to ±32 for display only. Readouts and exports use the original bytes.</p>
+<p>Coverage counts the windows that contribute to a valid pixel. A pixel needs signal on at least one input depth. Missing pixels have no usable score. Coverage uses orange for two windows, blue for four and yellow for six. More windows do not guarantee greater accuracy.</p>
+<p>The reference layer separates published positive marks, unmarked graded pixels, ungraded locations and missing signal. Outlines mark only known positive boundaries. <strong>Ungraded pixels have no reference answer.</strong> Model responses can be wrong on any part of the surface. This is a retrospective comparison against existing annotations. No new reading is claimed.</p>
+<p>Use Swap to exchange the two views at fixed coordinates. A–D are the centers of the four original example fields. The page opens at C, matching the separate reproducibility kit. Ungraded selects an intact 256-square block outside annotation support closest to the canvas center on the 128 lattice. The overview averages 6 × 6 blocks of available CT and scores. Reference and coverage use the center sample. A marker in the overview can represent several original pixels. Use a detail at 1:1 or closer for individual pixels. At 1:1 each image pixel spans one CSS pixel. The yellow rectangle indicates the current neighborhood. Zoom and contrast never affect downloads.</p>
+</details>
+<footer>PHerc0500P2 · fine scan 20250526151718. <a href="https://github.com/sailawaycomesail/papyrus-surface-transfer/blob/v2.16.0/FRAGMENT.md" target="_blank" rel="noreferrer">Study</a> · <a href="https://github.com/sailawaycomesail/papyrus-surface-transfer/blob/v2.16.0/DATA.md" target="_blank" rel="noreferrer">Vesuvius Challenge data and contributor credits</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noreferrer">CC BY-NC 4.0</a>. Cropped and pooled CT, derived scores and released marks. Original software uses the <a href="https://github.com/sailawaycomesail/papyrus-surface-transfer/blob/v2.16.0/LICENSE" target="_blank" rel="noreferrer">MIT license</a>. OpenAI Codex agents implemented and checked this tool. No upstream endorsement.</footer>
+</div></main>
+<script id="metadata" type="application/json">__META__</script>
+__BLOCKS__
+<script>__SCRIPT__</script>
+</body></html>

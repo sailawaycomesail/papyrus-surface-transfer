@@ -1,5 +1,11 @@
 # Release history
 
+## [2.16.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.16.0) · 26 December 2026
+
+- Extended [PHerc0500P2 coverage](FRAGMENT.md) from 4,055,040 positions to all 14,024,871 with fine-scan signal. Added five aligned TIFFs and an [offline explorer with crop export](FRAGMENT_VIEW.md).
+- Separated the effects of [extra views and added CT context](FRAGMENT_SCORES.md) on the published annotations. Included all four areas and every field.
+- Added a [single-field CPU example](FRAGMENT_EXAMPLE.md) and a [resumable workflow](FRAGMENT_REPLAY.md) for rebuilding the entire result from the source volume.
+
 ## [2.15.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.15.0) · 26 December 2026
 
 - Ran the original and patched [Villa flat commands](NATIVE.md) on PHerc1667 and transferred PHerc0009B CT. Published all ten native output maps and five-area comparisons. The pooled AP changes had opposite signs.
