@@ -1,5 +1,11 @@
 # Release history
 
+## [2.31.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.31.0) · 26 December 2026
+
+- [Render a strip from an ordinary TIFXYZ export](DEPTH_CHECK.md) with a standalone Python file. Check a window against CT dimensions or Zarr metadata before obtaining a crop. Inspect the suggested bounds, signed layers, unavailable positions and an offline report.
+- Replay the directed edit directly from the existing 16 MB starter. On a separate 313 × 313 grid, extending the CT by three rows restored 574 samples and preserved 293,333. The [original five-plane workflow](SUPPORT_QUICK.md) and its results are unchanged.
+- [Check real geometry and raw CT](test_depth_reference.py) against an existing PHerc0343 mesh and independent interpolation of PHerc0343P. [Known differences from VC3D](DEPTH_CHECK.md#what-the-grid-measures) include holes, folds, grid spacing and numerical precision.
+
 ## [2.30.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.30.0) · 26 December 2026
 
 - [Inspect two saved edits on a phone or desktop](TRY.md). The figures show the same CT locations across three crops, with the actual edge samples and masks. [Reproduce the plots](try_fields.py) with `python try_fields.py --verify`.

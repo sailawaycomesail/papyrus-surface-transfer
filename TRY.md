@@ -47,6 +47,8 @@ Expect `(5, 312, 312) 535 84 134`. These are the shape, marked count, minimum an
 
 ## Use your own edit
 
+- **Have your own TIFXYZ export?** [Plan or render a strip from a local crop](DEPTH_CHECK.md). The independent sampler accepts other surfaces and writes a mask. Its grid differs from the VC3D example on this page.
+
 - **Editing this field?** [Make a working copy of the example](SUPPORT_QUICK.md#try-your-own-edit). Save in VC3D, close it and point the tool at the copy. Leave the extracted original untouched.
 - **Using another field?** The [full check](SUPPORT_RENDER.md) accepts this project's standard and compact PHerc0343P fields with a trusted project identity. Recovering extra CT requires the original build report and verified block cache. Arbitrary VC3D projects are outside this workflow.
 - **Blocked or missing a feature?** [Report your experience](https://github.com/sailawaycomesail/papyrus-surface-transfer/issues/new?template=field-report.md) or [see existing reports](https://github.com/sailawaycomesail/papyrus-surface-transfer/issues). The most useful detail is what happened on your own edit and what you did next. A failed attempt is useful too. Reports are public. Keep project files, screenshots with names, paths and raw logs private.

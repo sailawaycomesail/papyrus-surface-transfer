@@ -1,5 +1,9 @@
 # Transfer and inspect a surface
 
+## Use your own TIFXYZ
+
+[Save the standalone script and try your own surface](DEPTH_CHECK.md#use-your-own-export) or [run the real example without extracting the ZIP](DEPTH_CHECK.md#try-the-real-example). Use a level-zero shape to plan a crop or supply a local CT stack to render signed layers. The output includes a mask, a local report and the crop bounds.
+
 ## Check the depth stack after a brush edit
 
 **[Download the offline viewer · 4.56 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.29.0/results/support/view.html)** · **[Try two saved edits · 15.91 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.29.0/results/support/PHerc0343P-rescue.zip)**
@@ -165,10 +169,10 @@ Each ZIP contains TIFXYZ directories, a manifest of source paths and checksums, 
 
 **[Inspect the two saved edits](TRY.md)** without installing anything. To run either example, [get the small starter](TRY.md#try-the-repair-on-your-computer) and follow its one-command instructions. It already contains the needed CT and scripts.
 
-For other fields and research workflows, use the [full v2.30.0 checkout](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.30.0). The full source and results occupy several gigabytes. Use an empty destination. The following commands assume Linux x86-64, Git and [uv](https://docs.astral.sh/uv/). The reference interpreter is CPython 3.14.4. The checks below require no GPU or scan credentials.
+For other fields and research workflows, use the [full v2.31.0 checkout](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.31.0). The full source and results occupy several gigabytes. Use an empty destination. The following commands assume Linux x86-64, Git and [uv](https://docs.astral.sh/uv/). The reference interpreter is CPython 3.14.4. The checks below require no GPU or scan credentials.
 
 ```sh
-git clone --depth 1 --branch v2.30.0 https://github.com/sailawaycomesail/papyrus-surface-transfer.git
+git clone --depth 1 --branch v2.31.0 https://github.com/sailawaycomesail/papyrus-surface-transfer.git
 cd papyrus-surface-transfer
 ```
 

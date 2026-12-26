@@ -6,6 +6,8 @@ A point on a flattened image can fall on another sheet if you copy it to a diffe
 
 A gray edge pixel read **102** where two checks found **133**. [Run the 16 MB example](TRY.md#try-the-repair-on-your-computer), [check your own edit](TRY.md#use-your-own-edit) or [report a result or a problem](https://github.com/sailawaycomesail/papyrus-surface-transfer/issues/new?template=field-report.md).
 
+**[Unwrap a strip from your own TIFXYZ](DEPTH_CHECK.md)** with one Python file. Start with just the grid and CT dimensions, or render a local crop to get a depth stack and a mask. In the [real example](DEPTH_CHECK.md#try-the-real-example), adding three rows of CT restored 574 samples without moving the edit. No full checkout is needed.
+
 ## Did the edit push a depth sample past the edge of your CT?
 
 **[Download the offline viewer · 4.56 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.29.0/results/support/view.html)** · **[Try two saved edits · 15.91 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.29.0/results/support/PHerc0343P-rescue.zip)**
