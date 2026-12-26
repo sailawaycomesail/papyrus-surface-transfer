@@ -1,5 +1,11 @@
 # Release history
 
+## [2.30.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.30.0) · 26 December 2026
+
+- [Inspect two saved edits on a phone or desktop](TRY.md). The figures show the same CT locations across three crops, with the actual edge samples and masks. [Reproduce the plots](try_fields.py) with `python try_fields.py --verify`.
+- [Run the existing 15.91 MB starter](TRY.md#try-the-repair-on-your-computer) in one command. Check the ZIP and the measured TIFF values, then follow the route for your own field. The starter and scientific results are unchanged from v2.29.0.
+- Fixed [installation](USAGE.md#install) links that previously led to a version missing the recovery tools. Added a version check and an optional [field report](https://github.com/sailawaycomesail/papyrus-surface-transfer/issues/new?template=field-report.md).
+
 ## [2.29.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.29.0) · 26 December 2026
 
 - [Check a saved VC3D edit](SUPPORT_RENDER.md) for samples that leave the local CT. Restore support from the original blocks when both surfaces can be preserved exactly. Write two five-plane stacks and a mask to a new directory.

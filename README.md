@@ -2,6 +2,10 @@
 
 A point on a flattened image can fall on another sheet if you copy it to a different grid. Here you can find a documented patch, compare it with the original CT, edit it in VC3D and take the change back to the other grids.
 
+**[Start here · See two real edits without installing anything](TRY.md)**
+
+A gray edge pixel read **102** where two checks found **133**. [Run the 16 MB example](TRY.md#try-the-repair-on-your-computer), [check your own edit](TRY.md#use-your-own-edit) or [report a result or a problem](https://github.com/sailawaycomesail/papyrus-surface-transfer/issues/new?template=field-report.md).
+
 ## Did the edit push a depth sample past the edge of your CT?
 
 **[Download the offline viewer · 4.56 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.29.0/results/support/view.html)** · **[Try two saved edits · 15.91 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.29.0/results/support/PHerc0343P-rescue.zip)**

@@ -163,16 +163,27 @@ Each ZIP contains TIFXYZ directories, a manifest of source paths and checksums, 
 
 ## Install
 
-For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.25.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.25.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
+**[Inspect the two saved edits](TRY.md)** without installing anything. To run either example, [get the small starter](TRY.md#try-the-repair-on-your-computer) and follow its one-command instructions. It already contains the needed CT and scripts.
+
+For other fields and research workflows, use the [full v2.30.0 checkout](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.30.0). The full source and results occupy several gigabytes. Use an empty destination. The following commands assume Linux x86-64, Git and [uv](https://docs.astral.sh/uv/). The reference interpreter is CPython 3.14.4. The checks below require no GPU or scan credentials.
+
+```sh
+git clone --depth 1 --branch v2.30.0 https://github.com/sailawaycomesail/papyrus-surface-transfer.git
+cd papyrus-surface-transfer
+```
+
+Run the remaining commands from that checkout.
 
 ```sh
 uv venv --python 3.14 .venv
 uv pip install --python .venv/bin/python -r requirements.txt
 . .venv/bin/activate
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-python -m unittest discover -v
+python support_kit.py --verify
 python transfer.py list
 ```
+
+The kit check should show 535 and 16 samples outside the original crops, both falling to zero. If `support_kit.py` is missing, check the folder and release version. To run the longer regression suite, use `python -m unittest discover -v`. See [the support guide](SUPPORT_RENDER.md) to use another standard or compact field.
 
 ## Pick a workflow
 
