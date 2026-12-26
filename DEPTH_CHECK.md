@@ -1,6 +1,6 @@
 # Unwrap a strip from your own TIFXYZ
 
-**Already have a surface?** [Save the single Python file](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.31.0/depth_check.py) as `depth_check.py` and [use your own export](#use-your-own-export). No repository checkout, VC3D install or GPU is needed. The script runs locally. It never fetches CT or uploads your work.
+**Already have a surface?** [Save the single Python file](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.32.0/depth_check.py) as `depth_check.py` and [use your own export](#use-your-own-export). No repository checkout, VC3D install or GPU is needed. The script runs locally. It never fetches CT or uploads your work.
 
 **Want to see what it does first?** Look at the orange wedge at the upper right. This is a curved strip of PHerc0343P, sampled 23.4 voxels from an edited surface. Orange marks a gap in the crop. Extending the CT by three rows along Y reveals what was there.
 
@@ -10,9 +10,11 @@
 
 Both images use the same gray range, 67–148. In the three-layer stack, all **293,333** previously supported values stayed identical. The **574** new values came from the same scan. [Save the example report](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.31.0/results/depth/example.html) as HTML and open it locally to see the suggested crop and first missing position.
 
+**Using a Zarr volume?** [Read just the required local blocks](ZARR_STRIP.md) directly with the same script, including some compressed and sharded arrays. The [two-block example](ZARR_STRIP.md#run-the-two-block-example) includes all inputs and code in one ZIP.
+
 ## Try the real example
 
-Save the [script](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.31.0/depth_check.py) and [16 MB sample ZIP](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.29.0/results/support/PHerc0343P-rescue.zip) in the same folder. Leave the ZIP closed. With [uv](https://docs.astral.sh/uv/) installed, run this from that folder.
+Save the [script](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.32.0/depth_check.py) and [16 MB sample ZIP](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.29.0/results/support/PHerc0343P-rescue.zip) in the same folder. Leave the ZIP closed. With [uv](https://docs.astral.sh/uv/) installed, run this from that folder.
 
 ```sh
 uv run --python 3.14 depth_check.py --example-zip PHerc0343P-rescue.zip --output demo
@@ -66,8 +68,8 @@ This is a regular grid in surface parameters. It does **not** reproduce VC3D's d
 
 ### Input limits and provenance
 
-Use an ordinary `tifxyz` export with single-channel, top-left TIFFs. No affine, piece labels, pyramid conversion or anisotropy correction is applied. Export transformed or multi-piece projects into a compatible frame first. CT input can be a ZYX unsigned 8- or 16-bit NPY array, a grayscale multipage TIFF in increasing Z order, or a **complete, raw, unfiltered, C-order** local Zarr v2 array with full-sized edge chunks. Missing chunks stop the render. For compressed or v3 volumes, export a TIFF or NPY crop first.
+Use an ordinary `tifxyz` export with single-channel, top-left TIFFs. No affine, piece labels, pyramid conversion or anisotropy correction is applied. Export transformed or multi-piece projects into a compatible frame first. CT input can be a ZYX unsigned 8- or 16-bit NPY array, a grayscale multipage TIFF in increasing Z order, or a **complete, raw, unfiltered, C-order** local Zarr v2 array with full-sized edge chunks. Missing chunks stop the render. For compressed, sparse or v3 volumes, use [`--store` where supported](ZARR_STRIP.md#supported-storage) or export a TIFF or NPY crop first.
 
 Keep CT to 256 MiB or less, including padded raw chunks. Use at most 16,777,216 controls, 2,097,152 sampled positions and 16,777,216 depth samples per run. Use 1–128 subdivisions and 1–129 distinct offsets up to 10,000 voxels in magnitude. An output directory must be new and outside source folders.
 
-Script SHA-256 `c23465be3d52c911f485ce23b49fa37bb5178828f223f3e51924d9d97f7da2fe`. The pinned starter hash and data sources are in [the repair instructions](TRY.md). PHerc0343 and PHerc0343P scan and surface data from the Vesuvius Challenge and contributors, including PHerc0343P scan `20260304131111`. The maps, edited surface and resampled layers are derivatives under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). [Data credits](DATA.md) · [MIT software](LICENSE). OpenAI Codex agents developed the code, automated the examples and performed the tests.
+Script SHA-256 `629589df96948bee8987cc02bfd441d2f84a20060fe9d1058393144975198faa`. The pinned starter hash and data sources are in [the repair instructions](TRY.md). PHerc0343 and PHerc0343P scan and surface data from the Vesuvius Challenge and contributors, including PHerc0343P scan `20260304131111`. The maps, edited surface and resampled layers are derivatives under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). [Data credits](DATA.md) · [MIT software](LICENSE). OpenAI Codex agents developed the code, automated the examples and performed the tests.

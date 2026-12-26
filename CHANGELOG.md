@@ -1,5 +1,11 @@
 # Release history
 
+## [2.32.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.32.0) · 26 December 2026
+
+- [Read only the local CT blocks that a strip needs](ZARR_STRIP.md). Plan using an array header, render a local subset and check later reads against a trusted receipt. Missing blocks stop the render unless you request explicit masks.
+- A [3.76 MB example](ZARR_STRIP.md#run-the-two-block-example) includes a real surface, the original two CT blocks and a standalone script. The interactive comparison shows why zero fill can produce plausible gray pixels.
+- On a separate directed edit, stored controls needed 39 blocks while the dense strip needed 60. [Compare the two footprints](ZARR_STRIP.md#why-check-between-the-controls) and the earlier [crop-boundary result](DEPTH_CHECK.md).
+
 ## [2.31.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.31.0) · 26 December 2026
 
 - [Render a strip from an ordinary TIFXYZ export](DEPTH_CHECK.md) with a standalone Python file. Check a window against CT dimensions or Zarr metadata before obtaining a crop. Inspect the suggested bounds, signed layers, unavailable positions and an offline report.

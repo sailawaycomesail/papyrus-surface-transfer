@@ -28,7 +28,8 @@ MAX_POSITIONS = 2_097_152
 MAX_SAMPLES = 16_777_216
 MAX_CT = 256 * MIB
 COLORS = np.array(
-    [[221, 227, 235], [112, 85, 142], [22, 112, 100], [217, 78, 43]], dtype=np.uint8
+    [[221, 227, 235], [112, 85, 142], [22, 112, 100], [217, 78, 43], [35, 83, 183]],
+    dtype=np.uint8,
 )
 
 
@@ -45,12 +46,12 @@ def regular(path, limit):
     return path
 
 
-def metadata(path):
+def metadata(path, limit=MIB):
     def unique(pairs):
         need(len(dict(pairs)) == len(pairs), "Duplicate metadata key")
         return dict(pairs)
 
-    data = json.loads(regular(path, MIB).read_bytes(), object_pairs_hook=unique)
+    data = json.loads(regular(path, limit).read_bytes(), object_pairs_hook=unique)
     need(type(data) is dict, "Expected a JSON object")
     return data
 
@@ -208,6 +209,466 @@ def plan_shape(path):
     return triple(spec.get("shape"), 2)
 
 
+def v3_spec(meta):
+    """Recognize the level-zero PHerc0343 layout. No decoder needed for planning."""
+    why = "Expected a PHerc0343-style uint8 Zarr v3 array with 1024³ shards and fast q1 64³ vc-delta3d blocks"
+    need(type(meta) is dict, why)
+    shape = meta.get("shape")
+    need(
+        type(shape) is list
+        and len(shape) == 3
+        and all(type(v) is int and 2 <= v <= 100_000_000 for v in shape),
+        why,
+    )
+    need(
+        meta.get("dimension_names") in (None, ["z", "y", "x"], ["Z", "Y", "X"])
+        and meta.get("storage_transformers", []) == []
+        and isinstance(meta.get("attributes", {}), dict),
+        why,
+    )
+    # Compare JSON types too: booleans, fractions and integers are not interchangeable.
+    expected = {
+        "zarr_format": 3,
+        "node_type": "array",
+        "data_type": "uint8",
+        "fill_value": 0,
+        "chunk_grid": {"name": "regular", "configuration": {"chunk_shape": [1024] * 3}},
+        "chunk_key_encoding": {"name": "default", "configuration": {"separator": "/"}},
+    }
+    index_bytes = {"name": "bytes", "configuration": {"endian": "little"}}
+    cfg = {
+        "chunk_shape": [64] * 3,
+        "index_location": "end",
+        "index_codecs": [index_bytes, {"name": "crc32c"}],
+        "codecs": [
+            {"name": "bytes"},
+            {"name": "vc-delta3d", "configuration": {"predictor": "fast", "quant": 1}},
+        ],
+    }
+    expected["codecs"] = [{"name": "sharding_indexed", "configuration": cfg}]
+    supplied = json.dumps({k: meta.get(k) for k in expected}, sort_keys=True)
+    standard = json.dumps(expected, sort_keys=True)
+    cfg["codecs"][0] = index_bytes
+    need(supplied in (standard, json.dumps(expected, sort_keys=True)), why)
+    return tuple(shape), (64, 64, 64), np.dtype("uint8")
+
+
+def _v3_shard(folder, relative):
+    """Missing shard or ancestor means no stored data. Broken links are errors."""
+    import stat
+
+    path = folder
+    for name in relative.split("/"):
+        path = path / name
+        try:
+            mode = path.lstat().st_mode
+        except FileNotFoundError:
+            return None
+        need(not stat.S_ISLNK(mode), "Use direct shard paths without symlinks")
+        need(
+            stat.S_ISREG(mode) if path == folder / relative else stat.S_ISDIR(mode),
+            "Invalid shard file or parent directory",
+        )
+    return path
+
+
+def v3_read(folder, meta, keys):
+    """Read only requested inner blocks. None means no stored payload, never a zero array."""
+    import os
+
+    shape, block, dtype = v3_spec(meta)
+    folder = Path(folder).absolute()
+    need(
+        folder.is_dir() and not any(p.is_symlink() for p in (folder, *folder.parents)),
+        "Use a local level directory without symlinks",
+    )
+    groups = {}
+    for key in keys:
+        need(
+            isinstance(key, (tuple, list))
+            and len(key) == 3
+            and all(
+                isinstance(i, (int, np.integer))
+                and not isinstance(i, bool)
+                and 0 <= int(i) * 64 < n
+                for i, n in zip(key, shape)
+            ),
+            "Block outside array",
+        )
+        k = tuple(map(int, key))
+        groups.setdefault(tuple(i // 16 for i in k), set()).add(k)
+    need(
+        sum(map(len, groups.values())) <= 1024,
+        "Select at most 256 MiB of decoded v3 blocks",
+    )
+    records = []
+    chunks = {}
+    sentinel = (1 << 64) - 1
+    index_size = 16**3 * 16 + 4
+    for shard, wanted in sorted(groups.items()):
+        name = "c/" + "/".join(map(str, shard))
+
+        def record(kind, key=None, offset=None, data=None, *, path=name):
+            item = {
+                "kind": kind,
+                "path": path,
+                "offset": offset,
+                "length": len(data) if data is not None else 0,
+                "sha256": hashlib.sha256(data).hexdigest()
+                if data is not None
+                else None,
+            }
+            if key is not None:
+                item["chunk_zyx"] = list(key)
+            records.append(item)
+
+        try:
+            path = _v3_shard(folder, name)
+            if path is None:
+                for k in sorted(wanted):
+                    chunks[k] = None
+                    record("absent_shard", k)
+                continue
+            try:
+                import google_crc32c
+            except ImportError as exc:
+                raise ValueError(
+                    "For v3 shards install google-crc32c and vc-delta3d"
+                ) from exc
+            with path.open("rb", buffering=0) as f:
+                st = os.fstat(f.fileno())
+                start = st.st_size - index_size
+                need(start >= 0, "Truncated shard index")
+                f.seek(start)
+                data = f.read(index_size)
+                need(
+                    len(data) == index_size
+                    and google_crc32c.value(data[:-4])
+                    == int.from_bytes(data[-4:], "little"),
+                    "Bad shard index CRC32C",
+                )
+                record("index", offset=start, data=data)
+                spans = []
+                for pos, size in struct.iter_unpack("<QQ", data[:-4]):
+                    if pos == size == sentinel:
+                        continue
+                    need(
+                        0 < size <= 1_048_576 and pos + size <= start,
+                        "Invalid shard offset or length",
+                    )
+                    spans.append((pos, pos + size))
+                spans.sort()
+                need(
+                    all(a[1] <= b[0] for a, b in itertools.pairwise(spans)),
+                    "Overlapping shard entries",
+                )
+                for k in sorted(wanted):
+                    z, y, x = (i % 16 for i in k)
+                    pos, size = struct.unpack_from(
+                        "<QQ", data, 16 * (256 * z + 16 * y + x)
+                    )
+                    if pos == size == sentinel:
+                        chunks[k] = None
+                        record("absent_chunk", k)
+                        continue
+                    f.seek(pos)
+                    payload = f.read(size)
+                    # NCF1 starts with a little-endian header length and unsigned
+                    # varints for X, Y, Z. A 64³ block has three single-byte 64s.
+                    need(
+                        len(payload) == size
+                        and size >= 12
+                        and payload[:4] == b"NCF1"
+                        and payload[8:11] == bytes(block)
+                        and 3 <= int.from_bytes(payload[4:8], "little") < size - 8,
+                        "Expected a 64³ vc-delta3d NCF1 frame",
+                    )
+                    try:
+                        from vc_delta3d import Delta3D
+                    except ImportError as exc:
+                        raise ValueError(
+                            "For v3 shards install google-crc32c and vc-delta3d"
+                        ) from exc
+                    arr = np.empty(block, dtype=dtype)
+                    try:
+                        Delta3D().decode(payload, out=arr)
+                    except (ValueError, RuntimeError, OverflowError) as exc:
+                        raise ValueError("Failed to decode vc-delta3d block") from exc
+                    chunks[k] = arr
+                    record("payload", k, pos, payload)
+                final = os.fstat(f.fileno())
+                need(
+                    (st.st_size, st.st_mtime_ns) == (final.st_size, final.st_mtime_ns),
+                    "Shard changed during read",
+                )
+        except OSError as exc:
+            raise ValueError("Could not read local shard " + name) from exc
+    return chunks, records
+
+
+def v2_spec(meta):
+    """Read only scalar C-order chunks with an explicit, supported compressor."""
+    shape = triple(meta.get("shape"), 2)
+    chunk = triple(meta.get("chunks"), 1)
+    need(
+        meta.get("zarr_format") == 2
+        and meta.get("order") == "C"
+        and meta.get("dtype") in ("|u1", "<u2", ">u2")
+        and meta.get("dimension_separator", ".") in (".", "/")
+        and meta.get("filters") in (None, [])
+        and "compressor" in meta,
+        "Use a C-order uint8/uint16 Zarr v2 array without filters",
+    )
+    codec = meta["compressor"]
+    need(
+        codec is None
+        or (type(codec) is dict and codec.get("id") in ("zlib", "gzip", "blosc")),
+        "Unsupported Zarr v2 compression",
+    )
+    return tuple(shape), tuple(chunk), np.dtype(meta["dtype"])
+
+
+def v2_decode(raw, codec, size):
+    if codec is None:
+        need(len(raw) == size, "Wrong raw chunk size, including edge padding")
+        return raw
+    if codec["id"] in ("zlib", "gzip"):
+        try:
+            dec = zlib.decompressobj(31 if codec["id"] == "gzip" else 15)
+            decoded = dec.decompress(raw, size + 1)
+        except zlib.error as error:
+            raise ValueError("Damaged compressed chunk") from error
+        need(
+            len(decoded) == size
+            and dec.eof
+            and not dec.unused_data
+            and not dec.unconsumed_tail,
+            "Truncated, oversized or trailing compressed data",
+        )
+        return decoded
+    need(
+        len(raw) >= 16
+        and struct.unpack_from("<I", raw, 4)[0] == size
+        and struct.unpack_from("<I", raw, 12)[0] == len(raw),
+        "Invalid Blosc chunk header",
+    )
+    try:
+        from numcodecs import Blosc
+    except ImportError as error:
+        raise ValueError(
+            "Blosc needs numcodecs. Add --with numcodecs==0.18.0 before the script name in uv run"
+        ) from error
+    # Constrain the output length before invoking the decoder.
+    buf = np.empty(size, dtype=np.uint8)
+    try:
+        decoded = Blosc().decode(raw, out=buf)
+    except (RuntimeError, ValueError, TypeError) as error:
+        raise ValueError("Damaged Blosc chunk") from error
+    need(decoded is buf and decoded.nbytes == size, "Wrong Blosc output")
+    return buf
+
+
+def v2_read(folder, meta, keys):
+    _, chunk, dtype = v2_spec(meta)
+    sep = meta.get("dimension_separator", ".")
+    size = math.prod(chunk) * dtype.itemsize
+    blocks = {}
+    evidence = []
+    for key in keys:
+        name = sep.join(map(str, key))
+        path = folder / name
+        if sep == "/":
+            for parent in (path.parent.parent, path.parent):
+                need(
+                    not parent.is_symlink()
+                    and (not parent.exists() or parent.is_dir()),
+                    "Invalid chunk directory",
+                )
+        need(not path.is_symlink(), "A chunk must not be a symlink")
+        try:
+            path.stat()
+        except FileNotFoundError:
+            blocks[key] = None
+            continue
+        try:
+            initial = regular(path, size + MIB).stat()
+            with path.open("rb") as stream:
+                raw = stream.read(size + MIB + 1)
+            final = path.stat()
+            need(
+                (initial.st_size, initial.st_ino, initial.st_mtime_ns)
+                == (len(raw), final.st_ino, final.st_mtime_ns)
+                and final.st_size == initial.st_size,
+                "Chunk changed during the read",
+            )
+            data = v2_decode(raw, meta["compressor"], size)
+            blocks[key] = np.frombuffer(data, dtype=dtype).reshape(chunk)
+        except (ValueError, OSError) as error:
+            raise ValueError(f"Cannot use Zarr chunk {name}. {error}") from error
+        evidence.append(
+            {
+                "kind": "payload",
+                "path": name,
+                "chunk_zyx": list(key),
+                "offset": 0,
+                "length": len(raw),
+                "sha256": hashlib.sha256(raw).hexdigest(),
+            }
+        )
+    return blocks, evidence
+
+
+class LocalBlocks:
+    """Resolve the union of positive-weight CT neighbors, then load it once."""
+
+    def __init__(self, folder):
+        self.folder = Path(folder).absolute()
+        need(
+            not any(q.is_symlink() for q in (self.folder, *self.folder.parents))
+            and self.folder.is_dir(),
+            "Give the local level-zero array directory",
+        )
+        headers = [
+            self.folder / name
+            for name in (".zarray", "zarr.json")
+            if (self.folder / name).exists() or (self.folder / name).is_symlink()
+        ]
+        need(
+            len(headers) == 1,
+            "Select a single level-zero .zarray or zarr.json directory",
+        )
+        self.header = headers[0]
+        raw = regular(self.header, MIB).read_bytes()
+        self.meta = metadata(self.header)
+        self.digest = hashlib.sha256(raw).hexdigest()
+        self.check_header()
+        self.version = 2 if self.header.name == ".zarray" else 3
+        self.shape, self.chunk, self.dtype = (
+            v2_spec if self.version == 2 else v3_spec
+        )(self.meta)
+        self.brick = math.prod(self.chunk) * self.dtype.itemsize
+        need(self.brick <= 64 * MIB, "One block exceeds 64 MiB")
+        self.count = tuple(
+            (i + j - 1) // j for i, j in zip(self.shape, self.chunk, strict=True)
+        )
+        need(
+            math.prod(self.count) < 2**63 - 1,
+            "Too many logical blocks for 64-bit indexing",
+        )
+        self.keys = set()
+
+    def check_header(self):
+        need(
+            hashlib.sha256(regular(self.header, MIB).read_bytes()).hexdigest()
+            == self.digest,
+            "Volume header changed during the run",
+        )
+
+    def key_id(self, indices):
+        return np.ravel_multi_index((indices // self.chunk).T, self.count)
+
+    def include(self, points):
+        xyz = points[:, ::-1]
+        low = np.floor(xyz).astype(np.int64)
+        high = np.ceil(xyz).astype(np.int64)
+        # Floor and ceil coincide at an integer, including an exact high face.
+        crossed = low // self.chunk != high // self.chunk
+        for corner in itertools.product(range(2), repeat=3):
+            if any(corner):
+                use = np.all(crossed | ~np.asarray(corner, dtype=bool), axis=1)
+                if not np.any(use):
+                    continue
+                ids = self.key_id(np.where(corner, high[use], low[use]))
+            else:
+                ids = self.key_id(low)
+            self.keys.update(np.unique(ids).tolist())
+            need(
+                len(self.keys) <= 32768,
+                "Too many blocks. Use a smaller window or fewer offsets",
+            )
+
+    def load(self, keys_only, allow_missing, verify_against):
+        self.ids = np.asarray(sorted(self.keys), dtype=np.int64)
+        keys = [
+            tuple(map(int, t))
+            for t in zip(*np.unravel_index(self.ids, self.count), strict=True)
+        ]
+        record = {
+            "zarr_format": self.version,
+            "shape_zyx": list(self.shape),
+            "chunk_shape_zyx": list(self.chunk),
+            "header_sha256": self.digest,
+            "required_zyx": [list(v) for v in keys],
+            "requested_decoded_bytes": len(keys) * self.brick,
+            "header_only": keys_only,
+        }
+        if keys_only:
+            self.check_header()
+            return record
+        need(
+            len(keys) * self.brick <= MAX_CT,
+            "Requested blocks exceed 256 MiB decoded. Reduce --window or offsets, or use --keys-only",
+        )
+        blocks, evidence = (v2_read if self.version == 2 else v3_read)(
+            self.folder, self.meta, keys
+        )
+        self.check_header()
+        absent = [list(k) for k in keys if blocks[k] is None]
+        if absent and not allow_missing:
+            raise ValueError(
+                f"Missing {len(absent)} of {len(keys)} required blocks. First ZYX {absent[0]}. Restore the data or explicitly pass --allow-missing for a masked partial result"
+            )
+        self.good = np.asarray([blocks[k] is not None for k in keys], dtype=bool)
+        self.data = np.zeros((len(keys), *self.chunk), dtype=self.dtype)
+        digests = {}
+        for i, key in enumerate(keys):
+            block = blocks.pop(key)
+            if block is not None:
+                self.data[i] = block
+                digests["/".join(map(str, key))] = hashlib.sha256(
+                    self.data[i].tobytes()
+                ).hexdigest()
+        if verify_against is not None:
+            previous = metadata(Path(verify_against), 32 * MIB)
+            need(
+                previous.get("header_sha256") == self.digest
+                and previous.get("required_zyx") == record["required_zyx"]
+                and previous.get("decoded_sha256") == digests
+                and previous.get("missing_zyx") == absent,
+                "Block content, required keys, availability or header differ from the supplied reference",
+            )
+        record.update(
+            missing_zyx=absent,
+            decoded_sha256=digests,
+            reads=evidence,
+            bytes_read=sum(i["length"] or 0 for i in evidence),
+            reference_checked=verify_against is not None,
+        )
+        return record
+
+    def sample(self, points):
+        # Use the same corner order as the contiguous-volume implementation.
+        zyx = points[:, ::-1]
+        low = np.floor(zyx).astype(np.int64)
+        high = np.ceil(zyx).astype(np.int64)
+        frac = zyx - low
+        result = np.zeros(len(points))
+        complete = np.ones(len(points), dtype=bool)
+        for corner in itertools.product(range(2), repeat=3):
+            pos = np.where(corner, high, low)
+            ids = self.key_id(pos)
+            slot = np.searchsorted(self.ids, ids)
+            need(
+                np.all(slot < len(self.ids)) and np.array_equal(self.ids[slot], ids),
+                "Unexpected interpolation address",
+            )
+            complete &= self.good[slot]
+            weight = np.prod(np.where(corner, frac, 1 - frac), axis=1)
+            result += weight * self.data[(slot, *(pos % self.chunk).T)]
+        result[~complete] = np.nan
+        return result.astype(np.float32)
+
+
 def raw_zarr(folder):
     spec, shape, chunk = zarr_info(folder / ".zarray")
     need(
@@ -351,6 +812,10 @@ def run(
     shape_zyx=None,
     origin_xyz=(0, 0, 0),
     zarray=None,
+    store=None,
+    keys_only=False,
+    allow_missing=False,
+    verify_against=None,
     _example=False,
 ):
     """Plan a crop or unwrap local CT. Output must be a new directory."""
@@ -361,7 +826,7 @@ def run(
         "Use a new output directory with an existing parent",
     )
     need(
-        sum(i is not None for i in [ct, shape_zyx, zarray]) == 1,
+        sum(i is not None for i in [ct, shape_zyx, zarray, store]) == 1,
         "Specify one CT source or shape",
     )
     need(
@@ -376,7 +841,21 @@ def run(
     offsets = list(map(float, offsets))
     need(len(set(offsets)) == len(offsets), "Duplicate offsets")
     origin = np.array(triple(origin_xyz, -100_000_000))
+    need(
+        store is not None
+        or not (keys_only or allow_missing or verify_against is not None),
+        "Block options require --store",
+    )
+    need(
+        not keys_only or (not allow_missing and verify_against is None),
+        "A keys-only plan cannot test local availability",
+    )
     volume = None
+    source = None
+    chunks = None
+    if store is not None:
+        source = LocalBlocks(store)
+        shape_zyx = source.shape
     if ct is not None:
         volume = read_ct(ct)
         shape_zyx = volume.shape
@@ -403,7 +882,8 @@ def run(
     checked = int(valid.sum())
     need(checked > 0, "No usable normals in selected grid")
     state = np.empty((len(offsets), h, w), np.uint8)
-    stack = None if volume is None else np.full(state.shape, np.nan, np.float32)
+    render = volume is not None or (source is not None and not keys_only)
+    stack = np.full(state.shape, np.nan, np.float32) if render else None
     layers = []
     low = np.full(3, np.inf)
     high = -low
@@ -418,6 +898,11 @@ def run(
         layers.append(
             {"offset": depth, "checked": checked, "outside": count, "first_rc": rc}
         )
+        if source is not None:
+            indices = np.flatnonzero(inside.ravel())
+            for start in range(0, len(indices), 65536):
+                ids = indices[start : start + 65536]
+                source.include(where.reshape(-1, 3)[ids] - origin)
         if volume is not None:
             # Limit temporary allocations on wide grids.
             indices = np.flatnonzero(inside.ravel())
@@ -426,6 +911,21 @@ def run(
                 stack[k].flat[ids] = sample_ct(
                     volume, where.reshape(-1, 3)[ids] - origin
                 )
+    if source is not None:
+        chunks = source.load(keys_only, allow_missing, verify_against)
+        if render:
+            for k, depth in enumerate(offsets):
+                # Recompute coordinates so only one plane of positions is resident.
+                indices = np.flatnonzero((state[k] == 2).ravel())
+                for start in range(0, len(indices), 65536):
+                    ids = indices[start : start + 65536]
+                    points = (
+                        p.reshape(-1, 3)[ids] + depth * n.reshape(-1, 3)[ids] - origin
+                    )
+                    values = source.sample(points)
+                    stack[k].flat[ids] = values
+                    state[k].flat[ids[~np.isfinite(values)]] = 4
+                layers[k]["unavailable"] = int((state[k] == 4).sum())
     low = low.astype(np.int64)
     high = high.astype(np.int64)
     overview = state.max(0)
@@ -434,7 +934,7 @@ def run(
         "missing": int((~present).sum()),
         "no_normal": int((present & ~valid).sum()),
         "checked": checked,
-        "outside_any": int((overview == 3).sum()),
+        "outside_any": int((state == 3).any(0).sum()),
     }
     report = {
         "grid_yx": [h, w],
@@ -450,16 +950,30 @@ def run(
         "grow_high_xyz": np.maximum(0, high - (origin + shape)).tolist(),
         "padding": 0,
         "units": "voxels",
-        "rendered": volume is not None,
+        "rendered": render,
         "status_codes": {"missing": 0, "no_normal": 1, "inside": 2, "outside": 3},
     }
+    if chunks is not None:
+        report["status_codes"]["unavailable"] = 4
+        report["store"] = {
+            "version": source.version,
+            "keys_only": keys_only,
+            "required": len(chunks["required_zyx"]),
+            "unavailable_any": int((overview == 4).sum()) if render else None,
+            "unavailable_samples": int((state == 4).sum()) if render else None,
+            "outside_only": int((overview == 3).sum()),
+            "missing_zyx": chunks.get("missing_zyx"),
+            "bytes_read": chunks.get("bytes_read"),
+            "decoded_bytes": chunks["requested_decoded_bytes"],
+            "reference_checked": chunks.get("reference_checked", False),
+        }
     image = rgb_png(COLORS[overview])
     preview = None
     if stack is not None and np.isfinite(stack).any():
         # Prefer the affected layer. Keep the final depth across both demo passes.
         k = max(
             (i for i in range(len(layers)) if np.isfinite(stack[i]).any()),
-            key=lambda i: (layers[i]["outside"], i),
+            key=lambda i: (layers[i].get("unavailable", 0), layers[i]["outside"], i),
         )
         ok = state[k] == 2
         values = stack[k][ok].astype(np.float64)
@@ -485,7 +999,7 @@ def run(
     page = html_report(report, image, preview)
     # Never add output to a source directory, even by an alias.
     dest = output.resolve()
-    for base in (surface, ct, zarray):
+    for base in (surface, ct, zarray, store):
         if base is None:
             continue
         src = Path(base).resolve()
@@ -507,6 +1021,11 @@ def run(
         write_stack(output / "valid.tif", (state == 2).astype(np.uint8))
     (output / "report.html").write_text(page, encoding="utf-8")
     names = ["report.html", "grid.png", "status.tif"]
+    if chunks is not None:
+        (output / "chunks.json").write_text(
+            json.dumps(chunks, indent=2, allow_nan=False) + "\n", encoding="utf-8"
+        )
+        names.append("chunks.json")
     if stack is not None:
         names.extend(["depth.tif", "valid.tif"])
     if preview is not None:
@@ -729,6 +1248,50 @@ def html_report(report: dict, grid_png: bytes, preview_png: bytes | None = None)
 {true_size}<div id="photo" tabindex="0"><img src="data:image/png;base64,{pixels}" alt="Rectified CT at offset {label} voxels."></div>
 <figcaption>Layer {idx + 1} of {len(layers)}. Gray shows valid samples. Orange marks positions outside the crop on this layer. Other colors follow the map.</figcaption>
 <p class="note">The display stretches gray from {contrast}. The TIFF retains the original CT units.</p></figure>"""
+    extra = ""
+    if "store" in report:
+        st = report["store"]
+        want = int(st["required"])
+        unavailable = int(st["unavailable_any"] or 0)
+        out_only = int(st["outside_only"])
+        if st["keys_only"]:
+            files = "<b>Header only</b> &nbsp; No block data or local availability checked. Remove <code>--keys-only</code> to read the CT."
+            headline = f"{count(want)} required blocks"
+            body = f"Together they would decode to {count(st['decoded_bytes'])} bytes. This is not a download estimate."
+        else:
+            missing = st["missing_zyx"]
+            headline = (
+                f"{count(want - len(missing))} of {count(want)} required blocks present"
+            )
+            body = f"Read {count(st['bytes_read'])} bytes of payloads and indexes from local storage."
+            if st["reference_checked"]:
+                body += " Decoded blocks and header matched the supplied reference."
+            if unavailable:
+                title = f"{count(st['unavailable_samples'])} samples lack stored CT"
+                detail = f"Missing blocks affect {count(unavailable)} of {count(n)} checked positions. Separately, {count(outside)} positions extend outside the array."
+                action = "Check the missing blocks before interpreting the strip."
+                advice = "Only stored values contribute. Blue marks unavailable data, which may be intentionally sparse. Obtain the missing blocks if they exist and rerun into a new folder."
+                if growth:
+                    advice += " Also check the crop bounds below."
+                legend = "".join(
+                    f'<li><i style="background:{color}"></i>{label}<b>{count(num)}</b></li>'
+                    for color, label, num in (
+                        ("#2353B7", "Unavailable at any offset", unavailable),
+                        ("#D94E2B", "Outside only", out_only),
+                        ("#167064", "Supported throughout", n - unavailable - out_only),
+                        ("#DDE3EB", "Missing geometry", v["missing"]),
+                        ("#70558E", "No normal", v["no_normal"]),
+                    )
+                )
+                body += (
+                    " First missing block in ZYX order <b>"
+                    + xyz(missing[0])
+                    + "</b>. Blue takes priority over orange on the combined map."
+                )
+                body += "<br>Missing samples by offset &nbsp; " + " · ".join(
+                    f"{offset(i['offset'])} ({count(i['unavailable'])})" for i in layers
+                )
+        extra = f'<section class="box"><h2>{headline}</h2><p>{body}</p><p>See <code>chunks.json</code> for the exact ZYX list. The table below counts geometric bounds only.</p></section>'
     css = """
 :root{color-scheme:light;--ink:#132f33;--soft:#415c61;--green:#086356;--line:#cbd8d4;--hot:#a13619}
 *{box-sizing:border-box}
@@ -796,8 +1359,8 @@ dl{font-size:14px}h2{font-size:18px}h3{font-size:17px}
 <title>CT depth check · TIFXYZ</title><style>{css}</style></head><body><main>
 <header><span>TIFXYZ &nbsp; / &nbsp; CT depth check</span><a href="#offsets">By offset ↓</a></header>
 <h1>{title}</h1><p>{detail}</p><p>{mode}</p>
-<section class="call{" warn" if growth else ""}"><h3>{action}</h3><p>{advice}</p></section>
-<div class="cols{" pair" if photo else ""}">
+<section class="call{" warn" if growth or report.get("store", {}).get("unavailable_any") else ""}"><h3>{action}</h3><p>{advice}</p></section>
+{extra}<div class="cols{" pair" if photo else ""}">
 {photo}<figure><div class="bar"><h2>Sample grid</h2><span>{count(rows)} × {count(cols)}</span></div>
 {zoom}<div id="map" tabindex="0"><img src="data:image/png;base64,{image}" alt="Grid by position. {count(outside)} outside at one or more offsets."></div>
 <figcaption>Row 0, column 0 is at the top left. {note}</figcaption><ul>{legend}</ul></figure>
@@ -854,6 +1417,26 @@ def main():
         type=Path,
         help="render from local ZYX NPY, grayscale TIFF stack or raw v2 Zarr crop",
     )
+    group.add_argument(
+        "--store",
+        type=Path,
+        help="selectively render from a local ZYX Zarr array, no network or implicit fill",
+    )
+    parser.add_argument(
+        "--keys-only",
+        action="store_true",
+        help="with --store, list required ZYX blocks from the header alone",
+    )
+    parser.add_argument(
+        "--allow-missing",
+        action="store_true",
+        help="with --store, mask absent blocks with NaN and status 4",
+    )
+    parser.add_argument(
+        "--verify-against",
+        type=Path,
+        help="with --store, compare requested keys, header and decoded data to trusted chunks.json",
+    )
     parser.add_argument(
         "--origin-xyz",
         nargs=3,
@@ -891,7 +1474,10 @@ def main():
                 and args.offsets == [-6, 0, 6]
                 and args.subdivide == 1
                 and not args.window
-                and args.origin_xyz == [0, 0, 0],
+                and args.origin_xyz == [0, 0, 0]
+                and not args.keys_only
+                and not args.allow_missing
+                and args.verify_against is None,
                 "The example uses a fixed surface, grid and offsets",
             )
             result = demo(example, args.output)
@@ -915,8 +1501,17 @@ def main():
     ) as e:
         parser.error(str(e))
     v = report["vertices"]
+    if "store" in report:
+        st = report["store"]
+        print(f"{st['required']} required blocks. See chunks.json for ZYX indices.")
+        if st["keys_only"]:
+            print("Header only. Local availability was not checked.")
+        else:
+            print(
+                f"{len(st['missing_zyx'])} absent blocks. {st['unavailable_samples']} unavailable samples."
+            )
     print(
-        f"{v['outside_any']} of {v['checked']} checked positions lack full CT support at one or more offsets."
+        f"{v['outside_any']} of {v['checked']} checked positions extend outside the volume at one or more offsets."
     )
     print(
         f"{v['missing']} missing positions and {v['no_normal']} undefined normals skipped."
