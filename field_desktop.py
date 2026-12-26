@@ -236,7 +236,7 @@ def _prepare(source, workspace):
         for name in ("x.tif", "y.tif", "z.tif", "meta.json"):
             _copy_file(directory / name, case / folder / name)
     spec, _, _, controls = load_field(case)
-    require(re.fullmatch(r"PHerc[0-9]+B?", spec["sample"]), "Invalid sample")
+    require(re.fullmatch(r"PHerc(?:[0-9]+B?|0343P)", spec["sample"]), "Invalid sample")
     for name in ("surface", "volume"):
         require(
             re.fullmatch(r"[a-zA-Z0-9_.-]{1,192}", spec[name]), "Unexpected identifier"

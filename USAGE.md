@@ -1,5 +1,9 @@
 # Transfer and inspect a surface
 
+## Edit a small field in either acquisition
+
+Save [the stroke viewer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.24.0/results/fine_field/edit.html) for a quick comparison. The [standalone kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.24.0/results/fine_field/PHerc0343P-fine.zip) includes the projects, CT, example strokes, geometry and command dependencies. Follow [the short instructions](FINE_QUICK.md) inside the ZIP or use the [checkout commands](FINE_FIELD.md). For a separate mesh, [compare all 105 measured cells](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.24.0/results/fine_compare/review.html) and [check the sampling controls](FINE_COMPARE.md).
+
 ## Follow an address across mesh versions
 
 Use the [small standalone viewer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.23.0/results/atlas/locations.html) to start from a documented location. The [lookup guide](LANDMARKS.md) gives command examples including refusals. [Open a larger scroll or fragment](ATLAS.md) to explore other cells and paired native sections. All three pages can be opened locally without installing this package.
@@ -109,7 +113,7 @@ Each ZIP contains TIFXYZ directories, a manifest of source paths and checksums, 
 
 ## Install
 
-For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.11.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.11.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
+For offline use, clone the [versioned release](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.24.0) or unpack its [source ZIP](https://github.com/sailawaycomesail/papyrus-surface-transfer/archive/refs/tags/v2.24.0.zip). Run the commands from the project root. Tested on Linux x86-64 with CPython 3.14.4. No GPU or scan credentials are required.
 
 ```sh
 uv venv --python 3.14 .venv

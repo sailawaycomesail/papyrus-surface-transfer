@@ -1,12 +1,25 @@
-# Reuse a surface tracing on another CT reconstruction
+# Carry a papyrus surface edit across CT reconstructions
 
-A point on a flattened image can land on a different sheet if you copy its coordinates into another grid. This project helps you **find the original patch, inspect its placement in CT and return a VC3D edit to both reconstructions**.
+A point on a flattened image can fall on another sheet if you copy it to a different grid. Here you can find a documented patch, compare it with the original CT, edit it in VC3D and take the change back to the other grids.
 
-[Save the location viewer · 3.91 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.23.0/results/atlas/locations.html) · [Browse two larger surfaces](ATLAS.md) · [Try VC3D offline](LOCAL_DEMO.md) · [Get the grids](LOCAL_GRIDS.md) · [Browse 94 earlier starters](STARTERS.md)
+**[See a stroke · 4.45 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.24.0/results/fine_field/edit.html)** · **[Get the editable kit · 34.72 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.24.0/results/fine_field/PHerc0343P-fine.zip)** · [Run without a checkout](FINE_QUICK.md) · [Find a PHerc. 343 location](LANDMARKS.md)
+
+## Follow one correction through three volumes
+
+Save the brush viewer and open it locally. Choose **December · profile**, then **Largest change**. Tap a surface pixel to see the same XY position in a CT section. Switch to **Fine scan** for a second stroke made on the finer acquisition.
+
+![One four-by-four-cell patch of PHerc0343P and the corresponding native sections, shown in historical, December and 2.215 micrometre volumes](results/fine_field/three.png)
+
+These are three views of one patch on the separate **PHerc0343P fragment**. The historical and December volumes share a scan. The third comes from a finer acquisition. The green line marks where each unedited surface crosses its own XY plane.
+
+The kit includes three small editable projects and three saved test strokes. [Return a fine edit](FINE_FIELD.md) or [start in December](FINE_RETURN.md). All 12 resulting grid exports opened in stock VC3D on matching CT subsets in full-volume coordinates and kept their coordinates after reopening. The fine stroke moved 25 controls. Its largest round-trip error was **0.000691 fine voxel**. This tests coordinate transport. The edits have no expert assessment.
+
+[Review a different mesh · 7.1 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.24.0/results/fine_compare/review.html) to see when alignment helps. At the surface, the local correction agreed more closely with fine CT than affine at **60 of 96** follow-up cells. The median paired correlation gain was small (+.00374). The [nine-cell pilot](FINE_COMPARE.md) was nearly tied. At other depths [the winner often changed](FINE_SENSITIVITY.md). The coarse images were familiar. Within each comparison, the coarse and fine placements share a historical trace. These checks cannot establish sheet identity or ink.
+
 
 ## Find a documented location on PHerc. 343
 
-Open the saved HTML file locally. Select **box 1** and tap a colored line in the lower image. The viewer marks the corresponding point on the surface above and gives its XYZ. Try **box 6** to see an interior check fail, then **box 16** to see where the clipped grid ends.
+[Save the location viewer · 3.91 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.23.0/results/atlas/locations.html) and open it locally. Select **box 1** and tap a colored line in the lower image. The viewer marks the corresponding point on the surface above and gives its XYZ. Try **box 6** to see an interior check fail, then **box 16** to see where the clipped grid ends.
 
 ![Historical CT surface with mapped locations, sampled failures and representative section centers](results/atlas/locations.png)
 

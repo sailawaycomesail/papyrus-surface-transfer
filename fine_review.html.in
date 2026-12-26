@@ -1,0 +1,161 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Comparing three CT reconstructions of PHerc0343P</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#1b2a2a;background:#faf9f5;font:16px/1.46 system-ui,sans-serif}main{max-width:1190px;margin:auto;padding:24px 28px}h1,h2,p{margin:0}h1{font:normal clamp(28px,3.2vw,46px)/1.12 Georgia,serif;letter-spacing:-.035em;margin:8px 0 13px}h2{font-size:17px;line-height:1.4}p{max-width:87ch}small,.muted{color:#52625d;font-size:14px}.eyebrow{text-transform:uppercase;font-size:12px;font-weight:700;letter-spacing:.11em;color:#32605a}.layout{margin:17px 0;display:grid;grid-template-columns:310px 1fr;gap:28px}.bar{display:flex;align-items:center;flex-flow:row wrap;gap:6px;margin:10px 0}button,select{color:inherit;background:white;border:1px solid #acb8b2;font:inherit;font-size:14px;border-radius:5px;padding:7px 9px;min-height:38px;cursor:pointer;max-width:100%}button:hover{border-color:#137460}button:focus-visible,select:focus-visible{outline:3px solid #7766aa}button[aria-pressed=true]{color:white;background:#1a4342;border-color:#1a4342}strong,.measure{font-variant-numeric:tabular-nums}.measure{font-size:25px;font-weight:620;letter-spacing:-.03em}.scoreline{margin:6px 0 12px;padding-bottom:12px;border-bottom:1px solid #d5dcd6}.matrix{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;margin:11px 0}.tile{padding:0;min-height:0;height:26px;width:100%;border:none;border-radius:3px;font-size:14px;font-weight:580;line-height:1}.tile.current{outline:2px solid #1b2a2a;outline-offset:1px}.key{display:inline-block;width:11px;height:11px;border-radius:2px}.warm{background:#f5bb91}.cool{background:#86ccc2}.mild{background:#e4e8e4}.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px 12px;margin:10px 0}.cards article{min-width:0}.cards canvas{image-rendering:pixelated;display:block;width:100%;aspect-ratio:1;background:#363839;border-radius:3px}.cards h2{margin:5px 0 1px;font-size:15px}.cards small{display:block;font-size:13px}.value{font-variant-numeric:tabular-nums;font-size:14px}.tape{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px}.tape strong{font-size:18px}.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.wide{padding:12px 0;border-top:1px solid #d5dcd6}aside>*{margin-bottom:10px}aside{min-width:0}label{display:block;font-size:13px;font-weight:620;color:#425852}label select{display:block;margin-top:4px;width:100%;font-weight:400}.n{min-width:0}.low{color:#963d09}.high{color:#006b5d}footer{font-size:13px;color:#465752}summary{cursor:pointer;font-weight:650}details{margin:12px 0}details p{margin:8px 0}#side{font-size:13px}.caption{padding:9px 12px;background:#edf0e9;border-left:3px solid #6d877c}#scores{font-size:15px}#depths button{min-width:37px}
+@media(max-width:940px){main{padding:18px}.layout{grid-template-columns:266px 1fr;gap:20px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{height:24px}}@media(max-width:670px){main{padding:14px}.layout{grid-template-columns:1fr;gap:10px;margin-top:12px}.matrix{max-width:460px}.tile{height:25px}aside>*{margin-bottom:6px}#sites{margin-bottom:0}.muted{font-size:13px}.bar{margin:6px 0}.cards{gap:10px}.cards h2{font-size:14px}.cards small{font-size:12px}.scoreline{margin-bottom:7px;padding-bottom:7px}.measure{font-size:22px}h1{font-size:30px}button,select{font-size:14px}}
+a{color:#17675e}aside{display:flex;flex-direction:column;gap:12px}aside>*{margin:0}.topline .scoreline{margin:10px 0 0}.matrix{margin-bottom:8px}.bar.extremes{margin:0}.readout{display:flex;gap:8px;align-items:center;justify-content:space-between;border-top:1px solid #d5dcd6;padding:10px 0;font-size:14px;color:#355550}.readout button{min-height:32px;padding:4px 9px}.frame{position:relative;cursor:crosshair}.frame:focus-visible{outline:3px solid #7766aa;outline-offset:3px}.pin{position:absolute;width:5%;height:5%;box-shadow:0 0 0 1px #182120,0 0 0 2.5px #ffdd66;pointer-events:none}.byte{font-weight:600;color:#20433b;font-size:13px;font-variant-numeric:tabular-nums}#primary{max-width:none}.scrollTable{overflow:auto}table{border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}th,td{border-bottom:1px solid #d5dcd6;padding:6px 16px 6px 0;text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}tbody th{font-weight:500}code{display:block;color:#184d4b;background:#ebf0ea;overflow-wrap:anywhere;padding:8px;font-size:13px}
+@media(max-width:670px){aside{display:contents}.atlas{order:3}.topline{order:-3}#nav{order:-2}.extremes{order:-1}.layout{gap:7px}.topline .scoreline{display:grid;grid-template-columns:auto 1fr;gap:0 9px;align-items:center;margin-top:6px;padding:0 0 5px}.topline .measure{grid-row:1/3}.topline #wins{font-size:13px}.topline .muted{font-size:12px}.caption{font-size:14px}h1{font-size:28px}h1+p{font-size:14px}.tape{gap:3px}.tape strong{font-size:16px}.wide{padding-top:9px}.cards{margin-top:6px}#side{margin-bottom:10px}.eyebrow{font-size:10px}#sites{flex:1}}
+</style>
+<main>
+<div class="eyebrow">PHerc0343P · Segment 20250904233748 · Cross-scan comparison</div>
+<h1>Does the alignment hold in a finer scan?</h1>
+<p>Compare two reconstructions of one scan with a separate 2.215 µm scan. Higher correlation means more similar images. Both scans use the same underlying mesh, so this cannot confirm which papyrus layer is correct.</p>
+<div class="layout"><aside><div class="topline">
+<label>Sample<select id="sample"><option value="0">96 spatially distributed cells</option><option value="1">9 reviewed areas · pilot</option></select></label>
+<div class="scoreline"><span class="muted" id="metric"></span><div class="measure" id="overall"></div><div id="wins"></div></div>
+</div><div class="atlas"><h2>Choose a cell</h2>
+<div id="key" class="muted"><span class="key warm"></span> Affine − &nbsp; <span class="key cool"></span> Profile + &nbsp; <span class="key mild"></span> Within ±0.01</div>
+<div class="matrix" id="matrix"></div>
+<p class="muted" id="side"></p></div><div class="row" id="nav"><button id="prev" aria-label="Previous cell">←</button><select aria-label="Cell" id="sites"></select><button id="next" aria-label="Next cell">→</button></div>
+<div class="bar extremes"><button id="loss">Largest loss</button><button id="gain">Largest gain</button></div>
+</aside><section class="n">
+<div class="tape wide"><strong id="focus"></strong><span id="diff" aria-live="polite"></span></div>
+<div class="row"><span class="muted">Depth</span><div class="bar" id="depths"></div><span class="muted" id="physical"></span></div>
+<div class="row"><span class="muted">Reference</span><button id="sm">Smoothed</button><button id="raw">Raw</button><button id="gainToggle">Contrast</button></div>
+<div class="cards" id="cards"></div>
+<div class="readout"><span id="readout" aria-live="polite">Select any image to compare a sample across all eight panels.</span><button id="clear" hidden>Clear</button></div>
+<p class="muted" id="scores"></p>
+</section></div>
+<p class="caption" id="primary"></p>
+<details id="controls"><summary>Placement controls at surface depth</summary>
+<p id="controlLead"></p>
+<div class="scrollTable" tabindex="0"><table><thead><tr><th scope="col">Fine offset</th><th scope="col">Affine</th><th scope="col">Profile</th><th scope="col">Historical</th><th scope="col">Same XYZ</th><th scope="col">Z shift</th></tr></thead><tbody id="controlRows"></tbody></table></div>
+<p>Depth shifts move the fine sample along its normal by ±51.84 µm, using the whole 20 × 20 cell. For lateral shifts the comparison uses the central 12 × 12 coarse samples and moves the fine window by four samples without wrapping. These checks show sensitivity to position.</p>
+<p>Run the selected cell from a complete checkout, using a populated CT cache. See FINE_COMPARE.md for initial download and verification.</p><code id="command"></code></details>
+<details><summary>How to read the images and controls</summary>
+<p>The primary comparison uses smoothed fine CT and zero depth. Each panel score is a Pearson correlation over 400 unrounded samples. We subtract the affine score from the profile score for each cell, then take the median. A positive sign favors profile. The ±0.01 color band is descriptive. The symbols show the direction even for a small difference.</p>
+<p>Depth is in 8.64 µm voxels along each mesh normal. The fine scan uses corresponding physical offsets. The 80 × 80 detail is a separate display of native fine CT sampled directly at 6,400 positions per cell. The scores and all other panels use 20 × 20 samples. An outline on the detail panel covers the four-by-four set of finer samples in the selected footprint. The labels show rounded bytes before contrast adjustment. Fine smoothing approximates the width of a coarse voxel with a three-dimensional Gaussian. The raw option omits this smoothing. The 80 × 80 display rounds to seven decimal places before rounding to the nearest even byte on a tie. All panels display rounded intensities with one shared contrast setting.</p>
+<p>The 96 sites come from equal-count spatial groups ordered approximately top to bottom and left to right. Their centers are separated from the registration review patches. The new fine CT chunks do not overlap the pilot. The pilot uses one complete cell near each of nine accepted patch centers. Both use the same historical mesh transformed to the fine scan. The older surfaces, fitted corrections and coarse images were already known. No ink or reading was evaluated.</p></details>
+<footer class="wide">CT and meshes © Vesuvius Challenge contributors · <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="noreferrer">CC BY-NC 4.0</a> · PHerc0343P, volumes 20250521134555, 20261223151716 and 20260304131111. OpenAI Codex sampled the CT, compared the placements and built this review. See DATA.md for credits. The review works offline.</footer>
+</main>
+<script>
+"use strict";
+const DATA=%%DATA%%;
+const by=id=>document.getElementById(id), depth=[-6,-3,0,3,6], keys=["detail","blurred","affine","profile","raw","source","identity","axial"];
+const titles=["Fine detail","Smoothed fine","Affine","Local profile","Raw fine","Historical","Unchanged XYZ","Z shift"];
+let group=0,idx=0,layer=2,ref="blurred",contrast=false,pointer=null;
+function n(x){return x===null?"unscored":x.toFixed(4)}
+function sign(x){return x===null?"unscored":(x>0?"+":x<0?"−":"")+Math.abs(x).toFixed(5)}
+function sk(){return "depth_"+(depth[layer]>0?"+":"")+depth[layer]}
+function put(k,v){by(k).textContent=v}
+function mark(el,y){el.setAttribute("aria-pressed",String(y))}
+function current(){return DATA[group]}
+function move(j){idx=(j+current().rows.length)%current().rows.length;pointer=null;draw()}
+function button(h,label,click){
+ const b=document.createElement("button");b.textContent=label;b.onclick=click;by(h).appendChild(b);return b
+}
+const depthbuttons=depth.map((x,i)=>button("depths",(x>0?"+":"")+x,()=>{layer=i;draw()}));
+for(const d of DATA)for(const o of Object.values(d.images)){o.values=Uint8Array.from(atob(o.pixels),x=>x.charCodeAt(0));delete o.pixels}
+keys.forEach((k,i)=>{
+ const a=document.createElement("article");
+ a.innerHTML='<div class="frame" tabindex="0" role="button" aria-label="Choose a sample on '+titles[i]+'. Use arrow keys to move."><canvas id="pic'+i+'" role="img" aria-label="'+titles[i]+'"></canvas><span class="pin" hidden></span></div><h2>'+titles[i]+'</h2><small id="cap'+i+'"></small><div class="byte" id="value'+i+'"></div>';
+ const frame=a.firstElementChild;
+ frame.onclick=e=>{
+   const b=frame.getBoundingClientRect();
+   if(e.detail===0){pointer=[10,10]}else pointer=[e.clientY-b.top,e.clientX-b.left].map((u,j)=>Math.max(0,Math.min(19,Math.floor(u*20/(j?b.width:b.height)))));
+   inspect()
+ };
+ frame.onkeydown=e=>{
+   const steps={ArrowLeft:[0,-1],ArrowRight:[0,1],ArrowUp:[-1,0],ArrowDown:[1,0]};
+   if(e.key==="Escape")pointer=null;
+   else if(e.key===" "||e.key==="Enter")pointer=pointer||[10,10];
+   else if(e.key in steps)pointer=(pointer||[10,10]).map((v,t)=>Math.max(0,Math.min(19,v+steps[e.key][t])));
+   else return;
+   e.preventDefault();inspect();
+ };
+ by("cards").appendChild(a)
+});
+function choose(j){
+ group=j;idx=0;pointer=null;by("sample").value=j;by("matrix").replaceChildren();by("sites").replaceChildren();
+ current().rows.forEach((r,i)=>{
+  by("sites").add(new Option(r.id+" · "+r.cell_rc.join(", "),i));
+  const b=button("matrix","",()=>move(i));b.className="tile"
+ });
+ put("side",group?"Each square marks one historical registration area. Keep this pilot separate from the 96-site comparison.":"Each row is one of eight bands of the historical surface. Each square represents one sampled cell, in approximate grid order.");
+ draw()
+}
+function extreme(gain){
+ const d=current().scores[ref].summary[sk()].profile_minus_affine.differences;
+ let best=null;for(let i=0;i<d.length;i++)if(d[i]!==null&&(best===null||(gain?d[i]>d[best]:d[i]<d[best])))best=i;
+ if(best!==null)move(best)
+}
+function inspect(){
+ const tip="Select an image to compare a sample. Arrow keys move the outline.";
+ put("readout",pointer?"Sample row "+pointer[0]+", column "+pointer[1]+" (zero-based) · Bytes before contrast":tip);
+ by("clear").hidden=!pointer;
+ keys.forEach((k,i)=>{
+  const tag=by("pic"+i).nextElementSibling;
+  tag.hidden=!pointer;
+  if(!pointer){put("value"+i,"");return}
+  const [r,c]=pointer;
+  tag.style.top=(r*5)+"%";tag.style.left=(c*5)+"%";
+  const p=current().images[k].values;
+  if(k==="detail"){
+    const block=[];
+    for(let y=0;y<4;y++)for(let x=0;x<4;x++)block.push(p[(idx*5+layer)*6400+(4*r+y)*80+4*c+x]);
+    put("value"+i,"4 × 4 range "+Math.min(...block)+"–"+Math.max(...block));
+  }else put("value"+i,"Value "+p[(idx*5+layer)*400+r*20+c])
+ })
+}
+by("clear").onclick=()=>{pointer=null;inspect()};
+function controls(site,row){
+ put("controlLead",site.id+" · "+(ref==="raw"?"Raw":"Smoothed")+" fine scan. Each comparison holds the coarser image at zero depth, regardless of the depth selected above.");
+ put("command","python fine_compare.py --cache ct-cache --case "+site.id);
+ const table=by("controlRows");table.replaceChildren();
+ for(const [key,label] of [["depth_0","Matched · 20 × 20"],["wrong_-6","Depth −6"],["wrong_+6","Depth +6"],["center12_r+0_c+0","Matched · 12 × 12"],["center12_r-4_c+0","Row −4"],["center12_r+4_c+0","Row +4"],["center12_r+0_c-4","Column −4"],["center12_r+0_c+4","Column +4"]]){
+  const t=document.createElement("tr"),title=document.createElement("th");title.scope="row";title.textContent=label;t.appendChild(title);
+  for(const m of ["affine","profile","source","identity","axial"]){const td=document.createElement("td");td.textContent=n(row.arms[m][key]);t.appendChild(td)}
+  table.appendChild(t)
+ }
+}
+function draw(){
+ const d=current(),site=d.rows[idx],stat=d.scores[ref],row=stat.patches[idx],res=stat.summary[sk()].profile_minus_affine;
+ const delta=res.differences[idx];
+ by("sites").value=idx;
+ put("metric","Median difference · "+(ref==="raw"?"raw":"smoothed")+" · "+depth[layer]+" voxels");
+ put("overall",sign(res.median));
+ put("wins",res.wins+" profile wins · "+res.losses+" losses"+(res.ties?" · "+res.ties+" ties":"")+(res.n<d.rows.length?" · "+(d.rows.length-res.n)+" unscored":""));
+ for(const [i,x] of res.differences.entries()){
+  const b=by("matrix").children[i];b.className="tile "+(x===null?"":x>0.01?"cool":x< -0.01?"warm":"mild")+(i===idx?" current":"");
+  b.textContent=x===null?"?":x>0?"+":x<0?"−":"=";b.title=d.rows[i].id+" "+sign(x);
+  b.setAttribute("aria-label",b.title);b.setAttribute("aria-current",String(i===idx))
+ }
+ put("focus",site.id+" · Cell "+site.cell_rc.join(", "));
+ put("diff","Profile − affine  "+sign(delta));
+ by("diff").className="value "+(delta<0?"low":"high");
+ depthbuttons.forEach((b,i)=>mark(b,i===layer));mark(by("sm"),ref==="blurred");mark(by("raw"),ref==="raw");mark(by("gainToggle"),contrast);
+ put("physical",(depth[layer]*8.64).toFixed(2)+" µm");
+ keys.forEach((key,i)=>{
+  const p=d.images[key],w=p.width,c=by("pic"+i),start=(idx*5+layer)*w*w;c.width=c.height=w;
+  const ctx=c.getContext("2d"),raw=ctx.createImageData(w,w);
+  for(let j=0;j<w*w;j++){
+   const x=p.values[start+j],y=contrast?Math.round(1.55*(x-104)+120):x;
+   for(let q=0;q<3;q++)raw.data[4*j+q]=y;raw.data[4*j+3]=255
+  }
+  ctx.putImageData(raw,0,0);
+  put("cap"+i,key==="detail"?"80 × 80 · display only":key===ref?"20 × 20 · reference":row.arms[key]?"r = "+n(row.arms[key][sk()]):"20 × 20 · comparison")
+ });
+ const p=d.scores.blurred.summary.depth_0.profile_minus_affine;
+ put("primary","Fixed primary comparison for "+d.rows.length+" sites · Smoothed fine scan at zero depth. Median paired difference "+sign(p.median)+". Profile scored higher in "+p.wins+" of "+p.n+" measured cells.");
+ inspect();controls(site,row);
+ const zx=d.zero[idx][layer];
+ put("scores","Profile and affine use the December reconstruction. "+(zx?zx+" of 400 fine samples have a zero in their interpolation neighborhood.":"All 400 fine neighborhoods at this depth are clear of zeros."))
+}
+by("prev").onclick=()=>move(idx-1);by("next").onclick=()=>move(idx+1);
+by("gain").onclick=()=>extreme(true);by("loss").onclick=()=>extreme(false);
+by("sample").onchange=e=>choose(+e.target.value);by("sites").onchange=e=>move(+e.target.value);
+by("sm").onclick=()=>{ref="blurred";draw()};by("raw").onclick=()=>{ref="raw";draw()};
+by("gainToggle").onclick=()=>{contrast=!contrast;draw()};choose(0);
+</script></html>

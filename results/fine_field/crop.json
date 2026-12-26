@@ -1,0 +1,941 @@
+{
+  "credit": "Vesuvius Challenge and contributors. CC BY-NC 4.0. Crops and processing by OpenAI Codex agents.",
+  "ct_sha256": "4c9c28438826105341a2c39562f9d5ebd04071da287c30463d6b5fff446cf0a4",
+  "field_files": {
+    "ct.zarr/.zarray": {
+      "bytes": 203,
+      "sha256": "a4e8b92f78fc6eba3a12b2ce3588a40b7d54e92893cd7195638d9abbfbb3a757"
+    },
+    "ct.zarr/.zattrs": {
+      "bytes": 59,
+      "sha256": "4136abbc148b73b1ccf19a9ccf3a633f85d70d52073044efbea6fc69d08f7581"
+    },
+    "ct.zarr/0.0.0": {
+      "bytes": 262144,
+      "sha256": "fce43de03d31a0e99b74cf7b111747b8621e7acd59b6bc5d432ce4234ba76c60"
+    },
+    "ct.zarr/0.0.1": {
+      "bytes": 262144,
+      "sha256": "9ebbe4b59aea720ffc72160b0258941d374832f554d498a2a6d467ae8a66d57d"
+    },
+    "ct.zarr/0.0.2": {
+      "bytes": 262144,
+      "sha256": "16da1ec8e3e67060e2881c9215ca306c6fc325bf77cf6b8798baa9d6031d900b"
+    },
+    "ct.zarr/0.0.3": {
+      "bytes": 262144,
+      "sha256": "bcb3becb7d4a8d5a34fa7ea34641aa8fa75d2ed0db324fac902430b38258e73c"
+    },
+    "ct.zarr/0.0.4": {
+      "bytes": 262144,
+      "sha256": "4888219661824dcb564f1b00216bf8b234d3adb2f417f54daedb9d18270bfbc7"
+    },
+    "ct.zarr/0.0.5": {
+      "bytes": 262144,
+      "sha256": "fd7177b06dc7b338d85d7f4e82dff5a9e54733ad71b3d93743063aa31cf14d46"
+    },
+    "ct.zarr/0.1.0": {
+      "bytes": 262144,
+      "sha256": "43d94ba64900c602704a6bd55773a00e9cb23b3783298d5e2d7049ad1f0fb3ca"
+    },
+    "ct.zarr/0.1.1": {
+      "bytes": 262144,
+      "sha256": "f20232375007a18b522a247609d0cb9329240a8f6dce2760c366f66cbb652f30"
+    },
+    "ct.zarr/0.1.2": {
+      "bytes": 262144,
+      "sha256": "bad1d880dfbe32c79983ff638f52f79ee7b486248e02452e3f781a46ee197e87"
+    },
+    "ct.zarr/0.1.3": {
+      "bytes": 262144,
+      "sha256": "a629acf5838dee92deac92103a1353b43f448d6daa6c86a4d0115402eda0cb9e"
+    },
+    "ct.zarr/0.1.4": {
+      "bytes": 262144,
+      "sha256": "fd257060659ac2c647c8d6af2c003810f3e7257750d59f65db1ac0d54627ff05"
+    },
+    "ct.zarr/0.1.5": {
+      "bytes": 262144,
+      "sha256": "371f6c6640a7ae8e8680330c0ab58311c47cd17aa86371d6c5c15913e7d666d6"
+    },
+    "ct.zarr/0.2.0": {
+      "bytes": 262144,
+      "sha256": "d17e831774098fcecfd8e49db44681a8e3acd6800b9f42fdb3edf18c491a6afc"
+    },
+    "ct.zarr/0.2.1": {
+      "bytes": 262144,
+      "sha256": "96e65342a3e9b712d3fa9150691b3d3b8810ddae330832e3bb3917ec07d6d93a"
+    },
+    "ct.zarr/0.2.2": {
+      "bytes": 262144,
+      "sha256": "15c587f54610f2112e30c0a640f14a14220768e904b9d90f1f1d53816db66e18"
+    },
+    "ct.zarr/0.2.3": {
+      "bytes": 262144,
+      "sha256": "236daa079eaf3db1ab7a9298af17c3d9e4b896eb8618a9a4916d4d083e3675f5"
+    },
+    "ct.zarr/0.2.4": {
+      "bytes": 262144,
+      "sha256": "439beb63293e2136ccd3e30d44ae7fd000e1ea944f690cdfb6a4398cf9c34978"
+    },
+    "ct.zarr/0.2.5": {
+      "bytes": 262144,
+      "sha256": "dc0bfd5a591d2ee8d6c4c27b0811c30dd412887a0d6fa22ec6f589c63ccc5166"
+    },
+    "ct.zarr/0.3.0": {
+      "bytes": 262144,
+      "sha256": "eb7e7033929de19f182a9f37960872d4a86eacc2610046dbf27a16b77f28f7cc"
+    },
+    "ct.zarr/0.3.1": {
+      "bytes": 262144,
+      "sha256": "859436e5e2686c9e273a61a961e99ca8629ab3d3fdef3e7203c1f5ec8101c3e1"
+    },
+    "ct.zarr/0.3.2": {
+      "bytes": 262144,
+      "sha256": "ada8b62f278ada5886f1ea69e2fa5f03038553f783d034fb3a13096ad68baf9e"
+    },
+    "ct.zarr/0.3.3": {
+      "bytes": 262144,
+      "sha256": "07a2272434211aecce247f0a31d8d0ffd7ef48b38a4903234de62e79972b9bc5"
+    },
+    "ct.zarr/0.3.4": {
+      "bytes": 262144,
+      "sha256": "31daaf6e86f1cb40670c819b60d4db3a738603b45a841b8b270252d6e7698da0"
+    },
+    "ct.zarr/0.3.5": {
+      "bytes": 262144,
+      "sha256": "4520470cc3d6189c80853b2210b5afd7ba06a2e4b62d44949c346661fb6a6c41"
+    },
+    "ct.zarr/1.0.0": {
+      "bytes": 262144,
+      "sha256": "76955953fa4c5f894e3e14d922be1f572ad14eddf0ae59879fa2eef40464c037"
+    },
+    "ct.zarr/1.0.1": {
+      "bytes": 262144,
+      "sha256": "453031c4abed2beb24258c68604c16269dcd297654bee0605d2cd6fab707276b"
+    },
+    "ct.zarr/1.0.2": {
+      "bytes": 262144,
+      "sha256": "b6d41d0d1de0f36f71276862a9b50ee94352d9d7b03a139ecb349410135c173c"
+    },
+    "ct.zarr/1.0.3": {
+      "bytes": 262144,
+      "sha256": "b1ad63566808d4e640ca3069f2b77b3b74d99bf647fd5bcb90328bca4e47dd43"
+    },
+    "ct.zarr/1.0.4": {
+      "bytes": 262144,
+      "sha256": "0ed299670ebf8ea8d2e9e83742b04dc3433e335baa8c5a4e8ca3ff7b32f87cc8"
+    },
+    "ct.zarr/1.0.5": {
+      "bytes": 262144,
+      "sha256": "5853e16c2e40ffc9a76ac0694b8cbe7fd37b42c5515b95ba975b494d63533c24"
+    },
+    "ct.zarr/1.1.0": {
+      "bytes": 262144,
+      "sha256": "e07289b90b528636e8b780e3ac982ba4e2bb36a1276821213429420191fa82b7"
+    },
+    "ct.zarr/1.1.1": {
+      "bytes": 262144,
+      "sha256": "3515b72910dfd4f7d59d9b770211de03c9eaec8375aa85a5e44bc8f6652a3ec3"
+    },
+    "ct.zarr/1.1.2": {
+      "bytes": 262144,
+      "sha256": "38614ad90d92606b321f367a097d273873f6eae088703d1ab8ef1139c529ce4a"
+    },
+    "ct.zarr/1.1.3": {
+      "bytes": 262144,
+      "sha256": "18c7451a788e2fc1a0b28863c079a0aa5c91e3a8aa4b7064444acf753f558c2b"
+    },
+    "ct.zarr/1.1.4": {
+      "bytes": 262144,
+      "sha256": "d6cf8a26f86e59299fad564f91bba908e01271b867ed195b2c42d53c784b06c1"
+    },
+    "ct.zarr/1.1.5": {
+      "bytes": 262144,
+      "sha256": "9886355f95221374c3947c939881ff42d8c381ea9c54b2b053b8ef46d7d0bb53"
+    },
+    "ct.zarr/1.2.0": {
+      "bytes": 262144,
+      "sha256": "7c2361ac11887a04b8163dc02447cddec04958ce64f839cfa1003e85ca95b0ef"
+    },
+    "ct.zarr/1.2.1": {
+      "bytes": 262144,
+      "sha256": "0d3cc8e762b90ef7e738beb8e0179c90137d001e0e48ae4fda380f0bcb0584d3"
+    },
+    "ct.zarr/1.2.2": {
+      "bytes": 262144,
+      "sha256": "12b5154abb5e1fb6f4a982eb7209bee25f20be7388ebcbe83a419838e33eb7d2"
+    },
+    "ct.zarr/1.2.3": {
+      "bytes": 262144,
+      "sha256": "4cbf20f2af2142eb52dd60d6ff85b57d92702b6473df4c7f1cc08d81e413d72c"
+    },
+    "ct.zarr/1.2.4": {
+      "bytes": 262144,
+      "sha256": "f41f9b163aab738dba17ce8806ce6ff064d899584a085ca27c157a39348bc89b"
+    },
+    "ct.zarr/1.2.5": {
+      "bytes": 262144,
+      "sha256": "b5d5f759a71bd50be72151a07b4a8e8e57d186099d0d7682156a6a4c6451fc09"
+    },
+    "ct.zarr/1.3.0": {
+      "bytes": 262144,
+      "sha256": "8533174faacee9c6d007a05cd615251df541d0d499ed109e50e05716c781f59a"
+    },
+    "ct.zarr/1.3.1": {
+      "bytes": 262144,
+      "sha256": "3acc6516da01af4bbc60465714065c9ae83b78ad50394927541f2ce32a96c4f4"
+    },
+    "ct.zarr/1.3.2": {
+      "bytes": 262144,
+      "sha256": "d57b68e8f382f2431e86479d2efb493c290ffe52c1498a439c61b6d27d68603d"
+    },
+    "ct.zarr/1.3.3": {
+      "bytes": 262144,
+      "sha256": "5a8475224358127a5b52c5868941a1722821b64b92b6cc6d27392e098ccacc20"
+    },
+    "ct.zarr/1.3.4": {
+      "bytes": 262144,
+      "sha256": "eec1d9c08de983b1bc894c3fef3e42dcea415551102f0418ad094e7b042f7071"
+    },
+    "ct.zarr/1.3.5": {
+      "bytes": 262144,
+      "sha256": "eef75bc19996c9586f116b317ef2ee77ea2fb85e6505ba493c815b4c4cc46617"
+    },
+    "ct.zarr/2.0.0": {
+      "bytes": 262144,
+      "sha256": "6934d8ba78e541dbaba28e711849d17817a0bbbc1e5fc37005a92b3d2dad760a"
+    },
+    "ct.zarr/2.0.1": {
+      "bytes": 262144,
+      "sha256": "ba1b6189ee93af2eb42b9e38f647784916a86e8c35e62bd3a593605f7616796e"
+    },
+    "ct.zarr/2.0.2": {
+      "bytes": 262144,
+      "sha256": "a78b0614cbb8d541bb2b7cbf8481e667ddfb75c7fa2383f8fc6c2c6bbb5e7860"
+    },
+    "ct.zarr/2.0.3": {
+      "bytes": 262144,
+      "sha256": "6a5d78b089f65ef7ab5f9b9152e7188578fc89f34fc63e27578d2feb5a79144f"
+    },
+    "ct.zarr/2.0.4": {
+      "bytes": 262144,
+      "sha256": "18d839e68248e86287d208c322a77a6d9c51ec06604fb90cf13ada89ac6b8c63"
+    },
+    "ct.zarr/2.0.5": {
+      "bytes": 262144,
+      "sha256": "13c8beeeeff556be2c3cf6b2f40293cbdf9c8a550e60a67cf6df7a1f7b4d9b83"
+    },
+    "ct.zarr/2.1.0": {
+      "bytes": 262144,
+      "sha256": "0bb376b8740b56e26f6bc276f1892e7de4fdca1259c25acc5490c9d1a031b633"
+    },
+    "ct.zarr/2.1.1": {
+      "bytes": 262144,
+      "sha256": "ef6700e102a8165aaf2f18075713c8fcc0a5f01d9a2bc72d1d558ae567193266"
+    },
+    "ct.zarr/2.1.2": {
+      "bytes": 262144,
+      "sha256": "c07eb0efe66bddb7acd24fbc1c3ba2e54dc2f09396f4901aba35cd12848048bc"
+    },
+    "ct.zarr/2.1.3": {
+      "bytes": 262144,
+      "sha256": "7efb88e7e755016a78f05ff12cab3f9e22747bc2db3548844b38b41f359dce49"
+    },
+    "ct.zarr/2.1.4": {
+      "bytes": 262144,
+      "sha256": "c3cd4c0f9d5c1cff35e439883d0de6770e9985ffbcafcc01f871e0bc13bc465e"
+    },
+    "ct.zarr/2.1.5": {
+      "bytes": 262144,
+      "sha256": "51c7550357ee78e248c06fd682adfc861f55dee1ea9bf2ab347cbfccf2dcbb4c"
+    },
+    "ct.zarr/2.2.0": {
+      "bytes": 262144,
+      "sha256": "fa4414be4bf4172e185300c1a4c21579af3d02c362e669563a858d54b4fb9db9"
+    },
+    "ct.zarr/2.2.1": {
+      "bytes": 262144,
+      "sha256": "6af558e2a99f5f0cacef144ff691b4aeab0b0354591d0157b18e8310d51db284"
+    },
+    "ct.zarr/2.2.2": {
+      "bytes": 262144,
+      "sha256": "6bd1abf9cdf111bc47671bce03fdae3a2ced4868d9eb2fe0de2e7288c28da933"
+    },
+    "ct.zarr/2.2.3": {
+      "bytes": 262144,
+      "sha256": "0228580a19691e2ff61851f9c8cc98b9f3acbce74c40bf52bbb81cb44b1cdc9b"
+    },
+    "ct.zarr/2.2.4": {
+      "bytes": 262144,
+      "sha256": "bde57b163576c26317ae697af1ec2fc661afaadb6af836e254fe255e05ada3aa"
+    },
+    "ct.zarr/2.2.5": {
+      "bytes": 262144,
+      "sha256": "6cf33b6833f5f026b0982d30cf3787d77b27eaea0966192229f24b4155d966f8"
+    },
+    "ct.zarr/2.3.0": {
+      "bytes": 262144,
+      "sha256": "6baac7278d2f67526ebfb09a3eece38418fc24148cef0a1de8f889bc8ec82893"
+    },
+    "ct.zarr/2.3.1": {
+      "bytes": 262144,
+      "sha256": "552fe2d58aa0ddd8a23037a3dd41ba4feb54ed266123d8c28039112dca35c42d"
+    },
+    "ct.zarr/2.3.2": {
+      "bytes": 262144,
+      "sha256": "8c557bf548312190928220a8327a21f5f10b116d3e560340b281766517ed348e"
+    },
+    "ct.zarr/2.3.3": {
+      "bytes": 262144,
+      "sha256": "7bb9cd17f3abf7dc956c32ef487a32e08e1077c1990dcdebff2053d601d3a348"
+    },
+    "ct.zarr/2.3.4": {
+      "bytes": 262144,
+      "sha256": "f638b1029d69cb12761e55bc61671e10e149e7e5ce26fe26b8c63b9788b20d27"
+    },
+    "ct.zarr/2.3.5": {
+      "bytes": 262144,
+      "sha256": "c8ec2b0abdc13127796a5839985df36fa8a498ac666ddb183cba46bf468eb23b"
+    },
+    "ct.zarr/3.0.0": {
+      "bytes": 262144,
+      "sha256": "72d9a81e7485378c81f7f6620076db6dfe213efe91c5ea1513d02174f2e43fc8"
+    },
+    "ct.zarr/3.0.1": {
+      "bytes": 262144,
+      "sha256": "4e9954a450dd8c907187c3a255dce40aa5d9e89e6f5922f6eb10fe81fe4cb404"
+    },
+    "ct.zarr/3.0.2": {
+      "bytes": 262144,
+      "sha256": "7cd286b8ab692af44638d90f3dc91f847d0e2101a12981a2d7925c9acc42a4ce"
+    },
+    "ct.zarr/3.0.3": {
+      "bytes": 262144,
+      "sha256": "18693d9b70a4538f031fe60028e269743c4c830383b5874d08d184dac26fc419"
+    },
+    "ct.zarr/3.0.4": {
+      "bytes": 262144,
+      "sha256": "d1eb570914ae10bc9f9c4946bd5fdba750efe594035c2e0f9fe01ce7243f4727"
+    },
+    "ct.zarr/3.0.5": {
+      "bytes": 262144,
+      "sha256": "54e37f97dbf6d9cd9c003b96f514ea4e90b77cd3c139eed91a64a14624f3e395"
+    },
+    "ct.zarr/3.1.0": {
+      "bytes": 262144,
+      "sha256": "ce6477956344fb1c4baa985520458527923fb2ff6aa7f0f255b0185398e1465f"
+    },
+    "ct.zarr/3.1.1": {
+      "bytes": 262144,
+      "sha256": "299f2874be69c0f04208d967509fed0f08cadfe4bed2f453c342a14238fad343"
+    },
+    "ct.zarr/3.1.2": {
+      "bytes": 262144,
+      "sha256": "5a8d89ce8e6d845f3b6b6b219511d418db140f961d666392e3327a2a0c744358"
+    },
+    "ct.zarr/3.1.3": {
+      "bytes": 262144,
+      "sha256": "72389f9557ba61e7d49b07011e8bd56bbc5dbab2f0d54a36573253b195507ae3"
+    },
+    "ct.zarr/3.1.4": {
+      "bytes": 262144,
+      "sha256": "97c033d5dede31bfcc8ecc4e4e6b22e02a1a6b37780edf779baff0b988dc1220"
+    },
+    "ct.zarr/3.1.5": {
+      "bytes": 262144,
+      "sha256": "ad06aca7d98cfeaab6e39e0ef7bb6a903c6d365979db083bb0a418518aae2d20"
+    },
+    "ct.zarr/3.2.0": {
+      "bytes": 262144,
+      "sha256": "f05cd05aa1b58b3b522883f2debb3dca744c1ca0295943908342fdc66942fb9d"
+    },
+    "ct.zarr/3.2.1": {
+      "bytes": 262144,
+      "sha256": "3f6602d6d1d508080f48a642a62da5331fd5380d0bddd9538d8eed263d248246"
+    },
+    "ct.zarr/3.2.2": {
+      "bytes": 262144,
+      "sha256": "7ff87b25bb36fc0a667f23285a2f6bbd71c6d2cf3c44d1d4a96f90a3c6168def"
+    },
+    "ct.zarr/3.2.3": {
+      "bytes": 262144,
+      "sha256": "fae66f23273f9fe4a25be5a5f710a0201be57386d59d591679d5d45658be4572"
+    },
+    "ct.zarr/3.2.4": {
+      "bytes": 262144,
+      "sha256": "f34973951d9feefde5c47c1d2c3a2c849e6176dc9cb6acb3942dbd116bcee36f"
+    },
+    "ct.zarr/3.2.5": {
+      "bytes": 262144,
+      "sha256": "8a1858185ee72e4a12d73bcb0b2bd030c7e520a5977af2ce7305175558b08ae8"
+    },
+    "ct.zarr/3.3.0": {
+      "bytes": 262144,
+      "sha256": "49b1185574e20e51bb9b45d23833015cdbd62ce928767a5fef9419ff16fd6f7a"
+    },
+    "ct.zarr/3.3.1": {
+      "bytes": 262144,
+      "sha256": "f99e55977f38bc0d6273bcc84862c582b835c8e45fb8514495450297d06f5c9b"
+    },
+    "ct.zarr/3.3.2": {
+      "bytes": 262144,
+      "sha256": "5e72a3351313d0ab9d18da7a12909f265854deab76d6e07e823997c8aafa5d47"
+    },
+    "ct.zarr/3.3.3": {
+      "bytes": 262144,
+      "sha256": "8c5b59f9f1ceb435091475b13020d359d698633decba55107fc6764816b22bb4"
+    },
+    "ct.zarr/3.3.4": {
+      "bytes": 262144,
+      "sha256": "06e965c595c0d25b779d751c44ccd805da6824bb4ec9c25f09f4f3fe9311796f"
+    },
+    "ct.zarr/3.3.5": {
+      "bytes": 262144,
+      "sha256": "85467aee40888e7bf174e281c6e7d7cd470f6843fc63dd13c6b5b322b253d898"
+    },
+    "ct.zarr/4.0.0": {
+      "bytes": 262144,
+      "sha256": "ed6ef42034e67873df5304be59a02e9dd1a0f187cefb95b6144afa216dc3cba9"
+    },
+    "ct.zarr/4.0.1": {
+      "bytes": 262144,
+      "sha256": "983a7588f0793fade214ff9622bf1a76261a6e92db56fa9381c13b9af9d8aeaa"
+    },
+    "ct.zarr/4.0.2": {
+      "bytes": 262144,
+      "sha256": "6e6aa5abdbc3ab74b4ffd0ef56235bb5d46253158d3f12689626eb6d4facd6a8"
+    },
+    "ct.zarr/4.0.3": {
+      "bytes": 262144,
+      "sha256": "1c093cbaa973f1b669578851b50485c8963b3150626a7c573bb86ae38f1083a9"
+    },
+    "ct.zarr/4.0.4": {
+      "bytes": 262144,
+      "sha256": "a3fe3c6d6a456e524e3af0b147408265aa8ee94a179d2687a57647fe224650e8"
+    },
+    "ct.zarr/4.0.5": {
+      "bytes": 262144,
+      "sha256": "2707160195ac93da6df68337af57195dec01060930d68d72eb357a01dbc50754"
+    },
+    "ct.zarr/4.1.0": {
+      "bytes": 262144,
+      "sha256": "45ebc506e79ac5f272b589cac7d160ecb17063be48ba3c68832969a10eafe4e1"
+    },
+    "ct.zarr/4.1.1": {
+      "bytes": 262144,
+      "sha256": "c20f4410ab996ace0a35e1d61c40bebf3bc46d5dd695a73ffe51f6df47d33c3d"
+    },
+    "ct.zarr/4.1.2": {
+      "bytes": 262144,
+      "sha256": "cff94f44a35562b254e858afad79411203b4c57ac89b3a6fead58ccc878b4080"
+    },
+    "ct.zarr/4.1.3": {
+      "bytes": 262144,
+      "sha256": "20b2b72f7cc5436fd43633923d1b568f3fc052d009f0828d8de0bdf8eee14dbb"
+    },
+    "ct.zarr/4.1.4": {
+      "bytes": 262144,
+      "sha256": "7d65ee0a66343a50dfff9825342379aa0444d8250385bca37ab6ea39634c8bb1"
+    },
+    "ct.zarr/4.1.5": {
+      "bytes": 262144,
+      "sha256": "cafed55be62229f35b2a543aad9359d138e648f87660765f6587ebeaf760db28"
+    },
+    "ct.zarr/4.2.0": {
+      "bytes": 262144,
+      "sha256": "92d5bc1a15407c42e738712d4a9ecc6886d43e5cfa51ba4fcd6c5b46eede2e58"
+    },
+    "ct.zarr/4.2.1": {
+      "bytes": 262144,
+      "sha256": "1df3d92d71244da1b9e7660b24f1a043a3048e700f822791e1690f09f206675f"
+    },
+    "ct.zarr/4.2.2": {
+      "bytes": 262144,
+      "sha256": "e37f50105c3430f5a3624c20230061c70c51ec44a0c06d52ff8fb11ed6ddc783"
+    },
+    "ct.zarr/4.2.3": {
+      "bytes": 262144,
+      "sha256": "ad7bef300e8bfa7eb4e13cde6bf3d9cad073d33d1f198a6922941546f54e4310"
+    },
+    "ct.zarr/4.2.4": {
+      "bytes": 262144,
+      "sha256": "11b8865dbd7eb80d915c1036f47a196bfa634540e3ad3a005d0fd24957bde585"
+    },
+    "ct.zarr/4.2.5": {
+      "bytes": 262144,
+      "sha256": "cb04b2ceb67dc2f038f06aa6fb65c290f38ae2ef3c52e83abf3e23ae24d77f96"
+    },
+    "ct.zarr/4.3.0": {
+      "bytes": 262144,
+      "sha256": "a3d56d493cb6ef511c2c92927ca54cdc0a2b8ff71bfc7ec754f78c92ee7d0dfb"
+    },
+    "ct.zarr/4.3.1": {
+      "bytes": 262144,
+      "sha256": "c1b294faf8c868007a9613013341b46e0939b498168036d7a769b960783a7211"
+    },
+    "ct.zarr/4.3.2": {
+      "bytes": 262144,
+      "sha256": "0473d01d2c796661ee6e77f90d5ae1772f72681fa11e8fafd3aec8a647c51b40"
+    },
+    "ct.zarr/4.3.3": {
+      "bytes": 262144,
+      "sha256": "f3d5871c16684edab1403585ce4aae5359d5cca5d2e399f5f9f49e4803d618d9"
+    },
+    "ct.zarr/4.3.4": {
+      "bytes": 262144,
+      "sha256": "41d8b63a376eb94dffcabc352e9b1fbe11a314a9d4034994483a33a3fe980212"
+    },
+    "ct.zarr/4.3.5": {
+      "bytes": 262144,
+      "sha256": "0f361d7c1f5af787596f9ec5ce740782a7e656f8367174edc9ba5be20aa109a6"
+    },
+    "ct.zarr/5.0.0": {
+      "bytes": 262144,
+      "sha256": "6b07c6cb541f6d4b26bc818657e6c3f5f2af4851c039b0989336d643b2774d20"
+    },
+    "ct.zarr/5.0.1": {
+      "bytes": 262144,
+      "sha256": "cb7c0733a17b6b66025f47543a1e6423a96c13ec57cf96129f7ca1c35f8697e5"
+    },
+    "ct.zarr/5.0.2": {
+      "bytes": 262144,
+      "sha256": "454987813b3b0c47e97681d9c1c60a6a35ab0d2460c071b246d5485b56126591"
+    },
+    "ct.zarr/5.0.3": {
+      "bytes": 262144,
+      "sha256": "461a0af1e6c7ed7bc7bba5006914fd655c23d84a83ee8253925bd6712b9ddd88"
+    },
+    "ct.zarr/5.0.4": {
+      "bytes": 262144,
+      "sha256": "21be25ef00912126d30fc6efab49be400912247526f41e668eb241ad883dc714"
+    },
+    "ct.zarr/5.0.5": {
+      "bytes": 262144,
+      "sha256": "6838724c4265976fbeae2ea402aad6d520a5f761490c79e6043db44958812044"
+    },
+    "ct.zarr/5.1.0": {
+      "bytes": 262144,
+      "sha256": "8f06edb11371816c9746701d0874f66a2693cad53620e718880e598d6eddb561"
+    },
+    "ct.zarr/5.1.1": {
+      "bytes": 262144,
+      "sha256": "99c900bac70c460a884b98e55d8f538d0d477d9c0405658d1ac1dc15672e1d51"
+    },
+    "ct.zarr/5.1.2": {
+      "bytes": 262144,
+      "sha256": "6d43de7d37601e1528fd972231acfd43fb81025b5112897cc15bdc6e7286db18"
+    },
+    "ct.zarr/5.1.3": {
+      "bytes": 262144,
+      "sha256": "5d6a6330141ae72d5cdcf768c24ab0866f3120ec90b57a1777ef9baab1be4019"
+    },
+    "ct.zarr/5.1.4": {
+      "bytes": 262144,
+      "sha256": "3c08b8d409511b3401b9968de4a4e257d8d4f2978f88d06a7b16226de8793404"
+    },
+    "ct.zarr/5.1.5": {
+      "bytes": 262144,
+      "sha256": "e2e1bd0c2b982543e03298de6f0a64e4e4612fa6bda2705d2f4f9edd2fc13e21"
+    },
+    "ct.zarr/5.2.0": {
+      "bytes": 262144,
+      "sha256": "d74d96a18e1ea49f26bd745a11389c59f423176a4d47d811b2c3be4162726bbb"
+    },
+    "ct.zarr/5.2.1": {
+      "bytes": 262144,
+      "sha256": "5f4112ec21dcd22603a3c6a29784eb6eff7399f7be700cd1dc687e35be5bc5ee"
+    },
+    "ct.zarr/5.2.2": {
+      "bytes": 262144,
+      "sha256": "bb9b28c1986350f0554ea54d0d33049ae681b9307d35aa7a250ad89ed2993bb3"
+    },
+    "ct.zarr/5.2.3": {
+      "bytes": 262144,
+      "sha256": "3f9dd383c416dabc930e4de149853e9aa91e634cf0e6b429dcb9fba854751b47"
+    },
+    "ct.zarr/5.2.4": {
+      "bytes": 262144,
+      "sha256": "8fac84ac5183a49d6e8672ece00e1ee8d29cf634dc1d0f7bb88c2f7e9b618ee5"
+    },
+    "ct.zarr/5.2.5": {
+      "bytes": 262144,
+      "sha256": "6572b9cca8fa1b2010bf756d5ececc707385dfff58e954f42c01d763ab09f5f0"
+    },
+    "ct.zarr/5.3.0": {
+      "bytes": 262144,
+      "sha256": "7955da9e444a961652f5ea9664a02b2bde6b4e44a44ecee2b9ee8027280b56bc"
+    },
+    "ct.zarr/5.3.1": {
+      "bytes": 262144,
+      "sha256": "b199a2ffe463e92fb831557a9444dab37ce69c7783ee3524146f6cc05f6a0137"
+    },
+    "ct.zarr/5.3.2": {
+      "bytes": 262144,
+      "sha256": "d9d0dca698a26d4b13fb73a5f03c118494ffd06c89f74503fedb46080302cc92"
+    },
+    "ct.zarr/5.3.3": {
+      "bytes": 262144,
+      "sha256": "ad1ddc11c215191b8efa4fffaf43c3ba11c70cffd3c69511ee7df4e09f7ae102"
+    },
+    "ct.zarr/5.3.4": {
+      "bytes": 262144,
+      "sha256": "7756b4c89e827ab24e9f21c0532774198a17812c7f3361321ff35efa6ebb64e9"
+    },
+    "ct.zarr/5.3.5": {
+      "bytes": 262144,
+      "sha256": "bc2304c09e5c505a0aa5bdebd449ea3dd27bd28b78b66d8ec7a9a554fd6123aa"
+    },
+    "ct.zarr/meta.json": {
+      "bytes": 284,
+      "sha256": "043b6bf3e35c996f2282229a9e4df5b097e0a0d475f75671b514e09675d3b1fa"
+    },
+    "field.json": {
+      "bytes": 1602,
+      "sha256": "e95d1289f0ee1193f346eddcc9133204de1b05a70761f7de883174c0df614e2c"
+    },
+    "local.tifxyz/meta.json": {
+      "bytes": 329,
+      "sha256": "2083525f2c472084ac2d47c1e45777fbba7c33ecafb417900dd35a928fed9e7b"
+    },
+    "local.tifxyz/x.tif": {
+      "bytes": 292,
+      "sha256": "694520f2e20ff7a57f3fa609b73c7aded2bbed789decc98729e52a3f11cc05c2"
+    },
+    "local.tifxyz/y.tif": {
+      "bytes": 292,
+      "sha256": "ba8365ddb5f75c26f645d23f164e5bd4fee2c11ca0d2f969a0063ee370ff7e45"
+    },
+    "local.tifxyz/z.tif": {
+      "bytes": 292,
+      "sha256": "cd5ff723c7ef62cea2d7ea644b803a540ff8b8425e37a058309bf3cbc6a6bdc3"
+    },
+    "parent.tifxyz/meta.json": {
+      "bytes": 527,
+      "sha256": "eb64bf71e7feefa9ced9d8dbe9c414fca9a5520cb2a9aa2ff40ebca7830df731"
+    },
+    "parent.tifxyz/x.tif": {
+      "bytes": 83352,
+      "sha256": "4586ab556681be7d0de217bee5a22377200a8a1260999e1eda86f6489500cd1c"
+    },
+    "parent.tifxyz/y.tif": {
+      "bytes": 83352,
+      "sha256": "45d861a058a64b4900cebc4e6ac36c00d0b03895e4c80900a416de6e996898e6"
+    },
+    "parent.tifxyz/z.tif": {
+      "bytes": 83352,
+      "sha256": "af77710212b1851a41b91711c4e5ec8a0835cd2130dea3777c7b5d1bb44e74cd"
+    }
+  },
+  "field_sha256": "e95d1289f0ee1193f346eddcc9133204de1b05a70761f7de883174c0df614e2c",
+  "format": "pherc0343p-fine-field-1",
+  "geometry": {
+    "20250902170441-t2-meta.json": "3f0cff64fd8af10845e0ec88192fbde3f9de4e3dc89b57e56466d7eb0cbb8a65",
+    "20250902170441-t2-x.tif": "83c8973296b0418e98bf8a19f2ea8a93aaa3812ad57c61c36c121e1489a0d627",
+    "20250902170441-t2-y.tif": "5c7a64012f6d9a990411c2c9fbce0ccb116a0659d292d89da4a95a7696a2936f",
+    "20250902170441-t2-z.tif": "1b08121ff23544530cfa07224b63954d38c5941b622ff255345896aff433b809",
+    "r2-transform.json": "dfefce43bcd99e7d6cd818aefb8a838a1bd267205ed0226c886712fb6d867887"
+  },
+  "local_sha256": "594ac55275ff5cddc90f16897f09641ae3dcd8c49515e6b7336f2ecccf1c03bb",
+  "parent_sha256": "5f510fdf94e11994ee16fc31bc206ce2af367e1e714b4f5ea49569098e12b21c",
+  "pitch_um": 2.215,
+  "sample": "PHerc0343P",
+  "segment": "20250902170441",
+  "source_base": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/",
+  "source_objects": {
+    "plan": {
+      "boxes": [
+        [
+          [
+            9835,
+            4176,
+            7830
+          ],
+          [
+            10219,
+            4416,
+            8166
+          ]
+        ]
+      ],
+      "bytes_upper": 75497713,
+      "chunk_count": 36,
+      "chunks": [
+        128,
+        128,
+        128
+      ],
+      "chunks_zyx": [
+        [
+          76,
+          32,
+          61
+        ],
+        [
+          76,
+          32,
+          62
+        ],
+        [
+          76,
+          32,
+          63
+        ],
+        [
+          76,
+          33,
+          61
+        ],
+        [
+          76,
+          33,
+          62
+        ],
+        [
+          76,
+          33,
+          63
+        ],
+        [
+          76,
+          34,
+          61
+        ],
+        [
+          76,
+          34,
+          62
+        ],
+        [
+          76,
+          34,
+          63
+        ],
+        [
+          77,
+          32,
+          61
+        ],
+        [
+          77,
+          32,
+          62
+        ],
+        [
+          77,
+          32,
+          63
+        ],
+        [
+          77,
+          33,
+          61
+        ],
+        [
+          77,
+          33,
+          62
+        ],
+        [
+          77,
+          33,
+          63
+        ],
+        [
+          77,
+          34,
+          61
+        ],
+        [
+          77,
+          34,
+          62
+        ],
+        [
+          77,
+          34,
+          63
+        ],
+        [
+          78,
+          32,
+          61
+        ],
+        [
+          78,
+          32,
+          62
+        ],
+        [
+          78,
+          32,
+          63
+        ],
+        [
+          78,
+          33,
+          61
+        ],
+        [
+          78,
+          33,
+          62
+        ],
+        [
+          78,
+          33,
+          63
+        ],
+        [
+          78,
+          34,
+          61
+        ],
+        [
+          78,
+          34,
+          62
+        ],
+        [
+          78,
+          34,
+          63
+        ],
+        [
+          79,
+          32,
+          61
+        ],
+        [
+          79,
+          32,
+          62
+        ],
+        [
+          79,
+          32,
+          63
+        ],
+        [
+          79,
+          33,
+          61
+        ],
+        [
+          79,
+          33,
+          62
+        ],
+        [
+          79,
+          33,
+          63
+        ],
+        [
+          79,
+          34,
+          61
+        ],
+        [
+          79,
+          34,
+          62
+        ],
+        [
+          79,
+          34,
+          63
+        ]
+      ],
+      "dtype": "|u1",
+      "format": "pherc0343p-fine-v1",
+      "header_sha256": "5788e44fa88e974ce6b3145bafac31c0feb7bd538b85c2e6fe94d1bccb02495f",
+      "level": 0,
+      "objects": [
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/.zarray",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/76/32/61",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/76/32/62",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/76/32/63",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/76/33/61",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/76/33/62",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/76/33/63",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/76/34/61",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/76/34/62",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/76/34/63",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/77/32/61",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/77/32/62",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/77/32/63",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/77/33/61",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/77/33/62",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/77/33/63",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/77/34/61",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/77/34/62",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/77/34/63",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/78/32/61",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/78/32/62",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/78/32/63",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/78/33/61",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/78/33/62",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/78/33/63",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/78/34/61",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/78/34/62",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/78/34/63",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/79/32/61",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/79/32/62",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/79/32/63",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/79/33/61",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/79/33/62",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/79/33/63",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/79/34/61",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/79/34/62",
+        "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/79/34/63"
+      ],
+      "pitch_um": 2.215,
+      "shape_zyx": [
+        20714,
+        13155,
+        13155
+      ]
+    },
+    "sha256": {
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/.zarray": "5788e44fa88e974ce6b3145bafac31c0feb7bd538b85c2e6fe94d1bccb02495f",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/76/32/61": "09279eb012dada7d3ca059da07eb8f1317a3f584999561c3ea0510681a25dbd9",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/76/32/62": "86bf32479bf436c4f9a9fa7f27ed8f74df43c0dcf5539788e840d045ef3f4927",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/76/32/63": "c8dc1113e9e7ad6513baa102c043ee830b8d60f1acb7dc895c5e2d6c0f6dc0a0",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/76/33/61": "a627d9796589edc7b1d46bb948d43cbb007a49ee04e6e01a79bb76d1acefc2f8",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/76/33/62": "bb189d1478beed608a4851ed18dd94b2c28ae96e343a2922bd5dd5e520038980",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/76/33/63": "15829f5d21214485e461d98ff60042deabd69612dc7fde184fe103ffcb0cc53c",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/76/34/61": "3a0aa74c2a7601729ae7ac75189ba513d458fdfb323b2d79672c998e5c5b7c5c",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/76/34/62": "4882056188784e828acad0864b18ab7c6a1a51a57c12578e6410c0a6d69ecb2f",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/76/34/63": "cc834f6aba5aba13fccf9b78640eb9c215acbbf02b7551e74c792248829406f0",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/77/32/61": "255fd8cd1611995a773d79046e6da0b59db0dfe89fd2f651d0c119b17ebc084c",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/77/32/62": "ca7a456b7b17ecc0e9b1272300bf49f14dcab1d3d0f6060be13e3ced6715c330",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/77/32/63": "17e2393dd1105f686e50ea6fcda1bf01b15b2ce66318f8a94989aace83054a1c",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/77/33/61": "6829b10400b01a24e328efda3c228e721f45ffaf87434ce1e0e3c8d4c8ea6aa8",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/77/33/62": "9890866cc004175bbefdcc2773b38b50cd1dcc8482c2be1ea7c5909051127498",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/77/33/63": "481e8df20c8e0b32db75b08de45ddeaa92d29d8a7c3044d97cfaec4e8d8c4bdb",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/77/34/61": "bd5d372dc877e9cd3f216d7406467b64811fb27d3b46624435871d6dea0e5f11",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/77/34/62": "90603eff792880566729b0d2bac30c487dc6ae960315f567f11704960b4b23d4",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/77/34/63": "ccaa22ff0a2f6d41b6f57efb3b3058c14179b903c5cc8424fcfec64fd7da6251",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/78/32/61": "c789c48485c9ecfafb7d1e4a5b96cfa59efb8feaa6ab32224f70cf6178d5edac",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/78/32/62": "df3403d652a543f5fcf7752355a66c395e871a400fc6a81ee990f6b1ff59f6c1",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/78/32/63": "d80cef2a582c6ba995b75d1bdc70b4c7b9cd91702b6157f07ff217d5fd6a2a99",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/78/33/61": "28cbaba3295894e5747e44202931898324d528416c99eb43c31ff1ab9f0357b8",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/78/33/62": "13b10f0e65f959554f6905d3bb8c9c25aa8c0a83a90663de8ca5de33b4b4be0b",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/78/33/63": "37950734fbe0c7487414115362df732927f38b16a847a31bee7125da76a39a8b",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/78/34/61": "f0b2cafaeb43063e7e2cedb831b09cc10fe1f5d87fad5daf15e781dcc0c04672",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/78/34/62": "3cc552817322389bf73b13b9068035e5835ebd766484ddadb3e3c8aee6942161",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/78/34/63": "71fc91179a4aa2961b669ba174a247405e0dfea5f17426959c77c426679c2df5",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/79/32/61": "5b0f6b511ebf1f3ba92e6987a115c28f28d0108b8f975c5627c2306ab30ff2bc",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/79/32/62": "0192adfdc27b39fde0506c9899fd64a30f1eec70f15c469c5779dbb74d46b6f5",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/79/32/63": "6044da423a996a8ddb371b9c6d173d00331398d31079494c6acdbed0d32de90a",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/79/33/61": "66ea333e3fc715cfc07b3c2772fae29ae9ecea6d32eca9c628959fa9715e22f2",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/79/33/62": "f90d0780d1836e5b0a57b840550d26f49a70c33fed0a07d0ca73ec0f1a536090",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/79/33/63": "cdb51a200ac5fde3b44dc79fb0e872ae6454f9caedf249200eac1a798ebfaa33",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/79/34/61": "ca953f28e4a8509b278345be342702f328334dfe3d45cab2609822f5f1c7fccd",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/79/34/62": "89e52f902b9a670f3ff06765a8d19adabdfaf8534b5c8bf5c0174e25e9b68d35",
+      "PHerc0343P/volumes/20260304131111-2.215um-0.4m-111keV-masked.zarr/0/79/34/63": "e70700f2b4db79517fe9a94a188522e2edf2123a2d6a5f287aec04479cf993f0"
+    }
+  },
+  "target": "20260304131111"
+}

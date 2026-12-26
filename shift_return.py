@@ -200,8 +200,14 @@ def handle(root, edit, *, include_rim=False, output=None):
             ):
                 folder = next((path / tag).glob("*.tifxyz"))
                 meta = field.read_doc(folder / "meta.json")
+                # Stock VC3D parses the object UUID separately from its surface
+                # name. Keep the existing directory and human-readable label.
+                label = meta["uuid"]
                 meta.update(
-                    name=meta["uuid"],
+                    uuid=field.numeric_id(
+                        {"volume": str(report["target"]), "surface": label}
+                    ),
+                    name=label,
                     tiff_dimensions=list(xyz.shape[1::-1]),
                     coordinates={
                         "volume_uuid": str(report["target"]),

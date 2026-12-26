@@ -2,6 +2,10 @@
 
 An annotator can edit a small December CT crop, then carry the movement back to the corresponding controls on the historical surface. The [return command](shift_return.py) writes two **new** TIFXYZ grids, one for each scan. Only the four [offline example fields](LOCAL_DEMO.md) are supported. Use a copy for review. Do not overwrite an original tracing.
 
+**VC3D import update.** Earlier versions wrote the descriptive surface name into the object UUID field. Stock VC3D rejected those identities. Version 2.24.0 keeps the same filenames, labels, target volumes and coordinates and gives each object a valid deterministic UUID. To use an older result, rerun the command from the original field and saved edit into a fresh directory. The [three-frame command](FINE_RETURN.md) also covers the 2.215 µm scan for the fragment.
+
+Across both samples, all eight corrected exports passed import, save, reopen and untrimmed export in fresh stores. We checked automatic binding from metadata and explicit binding at scale one. These checks used the official VC3D desktop and full-size volume headers without CT pixels. They tested geometry and binding. For the two **PHerc0343** saved examples, the historical grids are byte-identical and share an ID. Import that historical surface only once. The application recognizes the second copy as already present.
+
 ## Reproduce an edit
 
 Run from the [installed checkout](USAGE.md#install) on a machine with Python. This example needs no live CT server or VC3D installation. Choose fresh paths for extraction and output.

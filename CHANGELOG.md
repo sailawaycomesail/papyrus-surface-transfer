@@ -1,5 +1,11 @@
 # Release history
 
+## [2.24.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.24.0) · 26 December 2026
+
+- Added a [standalone PHerc0343P kit](FINE_QUICK.md) with fine CT and both December fields. [Return edits](FINE_FIELD.md) from either acquisition to three coordinate frames. Compare the before and after surfaces at five depths with a [linked CT section](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.24.0/results/fine_field/edit.html).
+- Checked the [stock renderer](FINE_NATIVE.md), [inverse and rounding limits](FINE_STRESS.md) and [raw CT reconstruction](FINE_CROP.md). Corrected object IDs in the [two-frame return](SHIFT_RETURN.md). The desktop builder now accepts PHerc0343P and the compact field tools archive includes that change.
+- Published a [separate image comparison](FINE_COMPARE.md) on nine pilot and 96 follow-up cells with a [depth sensitivity check](FINE_SENSITIVITY.md). Retained both favorable and adverse examples. These tests do not determine which sheet to trace or identify any ink.
+
 ## [2.23.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.23.0) · 26 December 2026
 
 - [Follow 18 documented locations](LANDMARKS.md) across mesh versions with a raw-coordinate lookup and explicit refusal reasons. Of 1,332 cells passing the five-site check, 1,097 passed every sampled interior check on both diagonals. Three boxes have no clipped support.

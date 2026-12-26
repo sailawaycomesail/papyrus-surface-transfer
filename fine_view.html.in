@@ -1,0 +1,142 @@
+<!DOCTYPE html><html lang="en"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'"><title>Inspect a brush stroke on PHerc. 343</title>
+<style>
+*{box-sizing:border-box}body{background:#faf9f5;color:#142e32;font:16px/1.42 system-ui,sans-serif;margin:0}main{max-width:1140px;padding:24px;margin:auto}h1{font:normal clamp(28px,4vw,44px)/1.08 Georgia,serif;margin:6px 0 10px;letter-spacing:-.03em}p{margin:4px 0;max-width:91ch}.kicker{font-size:12px;color:#277365;letter-spacing:.1em;text-transform:uppercase;font-weight:bold}small,.sub,footer{font-size:14px;color:#526763}.row,.pair{display:flex;gap:7px;flex-wrap:wrap;align-items:center}.row{margin:12px 0}.pair{justify-content:space-between}.group{display:flex;flex-wrap:wrap;gap:5px;align-items:center}.group strong{font-size:13px;margin-right:4px}button{background:white;border:1px solid #a1b4ad;border-radius:5px;cursor:pointer;color:inherit;min-height:37px;padding:6px 10px;font:14px system-ui}button[aria-pressed=true]{background:#174746;color:white;border-color:#174746}button:focus-visible{outline:3px solid #717abe}figure{margin:0}canvas{display:block;width:100%;aspect-ratio:1;image-rendering:pixelated;border-radius:3px}.raster{position:relative;cursor:crosshair}.top{position:absolute;left:0;top:0;pointer-events:none}.deck{display:grid;gap:12px;grid-template-columns:repeat(3,1fr);margin-bottom:10px}figcaption{font-weight:600;font-size:15px;margin:6px 0}.ribbon{margin:10px 0;background:#e7f0ea;padding:10px 12px;border-left:3px solid #508874;font-size:15px;font-variant-numeric:tabular-nums}.below{display:grid;gap:16px;grid-template-columns:1fr 1fr 1fr;border-top:1px solid #bdc7bf;padding-top:10px;margin-top:15px}.foot{font-size:14px;color:#415558}.foot p{margin:9px 0}h2{font:normal 24px Georgia,serif;margin:0}input{max-width:100%;width:100%;accent-color:#196057}footer{border-top:1px solid #bdc7bf;margin-top:18px;padding-top:10px;font-size:13px}
+@media(max-width:740px){main{padding:14px}.deck,.below{grid-template-columns:1fr 1fr;gap:8px}.foot{grid-row:1;grid-column:span 2}.deck figure:last-child{grid-column:span 2;max-width:330px;width:100%;justify-self:center}.row{margin:8px 0}.pair{margin-top:14px}button{min-height:38px;padding:6px 8px}figcaption{font-size:14px}body{font-size:15px}.kicker{font-size:11px}.sub{font-size:13px}}
+
+*{font-variant-numeric:tabular-nums}
+#lower canvas{aspect-ratio:336/240}
+#lower .raster{cursor:default}
+h1{color:#123f3d}
+#count{margin-left:auto}#readout{font-weight:500}#coord{display:block;font-weight:400;font-size:14px;margin-top:3px}
+#z{margin:14px 0 2px}
+#readout,#location{font-variant-numeric:tabular-nums}
+.foot p{margin:6px 0}
+@media(max-width:740px){#count{margin-left:0}.pair{gap:0}.row{margin:6px 0}.group{margin:4px 0}#coord{font-size:13px}.deck{margin-bottom:5px}.deck figure:last-child{max-width:280px}button{min-height:40px}.ribbon{margin-top:5px}.below{margin-top:8px}figcaption{font-size:13px}}
+@media(max-width:740px){
+.pair .group{display:grid;width:100%;grid-template-columns:auto 1fr 1fr}
+.pair #depth{grid-template-columns:repeat(5,1fr)}
+.pair strong{grid-column:1/-1}
+.pair button{font-size:13px;padding:6px 3px}
+}
+</style>
+<main><div class="kicker">PHerc. 343 · Detached fragment · 2.215 <span style="text-transform:none">µm</span> CT</div>
+<h1>What changed under the brush?</h1>
+<p id="intro"></p>
+<div class="pair"><div class="group"><strong>Stroke</strong><button id="stroke">Fine scan</button><button id="profile">December · profile</button><button id="axial">December · Z shift</button></div>
+<div class="group" id="depth"><strong>Depth in µm</strong></div></div>
+<div class="deck" id="scans"></div>
+<div class="row"><button id="peak">Largest change</button><button id="reset">Center</button><button id="contrast">Contrast</button><button id="range">Color limit ±1</button><span class="sub" id="count"></span></div>
+<div class="ribbon" aria-live="polite"><span id="readout"></span><span id="coord"></span></div>
+<div class="below" id="lower"><div class="foot">
+<h2>Check the CT section</h2><p id="location"></p><input id="z" min="0" max="16" type="range" value="8" aria-label="Fine scan Z plane">
+<div class="row"><button id="traces">Show traces</button><button id="nearest">Nearest Z</button><button id="centerZ">Center Z</button></div>
+<p>The green line follows each sampling surface through the same CT plane. It can end at the field edge. The yellow ring marks the selected XY, projected onto this section. Check the Z gap above.</p></div></div>
+<p class="foot">Tap the surface or difference to inspect a pixel. Blue marks lower intensity and orange marks higher intensity. Change the color limit to inspect small shifts. Contrast changes only the grayscale display. Each depth follows the surface normal.</p>
+<footer>Vesuvius Challenge and contributors · CC BY-NC 4.0 · Segment 20250902170441, PHerc0343P scan 20260304131111. OpenAI Codex agents performed the example strokes and processing. Independent linear rendering of one familiar patch. The test strokes have no expert assessment. Small shifts can change intensities even when the CT stays fixed.</footer>
+</main><script>
+"use strict";
+const D=%%PAYLOAD%%,el=id=>document.getElementById(id),sz=312,N=sz*sz,W=336,H=240;
+let method="stroke",layer=2,z=8,lines=true,boost=false,at=156*sz+156,limit=1;
+const decode=x=>Uint8Array.from(atob(x),c=>c.charCodeAt(0));D.xy=decode(D.xy);
+for(const k of Object.keys(D.surf))D.surf[k]=decode(D.surf[k]);
+function press(i,val){el(i).setAttribute("aria-pressed",String(val))}
+for(let i=0;i<5;i++){
+ const title=["Original surface","After the stroke","After − original","Original section","After the stroke"][i],w=i<3?sz:W,h=i<3?sz:H;
+ let f=document.createElement("figure");f.innerHTML='<figcaption>'+title+'</figcaption><div class="raster"><canvas width="'+w+'" height="'+h+'" id="im'+i+'" role="img" aria-label="'+title+'"></canvas><canvas aria-hidden="true" class="top" width="'+w*2+'" height="'+h*2+'" id="over'+i+'"></canvas></div>';el(i<3?"scans":"lower").appendChild(f);
+ if(i<3)el("im"+i).onclick=e=>{let r=e.target.getBoundingClientRect(),clamp=t=>Math.min(sz-1,Math.max(0,Math.floor(sz*t)));at=clamp((e.clientY-r.top)/r.height)*sz+clamp((e.clientX-r.left)/r.width);selectZ()}
+}
+D.depths.forEach((d,i)=>{let b=document.createElement("button");b.textContent=(d>0?"+":"")+d;b.id="d"+i;b.onclick=()=>{layer=i;draw()};el("depth").appendChild(b)});
+function image(i,raw,other){
+ const ctx=el("im"+i).getContext("2d"),w=ctx.canvas.width,p=ctx.createImageData(w,w);
+ for(let j=0;j<raw.length;j++){
+  if(other){
+   const diff=other[j]-raw[j],v=Math.min(1,Math.abs(diff)/limit),c=diff>0?[255,159,62]:[86,185,255];
+   for(let t=0;t<3;t++)p.data[4*j+t]=Math.round(20+(c[t]-20)*v)
+  }else{let x=boost?Math.round((raw[j]-108)*1.65+127):raw[j];for(let t=0;t<3;t++)p.data[4*j+t]=x}
+  p.data[4*j+3]=255
+ }
+ ctx.putImageData(p,0,0)
+}
+function overlay(i){
+ const ctx=el("over"+i).getContext("2d");ctx.clearRect(0,0,ctx.canvas.width,ctx.canvas.height);return ctx
+}
+function point(name,v,u) {
+ const y=Math.min(3,Math.floor(v)),x=Math.min(3,Math.floor(u)),a=u-x,b=v-y;
+ function mix(g) {
+  return [0,1,2].map(k=>(g[y][x][k]*(1-a)+g[y][x+1][k]*a)*(1-b)+(g[y+1][x][k]*(1-a)+g[y+1][x+1][k]*a)*b)
+ }
+ const [xyz,normal]=D.controls[name].map(mix), d=D.depths[layer]/(2.215*Math.hypot(...normal));
+ return xyz.map((w,i)=>w+normal[i]*d+D.origin[i])
+}
+function picked(name){
+ return point(name,(Math.floor(at/sz)+D.phase)*D.scale,(at%sz+D.phase)*D.scale)
+}
+function mark(ctx,x,y,r){
+ ctx.beginPath();ctx.arc(x*2+1,y*2+1,r,0,2*Math.PI);ctx.strokeStyle="#142226";ctx.lineWidth=5;ctx.stroke();ctx.lineWidth=2.5;ctx.strokeStyle="#fcf277";ctx.stroke()
+}
+function probe(){
+ const x=at%sz,y=Math.floor(at/sz),k=layer*N+at,a=D.surf.base[k],b=D.surf[method][k];
+ for(let i=0;i<3;i++)mark(overlay(i),x,y,15);
+ el("readout").textContent="Pixel "+x+", "+y+" · Cell "+(83+Math.floor((y+D.phase)*D.scale))+", "+(73+Math.floor((x+D.phase)*D.scale))+" · "+a+" → "+b+" · Change "+(b>a?"+":"")+(b-a)+" intensity units";
+ const xyz=picked(method), before=picked("base");
+ el("coord").textContent="Edited XYZ "+xyz.map(v=>v.toFixed(2)).join(", ")+" · Motion "+(2.215*Math.hypot(...xyz.map((v,i)=>v-before[i]))).toFixed(3)+" µm · Z gap to section "+Math.abs(xyz[2]-D.zs[z]).toFixed(2)+" voxels";
+}
+const traces=new Map();
+function trace(name){
+ const key=[name,layer,z].join("-");
+ if(traces.has(key))return traces.get(key);
+ const line=[],target=D.zs[z];
+ for(let j=0;j<=100;j++){
+  const u=4*j/100;
+  let l=0,h=4;
+  if(point(name,l,u)[2]>target||point(name,h,u)[2]<target){line.push(null);continue}
+  for(let b=0;b<18;b++){
+   const m=(l+h)*.5;
+   if(point(name,m,u)[2]<target)l=m;else h=m
+  }
+  line.push(point(name,(l+h)*.5,u))
+ }
+ traces.set(key,line);return line
+}
+function planes(){
+ const plane=D.xy.subarray(z*W*H,(z+1)*W*H);
+ el("location").textContent="Z "+D.zs[z]+" · X 7830–8165 · Y 4176–4415";el("z").value=z;press("traces",lines);
+ for(let k=0;k<2;k++){
+  const i=3+k,name=k?method:"base";image(i,plane);const ctx=overlay(i);
+  if(lines){
+   ctx.strokeStyle="#6affd1";ctx.lineWidth=2.7;ctx.beginPath();let lift=true;
+   for(const q of trace(name)){
+    if(!q){lift=true;continue}
+    const x=2*(q[0]-D.origin[0])+1,y=2*(q[1]-D.origin[1])+1;
+    if(lift)ctx.moveTo(x,y);else ctx.lineTo(x,y);lift=false
+   }
+   ctx.stroke()
+  }
+  const f=picked(name);mark(ctx,f[0]-D.origin[0],f[1]-D.origin[1],11)
+ }
+}
+function selectZ(){
+ const target=picked(method)[2];
+ z=D.zs.reduce((best,q,i)=>Math.abs(q-target)<Math.abs(D.zs[best]-target)?i:best,0);
+ probe();planes()
+}
+function draw(){
+ for(const m of ["stroke","profile","axial"])press(m,m===method);
+ press("contrast",boost);for(let i=0;i<5;i++)press("d"+i,i===layer);
+ el("stroke").textContent=D.custom?"Your edit":"Fine scan";
+ el("intro").textContent=(method==="stroke"?(D.custom?"Your edit":"A VC3D test stroke")+" moved "+D.changed+" of 25 controls on this fine scan.":"A VC3D test stroke moved 49 controls in December. Here are the central 25 after transfer to the fine scan.")+" Compare the same tissue before and after moving the sampling surface.";
+ const a=D.surf.base.subarray(layer*N,(layer+1)*N),b=D.surf[method].subarray(layer*N,(layer+1)*N);image(0,a);image(1,b);image(2,a,b);
+ const s=D.stats[method][layer];el("count").textContent=s.changed.toLocaleString("en-US")+" of 97,344 pixels changed · Range "+s.min+" to "+(s.max>0?"+":"")+s.max;
+ el("range").textContent="Color limit ±"+limit;
+ probe();planes()
+}
+for(const m of ["stroke","axial","profile"])el(m).onclick=()=>{method=m;limit=m==="stroke"?1:10;draw()};
+el("peak").onclick=()=>{at=D.stats[method][layer].peak;selectZ()};
+el("reset").onclick=()=>{at=156*sz+156;selectZ()};
+el("range").onclick=()=>{limit=limit===10?1:10;draw()};
+el("contrast").onclick=()=>{boost=!boost;draw()};
+el("traces").onclick=()=>{lines=!lines;planes()};
+el("z").oninput=e=>{z=+e.target.value;probe();planes()};
+el("centerZ").onclick=()=>{z=8;probe();planes()};el("nearest").onclick=selectZ;draw();
+</script></html>
