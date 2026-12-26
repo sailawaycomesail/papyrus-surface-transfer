@@ -1,0 +1,334 @@
+{
+  "cases": [
+    {
+      "center_rc": [
+        25,
+        19
+      ],
+      "choice": [
+        4,
+        25,
+        19
+      ],
+      "controls": 81,
+      "ct_sha256": "3aadb60f94ccb4c997a4a9583a34c631cfe0295262b14385f4960970b1005141",
+      "flags": 15,
+      "nearest_ct": 141,
+      "nonzero_controls": 81,
+      "origin_xyz": [
+        6677,
+        3728,
+        3515
+      ],
+      "parent_xyz_sha256": {
+        "edited": "836e13beb20647400bdcc503f88081c7685bd54772f18721037e2ebf8512c430",
+        "restored": "3a41d582865469e11be3b3b93a4c419c8602372de7d5e26d032726f69d9173f3"
+      },
+      "radius": 4,
+      "requested_local_rc": [
+        4,
+        3
+      ],
+      "requested_rc": [
+        25,
+        18
+      ],
+      "requested_xyz": [
+        6798.89990234375,
+        3780.6318359375,
+        3627.273193359375
+      ],
+      "retained_of_81": 72,
+      "review": {
+        "catalog_graph": false,
+        "mode": "rejoin",
+        "returned_surface": "20250510172639-affine-on-20261223152530-field-836e13beb206",
+        "sample": "PHerc0009B",
+        "slots": 1606099,
+        "surfaces": 19,
+        "url_id": "20261223152530-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-958058c455f182ee",
+        "valid_controls": 1239391,
+        "volume": "20261223152530",
+        "wrong_ids_rejected": 19
+      },
+      "sample": "PHerc0009B",
+      "segment": "20250510172639",
+      "shape_zyx": [
+        224,
+        112,
+        208
+      ],
+      "shift_rc": [
+        0,
+        1
+      ],
+      "side": 9,
+      "target": "20261223152530",
+      "whole_field_xyz_sha256": "822cbbfa9b9f60b4e4e6e61aa445f9b3ed1dc79afd4ea27b80711fdce5515304"
+    },
+    {
+      "center_rc": [
+        334,
+        253
+      ],
+      "choice": [
+        4,
+        334,
+        253
+      ],
+      "controls": 81,
+      "ct_sha256": "fad62dc96850be9f7cb11e5e4e510682d8f400f1579e1e5a705854c1be49968a",
+      "flags": 15,
+      "nearest_ct": 79,
+      "nonzero_controls": 81,
+      "origin_xyz": [
+        2686,
+        4270,
+        7988
+      ],
+      "parent_xyz_sha256": {
+        "edited": "598e47bc468e5ed3750f994b3bae53befbd69a19b71fc5656b1df7d2182d62f3",
+        "restored": "2a1beeea7d97df8d2d88c9de3fe4f0f861ba95914bcd91aadad396dafae1693f"
+      },
+      "radius": 4,
+      "requested_local_rc": [
+        7,
+        4
+      ],
+      "requested_rc": [
+        337,
+        253
+      ],
+      "requested_xyz": [
+        2803.73974609375,
+        4319.62451171875,
+        8147.8955078125
+      ],
+      "retained_of_81": 54,
+      "review": {
+        "catalog_graph": false,
+        "mode": "rejoin",
+        "returned_surface": "20250108000000-smooth-on-20261223220525-field-598e47bc468e",
+        "sample": "PHerc0139",
+        "slots": 4991230,
+        "surfaces": 39,
+        "url_id": "20261223220525-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-f46f8de7abefaf2f",
+        "valid_controls": 4307867,
+        "volume": "20261223220525",
+        "wrong_ids_rejected": 39
+      },
+      "sample": "PHerc0139",
+      "segment": "20250108000000",
+      "shape_zyx": [
+        208,
+        144,
+        224
+      ],
+      "shift_rc": [
+        -3,
+        0
+      ],
+      "side": 9,
+      "target": "20261223220525",
+      "whole_field_xyz_sha256": "f36fbab894aabca66353ac3306c82a51fe612ac925e2b84f62d71fdc37f4008f"
+    },
+    {
+      "center_rc": [
+        16,
+        48
+      ],
+      "choice": [
+        4,
+        16,
+        48
+      ],
+      "controls": 81,
+      "ct_sha256": "cb667a70c5665d80cc1aa129a123a65812f7d0f56928055b0229ecae09b98f16",
+      "flags": 15,
+      "nearest_ct": 152,
+      "nonzero_controls": 81,
+      "origin_xyz": [
+        3723,
+        3455,
+        7735
+      ],
+      "parent_xyz_sha256": {
+        "edited": "f7e76cf63742b55b0af102e5f15a1b54a66655f382208e8401391767529d5baa",
+        "restored": "a1ae1c6b6271a3a96b4e3a9e44f6b563c80f3d5d6e0aa4bc23c07c632ccc663d"
+      },
+      "radius": 4,
+      "requested_local_rc": [
+        3,
+        4
+      ],
+      "requested_rc": [
+        15,
+        48
+      ],
+      "requested_xyz": [
+        3812.643798828125,
+        3561.1982421875,
+        7834.736328125
+      ],
+      "retained_of_81": 72,
+      "review": {
+        "catalog_graph": false,
+        "mode": "rejoin",
+        "returned_surface": "20261028201525-smooth-on-20261223201402-field-f7e76cf63742",
+        "sample": "PHerc0211",
+        "slots": 51600,
+        "surfaces": 2,
+        "url_id": "20261223201402-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-beef08ce67987571",
+        "valid_controls": 44840,
+        "volume": "20261223201402",
+        "wrong_ids_rejected": 2
+      },
+      "sample": "PHerc0211",
+      "segment": "20261028201525",
+      "shape_zyx": [
+        240,
+        208,
+        176
+      ],
+      "shift_rc": [
+        1,
+        0
+      ],
+      "side": 9,
+      "target": "20261223201402",
+      "whole_field_xyz_sha256": "3320f5e7c8146fd69397b20cc0ec8732fa4460f21fdabb3e5ff8782a00311b31"
+    },
+    {
+      "center_rc": [
+        147,
+        752
+      ],
+      "choice": [
+        4,
+        147,
+        752
+      ],
+      "controls": 81,
+      "ct_sha256": "dffe76c3cdfbb1fa5b13fdb3c1eccdbe01150ea0a2d2348e519c7a0e2ba9cd0a",
+      "flags": 15,
+      "nearest_ct": 116,
+      "nonzero_controls": 81,
+      "origin_xyz": [
+        2923,
+        2167,
+        3491
+      ],
+      "parent_xyz_sha256": {
+        "edited": "6b4671f1d0f8f2a40a9459210e13dbae76b7ebfbbe301355eb97ecf3bba39903",
+        "restored": "6fb5391e2c1e8934bdd97d9856ba1876a7e57876d75e04d1ec02a83317b25223"
+      },
+      "radius": 4,
+      "requested_local_rc": [
+        1,
+        2
+      ],
+      "requested_rc": [
+        144,
+        750
+      ],
+      "requested_xyz": [
+        2984.738037109375,
+        2266.585205078125,
+        3546.380615234375
+      ],
+      "retained_of_81": 42,
+      "review": {
+        "catalog_graph": false,
+        "mode": "rejoin",
+        "returned_surface": "20250925161630-smooth-on-20261223201937-field-6b4671f1d0f8",
+        "sample": "PHerc0814",
+        "slots": 4342688,
+        "surfaces": 20,
+        "url_id": "20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-cb2dc61d171d49f1",
+        "valid_controls": 1696210,
+        "volume": "20261223201937",
+        "wrong_ids_rejected": 20
+      },
+      "sample": "PHerc0814",
+      "segment": "20250925161630",
+      "shape_zyx": [
+        224,
+        176,
+        208
+      ],
+      "shift_rc": [
+        3,
+        2
+      ],
+      "side": 9,
+      "target": "20261223201937",
+      "whole_field_xyz_sha256": "e92c0b2203cc44da34a94c0ec2431148f4340171f79de49f3848e7652bfc7277"
+    },
+    {
+      "center_rc": [
+        9,
+        62
+      ],
+      "choice": [
+        2,
+        9,
+        62
+      ],
+      "controls": 25,
+      "ct_sha256": "ce5508ee6cf085e00387e31b10c4c2bff676842ad128cfc12a1927f2e9096176",
+      "flags": 15,
+      "nearest_ct": 118,
+      "nonzero_controls": 25,
+      "origin_xyz": [
+        4567,
+        2750,
+        22209
+      ],
+      "parent_xyz_sha256": {
+        "edited": "060c511eef45322be8199a1c6e4e14f1ef892ee95a1ee53e14fb4d5d7876fb0d",
+        "restored": "8f82652083d5c590793ad464f6490489dbff264c08e1b34035c21561c423e2cd"
+      },
+      "radius": 2,
+      "requested_local_rc": [
+        1,
+        1
+      ],
+      "requested_rc": [
+        8,
+        61
+      ],
+      "requested_xyz": [
+        4616.0009765625,
+        2796.501708984375,
+        22262.595703125
+      ],
+      "retained_of_81": 25,
+      "review": {
+        "catalog_graph": false,
+        "mode": "rejoin",
+        "returned_surface": "20250502180708-affine-on-20261223155235-field-060c511eef45",
+        "sample": "PHerc1447",
+        "slots": 996489,
+        "surfaces": 19,
+        "url_id": "20261223155235-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-99cb53cb0c9f5f08",
+        "valid_controls": 478856,
+        "volume": "20261223155235",
+        "wrong_ids_rejected": 19
+      },
+      "sample": "PHerc1447",
+      "segment": "20250502180708",
+      "shape_zyx": [
+        144,
+        112,
+        144
+      ],
+      "shift_rc": [
+        1,
+        1
+      ],
+      "side": 5,
+      "target": "20261223155235",
+      "whole_field_xyz_sha256": "a832ddbf2ee81ced3c2795d6f20da08981884fc9f8069f555917257d1d4ada5e"
+    }
+  ]
+}

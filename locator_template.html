@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Papyrus · Field locator</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#252f31;background:#efece3;font:15px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1280px;margin:auto;padding:25px 3vw}header,.flex,.bar,.pair,.coords,.cols,.legend,.modes{display:flex;align-items:center;gap:12px}
+header{justify-content:space-between;margin:0 0 22px}.brand,.eyebrow,.tag{font-size:11px;letter-spacing:1.6px;text-transform:uppercase;font-weight:750}
+.brand{color:#08736c}.tag{letter-spacing:.9px;color:#426060}h1{font:normal clamp(31px,3.8vw,48px)/1.08 Georgia,serif;margin:6px 0;letter-spacing:-1.2px}
+h2{font:normal 25px/1.22 Georgia,serif;margin:3px 0 10px}p{margin:7px 0}button,input,select{font:inherit;color:inherit;background:#fffefb;border:1px solid #b9beba;border-radius:6px;padding:8px 10px;min-height:42px;min-width:0;max-width:100%}
+select,input{width:100%;margin-top:4px;color:#173130;font-weight:550;font-size:16px}
+.bar{background:#fcfbf6;border:1px solid #d2d5cc;border-radius:12px;padding:14px 18px;margin-bottom:15px;align-items:end;flex-wrap:wrap}
+.bar label{display:block;flex:1;color:#515e5a;font-size:13px;font-weight:600}.bar label:nth-child(1){flex:1.6}.bar label:nth-child(2){flex:2.6}
+button{cursor:pointer;font-size:14px;font-weight:600;line-height:1.2}button:hover{border-color:#08736c;background:#effaf6}.primary{background:#08665e;border-color:#08665e;color:white}.primary:hover{background:#004b45}
+:focus-visible{outline:3px solid #d06825;outline-offset:3px}button[disabled]{opacity:.45;cursor:default}
+.cols{align-items:stretch;gap:16px}.tile{padding:20px;border:1px solid #d3d3c9;min-width:0;flex:1;overflow-wrap:anywhere;border-radius:12px;background:#fcfbf6}
+.modes{justify-content:space-between;flex-wrap:wrap;margin-bottom:12px;gap:6px}
+.modes button{font-size:13px;min-height:36px}.check{font-size:13px;display:flex;align-items:center;gap:6px;cursor:pointer}
+.check input{width:17px;min-height:auto;height:17px;margin:0;accent-color:#08665e}
+.pair{gap:10px;align-items:start}.pane{width:calc(50% - 5px);min-width:0;margin:0}
+figcaption,.muted,small{color:#506260;font-size:13px;line-height:1.45}
+figcaption{margin:5px 0 0}figcaption b{color:#243c3b}canvas{display:block;width:100%;aspect-ratio:1;background:#162529;border-radius:5px;cursor:crosshair}
+#source{text-transform:none}#xy{cursor:default}.legend{margin:10px 0;gap:6px 14px;flex-wrap:wrap;font-size:12px;color:#405557}
+.legend i{display:inline-block;width:10px;height:10px;margin-right:5px;border-radius:2px}
+.ink{color:#006860}.tag{background:#e5ede7;padding:6px 10px;border-radius:5px}
+#status{padding:13px 15px;background:#e1efe6;border-left:4px solid #207667;border-radius:4px}
+#status.bad{background:#fbeddb;border-color:#b46724}#summary{font-weight:700;font-size:16px}#result{margin-top:5px;font-size:14px}
+#preview{background:#ecece4;padding:9px 12px;font-size:14px;border-radius:5px;margin-top:12px}
+#preview.active{background:#e1efe6}.meta{margin:12px 0 0}.meta summary{font-size:13px;cursor:pointer;font-weight:650}
+pre{font:13px/1.62 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:#e6f4e9;background:#162529;border-radius:6px;padding:13px}
+#workflow{margin-top:16px}#workflow .flex{justify-content:space-between;flex-wrap:wrap}#workflow h2{margin:0}
+#cmd{width:100%;height:8.6em;color:#f0f5ef;background:#162529;border:none;border-radius:5px;font:14px/1.6 ui-monospace,monospace;resize:vertical;overflow-wrap:anywhere;white-space:pre-wrap;padding:12px;margin:10px 0}
+footer{color:#506260;margin:18px 2px 8px;font-size:12px;overflow-wrap:anywhere}.tight{gap:6px;flex-wrap:wrap}
+[hidden]{display:none!important}a{color:#006860}
+@media(max-width:940px){.cols{display:block}.tile+.tile{margin-top:12px}.bar label:nth-child(1){min-width:24%}.bar label:nth-child(2){min-width:32%}.tag{display:none}main{max-width:740px}.tile{padding:15px}}
+@media(max-width:670px){main{padding:18px 12px}.bar{display:grid;grid-template-columns:1fr 1fr auto;gap:8px 10px;padding:12px}.bar label:nth-child(1){grid-column:1/4}.bar label:nth-child(2){grid-column:1/4}.bar label{min-width:0}h2{font-size:22px}header{margin-bottom:15px}.tile{padding:13px}.pair{gap:6px}.pane{width:calc(50% - 3px)}.legend{font-size:11px;gap:4px 9px}#cmd{height:16em;font-size:13px}.brand{font-size:10px}figcaption{font-size:12px}}
+</style>
+<main>
+<header><div><div class="brand">Vesuvius Challenge &nbsp; / &nbsp; Papyrus surface transfer</div>
+<h1>Find an editable field</h1>
+<p class="muted">Choose a point on a registered grid. Keep that point inside the field, even if the center moves.</p></div>
+<span class="tag">Offline &nbsp; · &nbsp; 94 surfaces &nbsp; / &nbsp; 5 scrolls</span></header>
+<noscript>Open the saved HTML file in a browser with JavaScript enabled.</noscript>
+<form class="bar" id="search">
+<label>Scroll<select id="scroll"></select></label>
+<label>Surface<select id="grid"></select></label>
+<label for="r">Row<input type="number" id="r" step="1" required min="0"></label>
+<label for="c">Column<input type="number" id="c" step="1" required min="0"></label>
+<button class="primary">Locate</button>
+</form>
+<div class="cols">
+<section class="tile">
+<div class="eyebrow ink" id="shape"></div><h2>Where the field fits</h2>
+<div class="modes"><div class="flex tight"><button id="starter">Starter</button><button id="example">Shifted example</button></div>
+<label class="check"><input type="checkbox" id="exact">Centered 9 × 9 only</label></div>
+<div class="pair">
+<figure class="pane"><canvas id="map" width="640" height="640" tabindex="0" aria-label="Full grid. Click to place the point, or use the arrow keys."></canvas><figcaption><b>Full grid</b> · Tap to jump</figcaption></figure>
+<figure class="pane"><canvas id="zoom" width="640" height="640" tabindex="0" aria-label="Seventeen by seventeen controls around the target. Arrow keys move one step."></canvas><figcaption><b>17 × 17</b> · Tap or use arrows</figcaption></figure>
+</div>
+<div class="legend"><span><i style="background:#4da99d"></i>Supported</span><span><i style="background:#796962"></i>Excluded</span><span><i style="background:#162529"></i>Hole</span><span><i style="background:#e99622"></i>Target</span><span><i style="background:#3456ab"></i>Center</span></div>
+<div id="status" role="status"><div id="summary"></div><div id="result"></div></div>
+<p class="muted">Indices start at zero. The white outline encloses the editable controls. The dotted line marks the extra ring checked on the parent.</p>
+</section>
+<section class="tile">
+<div class="eyebrow ink" id="source"></div><h2>Inspect the scan</h2>
+<div class="modes"><button id="anchor">Return to preview</button><label class="check"><input type="checkbox" id="overlay" checked>Show intersection</label></div>
+<div class="pair">
+<figure class="pane"><canvas id="flat" width="640" height="640" aria-label="Surface sampling with XY-plane intersection. Choose a nearby control by tapping."></canvas><figcaption><b>Surface</b> · Tap a control</figcaption></figure>
+<figure class="pane"><canvas id="xy" width="640" height="640" aria-label="XY section through the nearest slice to this field center"></canvas><figcaption id="slice"></figcaption></figure>
+</div>
+<div class="legend"><span><i style="background:#049eb2"></i>Same intersection in both views</span><span>+ Field center</span></div>
+<div id="preview"></div>
+<p class="muted">Single CT samples, contrast stretched separately. The cross marks the center projected onto its nearest slice. Inspect the sheet in VC3D before editing.</p>
+<details class="meta"><summary>Coordinates and CT checksum</summary><pre id="meta"></pre></details>
+</section></div>
+<section class="tile" id="workflow">
+<div class="flex"><h2 id="how">Prepare in VC3D</h2><div class="flex tight"><button id="copy" class="primary">Copy commands</button><button id="save">Save text</button></div></div>
+<p id="step"></p>
+<textarea id="cmd" aria-label="Commands to run from the repository root" spellcheck="false" readonly></textarea>
+<p class="muted" id="after"></p><div id="copied" role="status"></div>
+<details class="meta"><summary>Preparation, editing and limits</summary>
+<p>Use the v2.20.0 checkout or field-tools.zip with the selected scroll from get_grids.py and the packages in requirements.txt. Review every command before running. The locator itself makes no network requests. Running a command with --fetch allows missing public CT ranges to be downloaded. Choose fresh output folders. Remove --fetch to require a populated cache.</p>
+<p>Each starter has a checked project template. For a custom field the second command uses the pinned Linux x86-64 VC3D AppImage as described in FIELD_DESKTOP.md. Alternatively, run the compiled field_store create on the prepared field. After opening the project, focus the main view, press ] then Ctrl+0. Save and close before returning edits with field_return.py. See FIELD_KIT.md for boundary checks.</p>
+<p>The search prefers 9 × 9, then 7 × 7, then 5 × 5. Within a size it minimizes squared distance to the requested control and breaks ties by lower row, then column. Controls must have complete support and pass local shape checks including an extra ring. Larger motion, wrong sheet, weak tissue, missing data and real brush edits may still cause problems.</p>
+</details></section>
+<footer>Original code and text © 2026 the contributors to this registration project · MIT. Derived CT images, geometry and support masks from the Vesuvius Challenge and contributors · CC BY-NC 4.0 · scrollprize.org/data · See DATA.md for sources and LICENSE for software terms. OpenAI Codex agents generated these views and performed automated checks. No independent human verification or new reading is claimed.</footer>
+</main>
+<script>
+"use strict";
+const fields=/*EMBED*/null;
+
+const $=id=>document.getElementById(id), show=(id,msg)=>{$(id).textContent=msg};
+const equal=(a,b)=>a&&b&&a.length===b.length&&a.every((x,i)=>x===b[i]);
+const section=(n)=>document.createElement(n);
+const scopes=[...new Set(fields.map(f=>f.name))];
+let field, bytes, target, picture, mapImage, scans=[], viewToken=0, imageArea={}, ready;
+function unpack(f){
+  const runs=atob(f.runs),a=new Uint8Array(f.shape[0]*f.shape[1]);
+  let j=0;
+  for(let i=0;i<runs.length;){
+    const value=runs.charCodeAt(i++);
+    let shift=0, n=0, c;
+    do{c=runs.charCodeAt(i++);n|=(c&127)<<shift;shift+=7}while(c&128);
+    if(n<=0||j+n>a.length)throw new Error("Bad run");
+    a.fill(value,j,j+n);
+    j+=n;
+  }
+  if(j!==a.length)throw new Error("Incomplete lattice");
+  return a;
+}
+function choose(f,mask,q,exact=false){
+  const [r,c]=q,[h,w]=f.shape;
+  if(!Number.isInteger(r)||!Number.isInteger(c)||r<0||r>=h||c<0||c>=w) return null;
+  if((mask[r*w+c]&15)!==15)return null;
+  if(exact)return (mask[r*w+c]&64)?[4,r,c]:null;
+  for(let k=4;k>=2;k--){
+    let best=null,d=Infinity;
+    for(let i=Math.max(0,r-k+1);i<=Math.min(h-1,r+k-1);i++){
+      for(let j=Math.max(0,c-k+1);j<=Math.min(w-1,c+k-1);j++){
+        if((mask[i*w+j]&(1<<(k+2)))===0)continue;
+        const distance=(i-r)**2+(j-c)**2;
+        if(distance<d){best=[k,i,j];d=distance}
+      }
+    }
+    if(best)return best;
+  }
+  return null;
+}
+function maskCanvas(){
+  const [h,w]=field.shape, el=section("canvas");
+  el.width=w;el.height=h;
+  const ctx=el.getContext("2d"),img=ctx.createImageData(w,h);
+  for(let i=0;i<bytes.length;i++){
+    const flag=bytes[i]&15;
+    img.data.set(flag===15?[77,169,157,255]:flag?[121,105,98,255]:[22,37,41,255],4*i);
+  }
+  ctx.putImageData(img,0,0);
+  return el;
+}
+function blank(id){
+  const ctx=$(id).getContext("2d");
+  ctx.fillStyle="#162529";ctx.fillRect(0,0,640,640);
+  return ctx;
+}
+function geom(h,w,pad=0){
+  const size=(640-2*pad)/Math.max(h,w);
+  return {x:(640-size*w)/2,y:(640-size*h)/2,size};
+}
+function cross(ctx,x,y,sz=16){
+  ctx.beginPath();ctx.moveTo(x-sz,y);ctx.lineTo(x+sz,y);
+  ctx.moveTo(x,y-sz);ctx.lineTo(x,y+sz);
+  ctx.strokeStyle="#102125";ctx.lineWidth=8;ctx.stroke();
+  ctx.strokeStyle="#fff";ctx.lineWidth=4;ctx.stroke();
+}
+function drawMap(choice){
+  const [r,c]=target,[h,w]=field.shape;
+  const ctx=blank("map"),a=geom(h,w,14);
+  ctx.imageSmoothingEnabled=false;
+  ctx.drawImage(mapImage,a.x,a.y,w*a.size,h*a.size);
+  ctx.lineWidth=2;ctx.strokeStyle="#668185";ctx.strokeRect(a.x,a.y,w*a.size,h*a.size);
+  const x=a.x+(c+.5)*a.size,y=a.y+(r+.5)*a.size;
+  ctx.beginPath();ctx.arc(x,y,17,0,Math.PI*2);
+  ctx.lineWidth=11;ctx.strokeStyle="#172429";ctx.stroke();
+  ctx.lineWidth=6;ctx.strokeStyle="#ffbb45";ctx.stroke();cross(ctx,x,y,8);
+  const zoom=blank("zoom"),d=640/17;
+  for(let dy=-8;dy<=8;dy++)for(let dx=-8;dx<=8;dx++){
+    const i=r+dy,j=c+dx;
+    const valid=i>=0&&i<h&&j>=0&&j<w;
+    const v=valid?(bytes[i*w+j]&15):0;
+    zoom.fillStyle=valid?(v===15?"#4da99d":v?"#796962":"#2b3c40"):"#111a1d";
+    const X=d*(8+dx),Y=d*(8+dy);
+    zoom.fillRect(X+1,Y+1,d-2,d-2);
+    if(!valid){zoom.strokeStyle="#455457";zoom.beginPath();zoom.moveTo(X+1,Y+1);zoom.lineTo(X+d-1,Y+d-1);zoom.stroke()}
+  }
+  if(choice){
+    const [k,i,j]=choice,u=320+(j-c)*d,v=320+(i-r)*d;
+    for(const n of [k+1,k]){
+      zoom.setLineDash(n===k?[]:[7,7]);
+      const side=(2*n+1)*d;
+      zoom.strokeStyle="#fafbf3";zoom.lineWidth=n===k?6:3;
+      zoom.strokeRect(u-side/2,v-side/2,side,side);
+    }
+    zoom.setLineDash([]);zoom.fillStyle="#284caa";zoom.fillRect(u-17,v-17,34,34);
+    zoom.lineWidth=3;zoom.strokeStyle="white";zoom.strokeRect(u-17,v-17,34,34);
+  }
+  zoom.beginPath();zoom.arc(320,320,12,0,Math.PI*2);zoom.fillStyle="#ffbd3e";zoom.fill();
+  zoom.lineWidth=4;zoom.strokeStyle="#382907";zoom.stroke();
+}
+function plot(){
+  for(const [index,id] of ["flat","xy"].entries()){
+    const ctx=blank(id), img=scans[index];
+    if(!img||!img.complete||!img.naturalWidth)continue;
+    const {x,y,size}=geom(...picture[id].shape);
+    imageArea[id]={x,y,size};
+    ctx.drawImage(img,x,y,img.naturalWidth*size,img.naturalHeight*size);
+    if(!$("overlay").checked)continue;
+    const factor=index?1:24;
+    const co=p=>[x+(p[2*index]*factor+.5)*size,y+(p[2*index+1]*factor+.5)*size];
+    ctx.beginPath();
+    for(const [a,b] of picture.trace){ctx.moveTo(...co(a));ctx.lineTo(...co(b))}
+    ctx.lineJoin="round";ctx.lineCap="round";ctx.strokeStyle="#082226cc";ctx.lineWidth=7;ctx.stroke();
+    ctx.strokeStyle="#49eef6";ctx.lineWidth=3;ctx.stroke();
+    const k=picture.pick[0];
+    cross(ctx,...co([k,k,...picture.center]));
+  }
+}
+function preview(p){
+  picture=p;
+  const token=++viewToken;
+  show("source",field.volume+"  ·  "+field.pitch+" µm");
+  $("slice").replaceChildren(Object.assign(section("b"),{textContent:"XY"})," · Z "+p.z.toLocaleString("en-US"));
+  show("meta","Parent center (row, column)  "+p.pick.slice(1).join(", ")+"\nCrop origin (XYZ)  "+p.origin.join(", ")+"\nSurface window  "+p.flat.window.join(" – ")+"\nXY window  "+p.xy.window.join(" – ")+"\nCT SHA-256\n"+p.hash);
+  scans=[];imageArea={};plot();
+  scans=["flat","xy"].map(id=>{const img=new Image();img.src="data:image/png;base64,"+p[id].png;return img});
+  ready=Promise.all(scans.map(img=>img.decode())).then(()=>{if(token===viewToken)plot()});
+}
+function actions(choice){
+  const ids=field.name+" "+field.id, opts=" --cache ct-cache --fetch";
+  const starter=equal(choice,field.examples[0].pick);
+  const plan="python field_locator.py "+ids+" "+target.join(" ")+($("exact").checked?" --exact":"");
+  show("copied","");
+  let cmd=plan;
+  if(choice){
+    const tail=target.join("-"),name=field.name+"-"+field.id+"-"+tail;
+    if(starter){
+      cmd="python field_starter.py "+ids+" "+name+opts;
+      show("how","Build this starter");
+      show("step","Run from the checkout with its Python packages installed. This address has a ready project template.");
+    }else{
+      cmd+=" --accept "+choice.join(" ")+" --out "+name+"-source"+opts;
+      cmd+='\npython field_desktop.py '+name+'-source '+name+' --appimage "$HOME/Downloads/VC3D-54e1f07-2026-12-25-linux-x86_64.AppImage"';
+      show("how","Build this custom field");
+      show("step","Review the radius and center after --accept. Run from the checkout on Linux with the pinned AppImage. See FIELD_DESKTOP.md.");
+    }
+    show("after","This fetches missing public scan data. Open "+name+"/"+field.name+".vcproj in VC3D. Save and close before returning your edit.");
+  }else{
+    show("how","Check this refusal offline");
+    show("step","No project is proposed at this address. Try a nearby supported point or select Starter. For an interior edit with a fixed rim, see the nearest-patch option in LOCATOR.md.");
+    show("after","This diagnostic prints the reason and exits without preparing a field.");
+  }
+  $("cmd").value=cmd;
+}
+function locate(q){
+  const [r,c]=q,[h,w]=field.shape;
+  if(!q.every(Number.isInteger)||r<0||r>=h||c<0||c>=w)return;
+  target=q;$("workflow").hidden=false;$("r").value=r;$("c").value=c;
+  const pick=choose(field,bytes,q,$("exact").checked),flag=bytes[r*w+c]&15;
+  $("status").classList.toggle("bad",!pick);
+  if(pick){
+    const [k,i,j]=pick,n=2*k+1,dr=i-r,dc=j-c;
+    const signed=n=>(n>0?"+":"")+n;
+    const kept=(Math.min(r+5,i+k+1)-Math.max(r-4,i-k))*(Math.min(c+5,j+k+1)-Math.max(c-4,j-k));
+    show("summary",n+" × "+n+" controls · Center ("+i+", "+j+")");
+    show("result","Target ("+r+", "+c+") → local ("+(k-dr)+", "+(k-dc)+"). Center shift ("+signed(dr)+", "+signed(dc)+"). Keeps "+kept+" of the requested 81 positions.");
+  }else{
+    show("summary","No field for ("+r+", "+c+")");
+    show("result",!flag?"This control is missing.":flag!==15?"This control lacks full support.":$("exact").checked?"No centered 9 × 9 with a complete outer ring.":"No eligible field keeps this point strictly inside with a complete outer ring.");
+  }
+  const match=field.examples.find(d=>equal(d.pick,pick));
+  if(match&&match!==picture)preview(match);
+  const n=2*picture.pick[0]+1;
+  show("preview",(match?"Selected field":"Reference only · Selection has no matching preview")+" · "+n+" × "+n+" at ("+picture.pick.slice(1).join(", ")+").");
+  $("preview").classList.toggle("active",!!match);
+  $("anchor").disabled=!!match&&equal(target,picture.query);
+  drawMap(pick);actions(pick);
+  return pick;
+}
+function go(p){
+  $("exact").checked=false;
+  if(picture!==p)preview(p);
+  locate(p.query);
+}
+function select(id,shifted=false){
+  field=fields.find(f=>f.id===id&&f.name===$("scroll").value);
+  $("grid").value=field.id;
+  bytes=unpack(field);mapImage=maskCanvas();
+  const [h,w]=field.shape;
+  $("r").max=h-1;$("c").max=w-1;
+  show("shape",h+" rows × "+w+" columns");
+  $("example").hidden=field.examples.length===1;
+  go(field.examples[shifted?field.examples.length-1:0]);
+}
+function scrollToField(name,id,shifted=false){
+  $("scroll").value=name;
+  const list=fields.filter(f=>f.name===name);
+  $("grid").replaceChildren(...list.map(f=>new Option(f.id+(f.examples.length>1?" · example":""),f.id)));
+  select(id||list[0].id,shifted);
+}
+function point(e){
+  const rect=e.currentTarget.getBoundingClientRect();
+  return [(e.clientX-rect.left)*640/rect.width,(e.clientY-rect.top)*640/rect.height];
+}
+$("map").onclick=e=>{
+  const [x,y]=point(e),a=geom(...field.shape,14);
+  locate([Math.floor((y-a.y)/a.size),Math.floor((x-a.x)/a.size)]);
+};
+$("zoom").onclick=e=>{
+  const [x,y]=point(e);
+  locate([target[0]+Math.floor(y*17/640)-8,target[1]+Math.floor(x*17/640)-8]);
+};
+$("flat").onclick=e=>{
+  if(!imageArea.flat)return;
+  const [x,y]=point(e),a=imageArea.flat,[k,r,c]=picture.pick;
+  const sub=p=>Math.round((p/a.size-.5)/24)-k;
+  locate([r+sub(y-a.y),c+sub(x-a.x)]);
+};
+for(const id of ["map","zoom"])$(id).onkeydown=e=>{
+  const delta={ArrowLeft:[0,-1],ArrowRight:[0,1],ArrowDown:[1,0],ArrowUp:[-1,0]}[e.key];
+  if(delta){e.preventDefault();locate([target[0]+delta[0],target[1]+delta[1]])}
+};
+$("scroll").replaceChildren(...scopes.map(s=>new Option(s,s)));
+$("scroll").onchange=e=>scrollToField(e.target.value);
+$("grid").onchange=e=>select(e.target.value);
+$("search").onsubmit=e=>{e.preventDefault();locate([$("r").valueAsNumber,$("c").valueAsNumber])};
+for(const id of ["r","c"])$(id).oninput=()=>{
+  $("workflow").hidden=true;
+  show("summary","Press Locate to update the field");
+  show("result","The map still shows the last confirmed point.");
+  show("preview","Reference only · Last confirmed field");
+  $("preview").classList.remove("active");
+  $("anchor").disabled=false;
+};
+$("starter").onclick=()=>go(field.examples[0]);
+$("example").onclick=()=>go(field.examples[1]);
+$("anchor").onclick=()=>go(picture);
+$("overlay").onchange=plot;
+$("exact").onchange=()=>locate(target);
+$("copy").onclick=async()=>{
+  try{await navigator.clipboard.writeText($("cmd").value);show("copied","Copied.")}
+  catch{ $("cmd").focus();$("cmd").select();show("copied","Commands selected. Choose Copy on your device.") }
+};
+$("save").onclick=()=>{
+  const a=section("a"),url=URL.createObjectURL(new Blob([$("cmd").value+"\n"],{type:"text/plain"}));
+  a.href=url;a.download=field.name+"-"+field.id+"-"+target.join("-")+".txt";a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),15000);
+};
+scrollToField("PHerc0009B","20250510172639",true);
+</script>
+</html>

@@ -4,6 +4,20 @@ A surface traced in one reconstruction can miss its sheet by tens of voxels in a
 
 [Try PHerc0814](REPLICA.md) · [Match w016](CROSS.md) · [Get the grids](USAGE.md#download-a-scroll) · [Find a complete patch](INSPECTION.md) · [Render a TIFF](RENDER.md) · [Inspect 2,873 CT sites](PROSPECTIVE.md) · [Test an ink detector](INK_TRANSFER.md)
 
+## Edit a small field and keep the original point
+
+[Save the offline locator · 8.26 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.20.0/results/locator/locate.html) · [Open a ready project · 2.28 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.20.0/results/locator/PHerc1447-small.zip) · [Get the field tools · 2.69 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.20.0/results/locator/field-tools.zip) · [Compare two real edits · 17.45 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.20.0/results/locator/PHerc0211-pair.zip)
+
+A VC3D brush can move the edge of a small field. When you put the edited surface back, missing neighbors just outside the crop can prevent a safe return. **Choose a point before editing.** The [field locator](LOCATOR.md) checks an extra ring, keeps your point strictly inside the field and shows any change in center or size. Save the HTML file and open it locally.
+
+![A point on PHerc0009B, its shifted field, the sampled papyrus and a matching XY cut](results/locator/preview.png)
+
+**Try one surface.** The locator includes a CT preview for [each of 94 starter fields](STARTERS.md) and five off-center examples. The [small project](SMALL_FIELD.md) opens offline with CT included. To work elsewhere, [download only one scroll’s grids](QUICK_FIELD.md). A starter needs no local Villa build. For custom fields, use the [tested Linux AppImage](FIELD_DESKTOP.md) or [compile the CPU tools](PROJECT_BUILD.md).
+
+**Can the edit go back?** In [ten deliberately difficult pairs](GESTURE.md), all 20 desktop strokes saved and reopened. After checking the adjoining cells, the edit returned to the full grid in **10 of 10** locator fields and **4 of 10** previous nearest fields. The target moved less with the locator in every pair. These are selected workflow tests. The larger [3,008-point comparison](LOCATOR_TEST.md) also shows where nearest works better if you hold the rim fixed.
+
+[Replay the PHerc0211 pair with Python](PAIR_KIT.md). Moving the center by one column left all four missing neighbors outside the required ring. The returned copy preserved all 3,380 holes and every control outside the field.
+
 ## Open a surface and its scan together in VC3D
 
 [Try PHerc0211 offline · 5.47 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.19.0/results/projects/PHerc0211-field.zip) · [Choose a full project or local field](PROJECTS.md) · [Return an edit](FIELD_KIT.md) · [Reproduce the checks](PROJECT_BUILD.md)

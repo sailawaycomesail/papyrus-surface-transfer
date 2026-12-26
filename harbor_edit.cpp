@@ -4,7 +4,10 @@
 #include <algorithm>
 #include <array>
 #include <bit>
+#include <charconv>
 #include <cmath>
+#include <optional>
+#include <string_view>
 #include <cstdint>
 #include <cstring>
 #include <filesystem>
@@ -193,7 +196,17 @@ void checkFile(const fs::path& path, const Grid& g, bool exported)
     }
 }
 
-Json run(const Copy& copy, const fs::path& reference)
+using Address = std::array<std::size_t, 2>;
+
+std::size_t indexValue(std::string_view text)
+{
+    std::size_t result{};
+    const auto [ptr, ec] = std::from_chars(text.begin(), text.end(), result);
+    check(ec == std::errc{} && ptr == text.end(), "Expected a nonnegative control index");
+    return result;
+}
+
+Json run(const Copy& copy, const fs::path& reference, const std::optional<Address>& address)
 {
     Json report{{"surfaces", Json::array()}, {"ct_resolved", false}};
     ob::OpenOptions options;
@@ -241,7 +254,16 @@ Json run(const Copy& copy, const fs::path& reference)
                         checkFile(reference.extension() == ".tifxyz" ? reference : reference / name,
                                   g, false);
                     }
-                    const auto i = center(g);
+                    std::size_t i;
+                    if (address) {
+                        const auto [r, c] = *address;
+                        check(records.size() == 1 && r < std::size_t(g.rows) &&
+                              c < std::size_t(g.columns), "Expected one field and an in-bounds control");
+                        i = r * g.columns + c;
+                        check(g.valid.at(i), "Requested control is missing");
+                    } else {
+                        i = center(g);
+                    }
                     const float z = g.points.at(3 * i + 2), next = z + .5f;
                     check(next - z == .5f, "Cannot represent exact half voxel");
                     const auto holes = std::count(g.valid.begin(), g.valid.end(), 0);
@@ -318,9 +340,12 @@ Json run(const Copy& copy, const fs::path& reference)
 } // namespace
 
 int main(int argc, char** argv) try {
-    check(argc == 3 || argc == 4, "Usage: harbor_edit PROJECT.vcproj NEW_WORK_DIR [REFERENCE]");
+    check(argc == 3 || argc == 4 || (argc == 7 && std::string_view(argv[4]) == "--at"),
+          "Usage: harbor_edit PROJECT.vcproj NEW_WORK_DIR [REFERENCE [--at ROW COLUMN]]");
+    std::optional<Address> address;
+    if (argc == 7) address = Address{indexValue(argv[5]), indexValue(argv[6])};
     const auto kit = copyKit(fs::absolute(argv[1]), fs::absolute(argv[2]));
-    std::cout << run(kit, argc == 4 ? fs::absolute(argv[3]) : fs::path{}).dump(2) << '\n';
+    std::cout << run(kit, argc >= 4 ? fs::absolute(argv[3]) : fs::path{}, address).dump(2) << '\n';
     return 0;
 } catch (const std::exception& e) {
     std::cerr << e.what() << '\n';

@@ -1,0 +1,669 @@
+{
+  "negative": {
+    "methods": {
+      "exact": {
+        "no_square": 1304,
+        "return_refusals": {},
+        "strict_and_returned": 0
+      },
+      "fixed": {
+        "no_square": 1304,
+        "return_refusals": {},
+        "strict_and_returned": 0
+      },
+      "locator": {
+        "no_square": 1304,
+        "return_refusals": {},
+        "strict_and_returned": 0
+      },
+      "nearest": {
+        "no_square": 16,
+        "on_edge": 0,
+        "outside": 1288,
+        "placed": 1288,
+        "return_refusals": {
+          "Incomplete outer neighbors": 710,
+          "Inconsistent corner normals": 3
+        },
+        "returned": 575,
+        "shifted": 1288,
+        "side_9": 1288,
+        "strict": 0,
+        "strict_and_returned": 0
+      }
+    },
+    "n": 1304,
+    "retained_of_81": {},
+    "shifted_retained_of_81": {},
+    "vs_locator": {
+      "exact": {
+        "both": 0,
+        "locator_only": 0,
+        "neither": 1304,
+        "prior_only": 0
+      },
+      "fixed": {
+        "both": 0,
+        "locator_only": 0,
+        "neither": 1304,
+        "prior_only": 0
+      },
+      "nearest": {
+        "both": 0,
+        "locator_only": 0,
+        "neither": 1304,
+        "prior_only": 0
+      }
+    }
+  },
+  "supported": {
+    "methods": {
+      "exact": {
+        "no_square": 650,
+        "on_edge": 0,
+        "outside": 0,
+        "placed": 2358,
+        "return_refusals": {
+          "Incomplete outer neighbors": 96,
+          "Inconsistent corner normals": 4
+        },
+        "returned": 2258,
+        "shifted": 0,
+        "side_9": 2358,
+        "strict": 2358,
+        "strict_and_returned": 2258
+      },
+      "fixed": {
+        "no_square": 435,
+        "on_edge": 0,
+        "outside": 0,
+        "placed": 2573,
+        "return_refusals": {},
+        "returned": 2573,
+        "shifted": 338,
+        "side_9": 2573,
+        "strict": 2573,
+        "strict_and_returned": 2573
+      },
+      "locator": {
+        "no_square": 408,
+        "on_edge": 0,
+        "outside": 0,
+        "placed": 2600,
+        "return_refusals": {},
+        "returned": 2600,
+        "shifted": 361,
+        "side_5": 13,
+        "side_7": 14,
+        "side_9": 2573,
+        "strict": 2600,
+        "strict_and_returned": 2600
+      },
+      "nearest": {
+        "invalid_box": 1,
+        "no_square": 32,
+        "on_edge": 149,
+        "outside": 94,
+        "placed": 2975,
+        "return_refusals": {
+          "Incomplete outer neighbors": 601,
+          "Inconsistent corner normals": 14
+        },
+        "returned": 2360,
+        "shifted": 617,
+        "side_9": 2975,
+        "strict": 2732,
+        "strict_and_returned": 2332
+      }
+    },
+    "n": 3008,
+    "retained_of_81": {
+      "25": 13,
+      "36": 18,
+      "42": 24,
+      "48": 15,
+      "49": 16,
+      "54": 54,
+      "56": 20,
+      "63": 89,
+      "64": 20,
+      "72": 96,
+      "81": 2235
+    },
+    "shifted_retained_of_81": {
+      "25": 11,
+      "36": 18,
+      "42": 24,
+      "48": 15,
+      "49": 14,
+      "54": 54,
+      "56": 20,
+      "63": 89,
+      "64": 20,
+      "72": 96
+    },
+    "vs_locator": {
+      "exact": {
+        "both": 2258,
+        "locator_only": 342,
+        "neither": 408,
+        "prior_only": 0
+      },
+      "fixed": {
+        "both": 2573,
+        "locator_only": 27,
+        "neither": 408,
+        "prior_only": 0
+      },
+      "nearest": {
+        "both": 2309,
+        "locator_only": 291,
+        "neither": 385,
+        "prior_only": 23
+      }
+    }
+  },
+  "supported_by_scroll": {
+    "PHerc0009B": {
+      "methods": {
+        "exact": {
+          "no_square": 107,
+          "on_edge": 0,
+          "outside": 0,
+          "placed": 469,
+          "return_refusals": {
+            "Incomplete outer neighbors": 6
+          },
+          "returned": 463,
+          "shifted": 0,
+          "side_9": 469,
+          "strict": 469,
+          "strict_and_returned": 463
+        },
+        "fixed": {
+          "no_square": 64,
+          "on_edge": 0,
+          "outside": 0,
+          "placed": 512,
+          "return_refusals": {},
+          "returned": 512,
+          "shifted": 61,
+          "side_9": 512,
+          "strict": 512,
+          "strict_and_returned": 512
+        },
+        "locator": {
+          "no_square": 59,
+          "on_edge": 0,
+          "outside": 0,
+          "placed": 517,
+          "return_refusals": {},
+          "returned": 517,
+          "shifted": 66,
+          "side_5": 1,
+          "side_7": 4,
+          "side_9": 512,
+          "strict": 517,
+          "strict_and_returned": 517
+        },
+        "nearest": {
+          "on_edge": 22,
+          "outside": 10,
+          "placed": 576,
+          "return_refusals": {
+            "Incomplete outer neighbors": 56
+          },
+          "returned": 520,
+          "shifted": 107,
+          "side_9": 576,
+          "strict": 544,
+          "strict_and_returned": 501
+        }
+      },
+      "n": 576,
+      "retained_of_81": {
+        "25": 1,
+        "36": 3,
+        "42": 3,
+        "48": 2,
+        "49": 1,
+        "54": 19,
+        "56": 2,
+        "63": 17,
+        "64": 5,
+        "72": 13,
+        "81": 451
+      },
+      "shifted_retained_of_81": {
+        "25": 1,
+        "36": 3,
+        "42": 3,
+        "48": 2,
+        "49": 1,
+        "54": 19,
+        "56": 2,
+        "63": 17,
+        "64": 5,
+        "72": 13
+      },
+      "vs_locator": {
+        "exact": {
+          "both": 463,
+          "locator_only": 54,
+          "neither": 59,
+          "prior_only": 0
+        },
+        "fixed": {
+          "both": 512,
+          "locator_only": 5,
+          "neither": 59,
+          "prior_only": 0
+        },
+        "nearest": {
+          "both": 489,
+          "locator_only": 28,
+          "neither": 47,
+          "prior_only": 12
+        }
+      }
+    },
+    "PHerc0139": {
+      "methods": {
+        "exact": {
+          "no_square": 80,
+          "on_edge": 0,
+          "outside": 0,
+          "placed": 1136,
+          "return_refusals": {
+            "Incomplete outer neighbors": 14,
+            "Inconsistent corner normals": 3
+          },
+          "returned": 1119,
+          "shifted": 0,
+          "side_9": 1136,
+          "strict": 1136,
+          "strict_and_returned": 1119
+        },
+        "fixed": {
+          "no_square": 44,
+          "on_edge": 0,
+          "outside": 0,
+          "placed": 1172,
+          "return_refusals": {},
+          "returned": 1172,
+          "shifted": 55,
+          "side_9": 1172,
+          "strict": 1172,
+          "strict_and_returned": 1172
+        },
+        "locator": {
+          "no_square": 43,
+          "on_edge": 0,
+          "outside": 0,
+          "placed": 1173,
+          "return_refusals": {},
+          "returned": 1173,
+          "shifted": 55,
+          "side_5": 1,
+          "side_9": 1172,
+          "strict": 1173,
+          "strict_and_returned": 1173
+        },
+        "nearest": {
+          "on_edge": 17,
+          "outside": 4,
+          "placed": 1216,
+          "return_refusals": {
+            "Incomplete outer neighbors": 73,
+            "Inconsistent corner normals": 9
+          },
+          "returned": 1134,
+          "shifted": 80,
+          "side_9": 1216,
+          "strict": 1195,
+          "strict_and_returned": 1131
+        }
+      },
+      "n": 1216,
+      "retained_of_81": {
+        "25": 1,
+        "36": 2,
+        "42": 4,
+        "48": 1,
+        "49": 3,
+        "54": 8,
+        "56": 3,
+        "63": 15,
+        "72": 19,
+        "81": 1117
+      },
+      "shifted_retained_of_81": {
+        "36": 2,
+        "42": 4,
+        "48": 1,
+        "49": 3,
+        "54": 8,
+        "56": 3,
+        "63": 15,
+        "72": 19
+      },
+      "vs_locator": {
+        "exact": {
+          "both": 1119,
+          "locator_only": 54,
+          "neither": 43,
+          "prior_only": 0
+        },
+        "fixed": {
+          "both": 1172,
+          "locator_only": 1,
+          "neither": 43,
+          "prior_only": 0
+        },
+        "nearest": {
+          "both": 1125,
+          "locator_only": 48,
+          "neither": 37,
+          "prior_only": 6
+        }
+      }
+    },
+    "PHerc0211": {
+      "methods": {
+        "exact": {
+          "no_square": 5,
+          "on_edge": 0,
+          "outside": 0,
+          "placed": 27,
+          "return_refusals": {
+            "Incomplete outer neighbors": 1
+          },
+          "returned": 26,
+          "shifted": 0,
+          "side_9": 27,
+          "strict": 27,
+          "strict_and_returned": 26
+        },
+        "fixed": {
+          "no_square": 3,
+          "on_edge": 0,
+          "outside": 0,
+          "placed": 29,
+          "return_refusals": {},
+          "returned": 29,
+          "shifted": 3,
+          "side_9": 29,
+          "strict": 29,
+          "strict_and_returned": 29
+        },
+        "locator": {
+          "no_square": 3,
+          "on_edge": 0,
+          "outside": 0,
+          "placed": 29,
+          "return_refusals": {},
+          "returned": 29,
+          "shifted": 3,
+          "side_9": 29,
+          "strict": 29,
+          "strict_and_returned": 29
+        },
+        "nearest": {
+          "on_edge": 1,
+          "outside": 0,
+          "placed": 32,
+          "return_refusals": {
+            "Incomplete outer neighbors": 4
+          },
+          "returned": 28,
+          "shifted": 5,
+          "side_9": 32,
+          "strict": 31,
+          "strict_and_returned": 28
+        }
+      },
+      "n": 32,
+      "retained_of_81": {
+        "49": 1,
+        "54": 1,
+        "72": 1,
+        "81": 26
+      },
+      "shifted_retained_of_81": {
+        "49": 1,
+        "54": 1,
+        "72": 1
+      },
+      "vs_locator": {
+        "exact": {
+          "both": 26,
+          "locator_only": 3,
+          "neither": 3,
+          "prior_only": 0
+        },
+        "fixed": {
+          "both": 29,
+          "locator_only": 0,
+          "neither": 3,
+          "prior_only": 0
+        },
+        "nearest": {
+          "both": 27,
+          "locator_only": 2,
+          "neither": 2,
+          "prior_only": 1
+        }
+      }
+    },
+    "PHerc0814": {
+      "methods": {
+        "exact": {
+          "no_square": 203,
+          "on_edge": 0,
+          "outside": 0,
+          "placed": 405,
+          "return_refusals": {
+            "Incomplete outer neighbors": 40
+          },
+          "returned": 365,
+          "shifted": 0,
+          "side_9": 405,
+          "strict": 405,
+          "strict_and_returned": 365
+        },
+        "fixed": {
+          "no_square": 133,
+          "on_edge": 0,
+          "outside": 0,
+          "placed": 475,
+          "return_refusals": {},
+          "returned": 475,
+          "shifted": 111,
+          "side_9": 475,
+          "strict": 475,
+          "strict_and_returned": 475
+        },
+        "locator": {
+          "no_square": 127,
+          "on_edge": 0,
+          "outside": 0,
+          "placed": 481,
+          "return_refusals": {},
+          "returned": 481,
+          "shifted": 116,
+          "side_5": 3,
+          "side_7": 3,
+          "side_9": 475,
+          "strict": 481,
+          "strict_and_returned": 481
+        },
+        "nearest": {
+          "invalid_box": 1,
+          "on_edge": 59,
+          "outside": 30,
+          "placed": 607,
+          "return_refusals": {
+            "Incomplete outer neighbors": 234
+          },
+          "returned": 373,
+          "shifted": 202,
+          "side_9": 607,
+          "strict": 518,
+          "strict_and_returned": 372
+        }
+      },
+      "n": 608,
+      "retained_of_81": {
+        "25": 3,
+        "36": 7,
+        "42": 8,
+        "48": 7,
+        "49": 6,
+        "54": 7,
+        "56": 7,
+        "63": 35,
+        "64": 7,
+        "72": 30,
+        "81": 364
+      },
+      "shifted_retained_of_81": {
+        "25": 3,
+        "36": 7,
+        "42": 8,
+        "48": 7,
+        "49": 5,
+        "54": 7,
+        "56": 7,
+        "63": 35,
+        "64": 7,
+        "72": 30
+      },
+      "vs_locator": {
+        "exact": {
+          "both": 365,
+          "locator_only": 116,
+          "neither": 127,
+          "prior_only": 0
+        },
+        "fixed": {
+          "both": 475,
+          "locator_only": 6,
+          "neither": 127,
+          "prior_only": 0
+        },
+        "nearest": {
+          "both": 372,
+          "locator_only": 109,
+          "neither": 127,
+          "prior_only": 0
+        }
+      }
+    },
+    "PHerc1447": {
+      "methods": {
+        "exact": {
+          "no_square": 255,
+          "on_edge": 0,
+          "outside": 0,
+          "placed": 321,
+          "return_refusals": {
+            "Incomplete outer neighbors": 35,
+            "Inconsistent corner normals": 1
+          },
+          "returned": 285,
+          "shifted": 0,
+          "side_9": 321,
+          "strict": 321,
+          "strict_and_returned": 285
+        },
+        "fixed": {
+          "no_square": 191,
+          "on_edge": 0,
+          "outside": 0,
+          "placed": 385,
+          "return_refusals": {},
+          "returned": 385,
+          "shifted": 108,
+          "side_9": 385,
+          "strict": 385,
+          "strict_and_returned": 385
+        },
+        "locator": {
+          "no_square": 176,
+          "on_edge": 0,
+          "outside": 0,
+          "placed": 400,
+          "return_refusals": {},
+          "returned": 400,
+          "shifted": 121,
+          "side_5": 8,
+          "side_7": 7,
+          "side_9": 385,
+          "strict": 400,
+          "strict_and_returned": 400
+        },
+        "nearest": {
+          "no_square": 32,
+          "on_edge": 50,
+          "outside": 50,
+          "placed": 544,
+          "return_refusals": {
+            "Incomplete outer neighbors": 234,
+            "Inconsistent corner normals": 5
+          },
+          "returned": 305,
+          "shifted": 223,
+          "side_9": 544,
+          "strict": 444,
+          "strict_and_returned": 300
+        }
+      },
+      "n": 576,
+      "retained_of_81": {
+        "25": 8,
+        "36": 6,
+        "42": 9,
+        "48": 5,
+        "49": 5,
+        "54": 19,
+        "56": 8,
+        "63": 22,
+        "64": 8,
+        "72": 33,
+        "81": 277
+      },
+      "shifted_retained_of_81": {
+        "25": 7,
+        "36": 6,
+        "42": 9,
+        "48": 5,
+        "49": 4,
+        "54": 19,
+        "56": 8,
+        "63": 22,
+        "64": 8,
+        "72": 33
+      },
+      "vs_locator": {
+        "exact": {
+          "both": 285,
+          "locator_only": 115,
+          "neither": 176,
+          "prior_only": 0
+        },
+        "fixed": {
+          "both": 385,
+          "locator_only": 15,
+          "neither": 176,
+          "prior_only": 0
+        },
+        "nearest": {
+          "both": 296,
+          "locator_only": 104,
+          "neither": 172,
+          "prior_only": 4
+        }
+      }
+    }
+  }
+}

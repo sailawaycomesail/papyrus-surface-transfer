@@ -338,7 +338,9 @@ def audit(sample, mode, binding):
         )
         if mode == "field":
             require(
-                pins["field_return.py"] == h((HERE / "field_return.py").read_bytes()),
+                # Fixed SHA-256 of the helper bundled at v2.19.0.
+                pins["field_return.py"]
+                == "b34867257c37473b28992af1df167d521dcad074c390d7ce1d5b86b385563669",
                 "Wrong return helper",
             )
             stats = field(root, sample)

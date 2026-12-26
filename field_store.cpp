@@ -126,8 +126,12 @@ int main(int argc, char** argv) try {
     check(db.objectsByKind(txn,"surface").size() == 1, "Unexpected surface count");
     ob::LocalStoreReader read(db,txn);
     auto g = ob::readSurfaceGrid(read, uuid, frame.volume, frame.scale);
+    // Stock TIFXYZ import rounds only its summary through cv::Vec2f.
+    // Keep the live geometry scale comparison below exact.
+    const Json rounded = scale.get<std::array<float, 2>>();
     check(g.rows == grid.rows() && g.columns == grid.cols() && g.record.name == title &&
-          g.record.surface && Json(g.record.surface->scale) == scale &&
+          g.record.surface &&
+          (Json(g.record.surface->scale) == scale || Json(g.record.surface->scale) == rounded) &&
           g.scale[0] == grid.metadata().scale[1] && g.scale[1] == grid.metadata().scale[0],
           "Incorrect surface identity or scale");
     check(g.points.size() == grid.xyz().size() &&

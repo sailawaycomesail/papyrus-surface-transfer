@@ -1,0 +1,273 @@
+{
+  "format": "vc3d-compact-fields-1",
+  "sample": "PHerc1447",
+  "volume": "20261223155235",
+  "pitch_um": 8.64,
+  "kit": {
+    "file": "PHerc1447-small.zip",
+    "segment": "20250502180708",
+    "bytes": 2275389,
+    "sha256": "9e5efd50395956d0c29fd36505e9ac6e895a653ae2013d39dacd01b717924b85",
+    "members": 46,
+    "pristine": true,
+    "verified_clean_extraction": true
+  },
+  "application": {
+    "version": "VC3D 54e1f07-2026-12-25",
+    "commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+    "linux_appimage_sha256": "6ffe32932322610ff9cb13ea1edb3236162b9ff5886bc417f256d2444dd0145d"
+  },
+  "selection": "Four surfaces without a complete 24-cell starter. Use a complete ten-cell square or six where necessary. Reserve a one-cell ring and open the inner square. Coordinates are zero-based.",
+  "procedure": "Stock Linux desktop, one isolated offline session with software rendering. Open and activate each local copy, export untrimmed, fit the view and push briefly near the center using the built-in agent bridge. Save, switch away, reopen, activate and export untrimmed again. Compare every XYZ value with the closed store. On a disposable copy, apply a native center edit and restore the saved GUI revision. Compare its export again.",
+  "parent_check": "Test both the saved store and the edited TIFFs. Each default return refused the moved rim. Each --include-rim return passed and matched original parent plus local displacement rounded once to float32. Each fresh native review project contained 18 originals and one edited copy. The reader tested both names for the scan and rejected an unrelated ID.",
+  "limits": "Only the 5 by 5 project is in this ZIP. The other three are 9 by 9. Some local fields overlap, so summed CT bytes count repeated visits. GUI brush timing and results can vary. No desktop test of the remote review projects, human validation, sheet identification or ink assessment.",
+  "encoding": "SHA-256 of decoded XYZ uses row-major little-endian float32 triples including holes. CT uses uint8 ZYX without chunk padding. Project and store hashes are for unopened copies. Native creation can generate different identifiers.",
+  "totals": {
+    "changed": 268,
+    "changed_rim": 112,
+    "changed_outside": 0,
+    "components_rounded_to_zero": 0,
+    "ct_bytes": 27668480,
+    "nonzero": 27668480,
+    "adjoining_quads": 128,
+    "parent_positions": 83548,
+    "parent_holes": 42197,
+    "distinct_ct_voxels": 25723680,
+    "max_component_rounding_voxels": 0.0009765625,
+    "max_motion_voxels": 0.6000111559649361
+  },
+  "fields": [
+    {
+      "segment": "20250502180708",
+      "center_rc": [
+        10,
+        64
+      ],
+      "origin_xyz": [
+        4602,
+        2770,
+        22225
+      ],
+      "shape_zyx": [
+        144,
+        112,
+        144
+      ],
+      "ct_bytes": 2322432,
+      "nonzero": 2322432,
+      "ct_sha256": "38b3b8e4de86ce0bf2ffd003ab0dcf77f31807367bb4d9a8e5ad0cf352f3892f",
+      "local_shape_rc": [
+        5,
+        5
+      ],
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "parent_shape_rc": [
+        133,
+        177
+      ],
+      "parent_holes": 12504,
+      "surface_uuid": "381b1dae-4fc3-5cf4-9768-13dae2b56eb4",
+      "initial_project_sha256": "ee35180925b6e1d18f559f68acfeadf05827febbc5063cf6f4ae1ddc7270328a",
+      "initial_store_sha256": "40d9a357ff6e1bb7add36b48de14bf56d51c901ad49508ac904ce3c331606ae6",
+      "initial_xyz_sha256": "362bce055f38c091accb03b0547671d6e569dd108176de37d98299b81e5eb546",
+      "bound": true,
+      "writable": true,
+      "activated": true,
+      "edited_revision": 2,
+      "untrimmed_export_equals_reopened_store": true,
+      "native_restore_matches_export": true,
+      "edited_xyz_sha256": "d92b941ebe752264bf31ab64b20ce7ab80b664deb1f4dfee0ad6d688ee8df1f6",
+      "changed": 25,
+      "changed_rim": 16,
+      "adjoining_quads": 20,
+      "default_rejected_both": true,
+      "include_rim_matched_both": true,
+      "changed_outside": 0,
+      "max_motion_voxels": 0.6000007594523336,
+      "max_component_rounding_voxels": 0.0008087158203125,
+      "components_rounded_to_zero": 0,
+      "parent_xyz_sha256": "8f82652083d5c590793ad464f6490489dbff264c08e1b34035c21561c423e2cd",
+      "returned_xyz_sha256": "473ad4acc52f950353c3e8c46925cb0a67420c17c2d0ceeab4b69d126ac7c3e3",
+      "review_surface": "20250502180708-affine-on-20261223155235-field-473ad4acc52f",
+      "review_surfaces": 19,
+      "unrelated_id_rejections": 19
+    },
+    {
+      "segment": "20250502180748",
+      "center_rc": [
+        77,
+        51
+      ],
+      "origin_xyz": [
+        4968,
+        2990,
+        22135
+      ],
+      "shape_zyx": [
+        224,
+        208,
+        176
+      ],
+      "ct_bytes": 8200192,
+      "nonzero": 8200192,
+      "ct_sha256": "ff2b76923c682af4bfb6a8c0e675ea30c4f4b698b00cceaca1ea8b6d3c7d4477",
+      "local_shape_rc": [
+        9,
+        9
+      ],
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "parent_shape_rc": [
+        206,
+        112
+      ],
+      "parent_holes": 13061,
+      "surface_uuid": "273d6fa3-cefc-5ce0-94b8-f68aad797813",
+      "initial_project_sha256": "f766e245b109c0dd6760f40d3fdc7b1112cd78c694d371b8a068cbec37adb69e",
+      "initial_store_sha256": "51f067f596c3982c93f5b665b006c4868c3c1e70a1205709c721ed6a6425339b",
+      "initial_xyz_sha256": "0085501bb961a353028d825e860384be99864d7b1df025e271ba36a29c0f0f24",
+      "bound": true,
+      "writable": true,
+      "activated": true,
+      "edited_revision": 2,
+      "untrimmed_export_equals_reopened_store": true,
+      "native_restore_matches_export": true,
+      "edited_xyz_sha256": "91b265e24529b739721d111188c22ed2db72ea412d1728cc79fa7005a16f420e",
+      "changed": 81,
+      "changed_rim": 32,
+      "adjoining_quads": 36,
+      "default_rejected_both": true,
+      "include_rim_matched_both": true,
+      "changed_outside": 0,
+      "max_motion_voxels": 0.6000003517080464,
+      "max_component_rounding_voxels": 0.0009765625,
+      "components_rounded_to_zero": 0,
+      "parent_xyz_sha256": "17f93809639d7bbf77958dd35b397f36ea1877aea23b82bffe0e168711e4b9e6",
+      "returned_xyz_sha256": "d793d2620e7bff6a81503dfcf722c3f8f7cc42b568f29f37fa1a3c8ef32a52eb",
+      "review_surface": "20250502180748-affine-on-20261223155235-field-d793d2620e7b",
+      "review_surfaces": 19,
+      "unrelated_id_rejections": 19
+    },
+    {
+      "segment": "20250502183138",
+      "center_rc": [
+        62,
+        45
+      ],
+      "origin_xyz": [
+        4844,
+        2969,
+        22111
+      ],
+      "shape_zyx": [
+        224,
+        208,
+        176
+      ],
+      "ct_bytes": 8200192,
+      "nonzero": 8200192,
+      "ct_sha256": "6a142028400d763261b30b788fead74cb78a6a5d8a3b5fdbbeefee3714a2f327",
+      "local_shape_rc": [
+        9,
+        9
+      ],
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "parent_shape_rc": [
+        161,
+        106
+      ],
+      "parent_holes": 8615,
+      "surface_uuid": "1c396453-1844-5b76-95ec-8dc7aa9b6df2",
+      "initial_project_sha256": "17f88bde4a66fa5f4d6e32870da935e06d26dba8a5cc9e4abe25081a2f3a1804",
+      "initial_store_sha256": "b644ff9f90ef33e929b61ba17f0c7abd243a56ab93ec940829156716bf08d9eb",
+      "initial_xyz_sha256": "6ebcd1bad7b5b25ab2ec1c2dfaf6236ecd2c99a7f85a2ebf2713f6077591a447",
+      "bound": true,
+      "writable": true,
+      "activated": true,
+      "edited_revision": 2,
+      "untrimmed_export_equals_reopened_store": true,
+      "native_restore_matches_export": true,
+      "edited_xyz_sha256": "86320fe7335decc4c70e2c686332e922401dc3537ff90732c6f63f68d051d264",
+      "changed": 81,
+      "changed_rim": 32,
+      "adjoining_quads": 36,
+      "default_rejected_both": true,
+      "include_rim_matched_both": true,
+      "changed_outside": 0,
+      "max_motion_voxels": 0.6000019233119116,
+      "max_component_rounding_voxels": 0.0009765625,
+      "components_rounded_to_zero": 0,
+      "parent_xyz_sha256": "8fbfbd39eb2ec1e86302c200e737b69127a63fdf9589dd1b2a130aa19a5125be",
+      "returned_xyz_sha256": "01e11993b64ed45e15d26c6a1a43f4bf27633de9530b770532aa6b0a3efd4c44",
+      "review_surface": "20250502183138-affine-on-20261223155235-field-01e11993b64e",
+      "review_surfaces": 19,
+      "unrelated_id_rejections": 19
+    },
+    {
+      "segment": "20250502184201",
+      "center_rc": [
+        38,
+        50
+      ],
+      "origin_xyz": [
+        4649,
+        3709,
+        22155
+      ],
+      "shape_zyx": [
+        208,
+        224,
+        192
+      ],
+      "ct_bytes": 8945664,
+      "nonzero": 8945664,
+      "ct_sha256": "7140a02623a09d4a5e3e9301d6d6af41e1a01578c31ca02e8ed7e17d37ccae2a",
+      "local_shape_rc": [
+        9,
+        9
+      ],
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "parent_shape_rc": [
+        179,
+        111
+      ],
+      "parent_holes": 8017,
+      "surface_uuid": "f1fe62be-ab0e-5926-8295-a89c5fa7db98",
+      "initial_project_sha256": "24e71fc7c1d702918a8b348a8b6c08e618127cc451400d3d56d9ea157ea8d118",
+      "initial_store_sha256": "e0c4bbf8ab520c58f6371c33e3589b80a0daf8bb65ec83fab7c0e87bd357aca5",
+      "initial_xyz_sha256": "58ad4d755f91fb70f6e7b4a4177105acf150a6f07277ff13f9588b21cc9a47a3",
+      "bound": true,
+      "writable": true,
+      "activated": true,
+      "edited_revision": 2,
+      "untrimmed_export_equals_reopened_store": true,
+      "native_restore_matches_export": true,
+      "edited_xyz_sha256": "18dd77d7e48206cb2ac9c9b20c98b65d8d30d42b058e0d5a95279e791e7fd912",
+      "changed": 81,
+      "changed_rim": 32,
+      "adjoining_quads": 36,
+      "default_rejected_both": true,
+      "include_rim_matched_both": true,
+      "changed_outside": 0,
+      "max_motion_voxels": 0.6000111559649361,
+      "max_component_rounding_voxels": 0.00086212158203125,
+      "components_rounded_to_zero": 0,
+      "parent_xyz_sha256": "eb16bfa28ca6a9ba8b0c1744adcf4f52266d5a0fc4019686147bdc70ee536c71",
+      "returned_xyz_sha256": "24447f5233ea34e4687115a20693cfc7edfdcb5feaf449da0710c81eebb35c0e",
+      "review_surface": "20250502184201-affine-on-20261223155235-field-24447f5233ea",
+      "review_surfaces": 19,
+      "unrelated_id_rejections": 19
+    }
+  ]
+}

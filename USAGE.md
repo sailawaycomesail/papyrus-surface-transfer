@@ -1,5 +1,11 @@
 # Transfer and inspect a surface
 
+## Choose an editable point
+
+1. [Save the locator](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.20.0/results/locator/locate.html) and open it locally. Choose a surface, then a parent control. The [guide](LOCATOR.md) explains the yellow point, blue center and field size.
+2. For a fully offline example, extract [PHerc1447](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.20.0/results/locator/PHerc1447-small.zip) and follow [the instructions](SMALL_FIELD.md). To choose your own surface, start with the [compact field tools](QUICK_FIELD.md) and [one of the 94 starters](STARTERS.md). For a different field, review the displayed center and size, then use [the Linux importer](FIELD_DESKTOP.md) or [the native builder](PROJECT_BUILD.md).
+3. [Compare the recorded strokes](GESTURE.md) and [try the paired ZIP](PAIR_KIT.md). Inspect the surrounding cells before opting in to a rim edit. With the rim fixed, the [nearest patch](INSPECTION.md) can cover additional addresses.
+
 ## Work in VC3D
 
 1. [Pick a project](PROJECTS.md). A field includes its own CT. A full project needs network access. Keep a clean copy of the ZIP and extract into a writable folder.

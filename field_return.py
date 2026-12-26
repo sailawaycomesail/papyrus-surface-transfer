@@ -383,7 +383,10 @@ def read_store(path, spec):
         d = rows[0]
         require(
             [d["grid_height"], d["grid_width"]] == spec["local_shape_rc"]
-            and [d["scale"], d["scale_y"]] == spec["scale"],
+            # Stock TIFXYZ import stores its ingestion summary via cv::Vec2f.
+            # The geometry manifest itself must preserve both exact doubles.
+            and [d["scale"], d["scale_y"]]
+            in (spec["scale"], np.asarray(spec["scale"], dtype="f4").tolist()),
             "Surface summary dimensions or scale changed",
         )
         require(
@@ -396,6 +399,9 @@ def read_store(path, spec):
         # A geometry edit may be a sparse delta. Follow only the selected
         # version's materialized bytes, never the previous base tile.
         current = json.loads(d["geometry_manifest"])
+        require(
+            current["attributes"]["scale"] == spec["scale"], "Geometry scale changed"
+        )
         desc = json.loads(d["manifest"])
         if "delta" in desc:
             view = db.execute(

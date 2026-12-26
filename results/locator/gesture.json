@@ -1,0 +1,1645 @@
+{
+  "format": "vc3d-paired-gesture-1",
+  "pairs_sha256": "1cfbfbb61b4a92e11dade3fdf6d9d2faf57f3c403595b5d49c4aedbaa6c73ab2",
+  "sources_sha256": {
+    "locator_pairs.py": "264f53ff91f2d295699ecfc6e7981e25907bb25f81a9963321851df6a672c924",
+    "field_return.py": "94c17c7e2fb78622eb279d06288d05389bd59ba8e054ff6cb2509ea9183ec269",
+    "field_locator.py": "89558dfe7c5b2cdbd7db86f16a41ccd15107794651791d5b389729657be2cbcf",
+    "field_store.cpp": "5606adbd353457958349cc3fb41784678f036d167adb91a368d9789deeecdd35"
+  },
+  "conditions": {
+    "application": "VC3D 54e1f07-2026-12-25",
+    "linux_x86_64_appimage_sha256": "6ffe32932322610ff9cb13ea1edb3236162b9ff5886bc417f256d2444dd0145d",
+    "screen_xy": [
+      1600,
+      1040
+    ],
+    "pointer_xy": [
+      350,
+      463
+    ],
+    "push": {
+      "direction": "push",
+      "alpha": false,
+      "requested_wait_ms": 85
+    },
+    "sessions": 10,
+    "per_field_attempts": 1,
+    "selection": "Two 9 by 9 placements per request, same interior address and distinct centers. Order fixed before the new field builds."
+  },
+  "summary": {
+    "nearest": {
+      "fields": 10,
+      "target_moved": 10,
+      "rim_moved": 10,
+      "default_accepted": 0,
+      "include_rim_accepted": 4,
+      "primary_success": 4,
+      "include_rim_refusals": {
+        "Incomplete outer neighbors": 6
+      }
+    },
+    "locator": {
+      "fields": 10,
+      "target_moved": 10,
+      "rim_moved": 10,
+      "default_accepted": 0,
+      "include_rim_accepted": 10,
+      "primary_success": 10,
+      "include_rim_refusals": {}
+    },
+    "pairs": {
+      "both": 4,
+      "nearest_only": 0,
+      "locator_only": 6,
+      "neither": 0
+    }
+  },
+  "cases": [
+    {
+      "pair": 1,
+      "id": "01-nearest",
+      "sample": "PHerc0009B",
+      "segment": "20250510172639",
+      "query": [
+        37,
+        28
+      ],
+      "method": "nearest",
+      "center": [
+        37,
+        28
+      ],
+      "origin_xyz": [
+        6482,
+        3686,
+        3745
+      ],
+      "shape_zyx": [
+        208,
+        144,
+        224
+      ],
+      "surface_uuid": "1f86c61a-8227-5cf6-bc2c-9f55239286e7",
+      "ct_sha256": "e9e82d29bdc1d8676a7a65fd77597570a3e3d436be249e06ac00408de0c116e3",
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "voxel_um": 8.64,
+      "target_local_rc": [
+        4,
+        4
+      ],
+      "target_xyz": [
+        6589.802734375,
+        3756.0390625,
+        3849.881103515625
+      ],
+      "parent_xyz_sha256": "3a41d582865469e11be3b3b93a4c419c8602372de7d5e26d032726f69d9173f3",
+      "initial_local_xyz_sha256": "02ac978b1a12b40484c63ef94090f1e6315646cf35ed0b946511897cecdf4460",
+      "originals_unchanged": true,
+      "bound_writable_activated": true,
+      "initial_store_and_export_match": true,
+      "closed_store_and_export_match": true,
+      "saved_revision": 2,
+      "requested_ms": 85,
+      "wait_ms": 110.687,
+      "interval_ms": 157.346,
+      "edited_local_xyz_sha256": "9315cc12f362c30adc89e57693808b0c71702f1cc8692a7dd17e693aaaa29e6e",
+      "edited_xyz_le_f32": "nwVFQ+KN4kLadzVC8+0vQxz740JS9DBCNBMbQ3HJ30Jr/ydCsmMGQ5zP20KqvR9CU37jQjeX2UJ53xhCZ4u6QhzJ1UIq0BFC6+KRQrG60ELrQgtCUj1TQvwpy0LSzwRC9r4CQoLPxUIxFv1BUyVDQxwX0kJSI31CRUcuQ6qU1UInmHlCeoAZQ+7H1EKabnNCyeUEQ4Nq00J702xCkaPgQpvD0kJRVWZCj7O3QuPQ0EJ7GWBCsf2OQk5RzUKa41lCkWlNQkr3yELn8VNCpJH6QZzaw0LSa01CtL1AQ7ELtULUZZtCWlQsQy7zuUIN7ppCOt4XQzBrvUIsGJpCkWUDQ0Z9v0KlXJhCggbeQvx0wELqLJZCX0q1QgabwEKF5ZNCdK6MQvAdwEKswZFCZYhIQm4Hv0KNkY9Cqb3wQTG3u0JU4YxCkvU9QzwClkLV8bVCSfcpQ8MvnEJczrZC0dYVQ+a8oEKFcbZCR7IBQyaopEKuBbZCiRzbQtOcp0IDTLVCDsGyQkZJqULOG7RCX4yKQkaeqkJFHbNCHsZEQsMTq0Ic+rFCnFPpQXx2qkKVhLBCqOk6Q24tbEL+Hc9CqjsnQzafeULqgNBCgXITQ1xggkJq9tBCyVv/QrMAiEKDvdFCZLXXQqPujEJPmdJCifOvQnNykEID6NJCQiWIQvy/kkIKrNJCIpFAQpvzk0JKGdJCSfjhQXdHlEI+NdFC0qc3Q/tUKUIVFOZCKTckQwmaNkLclOdCEbQQQ8/+Q0LFN+lCDsv6QszNU0IOyOtCye3TQmM4YULDU+5CTuqsQgxIa0IuBvBC342FQo+9cEKlRvBCHiY8QgmWc0I89+9CnHPaQfvvdULVzO9ClIM1Q8o49UFqAQJDOisiQ5yEB0K1ogJDmu4OQ53SFkLG0wND37j3Qo8pKEJBngVDgivRQvhhNELV7wZDX2+qQo9YPUIh1gdDtG6DQt3nQ0KWNghD5XY4QhwISUKVgAhDqQ3UQWUMTkJa2AhDM4Y1Q+0W50GGXhZDJVIiQxe2AELJDxdDWg8PQ1xNDEIFBhhDT0z3QsnnFUIOGBlDEXbQQrbFHkKF7hlDz2epQonuJUI+ixpDsX+CQtzTLkKFDhtDkZk2QhcFM0IJgBtDpF7QQXWPN0I21xtD3941Q4XF5kHV0ypDM6wiQ/WPAEK2eStDlDUPQ2W5CELKLyxDp3n3Qvt0EEL59ixDk33QQu4cGUIfuS1DZ5qpQjs9JEJZVi5Da4CCQiWmK0Ia2S5D0lo2QjU4LkI2Mi9D7w3PQQElMUJVey9D",
+      "changed": 81,
+      "changed_rim": 32,
+      "target_moved": true,
+      "target_delta_xyz": [
+        0.051544189453125,
+        0.42702484130859375,
+        0.41832733154296875
+      ],
+      "target_motion_voxels": 0.6000039790508644,
+      "max_motion_voxels": 0.6000039790508644,
+      "missing_outer_controls": 0,
+      "parent_precision_losses": 0,
+      "projected_target_moved": true,
+      "default": {
+        "accepted": false,
+        "reason": "The brush moved outer controls. Inspect the boundary. Use --include-rim to check the adjoining parent cells as well."
+      },
+      "include_rim": {
+        "accepted": true,
+        "xyz_sha256": "f43264bea282d4b059206394c93d3fcaa567c97480d431f6d5d35b1e7f83f7f2",
+        "changed": 81,
+        "report_sha256": "0e3401779d55e4ea1d4f0f0be89d5d9e260e8ab991976fbfe751123ddde6c84a",
+        "outside_changed": 0,
+        "holes_preserved": true,
+        "components_rounded_to_zero": 0,
+        "max_rounding_error_voxels": 0.00023651123046875
+      },
+      "success": true
+    },
+    {
+      "pair": 1,
+      "id": "01-locator",
+      "sample": "PHerc0009B",
+      "segment": "20250510172639",
+      "query": [
+        37,
+        28
+      ],
+      "method": "locator",
+      "center": [
+        37,
+        29
+      ],
+      "origin_xyz": [
+        6462,
+        3688,
+        3745
+      ],
+      "shape_zyx": [
+        208,
+        144,
+        224
+      ],
+      "surface_uuid": "cb8b1006-c7d2-53b7-aa8e-5239be9b7f66",
+      "ct_sha256": "fb8ba80f8b850e6f166383f9c6b29ff19b7f48bf354a56861fab31881cccfe10",
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "voxel_um": 8.64,
+      "target_local_rc": [
+        4,
+        3
+      ],
+      "target_xyz": [
+        6589.802734375,
+        3756.0390625,
+        3849.881103515625
+      ],
+      "parent_xyz_sha256": "3a41d582865469e11be3b3b93a4c419c8602372de7d5e26d032726f69d9173f3",
+      "initial_local_xyz_sha256": "6156703eca7a96a3c405ed9cb470773e02ad621fb55a707850edffabdb36b7ab",
+      "originals_unchanged": true,
+      "bound_writable_activated": true,
+      "initial_store_and_export_match": true,
+      "closed_store_and_export_match": true,
+      "saved_revision": 2,
+      "requested_ms": 85,
+      "wait_ms": 85.074,
+      "interval_ms": 227.112,
+      "edited_local_xyz_sha256": "9e629d57c4ec9773c1d3cb15009ba757b2ca3be97377d58de2f119c5176a4cfb",
+      "edited_xyz_le_f32": "je1DQ77130Lf6DBCiRIvQ6nB20Lv7SdC5mIaQ3zI10KJqx9CgL4FQ0KV1UKS1RhCzoriQlDO0UJ40xFCA+O5QmLEzELSTwtCDJ+RQlwzx0IJ3gRCqr9SQqnVwULeKf1BseECQj4DvEI+NfFBSUZCQ8mH0UKvfHlC334tQ0O10EKsRHNC3eMYQ21Zz0IBqGxCNVAEQ+i+zkKQPWZCJLLfQlvdzEJtIWBC6v22QohoyUKQAlpCurWOQs0NxUIBFFRCfEpNQmPpv0Jsg01CVJ76QUkju0KvkUdChlJAQxzbtUJm1JpCPdsrQ01IuUIC8ZlC+2EXQ1pdu0IKNJhCUAADQzJsvEK4FpZCuUfdQk+yvELw7JNC4K60QlJJvEKY3pFC9kWMQnoxu0JqsY9C9GFIQs3St0Ji94xCNtnwQZzXtEImgYpCoPQ9Q8IMmEIJqbZCddIpQyiKnEKIOLZCEK0VQ7J5oEKYyrVC/IkBQwqQo0K6K7VCML3aQiRrpUKZJrRC+4yyQmrdpkJaR7NCoGWKQvJQp0J4KLJCV65EQqiepkKopLBCCQrqQUKGpUJJ4q5Cpzg7Q91PcUKcVtBCkm0nQ7NNfELVtdBC+6cTQw/Mg0KQetFCsKv/QiTgiEK5dNJCKu/XQtSYjEI/9NJC8CWwQoQHj0K529JCeUuIQu84kELQTdJCSAFBQvt0kEKVWdFCPiPjQdDdj0Jc8s9CgDQ4QwFULkKJb+dCta8kQ02ZO0LI/uhCUGARQ+RwS0L4jOtCO+X7QtEeWUJ6M+5CcObUQsuLY0L5EPBCe46tQtE7aUK6cPBCoBWGQmQQbEKYJfBCVz49Qk1AbkLo7O9CCUjcQUFybkLpLe9CZik2Q/Oo/kHjlQJDnesiQ9qMDkIxwAND29gPQ7TpH0L1iQVDoCX5QmRQLEK85AZDuWzSQh6HNULY2QdDIG+rQqQ+PEIMRQhDNj2EQjRcQUKFkAhD9Ak6QppDRkJh4whDNmbWQfswSEKT1QhDKVE2Q6c48UHrCBdDvw0jQwMoBEKL+xdDPaQPQ5rFDUIxDRlD6nL4Qk28FkKU6BlDZGbRQnMHHkI8jRpD6n+qQk0CJ0JEFhtDuk2DQhoyK0KRiBtD/DA4QgOtL0Ib3RtDVKrSQRVHMkI7AxxDzas2Q3IK8UHXditD6TQjQ9WpAEJrKyxDBrwPQ7tmCEJz8ixDQ3z4QgEZEUKmti1DzpnRQp1HHEIuVy5Dg4CqQoG5I0JW3C5DzC2DQvtKJkLDNS9Dqoc3QlUxKULLfS9DYnLRQTmPLELXuy9D",
+      "changed": 81,
+      "changed_rim": 32,
+      "target_moved": true,
+      "target_delta_xyz": [
+        0.0325927734375,
+        0.398712158203125,
+        0.34687042236328125
+      ],
+      "target_motion_voxels": 0.5294834878349117,
+      "max_motion_voxels": 0.5999955286047051,
+      "missing_outer_controls": 0,
+      "parent_precision_losses": 0,
+      "projected_target_moved": true,
+      "default": {
+        "accepted": false,
+        "reason": "The brush moved outer controls. Inspect the boundary. Use --include-rim to check the adjoining parent cells as well."
+      },
+      "include_rim": {
+        "accepted": true,
+        "xyz_sha256": "b09672e667d2ec9dfd4d969f93a2d1e69a1b6211ea613e2ff4038bfe611d45e0",
+        "changed": 81,
+        "report_sha256": "4f9110f08fd240c76f95ea9351f2124116171fd27d962f4a83cc8e2e8d6e4eae",
+        "outside_changed": 0,
+        "holes_preserved": true,
+        "components_rounded_to_zero": 0,
+        "max_rounding_error_voxels": 0.000244140625
+      },
+      "success": true
+    },
+    {
+      "pair": 2,
+      "id": "02-locator",
+      "sample": "PHerc0009B",
+      "segment": "20250510172804",
+      "query": [
+        198,
+        212
+      ],
+      "method": "locator",
+      "center": [
+        196,
+        212
+      ],
+      "origin_xyz": [
+        2892,
+        3995,
+        6138
+      ],
+      "shape_zyx": [
+        224,
+        112,
+        208
+      ],
+      "surface_uuid": "9533fad0-3d5b-5f65-9216-a82344009209",
+      "ct_sha256": "f33726c4a62f3bab45bd5a2477af9599a6abb5860bb0549ff4c0db4df8be6463",
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "voxel_um": 8.64,
+      "target_local_rc": [
+        6,
+        4
+      ],
+      "target_xyz": [
+        2995.4443359375,
+        4043.841796875,
+        6288.30908203125
+      ],
+      "parent_xyz_sha256": "42518cb20e74c7fe895b5cf54e65e82349679e192b6ce2bc8b0980cc5d59fb74",
+      "initial_local_xyz_sha256": "f18b4696d02178a48efae19e479e05eb416a944bd419ea9190e71d25ad4f0ccb",
+      "originals_unchanged": true,
+      "bound_writable_activated": true,
+      "initial_store_and_export_match": true,
+      "closed_store_and_export_match": true,
+      "saved_revision": 2,
+      "requested_ms": 85,
+      "wait_ms": 87.793,
+      "interval_ms": 148.268,
+      "edited_local_xyz_sha256": "dc8d5779a976c070486530e62e6e9282479ccae9e4471e9917e0e908e06f1c5f",
+      "edited_xyz_le_f32": "vHg1QzlxiUKhhwNCYi0iQ8BKf0JnRwJCHqkOQwgtcELHTQBC3f31QpimYkIwC/1BFgTPQlaEUUIDGPtBfUCoQhgGPkIwDPpB/C+BQsg/LUKRE/lBiKs0QoD9GkLLDflBWqzOQbIuCEI/8/lBojA0Q8BJkkLnUlJCBuYgQ3qJiEJaBVFC75UNQ190fUJ56U9CiKT0QuRmakJrmk5CAFzOQq+FVEJOgU1CSFinQiTgQ0JrrkxCW2WAQl9xMkL5ZExC0hMzQvd+IULaPkxCjabJQUCHEkJngUxCrtcyQ6TRm0KlVJBCb7AfQxERkEK7KJBC+KYMQwAxhELQ549ClZjzQnykbkJ+Z49CDZPNQo+vV0KosY5CNfqmQvyLREI+So5CUAaAQkBjNEJQDY5CdqMxQp+AJ0J7CI5CajXGQQiXGUJlK45CwIsyQ2wpnEJMMbhCNEAfQxJPkUJ09rdCnEMMQ/7ZhEL+jbdCzUXzQrZBbkJMqLZCDl3NQug2V0LkYLZCraamQraMRUKMNLZC6lV/QvzhNkI+ArZCE0YwQiQrLUK037VCd+LCQZhLIkKMu7VC+3kzQwtlk0JAdt9CwMIgQ/bVhUKnot5CqCQOQw9lb0Iort1CTqb1QqjZW0Ikqd1CKUzOQhfVTULb291CLjunQigfPkKksd1Cmnx/Qo/6NEKorN1Cww8xQi/yJ0Kni91CXu7DQRaBHUJAjN1C8OM0QyxTiEIm8AJD5A4iQ2TVd0IaggJD/OIOQ7ycYUJ/dwJDrbv2QvZHUELmgAJDbm3PQiihQEJyhwJDLeunQrYSNkIGlgJDdayAQnwZKUK/gQJDE2syQmTsHkJakQJD91DKQRifDEImPgJDjok0QyRHiUIxzhZDH2MhQ58WfkIfqRZDGCIOQwCmakJIgBZDdYv1QjzJVkJfZBZDLcHOQk/IREKUXBZDlb6nQvwzNUKfbRZDUACBQkBTJUKobRZDtsg0Qt+5EkKfRRZD6l7NQYj2A0LRKhZDEio0Q0DLikI5sCpDFucgQ/qXgUIVaSpD768NQ59HbkI/JSpDyBX1QqQtWUJ6AipDwHfOQm9wRkLSKSpDKAGpQiR0K0K6LSpDGyOCQt9KGkJfICpDEi82QvdLC0I1JipDjZXPQf2c/kHZISpDLKEzQ9kgjUKJyj1D8rUgQ+AKgUL5uj1DPq4NQ8j2a0Lxsz1DPc70Qhj0WUKmiT1DVlrPQlY2QELgwz1DvcaoQpiGLkIm8j1DfBGCQsgeHEIRFj5DiI02QsDTCUK5Fz5DWgbPQWHe/UHJ7T1D",
+      "changed": 81,
+      "changed_rim": 32,
+      "target_moved": true,
+      "target_delta_xyz": [
+        -0.06703948974609375,
+        0.3538169860839844,
+        0.05255126953125
+      ],
+      "target_motion_voxels": 0.3639263507309097,
+      "max_motion_voxels": 0.6000054049455075,
+      "missing_outer_controls": 0,
+      "parent_precision_losses": 0,
+      "projected_target_moved": true,
+      "default": {
+        "accepted": false,
+        "reason": "The brush moved outer controls. Inspect the boundary. Use --include-rim to check the adjoining parent cells as well."
+      },
+      "include_rim": {
+        "accepted": true,
+        "xyz_sha256": "b11ac0a3b64b9d1aee80754703459ac2b6c7191c2262275003eb18904bcbf2c1",
+        "changed": 81,
+        "report_sha256": "ec1a0d0f55793c169e03a408d1d0ff278c242f1b71b51b5bacb78f1199574eb9",
+        "outside_changed": 0,
+        "holes_preserved": true,
+        "components_rounded_to_zero": 0,
+        "max_rounding_error_voxels": 0.0002288818359375
+      },
+      "success": true
+    },
+    {
+      "pair": 2,
+      "id": "02-nearest",
+      "sample": "PHerc0009B",
+      "segment": "20250510172804",
+      "query": [
+        198,
+        212
+      ],
+      "method": "nearest",
+      "center": [
+        197,
+        212
+      ],
+      "origin_xyz": [
+        2891,
+        3995,
+        6158
+      ],
+      "shape_zyx": [
+        224,
+        112,
+        208
+      ],
+      "surface_uuid": "75a4a278-e942-54f8-bac9-c90476cb4969",
+      "ct_sha256": "e99ec51fccf2ec7b17df661b852ef4bdcb2031f9a59455f7f4e8c6c18ae86518",
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "voxel_um": 8.64,
+      "target_local_rc": [
+        5,
+        4
+      ],
+      "target_xyz": [
+        2995.4443359375,
+        4043.841796875,
+        6288.30908203125
+      ],
+      "parent_xyz_sha256": "42518cb20e74c7fe895b5cf54e65e82349679e192b6ce2bc8b0980cc5d59fb74",
+      "initial_local_xyz_sha256": "dd091e0f03088e07c67397cd5b6a3f80dfe9fa234429db6a126e8dab6b0583e3",
+      "originals_unchanged": true,
+      "bound_writable_activated": true,
+      "initial_store_and_export_match": true,
+      "closed_store_and_export_match": true,
+      "saved_revision": 2,
+      "requested_ms": 85,
+      "wait_ms": 85.065,
+      "interval_ms": 258.243,
+      "edited_local_xyz_sha256": "14768994d41c55bb2aeb8ee9c5b378af4ffabd69b9d0652dfa420f34a64da5ca",
+      "edited_xyz_le_f32": "RDE1QwREkkLETwJCiOchQ7x7iELc/QBCwJgOQwBBfULstv9BwKz2QiQcakIUDP1BTGXQQvgwVEJs1PpBgGCpQmSVQ0IUNPlBAGuCQgA+MkLsrfhB3Bk3QnRjIUK0bvhBmKvRQch7EkKM/PhBiNgzQ9zKm0Lco1BCeLIgQ8gAkEJ0RFBCyKoNQ5QShEJQt09CrKP1QvhLbkKYq05CnJ/PQkRLV0I0O01CTAWpQngzREIYcUxC7A2CQmwmNEJQAkxCnKs1QhBgJ0L0A0xCODzOQXSJGUJcUUxCYIwzQ+AmnEK8LZBCuEEgQ/RIkULo7Y9CbEYNQ5TOhEIEfo9C/E31QnwgbkIMkY5CVGbPQkARV0KMRo5C3K6oQnxrRUJMHY5ClLCBQiTLNkJE8o1CGEw0QuweLUIo141CfOfKQYBGIkL8t41C0Hk0Q9Bsk0LEcrdCVMIhQ5zohUJMmrZC4CMPQ7yqb0KMnrVCCKT3Qgg/XEJskrVClEnQQvhHTkIcwrVC6DipQoiEPkLsmrVCvLyBQjxANUIMnbVCFA41QngXKEJMg7VC+OzLQaSQHULEiLVCyOI1QxxmiELc3d1CHAwjQ0QweEJY/txCzN0PQ4BGYkIM5NxClKz4Qvg+UULc8dxCVFzRQgy5QULY/NxCFNypQrgJN0IcHN1CFKKCQkDDKUKM+NxC+F82QkRHH0LYHN1CtEfSQfjEDELcedxC4Ic1Q9BeiUKkzQJDFF8iQziIfkLEpwJDkBoPQzx6a0LEfQJDiHX3Qgj+V0K4YAJDVKjQQjgmRkJwWAJDqKipQshoNkL4aQJDPPGCQnwnJkIkawJDlLg4QngrE0JERAJDeFHVQeQlBEJEKgJDkCg1Q0DfikIcsBZDeOMhQ/THgULUaBZDLKkOQ+T6bkLAJBZDHAL3QnwyWkLEARZDdGHQQgCYR0IEKRZDfO2qQvx4LEIELRZDlBWEQiT+GkLgHxZDmCA6QuyrC0L0JRZDfInXQQDt/kG8IRZDOKA0QxwtjUKYyilDqLMhQ0gogUIcuylD+KkOQ6xkbEI0tClDzMH2QviTWkIEiilDPEzRQoTrQEJMxClDTLqqQngmL0KE8ilD7AiEQqyMHEJUFipDXIQ6QpAOCkLcFypDuP7WQWwP/kHY7SlDdAsyQ+QznkJQuztD+CwfQzxhkUJ4uztD0DwMQ+CihUK8rztDAG/0QuTqa0Lk3jxD7OPQQrhvSkKMlD1DQCarQiRRMEJk4T1DgCGEQsAIH0J8DD5DHIQ5QvR/EEJ4+T1DmF7ZQZBf9kEw4z1D",
+      "changed": 81,
+      "changed_rim": 32,
+      "target_moved": true,
+      "target_delta_xyz": [
+        -0.115570068359375,
+        0.695526123046875,
+        0.036376953125
+      ],
+      "target_motion_voxels": 0.706000220438964,
+      "max_motion_voxels": 0.7999981745416427,
+      "missing_outer_controls": 11,
+      "parent_precision_losses": 0,
+      "projected_target_moved": true,
+      "default": {
+        "accepted": false,
+        "reason": "The brush moved outer controls. Inspect the boundary. Use --include-rim to check the adjoining parent cells as well."
+      },
+      "include_rim": {
+        "accepted": false,
+        "reason": "Incomplete outer neighbors"
+      },
+      "success": false
+    },
+    {
+      "pair": 3,
+      "id": "03-nearest",
+      "sample": "PHerc0139",
+      "segment": "20250108000000",
+      "query": [
+        228,
+        22
+      ],
+      "method": "nearest",
+      "center": [
+        228,
+        22
+      ],
+      "origin_xyz": [
+        2019,
+        3896,
+        5943
+      ],
+      "shape_zyx": [
+        240,
+        176,
+        208
+      ],
+      "surface_uuid": "dbf84d20-8439-513b-ba65-57194b86cf69",
+      "ct_sha256": "ab005d59bae64eceff2c24bb5590dc4a91bcc3807873379464d4c4bc4463b1ac",
+      "scale_xy": [
+        0.048780741975823265,
+        0.048780741975823265
+      ],
+      "voxel_um": 9.362,
+      "target_local_rc": [
+        4,
+        4
+      ],
+      "target_xyz": [
+        2113.0341796875,
+        3993.66796875,
+        6061.0517578125
+      ],
+      "parent_xyz_sha256": "2a1beeea7d97df8d2d88c9de3fe4f0f861ba95914bcd91aadad396dafae1693f",
+      "initial_local_xyz_sha256": "717b2512660285e4f40297c8a209cd5d720258f856e67ae276dbe03649c6cccd",
+      "originals_unchanged": true,
+      "bound_writable_activated": true,
+      "initial_store_and_export_match": true,
+      "closed_store_and_export_match": true,
+      "saved_revision": 2,
+      "requested_ms": 85,
+      "wait_ms": 85.064,
+      "interval_ms": 157.582,
+      "edited_local_xyz_sha256": "8035e57a72b5d04fa9764dd530635326583c1e441a8ee9a8636b24a23541d57b",
+      "edited_xyz_le_f32": "5rQUQy8/EEOKA9lBg4YEQzu1A0NN6OxBn2npQlhV7UK4VQBCdmzKQoRS0kJF6QlCJUmsQmZLtkKBvxNCVmWPQgT6mELFAR5COxZpQq1zc0I4cihCj2M3QqyvMUIlBjNClQAJQv7/2kHFjz1Ck0wWQ+sJEkOltT1CHg8GQ62RBUMPuEdCcgbsQvCX8UJrclFCufPMQg6u1kK+81pCrz2tQi11vELOumRCmQePQm5toEI+u25CZDxmQvDfgULr+3hCNVEzQjF8QkLJyYFCT8cDQts6/UGUFIdC3qAZQxytEUOcQYdCGXQJQ2grBUP0OYxCNovyQvY28UL4F5FCCtXRQpKT2EK2A5ZCSJGwQm9nwEK9BJtCihOQQpLepkK28p9CKT5nQra7iEK4EqVCZBkxQuNoUkI0QapCdiP/Qe2UD0Icla9C60EeQ6K1D0OhE69CDucNQzd3A0NfJ7RCSqH6QnL57kJ2PrlC1nXYQul32EJBaL5C95y1QvSzwkJHnMNCFpGUQgkQqkJBqMhCl/prQjJBjkI2yM1CctA0QllzXkKfCNNC1tj/QYgxHkLhathCQZ8iQ7M4DkM/KtdC6foRQ7hgAkOnZdxCpLoAQ4/Z7kL9q+FCl8HeQjQr2UJH5uZC+2+7QlpSxELlIexC19OZQhS/rEKHS/FCkGF1Qu/ZkUL9gfZCYR88Qpo6aELn2ftCR/sGQg/SKELhtgBDqxImQ/IZDkNhw/9CDhkVQ+fEAkNOiwJDVb0DQ9L570KbLQVDNqjjQslD3EKCygdDV4TAQtRNx0ICYQpDVsqeQoktsEJi+AxDV7x+QhLmlUKbmg9DcstFQhnOcEJuThJDrLESQojHMEKyKRVDDoAoQ/yLD0MuURRDOTkXQziyBEM6+BZDi/sFQxaY80JclBlDioLoQrJz30KbKBxDaFnFQq/LykIduR5DypmjQjL+s0KbTSFDFleEQtbdmUJ88iNDJPlQQiONeEJ6qyZD+24hQm3lNkKOdilDsx0rQxuQEENK0yhDTqMZQ10RBkPjcitDmTwIQzD79kL6Ay5Dea/tQo7s4ULOjzBDD0bKQk0FzkJSGzNDOYuoQm6Bt0KuqzVDcsqJQrBPnUL6SzhDNQVdQrFaf0Ij/zpDz/UvQqzwPEIKvj1DBoMuQ18PEEOyRD1DE80cQ5sBBkMq6T9DjhALQ9gY+EIufkJDtnXyQmTF5ELyA0VDhUzPQkav0EJhh0dDFn+tQkSmukISFEpDf0eOQhhkoUIOqkxDj/dmQtaig0KKVU9D1R07Qr/FRELyFVJD",
+      "changed": 81,
+      "changed_rim": 32,
+      "target_moved": true,
+      "target_delta_xyz": [
+        -0.31546783447265625,
+        0.4928741455078125,
+        0.01444244384765625
+      ],
+      "target_motion_voxels": 0.5853660923569252,
+      "max_motion_voxels": 0.5853660923569252,
+      "missing_outer_controls": 3,
+      "parent_precision_losses": 0,
+      "projected_target_moved": true,
+      "default": {
+        "accepted": false,
+        "reason": "The brush moved outer controls. Inspect the boundary. Use --include-rim to check the adjoining parent cells as well."
+      },
+      "include_rim": {
+        "accepted": false,
+        "reason": "Incomplete outer neighbors"
+      },
+      "success": false
+    },
+    {
+      "pair": 3,
+      "id": "03-locator",
+      "sample": "PHerc0139",
+      "segment": "20250108000000",
+      "query": [
+        228,
+        22
+      ],
+      "method": "locator",
+      "center": [
+        228,
+        23
+      ],
+      "origin_xyz": [
+        2012,
+        3881,
+        5945
+      ],
+      "shape_zyx": [
+        240,
+        176,
+        192
+      ],
+      "surface_uuid": "ffa4e6d5-990b-54af-95f2-43ab40413e0f",
+      "ct_sha256": "de8830dbb14fbdf143ee62ce6aef6bb08cdeabcb5bb7ca2fdf52ebf5a1f6c7fe",
+      "scale_xy": [
+        0.048780741975823265,
+        0.048780741975823265
+      ],
+      "voxel_um": 9.362,
+      "target_local_rc": [
+        4,
+        3
+      ],
+      "target_xyz": [
+        2113.0341796875,
+        3993.66796875,
+        6061.0517578125
+      ],
+      "parent_xyz_sha256": "2a1beeea7d97df8d2d88c9de3fe4f0f861ba95914bcd91aadad396dafae1693f",
+      "initial_local_xyz_sha256": "89907fc23ac13820aaee4cd024fb37e0cbc5b609bc3fef7e8041dffea013ad2d",
+      "originals_unchanged": true,
+      "bound_writable_activated": true,
+      "initial_store_and_export_match": true,
+      "closed_store_and_export_match": true,
+      "saved_revision": 2,
+      "requested_ms": 85,
+      "wait_ms": 85.068,
+      "interval_ms": 221.188,
+      "edited_local_xyz_sha256": "f901b58e13ace66c5babbdf82ef15348cf71d19fefb4722ec49bea5eaff118a0",
+      "edited_xyz_le_f32": "8ogLQySxEkNA59xBiHH3QsyjBUOYqfBBxHXYQmJB8EIO6AFCelC6Qi481EJOvgtCLGidQlTxtkLqABZC2omCQg64l0LOcSBCyl1TQoazbUIOBitC0PskQq6EKULMjzVCGNrzQRxdxkGg7T9C9BQNQ9yHFEPMtj9Cbhn6Qnq7B0M2cElCDgrbQvaE9ELU8FJCSk+7QqpQ2kLut1xCZg6dQpZYvkIwuWZCKhuBQqrbn0Lu+nBCXENPQmyFfkJUk3tC3rsfQqqoOkKaFINCYA3nQdw76UHmXYhCAn8QQxIZFEPGOIhCWFcAQ6x8B0PqFY1CxP7fQtBG9kL+AJJCKrK+Qjgj3kIOApdCPiCeQqS3xELK8JtCapmBQrizpkLOEaFCiP9MQhA9h0L+QKZCXHwbQuypS0IqlatCkuzcQcbLBUIG97BC7vYUQ4hcEkOmJbBCdGoEQ+RPBkN2O7VCirLmQjgI9kJOZLpCzMzDQrJQ4EJgmL9CkKOiQmLXx0J4pcRCDPWDQpI1rELgxslC0qpQQjhGjUJOCM9CUs0bQhRQWkL2atRCaHPbQVzyFEKm/NlC5gwZQ3pCEUO0Y9hC4tcHQ/o5BkOYqN1CXgbtQqSs9kLK4eJCMKbJQuLh4UJ4HehCxuinQuJ+ykJeSO1CcKeIQsLMr0J4gPJCvvRXQoQrkkKK2fdCDNgiQqz0ZELYbf1CrP/rQSh6H0L6kAFD7igcQziqEUN0igBDJNcKQxTQBkMcLAND6uTxQhjU+UKGyAVDLLTOQpLq5EIQXwhD0NysQuL0zUL89gpD7FWNQnLas0LwmQ1D0qVhQphzlkJGThBDkpIuQhTmbEK8KRNDdG4DQhxZJ0J0CRZDIkQeQ+KfE0Ok9xRDSA0NQzytCENUkxdDRKz2QvAm/UI+JxpDSnrTQniH6ELGtxxDfqaxQkTX0UKmTB9DalGSQtjVt0IG8iFDSN9sQjBPmkJeqyRDnFk9Qmz6ckKUdidDynUWQkYYLELEPCpDJKkgQ4wHFUOScilDGEYPQxptCkNuAyxDzsX7QnbD/0IUjy5DqlfYQsrg60KcGjFDBpK2QpZs1UIsqzNDaseXQmpLu0K8SzZDXPd4QvaxnUIU/zhDXupLQur7eEIOvjtDUEYnQq64MUJSej5Dgs8jQ4T9FEMI6T1DhBQSQ4wFC0PyfUBDgj8AQyJaAUOkA0ND2lPdQg6g7kIUh0VD7IG7QpSd2ELaE0hDOkacQk5iv0L0qUpD5HiBQsKkoUKEVU1DEBlXQjZlgELyFVBDzN0xQg5eOkKI41JD",
+      "changed": 81,
+      "changed_rim": 32,
+      "target_moved": true,
+      "target_delta_xyz": [
+        -0.2095947265625,
+        0.2732086181640625,
+        0.00579833984375
+      ],
+      "target_motion_voxels": 0.34439297203466457,
+      "max_motion_voxels": 0.39024886469770176,
+      "missing_outer_controls": 0,
+      "parent_precision_losses": 0,
+      "projected_target_moved": true,
+      "default": {
+        "accepted": false,
+        "reason": "The brush moved outer controls. Inspect the boundary. Use --include-rim to check the adjoining parent cells as well."
+      },
+      "include_rim": {
+        "accepted": true,
+        "xyz_sha256": "cada57be893c33ed3adadd450a6ec84e8d31fcee48708d508e6dc38812e5886b",
+        "changed": 81,
+        "report_sha256": "521ef1a74e19e38fceb8a6201bbe6b7e5ef2c21870c597315a747d3b5bf6e4e9",
+        "outside_changed": 0,
+        "holes_preserved": true,
+        "components_rounded_to_zero": 4,
+        "max_rounding_error_voxels": 0.000244140625
+      },
+      "success": true
+    },
+    {
+      "pair": 4,
+      "id": "04-locator",
+      "sample": "PHerc0139",
+      "segment": "20250108000001",
+      "query": [
+        350,
+        233
+      ],
+      "method": "locator",
+      "center": [
+        347,
+        233
+      ],
+      "origin_xyz": [
+        3519,
+        4217,
+        8307
+      ],
+      "shape_zyx": [
+        224,
+        240,
+        176
+      ],
+      "surface_uuid": "50c8920c-9a6a-533a-846d-8e93c9c205c7",
+      "ct_sha256": "6f5f387010377792a1cbf2499c4f357db0742a9812169d2a5142d4b5956e246c",
+      "scale_xy": [
+        0.048780741975823265,
+        0.048780741975823265
+      ],
+      "voxel_um": 9.362,
+      "target_local_rc": [
+        7,
+        4
+      ],
+      "target_xyz": [
+        3573.114013671875,
+        4329.99560546875,
+        8466.9736328125
+      ],
+      "parent_xyz_sha256": "b792f01f83c5ca7532493cb4b6864018167bcf6a9ec08cf851941f4d09e1a1f5",
+      "initial_local_xyz_sha256": "3714a0fb74578cd758c332a662032b8a0741cb9d17cad47a6546e6c27a934b4e",
+      "originals_unchanged": true,
+      "bound_writable_activated": true,
+      "initial_store_and_export_match": true,
+      "closed_store_and_export_match": true,
+      "saved_revision": 2,
+      "requested_ms": 85,
+      "wait_ms": 89.743,
+      "interval_ms": 155.945,
+      "edited_local_xyz_sha256": "8d377d38927f2b23eb790379048823d48d3b84794b8ce073742f36983cc766f9",
+      "edited_xyz_le_f32": "VYkWQ7pPiEKw5fRB1dYUQ3F8sEJoIg1CL9wRQyW62EKoDB1CDg8NQ65TAEOdBilCW8YFQ0uuE0OO5y9CvxH4Qs79JUOdITJCXhffQnSENkOopi9CrWfAQvpPRENo/yhCCsacQh2UTkPYsx9CdQYLQ+WqfkJoJj1C+nAJQ19fp0Jdf1BC888GQ8F+z0KMm2FCwwYDQ2OL90IEUXBCGpL6QuqBD0NExXpCyRvqQpOBIkME+n9CqSnUQt8lNEOM339C9Cm4Qu52Q0NdqHpCDSSWQjowT0NoiXFCnqH9QspsbEKok31CCVb6QsEWnkLGgYhCmn31QkgNxkI1dZFCdnTvQtIF7kJ2+ZlCrBvnQp3yCkNGRqFC9i3aQmmEHkP25aVCWhzHQoT6MEO1LqdCKamtQl9sQUNGdqVCPiGOQhTWTkNUZ6FCP9nkQjLJWUJNk55CibjgQiOplEKCvqdCtvjbQtJ0vEJ21bBCriXXQsQ85EL0UrpCHO3QQlAHBkNQNcNCbujGQqLUGUP0xMlCtgm3QgnuLEN22cxCqSahQvOePkOCusxCX5CEQu6bTUNNkMlCWfDLQinPRkJHIb5CGg7HQpcGi0KixMZC7BTCQvqjskLGt89CfN69QuMx2kJQt9lCBrK4Qh7jAENDbuNCfFuwQrCpFENQNutCjK+jQn0hKEPGXvBC2j2RQqqbOkMiL/JC8uxwQksoS0PHrfBC/zq0QrJjM0LNet5CKfetQuMqgUICHeZCtkSoQpKaqEL2g+5C7t2jQoTyz0J0WfhCHL2eQuNF90IoBwFDDn2XQoJLD0P6TwVDFlyNQonTIkM7ywhDTyV9QpPaNUPB4gpDPldTQg6NR0MoMQtDviScQkrgH0JUgv5CaQ6VQn9ZbkIjvwJDenGPQshqnkLZ/AZDVsqJQhKZxUL7ZQtDDBOFQrqt7EJjXxBD71Z9QsniCUM77xRDt4psQmRjHUNZARlDz/VUQt+zMEPjGRxDPPsxQtQmQ0Pqch1DrReDQuVRDEIazg5DqAR5QjtVWkJYihJDz41uQoEklELj7hZDj/tjQiMWu0LBdBtD8QxZQlf94UKRFyBDT6NMQjNsBENBqSRDz0k+Qr/TF0NjGClDqFIpQg4SK0MYmixDGq4MQroGPkNaAC9D1w9cQugf8UF2yx9D2pdMQuUNRkIaJSND/HM/QqXNiUIqDydDPtYzQlmTsEJoYStDsgQsQpM910KifTBDvggiQtnq/ULoaTVDPLwVQvRDEkPqGDpD2uoAQjpkJUMalz1DKxrHQR0XOEN20j9D",
+      "changed": 81,
+      "changed_rim": 32,
+      "target_moved": true,
+      "target_delta_xyz": [
+        0.14862442016601562,
+        -0.00080108642578125,
+        0.1184234619140625
+      ],
+      "target_motion_voxels": 0.19003677628516363,
+      "max_motion_voxels": 0.5853648533078312,
+      "missing_outer_controls": 0,
+      "parent_precision_losses": 0,
+      "projected_target_moved": true,
+      "default": {
+        "accepted": false,
+        "reason": "The brush moved outer controls. Inspect the boundary. Use --include-rim to check the adjoining parent cells as well."
+      },
+      "include_rim": {
+        "accepted": true,
+        "xyz_sha256": "0d84cdfd02b89cdf073d9f02bd0890b8ac5626c8b764f87808cfb1dbb83fa230",
+        "changed": 81,
+        "report_sha256": "8bba1e23a77ac9588e549c70af3c477d884eff9f68db6401f8474f0a4e15a42f",
+        "outside_changed": 0,
+        "holes_preserved": true,
+        "components_rounded_to_zero": 20,
+        "max_rounding_error_voxels": 0.00046539306640625
+      },
+      "success": true
+    },
+    {
+      "pair": 4,
+      "id": "04-nearest",
+      "sample": "PHerc0139",
+      "segment": "20250108000001",
+      "query": [
+        350,
+        233
+      ],
+      "method": "nearest",
+      "center": [
+        348,
+        233
+      ],
+      "origin_xyz": [
+        3509,
+        4214,
+        8324
+      ],
+      "shape_zyx": [
+        224,
+        240,
+        176
+      ],
+      "surface_uuid": "3038413a-40f5-54e4-b288-485c9ee41991",
+      "ct_sha256": "1e9e984834cd7fbd5cea26456930e7f50015507f33df50d76ed9846e4e0bc6d1",
+      "scale_xy": [
+        0.048780741975823265,
+        0.048780741975823265
+      ],
+      "voxel_um": 9.362,
+      "target_local_rc": [
+        6,
+        4
+      ],
+      "target_xyz": [
+        3573.114013671875,
+        4329.99560546875,
+        8466.9736328125
+      ],
+      "parent_xyz_sha256": "b792f01f83c5ca7532493cb4b6864018167bcf6a9ec08cf851941f4d09e1a1f5",
+      "initial_local_xyz_sha256": "22cbb0563c84c23ccd76b12d2669439fe367799a6dd0fb66b3f026142f915ab2",
+      "originals_unchanged": true,
+      "bound_writable_activated": true,
+      "initial_store_and_export_match": true,
+      "closed_store_and_export_match": true,
+      "saved_revision": 2,
+      "requested_ms": 85,
+      "wait_ms": 85.068,
+      "interval_ms": 171.912,
+      "edited_local_xyz_sha256": "78e62aeb0e6838f88a0d366b07a12c1b20e1449540312cb34499a0f97e78845e",
+      "edited_xyz_le_f32": "bwMVQ1xVhULsOfJBtmkTQylfrUKzaAxCYcIQQ15+1UI1cR1CBPMMQ9OK/UJmEyxCqzIHQ5mBEkNyfzZCSPT9QkuBJUNmvDtCgg7oQq8lN0M1tTtCbBvMQtZ2RkOzkTZC/h2qQi4wUkP2fy1CRswIQ1JseEKzhTlCJiAHQzEWpEIR4kxCfqoEQzoMzELcq15CrZwBQ0kE9ELql29CsNj6Qr/xDUNsJX5C2vLtQqaDIUN1uINCvPPaQv35M0NuD4VCaZPBQhdsREOKZYNCLBiiQvbVUUOzwH5CQtD4QjzIZUI1GXlC/KL0QvqnmkJuroVCctDvQqpywkJtt45CFuvqQp056kI+J5hCuarkQogFCUPKA6FC1q3aQhDTHEM+madCcuHKQvXsL0Ntu6pCHBG1Ql2eQUNuqqpCYoeYQq+bUEOZiadCSOzfQqnNUkKzHpxCWgTbQskEkUJ1vqRCtgLWQp2guEI+rK1C/cPRQv0s4EKIprdCA5TMQlfgA0M+W8FC/UDEQj2nF0OIJclCVp23QtAfK0M+U85CGjSlQsaaPUP1KNBCaHKMQusnTkMzq85CWT7IQuphP0I5frxCMP/BQr4oh0I2JcRCuVO8QpCWrkJKk8xCw/O3Qq7s1UK+b9ZC2dWyQkc//UKUJ+BC45KrQpdIEkM+tuhCGWuhQojRJUPKpe9CsJqSQn/ZOEO2zfNC7117QpmMSkO5ZfRCKC2wQqneK0KzidxCmiKpQpJVekL1j+NCNpejQh1npEK+GuxCPQGeQr2Ty0II/PRCQ1GZQq6n8kI+9f5CXeKSQh3gDENEBwRDFmuKQpBhIEPfEQhDNB59QuayM0O8IgtDEwxaQmsmRkObdgxDYiCXQrxQGEKZo/tCPJeQQnRSZkI3kwFD8m2LQuohmkJ4/wVDljaGQl0SwULfjApD2caAQhD550LlMg9D7xR1QlBqB0NfwRND55dmQnXSGkP4KBhDdXxRQl0RLkP3ohtDhL80Qm8GQUMOBB5DzA2CQlKPBELszQ5DErR0Ql8MUkIFKxJDtahnQjrMj0I3GhZD9CJcQkmRtkJ8cRpDoFtUQj473ULbjx9DdFVKQmb0AUP8eSRD9fA9Qj1DFUP3IylDEgcpQtdjKEMFnSxD25gLQvYWO0Ps1C5DPK1ZQnBJ4UE/vB9D24xKQtKwPULsHSNDRP89Ql5bhUIOFSdD03wzQhPmq0JbkCtDr2YtQnVo0kIe3TBDU0YnQtPg+EIbQjZDxNYZQk+6D0OOyDpDm70EQhbRIkNsPD5DeHrKQe44NUN/F0BD",
+      "changed": 81,
+      "changed_rim": 32,
+      "target_moved": true,
+      "target_delta_xyz": [
+        0.27436065673828125,
+        -0.0091552734375,
+        0.2251739501953125
+      ],
+      "target_motion_voxels": 0.35505055533562746,
+      "max_motion_voxels": 0.5853734505272689,
+      "missing_outer_controls": 9,
+      "parent_precision_losses": 0,
+      "projected_target_moved": true,
+      "default": {
+        "accepted": false,
+        "reason": "The brush moved outer controls. Inspect the boundary. Use --include-rim to check the adjoining parent cells as well."
+      },
+      "include_rim": {
+        "accepted": false,
+        "reason": "Incomplete outer neighbors"
+      },
+      "success": false
+    },
+    {
+      "pair": 5,
+      "id": "05-nearest",
+      "sample": "PHerc0211",
+      "segment": "20261028201525",
+      "query": [
+        51,
+        6
+      ],
+      "method": "nearest",
+      "center": [
+        51,
+        7
+      ],
+      "origin_xyz": [
+        2959,
+        3412,
+        8408
+      ],
+      "shape_zyx": [
+        208,
+        208,
+        208
+      ],
+      "surface_uuid": "04f99f00-d274-5b1a-8f4c-8cd087336832",
+      "ct_sha256": "26d7c2fdb6013c4469924d44b11e94f6a16f3c2f4d96e3955a7db97b367edd59",
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "voxel_um": 9.362,
+      "target_local_rc": [
+        4,
+        3
+      ],
+      "target_xyz": [
+        3034.615478515625,
+        3509.639892578125,
+        8504.8486328125
+      ],
+      "parent_xyz_sha256": "a1ae1c6b6271a3a96b4e3a9e44f6b563c80f3d5d6e0aa4bc23c07c632ccc663d",
+      "initial_local_xyz_sha256": "1a0060c4350b2c135a6b3da56ebe83907fb945f625c96e84d89cca8f8d22eb4c",
+      "originals_unchanged": true,
+      "bound_writable_activated": true,
+      "initial_store_and_export_match": true,
+      "closed_store_and_export_match": true,
+      "saved_revision": 2,
+      "requested_ms": 85,
+      "wait_ms": 85.107,
+      "interval_ms": 165.055,
+      "edited_local_xyz_sha256": "c2e54503583d0ca1e1a1dc28420201a6b2a3c4307e4369aaba11a31e025f5ae3",
+      "edited_xyz_le_f32": "2SZ3QnWHMEPkrwlC/uCVQtFpIkO+AAJCteOwQiHYE0M0ePVBcHvMQgmhBUNebehBJGnpQqND8EJ//N1BeC4EQ7KR10JeAdhBjEoUQ2VswEI0TNVBn3kkQwJMqUJ839JB10M0Q0r8kELIv81BfFJhQlGPKEO+vVFCqySLQgyKGkOZ70lCKwemQmv1C0MTN0JCHNnAQjff+kIUODpC09zdQrr530Jw6DRCPFb9Qpfmx0IUyTJCZEIPQ5MJskITDzNCRLIfQ3t3m0KZhTJC73gvQ6L4gkK+sC9CKj9JQiGwIEMN0otCU2J/QrswEkMIJYhCr8yYQrPpAkMvB4NCr+SyQjkQ6EKxk3xCmFnQQtNdzULOsHdCj5rwQpkKtkKxonZC6bUJQwObokJh9XlChGEaQ/NzjEIT9HlCbDMqQwfAZ0Ia+3ZCnUswQhlYGEPZ4q1CuEVjQh0OCUOKb6lCL12JQplE8kJXUaNCZgSkQlhq1EJh4J5CmWjBQtPtuEJr9ptCZuviQnh3okJhK5xCeQEEQ3kMk0JXN6BCzgQVQ7HpekIKi6BCaAklQyQ6SkLZPZ9CBXkVQnD0D0Offs9C5k5EQvqj/0I48MlCLXV0QnOE30LnZMRC2aaWQvOIwkJrN8FCWsOzQu79pUIG7L1CGTfXQjOEkULrYL9CeKP9QvOXhEJnKMRCKzgQQzSlX0I42cRCgmcgQ8NSL0IfsMNCnXUJQvmJCkPZTvVCOE4uQheJ8UKKTO5CYadfQjle0UJXbelCJvyMQnjytEJhseZCueqrQnOZmkJr1+RCBjHPQhh5hkLh8uVCb+X0QvI3b0LXLelCjs0LQ7FqRUKKfulCiKscQ6TcGEJZOelCVBj8QfGqBUNIww1D094kQhM26EIEwApDIXJTQsNBx0KZYghDL/qFQvkrqkKt8QZDGCOlQjM9kEI1JQZDrzLIQvLOd0KtbwZDz7zsQkbsVEKZMAdDBH8IQ2nzMELEwQdDvP8ZQ8d9CEII7gdDeEblQSEVAUNx+iBDlgEZQhvr3kJnQB5DU89JQlO+vkIEUhxD+PV/QheZoEIF0hpDM+KfQpqCh0JcKxpDvATCQnEfY0KFBhpDy1/nQmmGQ0IEtxpDxDAGQ7OMIkLnRBtDzzIYQ4ho+0FxlhtDMvrMQYpr+UJ5MTRDfP4WQmLH2UKxUzJDKnlFQuUHuULIlTBDHfx5QpJXmkJrLi9DBHibQoMof0KRTS5DEIq9QmTKUkIrBi5DlSHkQgcOOUIIrS5DX+4EQ0Q8G0LxIS9D5/4WQ6t97UF5Zy9D",
+      "changed": 81,
+      "changed_rim": 32,
+      "target_moved": true,
+      "target_delta_xyz": [
+        -0.28960418701171875,
+        -0.37241363525390625,
+        -0.24039459228515625
+      ],
+      "target_motion_voxels": 0.5294828239496486,
+      "max_motion_voxels": 0.6000004036583512,
+      "missing_outer_controls": 4,
+      "parent_precision_losses": 0,
+      "projected_target_moved": true,
+      "default": {
+        "accepted": false,
+        "reason": "The brush moved outer controls. Inspect the boundary. Use --include-rim to check the adjoining parent cells as well."
+      },
+      "include_rim": {
+        "accepted": false,
+        "reason": "Incomplete outer neighbors"
+      },
+      "success": false
+    },
+    {
+      "pair": 5,
+      "id": "05-locator",
+      "sample": "PHerc0211",
+      "segment": "20261028201525",
+      "query": [
+        51,
+        6
+      ],
+      "method": "locator",
+      "center": [
+        51,
+        8
+      ],
+      "origin_xyz": [
+        2972,
+        3399,
+        8406
+      ],
+      "shape_zyx": [
+        208,
+        208,
+        208
+      ],
+      "surface_uuid": "45e7da83-3cb4-5fe6-8bfd-3448893b7277",
+      "ct_sha256": "6ae10ba212cc0f6d17a6976eeaeb6aeff5d1f990e24421a49f8a194ba88c4a04",
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "voxel_um": 9.362,
+      "target_local_rc": [
+        4,
+        2
+      ],
+      "target_xyz": [
+        3034.615478515625,
+        3509.639892578125,
+        8504.8486328125
+      ],
+      "parent_xyz_sha256": "a1ae1c6b6271a3a96b4e3a9e44f6b563c80f3d5d6e0aa4bc23c07c632ccc663d",
+      "initial_local_xyz_sha256": "b15e331b6b6c33ac259d1f75632ce38f60841c9c3733916d884caa03907aa723",
+      "originals_unchanged": true,
+      "bound_writable_activated": true,
+      "initial_store_and_export_match": true,
+      "closed_store_and_export_match": true,
+      "saved_revision": 2,
+      "requested_ms": 85,
+      "wait_ms": 87.587,
+      "interval_ms": 133.399,
+      "edited_local_xyz_sha256": "9918efe3cf5d56eb9c3626a599bd75fd1ef995c4d8f66a09ccdccd2ab581d5ca",
+      "edited_xyz_le_f32": "Hs53QvxsL0PoCQpCVu6WQjjdIEOSywJCmImyQuCmEkM+lPhBSHfPQigmBUOcH+5BRGfuQjaU8UI8FuhBJE0HQ5Jp2kKcUeVBXHoXQ2BHw0I+3OJBzEMnQ7D4qkIku91BaL02Q1rSkULOfdZBbmZiQqiRJ0OSBVJCqiCMQp4BGUMuXEpCFvumQp59CkO0ZkJCxP7DQpAO+kKOEj1CBG/jQqDs4UIc4jpCokgCQ9ACzEKOFTtCCrQSQ1xstUK0gTpC1ngiQ/zvnEIuqzdC3AkyQ7Dgg0KSHjRCsJhLQvA+H0OQOYxCqvh9Qn4AEEPaKYdCKCSZQkgiAUNmdYJC/pi2QsCE50KA/39C3MjWQtwV0EJy0X5CHoP5QmCOvELAAIFC1GQNQzBfpkJm9oBCOjMdQ9zPjUK08H5CrAstQ76NakIgG3xC0JQvQsgiFkNoja1CBkVfQnhDBkPIg6dCvmCKQoC27kLAH6NC2MSnQnYm00KqL6BCwi7JQt6HvEJmTaBC2CTuQhb6rEIqQKRCngkIQ6BWl0LAhaRCIgkYQyILfkJINqNCBPonQ2QYTULo4KFChqgQQmrpDEMQEs5CShJBQqDP+UIOnshC+h56Qjzf3EI6f8VC4iuaQh4+wELmLMJCboO9QsSWq0J2h8NC4snjQh6DnkJmMshCnj0DQ1ywiUI608hCMmcTQ4AdY0KOp8dC0rEjQ+qpM0KQy8ZCojr1QTjZBUNoavJCBjIsQpCg60LIn+1C/LBmQqA+z0LA8OpC+EaSQhbStEKqEOlCYnS1Qn6JoELmFOpCWAfbQpaJkUKqNu1CvqT9QkAueUJAee1CQqsPQ6KtTELIMe1CRG8gQyTFH0Jo6exCYCriQUApAUNIygxDatEfQlxv4ULucwpDUHNYQlBgxEJ0BwlDfmKLQiBkqkLgOAhD/GCuQrzylUJcewhDHtTSQoBphEKgMwlDqAT3Qt7JZEL0vwlDiv8MQ3hdPEJu6wlDjB0eQ36IEUKI8wlDXD3KQVD6+ELkRSBDVgIWQrzW2EJMWx5D6jlMQhy1ukKu3RxDJASGQnCXoULkNRxDhB2oQsCVi0LGDBxDRGzNQuJ4d0KkuBxDFmXyQnh2VkLuQx1DtjILQ/iiMUIMlR1D/E8cQyCxBkKkoR1DOhXGQbrN80L6VTRDbo4RQhAS00KkmTJDcBhGQkBjtEJIMzFDKIaBQvKcmUL0UTBDZJSjQrZng0LICDBDyCbKQmQIbUK0rTBDON7vQv4yT0KIITFD3P4JQ6C3KkLkZjFDiBkbQ+RM/0F6eDFD",
+      "changed": 81,
+      "changed_rim": 32,
+      "target_moved": true,
+      "target_delta_xyz": [
+        -0.08522796630859375,
+        -0.203887939453125,
+        -0.1001434326171875
+      ],
+      "target_motion_voxels": 0.2426165806203136,
+      "max_motion_voxels": 0.4000075246198159,
+      "missing_outer_controls": 0,
+      "parent_precision_losses": 0,
+      "projected_target_moved": true,
+      "default": {
+        "accepted": false,
+        "reason": "The brush moved outer controls. Inspect the boundary. Use --include-rim to check the adjoining parent cells as well."
+      },
+      "include_rim": {
+        "accepted": true,
+        "xyz_sha256": "ed4cf6917c5f2eadd1cb7b7f38216609ec231adcee420bef752e3d8e258ce13e",
+        "changed": 81,
+        "report_sha256": "a0e81a100e07d7d7ff315096c6ea7f90d9bb3cb760a1f47f570e5debc952002b",
+        "outside_changed": 0,
+        "holes_preserved": true,
+        "components_rounded_to_zero": 0,
+        "max_rounding_error_voxels": 0.00048828125
+      },
+      "success": true
+    },
+    {
+      "pair": 6,
+      "id": "06-locator",
+      "sample": "PHerc0211",
+      "segment": "20261028201525",
+      "query": [
+        72,
+        92
+      ],
+      "method": "locator",
+      "center": [
+        72,
+        90
+      ],
+      "origin_xyz": [
+        4028,
+        3991,
+        8982
+      ],
+      "shape_zyx": [
+        240,
+        224,
+        176
+      ],
+      "surface_uuid": "70934a79-82e4-5e69-a8be-a39bb26197a0",
+      "ct_sha256": "a17e9236ae27a725464d48601203420657c8e2086bc03f3f2ae0f0097e49e5b5",
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "voxel_um": 9.362,
+      "target_local_rc": [
+        4,
+        6
+      ],
+      "target_xyz": [
+        4131.9677734375,
+        4136.7841796875,
+        9111.7099609375
+      ],
+      "parent_xyz_sha256": "a1ae1c6b6271a3a96b4e3a9e44f6b563c80f3d5d6e0aa4bc23c07c632ccc663d",
+      "initial_local_xyz_sha256": "1b600566376abd240782687736115f7a82552ca4b90f769281fff5a2a95ee98e",
+      "originals_unchanged": true,
+      "bound_writable_activated": true,
+      "initial_store_and_export_match": true,
+      "closed_store_and_export_match": true,
+      "saved_revision": 2,
+      "requested_ms": 85,
+      "wait_ms": 85.77,
+      "interval_ms": 107.465,
+      "edited_local_xyz_sha256": "9ca042056bfb298a00e6fffc27e49f2b57aeea8cb458f22d1386230ef4ca52f1",
+      "edited_xyz_le_f32": "RohuQsyyX0Ld1OFBkYKJQva6kkKkpABCd7ObQhq8tUJ1XBBCqkCuQqWo2EJPTiBCVOrBQv0W+0LR5DBC6vPWQvRtDkNPUUJCd2ftQn35HkN1m1RC6pICQ3tBL0OknGdCoBUPQ9NZP0Nw+npCJRZZQmzfWEKk6T1CKkJ7Qhb6j0K+G01CfmSPQjdEs0LrjFxCz0GiQlUX1kIkh2xC9Y+2Qhk/+EL4RH1CT1PMQknaDEOSbodC/m/jQt1CHUP0qpBCteD7QltaLUNfWJpCitoKQ9sTPUNScqRCrpRDQre3UUI8doVCPztlQvd/jEL0AI1CeXmEQpCxr0JRtJRCk9CXQg4y0kK6sZxCIdasQkbb80KgEKVCk1vDQideCkM6161C2STbQhh6GkPRELdC/i30Qn05KkN01cBCPTsHQ72FOUO8RctCVGcvQsqISUImJ6xCXj5RQjVBiEISubNCpql1Qo4fq0K6cLtCDdaOQoARzUJ3acNCWbSkQgf67UJcsstCjQy8QoABB0P3UtRCE57UQgekFkM6YN1Cz1PuQoniJUMSC+dCtXgEQzTENEMmqPFCKB8cQrqcQEJnAdNC6rs+Qvlxg0L8q9pCQspkQiaqpUIgd+JCmZSHQmeixkJcaepCyKeeQsZi5kKLf/JC2RG3QgKWAkNcx/pC4YTQQkOREUMQsQFDda/qQus9IEO+TgZDCo4CQ33OLkP1iAtDFFkLQkouNkImJ/pCHgkwQqf3ekKJAAFDpkFZQs6GnkId7QRDjZyDQsD6vUI6yQhDWUqcQscb3EKulAxDTdm1QoBh+UI6ZBBDk7jPQocSC0PdWRRDT2XpQolWGUPJpRhD1SoBQ9SEJ0MTgh1DXK7/QTfHKELe0RBDv5IoQnHLakI6yxRDNVxWQlCylELnlBhDc1SEQg44skKdFhxDoaOeQmaXzkIQbB9D0+64Qg6s6kId1SJDmYfSQlh9A0OnjCZDvijrQn3XEUN6uipDvVUBQ311IEOeiC9Dyjv6QewrFkKphiRD6hwrQq9pVELuUyhDP55dQreSh0L6tytDz9GJQpVMo0KJqi5DdTKlQnlgvkL+ejFDD5+/QpXh2UKJlDRD/mjYQjdG9kL6MDhD9XTvQlvECUMuUjxD6nACQ3vHGENp5UBDhroGQpgb90FchzdDpTM5Qmw+NkIp6DpD7gNvQjf9bUIeyD1DqnyTQmWvkUITPUBDVCivQp1MrEJ1vEJDKkXJQgXZx0LTuUVDdxvhQrqz5ELeYUlDEZn2QvtXAUMplk1D4AcFQ3O1EEMcE1JD",
+      "changed": 81,
+      "changed_rim": 32,
+      "target_moved": true,
+      "target_delta_xyz": [
+        0.29175567626953125,
+        -0.2167510986328125,
+        -0.018310546875
+      ],
+      "target_motion_voxels": 0.3639198943735892,
+      "max_motion_voxels": 0.6000062190081396,
+      "missing_outer_controls": 0,
+      "parent_precision_losses": 0,
+      "projected_target_moved": true,
+      "default": {
+        "accepted": false,
+        "reason": "The brush moved outer controls. Inspect the boundary. Use --include-rim to check the adjoining parent cells as well."
+      },
+      "include_rim": {
+        "accepted": true,
+        "xyz_sha256": "4aa5e668ccfb41d849dcf397e782544bc8b244c4d8cec8fb0063bcb607f04845",
+        "changed": 81,
+        "report_sha256": "f0674ee901a00962439eaaa9d4de514ad80c9a6e75bbd6c415b6da6ee8f6f427",
+        "outside_changed": 0,
+        "holes_preserved": true,
+        "components_rounded_to_zero": 0,
+        "max_rounding_error_voxels": 0.000457763671875
+      },
+      "success": true
+    },
+    {
+      "pair": 6,
+      "id": "06-nearest",
+      "sample": "PHerc0211",
+      "segment": "20261028201525",
+      "query": [
+        72,
+        92
+      ],
+      "method": "nearest",
+      "center": [
+        72,
+        91
+      ],
+      "origin_xyz": [
+        4040,
+        4007,
+        8987
+      ],
+      "shape_zyx": [
+        240,
+        224,
+        176
+      ],
+      "surface_uuid": "d8abddca-4d2c-5b22-af04-7cc81a0eb5ed",
+      "ct_sha256": "239efb8ced7ef6257b1214b474626442c6e9dbe2da081b65d440ac038fdbf8e2",
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "voxel_um": 9.362,
+      "target_local_rc": [
+        4,
+        5
+      ],
+      "target_xyz": [
+        4131.9677734375,
+        4136.7841796875,
+        9111.7099609375
+      ],
+      "parent_xyz_sha256": "a1ae1c6b6271a3a96b4e3a9e44f6b563c80f3d5d6e0aa4bc23c07c632ccc663d",
+      "initial_local_xyz_sha256": "a3decc704379d1b66ac70ad53df3da3a510ad61490be16859c2410d5e9aef9e4",
+      "originals_unchanged": true,
+      "bound_writable_activated": true,
+      "initial_store_and_export_match": true,
+      "closed_store_and_export_match": true,
+      "saved_revision": 2,
+      "requested_ms": 85,
+      "wait_ms": 91.982,
+      "interval_ms": 153.094,
+      "edited_local_xyz_sha256": "dc1a8974148da7f0e787c6b559fc62319a83249439f8e6605f110ce73986e744",
+      "edited_xyz_le_f32": "RPhiQgp/ZUKrSdlBw6mDQsjClUJmuPhB5DaWQueuuELGTAxCleWpQhAZ20Jl4RxC5Pa+QgrY/EJgTC5C1W/VQqj1DkNllkBCpC7tQrU9H0PGmFNCoxgDQ1RXL0Mz+GZCUSsPQ+QYQEPUfHlCSSNLQhAKYEIzHDlCc5puQjlUk0JJjEhCXyqKQlgmtkJ2g1hCkYSeQhRE2ELBPGlCclq0QlOr+UJR0XpCEYTLQqo5DUPfpIZC3/XjQkxRHUO7U5BCeMP9Qt4NLUOmb5pCo6QLQ9T0PEOb1aRCiwE1QtEoWUJjAYNCAZxYQnjPj0K7s4pClkl/Qh9OskJIrpJC2cCUQpHk00LzCJtC6WirQgir9EItzKNCWUrDQupoCkNzBa1Ci1XcQo4oGkPIzLZCX5H2Qox6KUO7QMFCckEIQzXGOEPjhsxCauogQuC9UEKxualCIitFQhRLi0Lfb7FCsixtQlE6rUJzZLlCY5WMQpAHzkIxp8FC8h+kQt3p7ULjQspCo9S8QgiLBkOxT9NCWY3WQurJFUNz/txCkRjxQuqzJEPfoOdCLG0FQyjIM0OxsvNCyFwOQlQnR0KwrNBC5Do0QnPbhUIqdthCz5heQqjQpkKtY+BCsoSGQh1yxkLjcuhC0iefQooP5UImtfBCssK4Qu10AUNjT/lCqfDSQgQiEEOYRwFDckjtQgu8HkPVhAZDMhoDQ+XfLUMY+gxDVGr/QSAzO0KxAfhCIsMoQqhkfUJf2f9CsrlWQpEjnkK7xgNDYyuEQlApvEIajwdDsuydQl1I2UIzXAtDI++3QhDz9UKaUQ9D2Z7RQuo9CUN7nxND0XzqQop0F0NxfhhDlZ3+QsggJkNaSR5DE7LwQVH0KkJwyw9DQQUmQnCgaUKclBNDVlFYQh9UkkLkFBdDWY6GQrGgrkI7aBpDKfygQsiaykKYzx1DGa26QlHY5kL7hiFDS1DTQo7GAUMktiVDX8bqQkxqEEMchipDpM/8QjVPIEPwcTBDD/z1QZB/FEIMVCNDs28tQnVFT0LTtyZDwXRjQphbg0KcqSlDESeNQnRlnkLxeCxDMqanQlPYuUKVkS9DEX3AQtQz1kLxLTNDH4rXQph280LcTzdDOPDsQn7BCEMT5DtDg738QtTQGEPMR0FDxCYJQhSP7EE16DVDifA+QpAKLkIMyDhDy+V2QlFrY0KwPDtDlSOXQrBOjEKauz1DJEixQirVp0KYuEBD1SPJQhCsxEKaYERD5KHeQmeo4kIwlUhDwxXyQvSyAEOMEk1D8RYAQwStEEN1GVJD",
+      "changed": 81,
+      "changed_rim": 32,
+      "target_moved": true,
+      "target_delta_xyz": [
+        0.4124908447265625,
+        -0.3274383544921875,
+        -0.05490875244140625
+      ],
+      "target_motion_voxels": 0.5295087761977663,
+      "max_motion_voxels": 0.6000065224123505,
+      "missing_outer_controls": 0,
+      "parent_precision_losses": 0,
+      "projected_target_moved": true,
+      "default": {
+        "accepted": false,
+        "reason": "The brush moved outer controls. Inspect the boundary. Use --include-rim to check the adjoining parent cells as well."
+      },
+      "include_rim": {
+        "accepted": true,
+        "xyz_sha256": "c37916e5c16912649dac22bb9e66faa0864a3b6261270fb3c5459221dcb73d9f",
+        "changed": 81,
+        "report_sha256": "8a2aa1e10d87c20ad9d1ecc8fe5c2c97a10ef5ee1b7b1df994e635f734c53c74",
+        "outside_changed": 0,
+        "holes_preserved": true,
+        "components_rounded_to_zero": 0,
+        "max_rounding_error_voxels": 0.00045013427734375
+      },
+      "success": true
+    },
+    {
+      "pair": 7,
+      "id": "07-nearest",
+      "sample": "PHerc0814",
+      "segment": "20250925161630",
+      "query": [
+        78,
+        701
+      ],
+      "method": "nearest",
+      "center": [
+        78,
+        701
+      ],
+      "origin_xyz": [
+        1940,
+        2489,
+        2273
+      ],
+      "shape_zyx": [
+        224,
+        128,
+        208
+      ],
+      "surface_uuid": "86a2d254-ef71-5efa-b833-f238a7f223d7",
+      "ct_sha256": "22133c486f786b21f71fc899c05961236ef4f618a2b1eaacff8a128315e3a3f0",
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "voxel_um": 9.362,
+      "target_local_rc": [
+        4,
+        4
+      ],
+      "target_xyz": [
+        2046.094482421875,
+        2566.119140625,
+        2384.2900390625
+      ],
+      "parent_xyz_sha256": "6fb5391e2c1e8934bdd97d9856ba1876a7e57876d75e04d1ec02a83317b25223",
+      "initial_local_xyz_sha256": "743236bef1403acc7f576a1db87bc38798d6632685256c6d2931407e6386f872",
+      "originals_unchanged": true,
+      "bound_writable_activated": true,
+      "initial_store_and_export_match": true,
+      "closed_store_and_export_match": true,
+      "saved_revision": 2,
+      "requested_ms": 85,
+      "wait_ms": 90.601,
+      "interval_ms": 150.691,
+      "edited_local_xyz_sha256": "03d24aa06c3cf10e1908a4ba1ea0a228484236b622deaa2146c0b2f828844609",
+      "edited_xyz_le_f32": "DhjYQQ3CwEJ0ExlCrgskQtJFpUIlVBZCIBRmQhrMkELNORJC68mYQoFPh0J4LgpCbeG+QiUVgEKs4gFCu5vkQgI2b0Jt4fNBcDEFQzRaYEKdwOBBStAXQyGTSULK5M9BqbMpQx2XKULrBsZBWTbqQTL5wUIlsmhCAQ0wQg2WqUI+2WRCqlBzQtonl0KIZGBCfwafQteYjkISelhCCy7FQgLjiEI6gE9CfyDrQjdBgUISAEdCfIsIQ/HtcUKIQj5CuS4bQ5o/W0I+VDZCujUtQ+HqPEKlgzBCQPzxQRrlwEIoMpxCivM4QnpzrEJEAZpC3Al/QufcnUKuNpdCnxqlQshFl0J7DZNC1zLLQjtxkULmsY5CrwfxQujiiEL7t4pCl1ALQ9HgfUIu0IZCHOgdQ3EuZkJEG4NCkPovQzR5SEKIB4BCZhH1QaFTvkKc+sNCgZ8/QpeHrkKJk8FC75CEQsj8pEKbTL5C1WSqQoUan0KTTrpCWFPQQnPAl0JSS7ZCJej1QiWujULTj7JCNpMNQ6gHgkJ76q5C0fwfQ7FUakIpgatCDA0yQ4KFTEIcRKhCdxf1QaUvukJWoOtCMyZEQkIyr0JdOulC5++HQls3qEKmE+ZC+BOuQhO/oUKyXeJCt+LTQscTmUJOk95CWFz5QnMbjkJSztpCMggPQ/sMgUJGQtdCREYhQwQxZkLd49NCwCozQ436RkKWhtBCJmb1QUFTtkKOxAlDoeVGQpdzrUJTgAhDP/CJQujVpkKv9QZDVSiwQqVMn0J4NwVDiP7VQlPylULJWQND5Rj7QoXhiULYdAFDVo0PQxBJdkK7N/9CcZchQzGrWEKJrvtCjEgzQ0ImOEK8K/hCwN33QfoMskKkuR1DaiNJQhr5qUKiZhxDzlCLQicho0JX4RpDn7+xQoiBm0JfLhlDd47XQrs2kULzShdDz9X7Qgg1g0KfVBVDJ20PQ9GtZELnQhNDPCchQ7HBREKCYhFDMKsyQzTFIkIEig9D2YL+QXIGsEKa3TFDQeNMQm3Yp0KRdzBDlSqNQnpQoELS4C5Dj6mzQpcUmEKzJC1DyyHZQsKYjEINNytDv7j8QrEYeUKTJClDvFAPQ3FlU0KS5yZDOY8gQxpbL0KxyCRD+ugxQ6EADELq0yJDZyMDQm39rEKNF0ZD7o9QQpKCpELqhkRDQDGPQprQnEKE1EJDy7W1QgFOlEIeA0FDHc7aQiXFh0LrCz9DG+/9QsLSbEI+5TxDgG0PQ7RSQ0KkkDpDOjAgQyFIG0JaQDhDWWExQ7qw7EEdKjZD",
+      "changed": 81,
+      "changed_rim": 32,
+      "target_moved": true,
+      "target_delta_xyz": [
+        -0.15167999267578125,
+        -0.5805130004882812,
+        -0.0023345947265625
+      ],
+      "target_motion_voxels": 0.6000063451719236,
+      "max_motion_voxels": 0.6000063451719236,
+      "missing_outer_controls": 4,
+      "parent_precision_losses": 0,
+      "projected_target_moved": true,
+      "default": {
+        "accepted": false,
+        "reason": "The brush moved outer controls. Inspect the boundary. Use --include-rim to check the adjoining parent cells as well."
+      },
+      "include_rim": {
+        "accepted": false,
+        "reason": "Incomplete outer neighbors"
+      },
+      "success": false
+    },
+    {
+      "pair": 7,
+      "id": "07-locator",
+      "sample": "PHerc0814",
+      "segment": "20250925161630",
+      "query": [
+        78,
+        701
+      ],
+      "method": "locator",
+      "center": [
+        79,
+        701
+      ],
+      "origin_xyz": [
+        1941,
+        2487,
+        2293
+      ],
+      "shape_zyx": [
+        224,
+        128,
+        208
+      ],
+      "surface_uuid": "f45ec45c-2b6b-554e-b569-36d9b5fea7f8",
+      "ct_sha256": "4bb4e06c5b1411a8371d7c3f091b7e4c34a9a6d9c91da29d3664fa9e45fe73cf",
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "voxel_um": 9.362,
+      "target_local_rc": [
+        3,
+        4
+      ],
+      "target_xyz": [
+        2046.094482421875,
+        2566.119140625,
+        2384.2900390625
+      ],
+      "parent_xyz_sha256": "6fb5391e2c1e8934bdd97d9856ba1876a7e57876d75e04d1ec02a83317b25223",
+      "initial_local_xyz_sha256": "4802f08d676c333c25277286b627f6540e3058919d89ff0b4bac6140156edc95",
+      "originals_unchanged": true,
+      "bound_writable_activated": true,
+      "initial_store_and_export_match": true,
+      "closed_store_and_export_match": true,
+      "saved_revision": 2,
+      "requested_ms": 85,
+      "wait_ms": 86.529,
+      "interval_ms": 634.738,
+      "edited_local_xyz_sha256": "f70579ec502dd97afd319a584611c838aecfcf3ed8dca763cb30ccc17c440325",
+      "edited_xyz_le_f32": "qT3iQd8AxkJHsRhCxRUsQnmorUIo1xRCCWFvQkhKm0KeYBBCahKdQvDKkkJgdAhCiDvDQsYbjUKN8/5BaizpQlBzhULA9O1Bk48HQ9AyekI8fdxB6jAaQ3VkY0JQpMxBpDYsQz76REKLBcFBigbqQZnwxEIoYmhC4f80QhCPsEJg/WNC5iB7QnQQokK9Y15CYSujQsWQm0L1DFZC00XJQjTGlULuU01CcRjvQuUtjUL1YUVCW1YKQ/Qjg0K9lj1CMescQ6BlbkJgMTZC2vsuQzWQUELoDDBCEhrtQQhfwkKP+JtC5qk7QvSiskKgjplCppqCQuMvqUJuQ5ZC93KoQuBko0I3QZJCXWPOQrUUnEIxPI5CR/bzQoD4kUJ3gopCE5gMQ8M6hkJO4YZCa/8eQ2WLckJAfINCIw4xQ1CcVEIPQoBCJRjtQdA0vkJQncNCBSdAQqU+s0IcM8FCp/CFQoBOrEIXBr5CEhWsQsTgpUL5SbpC+OPRQvI5nUL1fLZCcl33QiQ9kkKZurJClQgOQyAkhUK3NK9CekYgQ81JbkKc3KtC1SoyQ+MET0KQg6hCY1ztQQZPukKkhetC6dlCQnRpsUJX+OhCTeWHQvXCqkLR2+VCaBiuQhIxo0JVWOJCfOzTQhXTmULxmd5C+Aj5QvLFjUIV09pC3YcOQyojfkIxKNdCg5QgQ+iWYEI3ptNCVEcyQ8wdQEJEKNBC5c3vQVACtkIYuAlDZRBFQoXfrULuYghDBz+JQmDxpkJt2gZDwqWvQgQ8n0JLJAVDKHHVQvLnlEKJPwND8rv5QoTvhkKLSgFDRWQOQ0BObEL3d/5CeiIgQ42OTEKcvfpCNakxQ+OvKkLwEPdCEnT2QWj7s0KJ3B1DhtFIQvS9q0IAdRxDBhqLQgMfpEIH3BpDd5GxQqDMm0K9HRlDfQbXQjVHkEInLxdDp6D6QmBEgEKdHRVDc0gOQ4YCW0LH4hJDy4ofQyUmN0IgxhBDI+cwQ5DqE0LZ0g5DSj3+Qfn1sEL6FjJDgYRMQrBwqEKIhTBDkyaNQjSvoELw0S5DQaazQmUdmEJe/yxDg7zYQhSOi0KqBytDkd/7Qo1xdEJ+4ShDK2gOQ+UPS0IQjiZDYS0fQ2AkI0L4PiRDKmAwQ+qS/EGKKSJDk7ACQn8LrEKRPkZDZZZQQhnlo0L6iERDhliPQoh5nEKZwkJDOu21QnA9lEIo3kBDyPHaQiYyh0KS1j5DCoT9QqNTaULYpzxDowQPQ1AqPkJpUTpD6ngfQ/WvE0LK9DdD5EIwQ3+Q10GhpTVD",
+      "changed": 81,
+      "changed_rim": 32,
+      "target_moved": true,
+      "target_delta_xyz": [
+        -0.14923095703125,
+        -0.5059661865234375,
+        -0.04598236083984375
+      ],
+      "target_motion_voxels": 0.5295149081470117,
+      "max_motion_voxels": 0.6000108730808972,
+      "missing_outer_controls": 0,
+      "parent_precision_losses": 0,
+      "projected_target_moved": true,
+      "default": {
+        "accepted": false,
+        "reason": "The brush moved outer controls. Inspect the boundary. Use --include-rim to check the adjoining parent cells as well."
+      },
+      "include_rim": {
+        "accepted": true,
+        "xyz_sha256": "895a2e9d82d5555da92edbb3a274a5a3ec8753c25e4ef9913859f81dc9ffcfb2",
+        "changed": 81,
+        "report_sha256": "ffb01f5542255e96cdca6d968c199f360213c8881a3c775b10d87ed683ffc2db",
+        "outside_changed": 0,
+        "holes_preserved": true,
+        "components_rounded_to_zero": 0,
+        "max_rounding_error_voxels": 0.0001220703125
+      },
+      "success": true
+    },
+    {
+      "pair": 8,
+      "id": "08-locator",
+      "sample": "PHerc0814",
+      "segment": "20250925182632",
+      "query": [
+        40,
+        344
+      ],
+      "method": "locator",
+      "center": [
+        40,
+        342
+      ],
+      "origin_xyz": [
+        3460,
+        2996,
+        1857
+      ],
+      "shape_zyx": [
+        240,
+        240,
+        144
+      ],
+      "surface_uuid": "1f6311d6-bc1a-59b8-99eb-d312f7264573",
+      "ct_sha256": "8cea91d859a6cff30d02c6d02c3bcf8a2f8f519764f690f18aab22721703b43e",
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "voxel_um": 9.362,
+      "target_local_rc": [
+        4,
+        6
+      ],
+      "target_xyz": [
+        3525.150146484375,
+        3158.54052734375,
+        1990.68798828125
+      ],
+      "parent_xyz_sha256": "0d1e96162c5571330ff12c5b5554ac34c8dc1bbf67527a14b9ded8731ab215f5",
+      "initial_local_xyz_sha256": "9e925d9f2617256508bbfe797efab0eac18a60dc77144d4b6f349bc3a0d5c63e",
+      "originals_unchanged": true,
+      "bound_writable_activated": true,
+      "initial_store_and_export_match": true,
+      "closed_store_and_export_match": true,
+      "saved_revision": 2,
+      "requested_ms": 85,
+      "wait_ms": 87.386,
+      "interval_ms": 194.35,
+      "edited_local_xyz_sha256": "122aff3557ddc9c7f7546f63ecb760fb694becd1102a992b3280118a0b9c3158",
+      "edited_xyz_le_f32": "7O3+QRdzikIiAepBMBQGQl06sEKR9AlC/U8UQsMo1kI6xhtClUAtQv26+kKBQyxC4F5JQtjwDkMshT5CFZ9mQjCEIEMhp1BCgNmCQlMUMkM6eWJCuC2UQgA4Q0PR4nNCW9SlQh2DVEO354FCcFIlQp0FgELR/DhCXocoQkjypUIOU09C4M4sQvuxy0JGhWVCgkE5QvOg8ULGE3hCTyBKQq5iC0O2OIVCAs5XQuvUHUPj4o5CoO1rQi9yMENzq5dCL8aFQnRVQkPn459CGMmXQsDHU0On/KdCfYhPQgkUbEKamXpCoJROQpvCm0KjnolClkBTQg23wUK8nJRC8PVXQsar50KKlp9CXGhaQgLnBkPAdqpCsGdYQkPeGUN6e7VClrheQogSLUP8eL9C4Ht5Qv/AP0NTeMdCwDCNQtPiUUM9Pc9CFXV3Qj0+WEJ/l55CQs52QhPWkULz56pCMEZ9QiYTuEJKibVCkn99Qos13kLRk8FCtKl2QmwCAkPJc85CUvRrQjTTFEOBFdtCcCVqQnM+KEMaC+ZCwkl4Qlt4O0OjUu9CCeyKQrDsTUNvOPdCUMuLQuNGQ0Lmw8FCxl6MQpmMh0I2fM1CTkqOQoemrULQ09hCmouNQtiu00KZX+VCc1KIQtom+ULMv/JCeq6EQox/D0OpR/9CLv6CQnKcIkPomQVDJpSEQo7yNUOjBgtDEEyPQjjLSENTOg9DyVmXQr2ZLUJvk+ZCgZ+ZQqZXeUIzpvFC+KaaQsZ3okIaQP1CySKXQgvqx0JfQQVDWmSSQhhi7ULbBQxDqS+SQiTSCUMn+hFDuA6QQrPgHEN1KhhDgXCRQssfMEMgvB1Dad2YQuA/Q0NpQSJDwG2mQomDF0Jd5QRDUMSnQjnGYkL4mQpDi8CnQo3zlkKuoBBDOEqlQiZtvEIdKBdDzn6iQocN4kKAuB1DOCWgQtP0A0PFLCRDa4mfQsgSF0PmMipDEH6iQk9dKkPocy9DwA2pQiOoPUOF0DNDWFK5Qv1iAUKFfxVDL+G4QhAOTELFwhtDcMa3Qpt5i0JQISJDITG2QvMEsULYiyhD5o+0Qhmw1kJb7C5D4XS0QjPF/EKI4DRDUK62Qm+aEUPQNjpDTwS6QiTNJEMFVD9DmHjBQlAWOENFFENDOw/OQl861kE1lSVDOCHNQr2wNUJtHyxDIK7KQkMOgEK98jJDKUjJQh2fpUIpZjlDEDzJQtB4y0Ibcj9DKSfLQr3K8UJh4ERDIBrOQuMhDENd/ElD2H/TQlBiH0OVVE5De7HcQm2kMkPVFFFD",
+      "changed": 81,
+      "changed_rim": 32,
+      "target_moved": true,
+      "target_delta_xyz": [
+        0.3462982177734375,
+        0.070587158203125,
+        -0.0867919921875
+      ],
+      "target_motion_voxels": 0.3639201182184453,
+      "max_motion_voxels": 0.6000057440383616,
+      "missing_outer_controls": 0,
+      "parent_precision_losses": 0,
+      "projected_target_moved": true,
+      "default": {
+        "accepted": false,
+        "reason": "The brush moved outer controls. Inspect the boundary. Use --include-rim to check the adjoining parent cells as well."
+      },
+      "include_rim": {
+        "accepted": true,
+        "xyz_sha256": "54226e8c35859d59e9a0a66d831ae0f00bd04e697d071c899ffdce00c28b0b2b",
+        "changed": 81,
+        "report_sha256": "68c208607f68990feb446e6fed8e3354e95ec36430be8721ed42771ba638f896",
+        "outside_changed": 0,
+        "holes_preserved": true,
+        "components_rounded_to_zero": 0,
+        "max_rounding_error_voxels": 0.0001220703125
+      },
+      "success": true
+    },
+    {
+      "pair": 8,
+      "id": "08-nearest",
+      "sample": "PHerc0814",
+      "segment": "20250925182632",
+      "query": [
+        40,
+        344
+      ],
+      "method": "nearest",
+      "center": [
+        40,
+        343
+      ],
+      "origin_xyz": [
+        3464,
+        3014,
+        1860
+      ],
+      "shape_zyx": [
+        240,
+        240,
+        144
+      ],
+      "surface_uuid": "34e98905-103a-5eec-bdfd-003b14dcb9b0",
+      "ct_sha256": "ade365624f74323c4f7012ca77c560baf8affefa547041c3c1c89936e5ad208e",
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "voxel_um": 9.362,
+      "target_local_rc": [
+        4,
+        5
+      ],
+      "target_xyz": [
+        3525.150146484375,
+        3158.54052734375,
+        1990.68798828125
+      ],
+      "parent_xyz_sha256": "0d1e96162c5571330ff12c5b5554ac34c8dc1bbf67527a14b9ded8731ab215f5",
+      "initial_local_xyz_sha256": "7fea5f8865628ab4ead9bc80a4964147f1aabf8625e8ea6bdbdc4a53e820e835",
+      "originals_unchanged": true,
+      "bound_writable_activated": true,
+      "initial_store_and_export_match": true,
+      "closed_store_and_export_match": true,
+      "saved_revision": 2,
+      "requested_ms": 85,
+      "wait_ms": 87.032,
+      "interval_ms": 224.03,
+      "edited_local_xyz_sha256": "0daec47a4f5669aae42af70db2d74d31cdb3698154f09d97e72af0d0c1ebbf18",
+      "edited_xyz_le_f32": "DwrsQac4jELv7vtBRDkEQgsmskLHyQ9C9CkdQuu31kIrRSBCbFQ5QoLf+UL5gTJCEKdWQvSDDkOHnkRCrMd1QtEUIEM5blZCejiMQrQ4MUNr2WdCotudQqSDQkOnyXdCY36xQsJMU0NbBoRCBGMYQivugUIHWkNCWZgcQnGrp0LOjVlCNwspQpGZzULIF2xCOwc6QhzA8kK/aX5CK+FHQl7UC0OT2IhCOx9cQl5zHkNBnpFC9797QipXMEOk2JlCjtqPQgfJQUO39aFCgsWjQqS4UkPS/qlCtFA+QtZ1b0InpYNCt9pCQtGqnUK0pI5ChpBHQvudw0JHmplChTlKQjvE6UKUb6RCfYtIQj7dB0MzaK9CRRVPQrwUG0NUYLlCRtxpQi/ELUNHY8FCXVGFQjrlP0NEMMlC+h2aQjTSUEMHBtFCbGtmQsGVW0Jr8aRC+7FsQlwBlELhlK9CBexsQnshukJEmbtCjGVmQpj230JYachCbChcQrrRAkN5+dRCTKxaQqxBFkM4599CBdZoQvx8KUMENOlCfxuDQi7wO0ORJfFC1oyVQtGDTUO7nPhCyCaEQtP/RkLyhsdCV/aFQlySiULz4NJCADiFQhyYr0LDZd9C1iuAQrEW1UL5s+xC+5d5Qrv7+kLkJ/lCLJV2QhqgEEOThQJDPcd5Qs73I0NL9QdD14GHQi7PNkOgLwxDqNSVQrQfSUMZAhBDFm6RQkFBMUKrr+tC31ySQvXLfEKxS/dCAdmOQvvVo0IaRAJDRkKKQthTyUKkAAlDtkmKQlGh70Ij7A5DJlKIQuzjCkOEGBVDobaJQmwkHkPSrBpD3wyRQl5DMUP3Nx9DlkKaQhEyREOPYiNDWqKfQta2GkI6nQdDnY2fQqLOZUKqpA1DgxedQltfmEL9KRRDYWeaQrsDvkLqtBpDIDeYQpzn40IjIyFDwbeXQvwUBUOSJidDQ66aQn9gGENlaSxDXS6hQoqqK0MKyjBDGpOqQnTbPkN6SDRDAs+wQtMFBEKBxBhDLquvQiLmTkJyIx9D/RWuQpH9jELajCVDX4OsQtyqskJv6itDd36sQhzE2EJg2zFDH8euQjw3/0I3MDdDHR6yQtrOEkNiTjxDDoq5QpcXJkPKEEBDgmTDQgRNOUOR7EJDoxnFQpxa20EnIClDwqLCQhMXOEKh8y9D2jzBQgucgUKSZjZD1jbBQqJ2p0JPcTxDKCvDQkvKzUI53kFDdiTGQsJE9EKf+UZDmorLQgRjDUM6UktDwrjUQvSkIENhE05DI3vgQmK1M0PfsU9D",
+      "changed": 81,
+      "changed_rim": 32,
+      "target_moved": true,
+      "target_delta_xyz": [
+        0.4955291748046875,
+        0.084869384765625,
+        -0.1662139892578125
+      ],
+      "target_motion_voxels": 0.529508324559781,
+      "max_motion_voxels": 0.5999987662393371,
+      "missing_outer_controls": 5,
+      "parent_precision_losses": 0,
+      "projected_target_moved": true,
+      "default": {
+        "accepted": false,
+        "reason": "The brush moved outer controls. Inspect the boundary. Use --include-rim to check the adjoining parent cells as well."
+      },
+      "include_rim": {
+        "accepted": false,
+        "reason": "Incomplete outer neighbors"
+      },
+      "success": false
+    },
+    {
+      "pair": 9,
+      "id": "09-nearest",
+      "sample": "PHerc1447",
+      "segment": "20250502180748",
+      "query": [
+        59,
+        26
+      ],
+      "method": "nearest",
+      "center": [
+        59,
+        27
+      ],
+      "origin_xyz": [
+        4577,
+        2698,
+        21806
+      ],
+      "shape_zyx": [
+        224,
+        192,
+        176
+      ],
+      "surface_uuid": "555d0924-b965-5910-8af3-74cfaf515526",
+      "ct_sha256": "409eab4612a33076c97c7103423bc7a3799897315d4ebc15927b4c05b803b8f6",
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "voxel_um": 8.64,
+      "target_local_rc": [
+        4,
+        3
+      ],
+      "target_xyz": [
+        4663.40625,
+        2772.67431640625,
+        21917.607421875
+      ],
+      "parent_xyz_sha256": "17f93809639d7bbf77958dd35b397f36ea1877aea23b82bffe0e168711e4b9e6",
+      "initial_local_xyz_sha256": "b04451f797c8b9a8940181037dafb677c4ce0a5875099b1e5494aded174b673e",
+      "originals_unchanged": true,
+      "bound_writable_activated": true,
+      "initial_store_and_export_match": true,
+      "closed_store_and_export_match": true,
+      "saved_revision": 2,
+      "requested_ms": 85,
+      "wait_ms": 85.065,
+      "interval_ms": 144.73,
+      "edited_local_xyz_sha256": "750161df2d02e80c4513cecbcab66f595d61be6056d3deb4efad439656ae92f6",
+      "edited_xyz_le_f32": "wMzZQc31MUKQEBRC/R8tQl5eYkJWgQ1CgEZsQjoxikJ/RAdC0JSUQmabpEKi+wFCIYCyQtSzv0I9gPpBkBbPQuY53EJEM/NBwB7rQppq+UL+SO1BICMDQ6maC0Os8udBGIMQQ3SfGkMdheJB/XYBQl6wIEJWe2BC7vFAQs4PUkI2JVpCwp5/QuZ0gkL9BVRCzcKdQryMnUK4ak9C0Ja5QmTKukLhBUxCzZPVQhzx10K4tEhCIaLwQqbx9UL9AUZC3WgFQ2JWCkM2u0NCoHYRQ8lzGkNWm0FCgJMUQjQJEUJByJZCwqZTQg82Q0IAtJNCYC2IQuiieEKaJpFCcmGjQjsymkIljI9CbmK+QskmuEI57o1C8irZQvtV1kIlaIxCoEnyQjTz9UKaQ4tCcu0EQxNMC0MAA4pCwEcQQ53sG0NBwohCHXsnQgzAAULRYL1CnVRlQjVINkJcvbpCMiWPQnaqb0IlzLhChFipQv7ElkLZWLdCzOfCQi0DtkJr6LVChPjaQp5s1kLZoLRCcvHxQvud90IlYbNCSIkDQ478DENc6bFCiDQOQ9MVHkPRlrBCwrQ4QlOT6UEQheRCoN5zQot1LELvS+JCrsOUQpJSaUI5oOBCzLGtQs3DlEJrRN9C2/PDQieStkI2HN5CjHPaQm0p2EJrwNxCLm3vQgm1+kI5R9tCaA0CQ1KrDkPv49lCD2sMQ2oHIEMQcNhCnSdEQpjU20FqLQZDHdB7QnUZKUKuOgVDcuOVQvavakKReQRDRNWrQl5Yl0LrqQNDDMfAQm35uUK36QJDxFbVQl7g3ELrJQJDMpTpQnnj/0IRWQFDDVL/Ql70EEMuyQBDqH0KQ7MNIkPqLABDgAdJQmVv3EGfcxpDwop5Qk+tLkIAcBlD4BKTQigDckLNdBhDMlqnQlvnm0IRhRdDrja7QkkTv0IeohZDsg7RQtsl4UIR9hVDIGbmQjqlAUPNVBVDYef9QnMLEkMAqBRDoCYKQ+3xIkMfPRRD/ZlHQryN50HXmy5DbsJ0Qk4zNkJMhC1DIYyPQk/PekIAbCxDjbGlQrzvnkIuhCtD0Fu7QqS7wEL5sipDTcXSQlyA4UKu1ilDYXLrQmOSAEOACilD/S8BQyIWEUPMlihDAIQNQ+kYIUPX6idDYG5DQhcL90Gkr0JDfdltQh6GP0LXf0FDgGiNQpoagUIfe0BDUN+mQoYvoELqkT9DYa6+QhRxwEIItT5D0H7XQobw30JquT1DAFLzQtr0/EKfljxDAPkFQ8lPDkNX3jtDeEcSQxQnHkOkMTtD",
+      "changed": 81,
+      "changed_rim": 32,
+      "target_moved": true,
+      "target_delta_xyz": [
+        0.441009521484375,
+        -0.29189300537109375,
+        0.02620697021484375
+      ],
+      "target_motion_voxels": 0.5295070631372999,
+      "max_motion_voxels": 0.600000579154305,
+      "missing_outer_controls": 0,
+      "parent_precision_losses": 0,
+      "projected_target_moved": true,
+      "default": {
+        "accepted": false,
+        "reason": "The brush moved outer controls. Inspect the boundary. Use --include-rim to check the adjoining parent cells as well."
+      },
+      "include_rim": {
+        "accepted": true,
+        "xyz_sha256": "7a29213a9a46548368c634dba172854a9c721d6ebe8d44128d75fc7fd75dfb35",
+        "changed": 81,
+        "report_sha256": "509a342127ec8a5c44335b0098234edd79688364b891e78f23d67aa1c4a6e3af",
+        "outside_changed": 0,
+        "holes_preserved": true,
+        "components_rounded_to_zero": 4,
+        "max_rounding_error_voxels": 0.0008392333984375
+      },
+      "success": true
+    },
+    {
+      "pair": 9,
+      "id": "09-locator",
+      "sample": "PHerc1447",
+      "segment": "20250502180748",
+      "query": [
+        59,
+        26
+      ],
+      "method": "locator",
+      "center": [
+        59,
+        28
+      ],
+      "origin_xyz": [
+        4591,
+        2714,
+        21805
+      ],
+      "shape_zyx": [
+        224,
+        192,
+        176
+      ],
+      "surface_uuid": "f6102bb5-f958-5eda-9c9c-f923b9f27249",
+      "ct_sha256": "43aad1fb6f18c595335259bde337d4e6ede5d390b09bbe3563bc06331643e0d0",
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "voxel_um": 8.64,
+      "target_local_rc": [
+        4,
+        2
+      ],
+      "target_xyz": [
+        4663.40625,
+        2772.67431640625,
+        21917.607421875
+      ],
+      "parent_xyz_sha256": "17f93809639d7bbf77958dd35b397f36ea1877aea23b82bffe0e168711e4b9e6",
+      "initial_local_xyz_sha256": "ca71384a84bae033f60371af136b8153a6c71a833294435aeecd83ae2a05a7df",
+      "originals_unchanged": true,
+      "bound_writable_activated": true,
+      "initial_store_and_export_match": true,
+      "closed_store_and_export_match": true,
+      "saved_revision": 2,
+      "requested_ms": 85,
+      "wait_ms": 87.877,
+      "interval_ms": 143.25,
+      "edited_local_xyz_sha256": "e4961a88feae9428da8f197adfcee359bf285def39bca872933d196e6a7a31a0",
+      "edited_xyz_le_f32": "2CXqQTRnIkIpgRFCGzM0QsFvVELHRAtCvBZxQheihEIu/QVCOnyWQg23n0KJQwFC0RqzQs03vEITPftBeijPQs1k2UISU/VBHlDqQjcv90Jc+u9BZoYCQ2GdCkOLiepBu48PQ10IGkNPguZBm9IIQgElEkLHJF5COXBHQrsJRUKlBlhCJqyBQos5e0JsblNCc42dQh3SmkIVDlBCAp65QhXst0J8wExCc7nUQr3j1UIVDkpCZunuQiSe9EJsxEdCj34DQ85uCkOloEVCZqoPQwF4GkPHdENCPGwbQqtdA0KXs5VCzwNYQoveOEI2J5NCITeHQmSgdEKaj5FC8lCiQjY1mELj9Y9CBj69QpVMtkIjc45CMnXWQjbZ1ULjTo1CIQfuQtJ89kKaC4xCk1YCQ1LjC0M2x4pCz90NQ6pvHEOXlIlCcf8sQrQD7UHGvLxC5stlQj0BMEIJzbpC8hqNQizhbULjXblCVc6mQioYlkKT87dCRBS/QvFetkLYsLZC1TDWQip410KTcbVC8lLrQlbR+ULj9bNCG0oAQ1AIDkMJnrJCnXoLQyXPHkPGV7FCH347Qrdt2UFES+RCB/hwQue0KUI+oeJCBmyRQmrqaUIjSuFCBNenQvGplkLYKOBC/ZK+Qu8ZuEKM0t5CBLXTQjGK2kLYWd1CxmPoQpUp/UIj8ttCAgf9Qhn4D0M+eNpCp4IJQ1jgIENEO9lC8XpDQjSm0kFjOgZDZkhzQr0GK0IGegVDspePQuwHb0JwrARDla2kQmoOmkJI7wNDhHK5QrHSvELsLQNDldPNQqq930JIYQJDcpLjQnvgAENwzwFDcyb5QjAAEkOGMAFDPRMIQ2WTIkNjngBDPFBBQtmp3UHKbxpDz85tQss+MkIbdRlD4S+LQqQKeELNhhhDMiWfQrYhn0LwpRdDxiG1QnUcwUKQ+xZDspHKQnYw40JwWhZDoRPiQsn9AUNNrBVD5mr4QqLoEkObPxVDDwMIQ9pdI0NKzBRDG6M8QgKR7EExhC5DuelmQjvvOkIqbC1D5pqJQov/fUIbhSxDc1KfQl3DoEIGtStDgs+2QlV7wUKf2SpDs4nPQt0W4UKGDSpDpnfmQtIOAUMbmSlD3hf/Qu4TEUMq7ChDJnULQxFoIUOxgyhDbMw1Qusd/0HLf0JDm71iQoFCQkIxe0FD3tWKQjc2gEJKkkBDeqqiQk10oELjtT9DEYO7Qm3uv0Kiuj5DulvXQg3v3ELjlz1D3vvvQneZ/EJK3zxDxkoEQwElDkMxMjxDOzgQQ/1lHkPL2DtD",
+      "changed": 81,
+      "changed_rim": 32,
+      "target_moved": true,
+      "target_delta_xyz": [
+        0.3047332763671875,
+        -0.19539642333984375,
+        0.03737640380859375
+      ],
+      "target_motion_voxels": 0.36392187010558624,
+      "max_motion_voxels": 0.6000017997665346,
+      "missing_outer_controls": 0,
+      "parent_precision_losses": 0,
+      "projected_target_moved": true,
+      "default": {
+        "accepted": false,
+        "reason": "The brush moved outer controls. Inspect the boundary. Use --include-rim to check the adjoining parent cells as well."
+      },
+      "include_rim": {
+        "accepted": true,
+        "xyz_sha256": "2ec24c1fa7d442b12a51fbbcedddee62dfd277060df3daa81419d0276a7047ce",
+        "changed": 81,
+        "report_sha256": "58e6ee23e2054fe4f725cf0b43d3f5c0b02f3e6d1fac17946b3a0799fe8cbf47",
+        "outside_changed": 0,
+        "holes_preserved": true,
+        "components_rounded_to_zero": 0,
+        "max_rounding_error_voxels": 0.000885009765625
+      },
+      "success": true
+    },
+    {
+      "pair": 10,
+      "id": "10-locator",
+      "sample": "PHerc1447",
+      "segment": "20250502182142",
+      "query": [
+        98,
+        97
+      ],
+      "method": "locator",
+      "center": [
+        95,
+        94
+      ],
+      "origin_xyz": [
+        5448,
+        3279,
+        22115
+      ],
+      "shape_zyx": [
+        256,
+        256,
+        80
+      ],
+      "surface_uuid": "7f5716a4-d1f8-5b92-aa77-e6059a539dd6",
+      "ct_sha256": "1b22b3f1b0ecd85789de83b87a6140f45280dfa29da4966bac2fc59854f785dd",
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "voxel_um": 8.64,
+      "target_local_rc": [
+        7,
+        7
+      ],
+      "target_xyz": [
+        5489.82373046875,
+        3451.097412109375,
+        22314.34375
+      ],
+      "parent_xyz_sha256": "ac6d1a55fac49846e1e6b17d2b72713a09ffa1a65003969a78d9e859db08a6ee",
+      "initial_local_xyz_sha256": "8bb04a4b67c9c017783ea06a401fddb2851764c4f67e36dc0303fde391ba5e3f",
+      "originals_unchanged": true,
+      "bound_writable_activated": true,
+      "initial_store_and_export_match": true,
+      "closed_store_and_export_match": true,
+      "saved_revision": 2,
+      "requested_ms": 85,
+      "wait_ms": 85.121,
+      "interval_ms": 146.056,
+      "edited_local_xyz_sha256": "eb4733f7e9632aca1def203ce5fdc34e7d50515ae529ecbc0627d0a125dd30bf",
+      "edited_xyz_le_f32": "t9w5Qp0uhkL58PZB6H9CQhAGrUIsLw5CwzhLQgH200Iu6CBCowhSQtX0+kItozNC4C5RQu8KEUOZs0VCo/NOQjmdJEMtm1dCw81OQv8dOEMu+GlCaENSQmioS0MshXxCt/BSQt0nX0M/LYdCaCo1QqDQeUIsb0lCiZk8QkDMo0LNElxCk5RDQs7XykI6vW5CcUlHQiXa8ULPioBCTLVEQuuNDENQdIlC8f4/QnQcIEPPOJJCkys/QgerM0OdUZtCiSFBQuA5R0NleaRC6DxCQmjIWkOWgK1CQ3srQsLoZ0IXiotCkwAzQu7MmkKd65RCReo3QmnhwULjKp5Cw9A5Qjnw6EIaOKdC5186QmsRCEMNRbBCQ6A2QrujG0MaCblCRSs0QsY1L0PjC8JCE7I0QrfBQkOdK8tCQ9A4Qt9JVkMXa9RCo6gdQuqRVkKVLbJC8e4mQkX8kULPtrtCQwosQrkAuUIa5cRC5SgwQqgG4EJWB85CY48zQtqQA0O4K9dC5QEyQvQcF0NWIOBCQ8IvQruuKkMaGelCcVwvQsQ9PkPPMPJCo6g2QkmlUUOVaPtCYG8OQrxpRULLxthCTDMYQnZ2iUJQOuJCZ5chQvM2sEINsetCY0YnQtQl10K44PRCV2AuQvII/kJHHv5CY4owQjqREkNclwNDZ9cuQpsnJkOIIwhDTDstQsuxOUOorQxDYAAzQj8nTUNnMhFDQ8z+Qep5NEKVSv9C8doKQkX3gELmcQRDw3IXQrlhp0KNQQlDZfogQsgozkIr6w1D40gqQhQT9ULckhJDZTouQiQODkMrKBdDQ9EtQiubIUONthtD8YUrQkQpNUNmNiBDoxMvQsmtSENMxSRDhgnpQYIVI0KNDxNDJuf7QRy1cEJQyhdDxT0LQsndnkLwmxxDwzQXQpl3xUINVyFDZ0UiQjMZ7EKIFiZDwwQpQnuDCUONripDxakqQgYRHUPwOC9DkwQpQnegMEPQyDNDw8UsQs8kREONXThD0L7ZQWBPEUJLkCZDFU/oQQMTX0K0QStDJin+Qc4+lkLQBTBDcfELQmW8vEJmxzRDzIkYQnZB40KogTlD8d0gQmQOBUNmJD5DkwklQtePGENQv0JDCYwnQtAXLEO0WEdDaIotQhiUP0PL60tDbvrNQXGn/kEeITpD0KrbQaAnTUJLzj5DhpPuQSFZjUKNg0NDIyYCQjUGtEJMOUhD4KUNQn6o2kLn6kxDo28YQgmnAEPMqVFDQ44fQu8XFEMNS1ZDaDwlQoiUJ0PL41pDN8cuQn3yOkOedF9D",
+      "changed": 81,
+      "changed_rim": 32,
+      "target_moved": true,
+      "target_delta_xyz": [
+        0.06302261352539062,
+        -0.00439453125,
+        0.00274658203125
+      ],
+      "target_motion_voxels": 0.06323531792702841,
+      "max_motion_voxels": 0.5999947821945665,
+      "missing_outer_controls": 0,
+      "parent_precision_losses": 0,
+      "projected_target_moved": true,
+      "default": {
+        "accepted": false,
+        "reason": "The brush moved outer controls. Inspect the boundary. Use --include-rim to check the adjoining parent cells as well."
+      },
+      "include_rim": {
+        "accepted": true,
+        "xyz_sha256": "b4dfc99c9877abb417ee7b91d226b70d25fc86d43439c53f95b8afabd304f4c0",
+        "changed": 81,
+        "report_sha256": "43eb3e87b2f8d672a92dcb7e250b10cf990e8ce4732f029bb6efd4abbb546136",
+        "outside_changed": 0,
+        "holes_preserved": true,
+        "components_rounded_to_zero": 4,
+        "max_rounding_error_voxels": 0.00081634521484375
+      },
+      "success": true
+    },
+    {
+      "pair": 10,
+      "id": "10-nearest",
+      "sample": "PHerc1447",
+      "segment": "20250502182142",
+      "query": [
+        98,
+        97
+      ],
+      "method": "nearest",
+      "center": [
+        96,
+        95
+      ],
+      "origin_xyz": [
+        5447,
+        3294,
+        22139
+      ],
+      "shape_zyx": [
+        256,
+        256,
+        80
+      ],
+      "surface_uuid": "801e2361-caea-500b-8471-a5fe23129282",
+      "ct_sha256": "a133fbc5e4d08480b094a9231ea8b55891267313749414b3d5c127b4d789cd87",
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "voxel_um": 8.64,
+      "target_local_rc": [
+        6,
+        6
+      ],
+      "target_xyz": [
+        5489.82373046875,
+        3451.097412109375,
+        22314.34375
+      ],
+      "parent_xyz_sha256": "ac6d1a55fac49846e1e6b17d2b72713a09ffa1a65003969a78d9e859db08a6ee",
+      "initial_local_xyz_sha256": "c64e6b0890cabe6580bb66b131b9b0b73b439d3c12e12586fb39ff1d86124a8d",
+      "originals_unchanged": true,
+      "bound_writable_activated": true,
+      "initial_store_and_export_match": true,
+      "closed_store_and_export_match": true,
+      "saved_revision": 2,
+      "requested_ms": 85,
+      "wait_ms": 85.344,
+      "interval_ms": 154.114,
+      "edited_local_xyz_sha256": "342b0b58b3afdc03ff55f599a8c16c422e9202b5a1c62f5be397e6e3d58840ef",
+      "edited_xyz_le_f32": "PWRAQk3OhULGIPhB9zZHQoXbrELtuA5CXsxKQlnf00K8DyFCyjdIQm0h+0KF4jJCjaJDQsAeEUPcbERCSvxCQnisJEOFoFZCXhNFQos6OEO88WhC9zxGQqHIS0PtAHtCPbdNQhUvX0Mz2YZC96I2QkeheULt0klCrUk7Qhfoo0I6TlxC1QE9QnX5ykIpZm5CUZw9QpYs8kIGQIBCuB86QqWnDENvBYlC0fk3Qhs4IEMGCpJCVbI4QrnCM0MWK5tCrd48QipKR0Mda6RCd/REQpGuWkN4yK1C3nEqQu8CaELes4tCVTsvQvUJm0IW4JRCwC0zQi8TwkLkAJ5CdLs2Qpgu6UKpJadCMJk1QuYhCENpHLBC9MIzQnyxG0OpF7lCwI4zQsk+L0PkMMJCVdg6QnmlQkMWactCXrNKQivAVUPehtRCyrUbQh34VkJEN7JC0dMkQrZAkkIGrLtCdHIqQrgyuUKp2sRC59kxQqYV4EI6Gc5CiYs0QsCVA0NULNdC50EzQsMpF0M6R+BC9LwxQkyyKkOpXOlCUV03QhsnPkMGZvJCSttFQohSUUNElftCjX4OQsP3RUJu4dhCOPIaQoppiUJvf+JCsJEkQq8ysEJp0utCCUouQiMc10JUI/VCJMMyQtYh/kKSUP5CCacyQgCcEkOqtwNDsEowQvYoJkO2NwhDuJEzQkWtOUM2xgxDDSM9QlATTUM3URFDSsQBQt26NEJEk/9CUQwPQnbigEIDmwRDdDUbQhh9p0JTVglD568mQoYdzkKdFg5DidotQqMI9UKqrxJDZ6YvQqMQDkOdOhdDdNQtQpyfIUNTyhtDUUMxQhskNUODXiBDytY6QhibSEMi8SRDvzLwQa8VI0JvQRND1RQDQqeBcEKLBRhDwCMQQm++nkJyxxxDdAsdQnhCxUJTgiFDsKIlQi8c7EK2JSZDdNkpQvyOCUPTwCpDQC0sQukWHUPyWS9DVegxQnmTMEOL7DNDXkU9QgvnQ0NvczhD66rjQYcoEUI8ziZDWrD2QWuzXkKQgytD1VUGQpUGlkKLOTBD0QISQjaovEKD6zRDuO0cQgpN40K2qjlD0QskQjsXBUMDTD5DVZopQumTGEOL5EJDrfwyQhryK0MQdUdDd0FAQpErP0M8AUxDegjaQTEJ/kGYUzpD6wntQYeRTEI8CD9DXpkAQlkKjULvuUNDytYKQk3Fs0IicUhDjVUWQiNk2kK3KU1Dym0fQpiPAEOizlFD3u0oQuvxE0NvbVZD95A2QgEvJ0O89lpDvcRHQrVKOkMYbl9D",
+      "changed": 81,
+      "changed_rim": 32,
+      "target_moved": true,
+      "target_delta_xyz": [
+        0.220458984375,
+        -0.0079193115234375,
+        0.007598876953125
+      ],
+      "target_motion_voxels": 0.22073201448274438,
+      "max_motion_voxels": 0.6000014513946279,
+      "missing_outer_controls": 0,
+      "parent_precision_losses": 0,
+      "projected_target_moved": true,
+      "default": {
+        "accepted": false,
+        "reason": "The brush moved outer controls. Inspect the boundary. Use --include-rim to check the adjoining parent cells as well."
+      },
+      "include_rim": {
+        "accepted": true,
+        "xyz_sha256": "b4a411c5f51d454fdccb5edc5f8c4abbe248142987f36a5dfa903fd26410c43e",
+        "changed": 81,
+        "report_sha256": "dc90c342b581240750db578af73cded9e95269c8405e8bc24fe90fcb74c0dec5",
+        "outside_changed": 0,
+        "holes_preserved": true,
+        "components_rounded_to_zero": 12,
+        "max_rounding_error_voxels": 0.00091552734375
+      },
+      "success": true
+    }
+  ],
+  "credit": "Vesuvius Challenge and contributors, CC BY-NC 4.0. Transferred and translated grids with automated VC3D test edits. Produced and checked by OpenAI Codex agents. See DATA.md and GESTURE.md."
+}

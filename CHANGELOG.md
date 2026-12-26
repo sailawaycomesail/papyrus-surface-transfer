@@ -1,5 +1,11 @@
 # Release history
 
+## [2.20.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.20.0) · 26 December 2026
+
+- [Find a field around a chosen point](LOCATOR.md). Added a standalone viewer with 99 paired surface and XY views across 94 grids. The planner preserves the target, reports overlap and shift, and requires an exact choice before building.
+- [Open a starter for any grid](STARTERS.md), [fetch one scroll at a time](QUICK_FIELD.md) or [build a custom project with the stock AppImage](FIELD_DESKTOP.md). Added explicit handling for rounded ingestion summaries while requiring exact live geometry scale. The original v2.19.0 field ZIPs keep their original helper and hashes.
+- [Try a compact 5 × 5 field](SMALL_FIELD.md) or [replay two actual brush edits](PAIR_KIT.md). Includes the [paired desktop trial](GESTURE.md), [request study](LOCATOR_TEST.md), changed-address and restore checks with `harbor_edit --at`, and the limits of the new selection rule.
+
 ## [2.19.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.19.0) · 26 December 2026
 
 - [Open five editable projects](PROJECTS.md) covering the 94 transferred surfaces. Link the cached and direct identifiers for the same level-zero volume in each project. Reproduce the [first-open failure and fix](PROJECT_BUILD.md#reproduce-the-first-open-comparison) without modifying Villa.
