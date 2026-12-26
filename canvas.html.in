@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Which render matches these ink labels?</title>
+<style>
+:root{color-scheme:light;--ink:#142d35;--green:#096755;--paper:#f6f5ee;--line:#bdc9c3;--rust:#913e1c}
+*{box-sizing:border-box}
+body{margin:0 auto;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif;max-width:1020px;padding:clamp(14px,3.3vw,36px)}
+header,footer{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;font-size:.87rem}
+header{border-bottom:1px solid var(--line);padding:0 0 14px}
+b.eyebrow{letter-spacing:.13em;font-size:.76rem;text-transform:uppercase;color:var(--green)}
+h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.1;letter-spacing:-.035em;margin:22px 0 12px;text-wrap:balance}
+h1{font-size:clamp(2rem,5vw,3.5rem)}h2{font-size:clamp(1.8rem,4vw,2.6rem)}
+p{margin:8px 0 14px;max-width:76ch}a{color:var(--green);text-underline-offset:3px}
+button,select,.load{font:inherit;min-height:44px;border-radius:7px;padding:9px 12px;background:white;border:1px solid #809990;color:var(--ink);max-width:100%;cursor:pointer}
+button:hover,.load:hover{background:#e4f1eb}button:disabled{color:#6e7473;background:#eee;cursor:default}
+:focus-visible,.load:focus-within{outline:3px solid #a1470b;outline-offset:3px}
+.load{position:relative;overflow:hidden}#which{flex-basis:160px}#prev,#next{min-width:44px}input[type=file]{position:absolute;left:0;top:0;overflow:hidden;clip-path:inset(50%);width:1px;height:1px}
+.load,button.primary{background:var(--green);color:white;border-color:var(--green);font-weight:600}
+.load:hover,button.primary:hover{background:#034c42}
+select{min-width:0;flex:1 1 230px;font-variant-numeric:tabular-nums}
+.row,.cards,.cuts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.cards{align-items:stretch;margin:8px 0 12px;gap:14px}
+.card{flex:1 1 300px;padding:16px;min-width:0;border-radius:10px;background:white;border:1px solid var(--line);border-top:4px solid var(--green)}
+.card.bad{border-top-color:var(--rust)}.bad b,.stop{color:var(--rust)}.card b{display:block;margin-bottom:5px}
+code{font: .89rem/1.5 ui-monospace,monospace;overflow-wrap:anywhere;white-space:pre-wrap}
+small,.mini{font-size:.875rem}#status{font-weight:600;margin:10px 0 4px}
+#info{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+details{margin-top:12px}summary{font-weight:600;cursor:pointer;min-height:36px}
+details code{display:block;background:white;padding:10px;margin:6px 0 10px}
+[hidden]{display:none!important}
+section+section{border-top:1px solid var(--line);margin-top:26px;padding-top:20px}
+figure{margin:0;flex:1;min-width:0}canvas{width:100%;aspect-ratio:1;display:block;border-radius:5px;background:#232a28;image-rendering:pixelated}
+figcaption{font-size:.9rem;font-weight:600;margin:0 0 6px;min-height:1.5em}
+.cuts{margin:12px 0;align-items:start}.cuts strong{display:block;font-variant-numeric:tabular-nums;font-size:1.05rem;margin-top:6px}
+#method{max-width:260px}.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0}
+.bar label{font-weight:600}.bar input{min-width:100px;flex:1;accent-color:var(--green);min-height:32px}
+.legend{font-size:.9rem}.tag{font-weight:650;color:var(--green)}
+table{border-collapse:collapse;width:100%;text-align:right;font-variant-numeric:tabular-nums;font-size:.92rem}
+th,td{padding:7px 4px;border-bottom:1px solid var(--line)}th:first-child{text-align:left}
+footer{margin-top:25px;padding:16px 0;border-top:1px solid var(--line);display:block}
+@media(max-width:570px){.cuts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.cuts figure:nth-child(3){grid-column:1/-1;width:78%;justify-self:center}.load{width:100%;text-align:center}#method{max-width:100%}button,select{padding:8px}figcaption{font-size:.85rem}.card{padding:12px}}
+</style></head>
+<body>
+<header><b class="eyebrow">Papyrus surface transfer</b><a href="#compare">Compare 78 windows ↓</a></header>
+<noscript>JavaScript is required. You can also run canvas_guard.py from the starter kit.</noscript>
+<section><h1>Which render matches these ink labels?</h1>
+<p>Choose a segment or open the small <code>zarr.json</code> inside <code>inklabels.zarr</code>. The file stays on this device. Covers 16 sets dated 20260918 across five scrolls.</p>
+<div class="row"><select id="pick" aria-label="Choose a scroll and segment"></select>
+<label class="load">Identify a local label file<input id="file" type="file" accept=".json"></label></div>
+<div id="status" role="status"></div>
+<div id="answer">
+<div class="cards">
+<div class="card"><b>Historical target</b><code id="good"></code><div id="shape" class="tag"></div></div>
+<div class="card bad"><b>Do not pair directly</b><code id="other"></code><div id="newShape"></div></div></div>
+<p id="info" class="mini"></p>
+<details><summary>Full paths and local verification</summary>
+Label store<code id="labelKey"></code>Target render<code id="renderKey"></code>
+<p>In the starter kit, replace <code style="display:inline;padding:0">ROOT</code> with your mirror root. This checks the local descriptors. It does not read pixels.</p>
+<code id="command"></code></details></div>
+</section>
+<section id="compare">
+<b class="eyebrow">PHerc0009B · 20250919125754 only</b>
+<h2>What changes when you resize?</h2>
+<p>Compare a replacement window with the same area sampled from the historical render. Move the divider across a feature. A continuous line across the divider suggests matching texture.</p>
+<div class="row"><button id="prev" aria-label="Previous window">←</button><select id="which" aria-label="Window number and level 2 tile origin"></select><button id="next" aria-label="Next window">→</button><button id="edge">Smallest gain over affine</button></div>
+<div class="bar"><label for="method">Compare with</label><select id="method"></select>
+<button class="primary" id="switch">Try Villa</button></div>
+<div class="cuts">
+<figure><figcaption>Replacement</figcaption><canvas id="target" width="64" height="64" aria-label="Replacement texture"></canvas><strong>Reference</strong></figure>
+<figure><figcaption id="methodName"></figcaption><canvas id="source" width="64" height="64" aria-label="Original texture sampled with selected method"></canvas><strong id="corr"></strong></figure>
+<figure><figcaption>Split view</figcaption><canvas id="split" width="64" height="64" aria-label="Reference on left and comparison on right"></canvas><div class="bar"><input type="range" min="0" max="64" value="32" id="cut" aria-label="Reference width in pixels"></div></figure>
+</div>
+<p class="legend" id="legend" aria-live="polite"></p>
+<p class="mini">Each square shows 64 × 64 level-2 pixels. We averaged all 109 depths and subtracted a local blur. The display clips at ±3 reference standard deviations. Pearson correlations use the unrounded values before display. Windows can share anatomy.</p>
+<details><summary>All 78 windows and limits</summary>
+<table><thead><tr><th>Method</th><th>Median r</th><th>Villa wins</th></tr></thead><tbody id="results"></tbody></table>
+<p>Villa uses the published meshes to find local coordinates on the original render. The shift and affine fit use the same valid control points. Each comparison uses the same pixels. Even a high score cannot identify a particular sheet, establish an ink reading or certify a label transfer.</p></details>
+</section>
+<footer>Vesuvius Challenge and contributors · CC BY-NC 4.0 · Adapted metadata and projected CT texture. Code under MIT. Prepared with OpenAI Codex. <a href="https://github.com/sailawaycomesail/papyrus-surface-transfer/blob/v2.35.0/CANVAS.md">Methods and credits</a> · <a href="https://github.com/sailawaycomesail/papyrus-surface-transfer/issues/new?template=field-report.md">Report a result or problem</a>. Links open online. Keep local files private.</footer>
+<script>
+"use strict";
+const D=%%DATA%%;
+const el=id=>document.getElementById(id);
+const put=(id,s)=>{el(id).textContent=s};
+const option=(id,value,label)=>el(id).add(new Option(label,value));
+const notice=(s,stop)=>{put("status",s);el("status").className=stop?"stop":"";el("answer").hidden=stop};
+let generation=0;
+D.pairs.forEach((p,i)=>option("pick",i,p.sample+" · "+p.segment));
+function selectPair(i,verified){
+ const p=D.pairs[i];el("pick").value=String(i);
+ notice(verified?"Label descriptor matched. Verify your render separately.":"Catalog lookup only. No local files checked.",false);
+ for(const [k,name,shape] of [["target","good","shape"],["replacement","other","newShape"]]){
+  put(name,p[k].key.split("/").pop());
+  put(shape,p[k].shape_zyx.slice(1).join(" × ")+" · rows × columns");
+ }
+ const shift=p.canvas_offset_yx;
+ put("info","Catalog retention through at least "+p.target.retain_until+". No deletion date is implied. "+(shift?"Recorded label offset (row, column) "+shift.join(", ")+". This lookup applies no correction. Check alignment before sampling.":"No offset is listed here. Verify alignment before sampling."));
+ put("labelKey",p.labels.key);put("renderKey",p.target.key);
+ put("command","python canvas_guard.py --cache ROOT --segment "+p.segment);
+}
+el("pick").onchange=e=>{generation++;el("file").value="";selectPair(+e.target.value,false)};
+el("file").onchange=async e=>{
+ const f=e.target.files[0];if(!f)return;
+ const ticket=++generation;el("pick").selectedIndex=-1;notice("Checking on this device…",true);
+ try{
+  if(f.name!=="zarr.json"||!f.size||f.size>65536)throw Error("Choose inklabels.zarr/zarr.json, at most 64 KiB.");
+  if(!globalThis.crypto?.subtle)throw Error("Local hashing is unavailable. Run canvas_guard.py in the starter kit.");
+  const bytes=await crypto.subtle.digest("SHA-256",await f.arrayBuffer());
+  if(ticket!==generation)return;
+  const hex=Array.from(new Uint8Array(bytes),v=>v.toString(16).padStart(2,"0")).join("");
+  const i=D.pairs.findIndex(p=>p.labels.zarr_json_sha256===hex);
+  if(i<0)throw Error("No exact label match. Check the version or use a known segment.");
+  selectPair(i,true);
+ }catch(err){if(ticket===generation)notice(err.name==="Error"?err.message:"Cannot read this file. Use the local checker.",true)}
+ finally{if(ticket===generation)el("file").value=""}
+};
+const names=["Same pixel","Resize","Global shift","Affine","Villa local"];
+D.keys.forEach((k,j)=>{
+ option("method",k,names[j]);
+ const tr=document.createElement("tr"),item=D.summary[k];
+ for(const [i,value] of [names[j],item.median.toFixed(3),k==="villa"?"—":item.wins+" / 78"].entries()){
+  const td=document.createElement(i?"td":"th");td.textContent=value;tr.append(td);
+ }el("results").append(tr);
+});
+const delta=x=>x.score.villa-x.score.affine;
+const closest=D.windows.reduce((best,x,i)=>delta(x)<delta(D.windows[best])?i:best,0);
+D.windows.forEach((w,i)=>option("which",i,(i+1)+" / 78 · "+w.rc.join(", ")));
+function paint(id,bytes,a,b,cut){
+ const ctx=el(id).getContext("2d"),im=ctx.createImageData(64,64);
+ for(let i=0;i<4096;i++){
+  const v=bytes.charCodeAt(i+4096*((i%64)<cut?a:b));
+  im.data[4*i]=im.data[4*i+1]=im.data[4*i+2]=v;im.data[4*i+3]=255;
+ }ctx.putImageData(im,0,0);
+}
+function draw(){
+ const i=+el("which").value,w=D.windows[i],key=el("method").value,j=D.keys.indexOf(key);
+ const bytes=atob(w.img),cut=+el("cut").value;
+ paint("target",bytes,0,0,64);paint("source",bytes,j+1,j+1,0);paint("split",bytes,0,j+1,cut);
+ put("corr","r = "+w.score[key].toFixed(3));put("methodName",names[j]);
+ put("switch",key==="villa"?"Try resize":"Try Villa");
+ put("legend","Left "+cut+" columns from the replacement. Right "+(64-cut)+" from the original via "+names[j]+". Villa r = "+w.score.villa.toFixed(4)+". Affine r = "+w.score.affine.toFixed(4)+".");
+ el("prev").disabled=i===0;el("next").disabled=i===D.windows.length-1;
+}
+el("prev").onclick=()=>{el("which").selectedIndex--;draw()};
+el("next").onclick=()=>{el("which").selectedIndex++;draw()};
+el("edge").onclick=()=>{el("which").selectedIndex=closest;el("method").value="affine";draw()};
+el("switch").onclick=()=>{el("method").value=el("method").value==="villa"?"resize":"villa";draw()};
+el("method").onchange=el("which").onchange=el("cut").oninput=draw;
+selectPair(0,false);el("method").value="resize";draw();
+</script>
+</body></html>

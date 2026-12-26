@@ -1,5 +1,10 @@
 # Release history
 
+## [2.35.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.35.0) · 26 December 2026
+
+- [Identify the historical render for 16 ink-label sets](CANVAS_GUARD.md). A local browser lookup or offline Python check uses pinned public descriptors. A five-header example needs 10,384 bytes of public data.
+- [Compare the original and replacement renders](CANVAS.md) on 78 PHerc0009B windows. Villa's existing geometry map gave median detail correlation 0.928 against 0.705 for an affine fit and −0.070 for resizing. The replay measures texture agreement without judging ink or sheet identity.
+
 ## [2.34.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.34.0) · 26 December 2026
 
 - [Trace a depth warning to a surface point in VC3D](REVIEW_POINTS.md). The offline comparison, copyable Focus coordinates and optional point collections connect a missing sample to the relevant block or crop face. Verify a saved review against the exported geometry and sampled CT before reuse.

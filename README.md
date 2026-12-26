@@ -6,6 +6,10 @@ A point on a flattened image can fall on another sheet if you copy it to a diffe
 
 A gray edge pixel read **102** where two checks found **133**. [Run the 16 MB example](TRY.md#try-the-repair-on-your-computer), [check your own edit](TRY.md#use-your-own-edit) or [report a result or a problem](https://github.com/sailawaycomesail/papyrus-surface-transfer/issues/new?template=field-report.md).
 
+**[Which render matches these ink labels?](CANVAS.md)** · [Download the offline checker](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.35.0/results/canvas/check.html) · [Try the 8.64 MB kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.35.0/results/canvas/canvas-kit.zip)
+
+Choose the historical render for 16 label sets across five scrolls. Test a local copy using just the headers. On one PHerc0009B segment, Villa’s local map matched the replacement texture better than resizing in 78 of 78 windows. Inspect the closest comparison with an affine fit.
+
 **[Find a depth warning in VC3D](REVIEW_POINTS.md)** · [Compare two repairs offline](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.34.0/results/markers/compare.html) · [Try the 2.57 MB project](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.34.0/results/markers/PHerc1447-review.zip)
 
 On PHerc1447, restoring a deliberately omitted block recovered 53 samples. Another 14 needed a larger crop. See both repairs at the same depth, copy a location into VC3D and check whether a saved point still matches your surface.
