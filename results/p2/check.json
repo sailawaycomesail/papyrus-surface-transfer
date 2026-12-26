@@ -1,0 +1,252 @@
+{
+  "fields": [
+    {
+      "conditions": {
+        "coarse": {
+          "blank_tiles": 0,
+          "chunk_pins_sha256": "cadb3b2ffa6739055cfc39c941cdc0a595cbd280d2814b84436574569386bc98",
+          "coarse": {
+            "changed": 0,
+            "forward_reverse_ncc": [
+              0.9326928809,
+              0.1156864848
+            ],
+            "max_error": 0,
+            "n": 344064,
+            "valid": 16384
+          },
+          "geometry_ok": 16384,
+          "tiles": 17
+        },
+        "mid": {
+          "blank_tiles": 0,
+          "chunk_pins_sha256": "bf592f9c73a4a318cc2aa7f62357235ec7c5e3d34d6d92741163b5018a7232db",
+          "different_point_and_average": 212648,
+          "geometry_ok": 16384,
+          "mid": {
+            "changed": 0,
+            "forward_reverse_ncc": [
+              0.9429789271,
+              0.1390202669
+            ],
+            "max_error": 0,
+            "n": 344064,
+            "valid": 16384
+          },
+          "point": {
+            "changed": 0,
+            "forward_reverse_ncc": [
+              0.9454517259,
+              0.137028811
+            ],
+            "max_error": 0,
+            "n": 344064,
+            "valid": 16384
+          },
+          "quadrature_scale": {
+            "maximum_outer_shortening_um": 0.0449471204,
+            "minimum_norm": 0.9995050694,
+            "rays": 65536
+          },
+          "tiles": 52
+        }
+      },
+      "fine_bytes": 344064,
+      "fine_valid": 16384,
+      "index": 7,
+      "origin": [
+        2176,
+        1280
+      ]
+    },
+    {
+      "conditions": {
+        "coarse": {
+          "blank_tiles": 0,
+          "chunk_pins_sha256": "24cd151938c0d12cdc477cace8d12644946bcce401e6917fb2645804626696dd",
+          "coarse": {
+            "changed": 0,
+            "forward_reverse_ncc": [
+              0.9291627754,
+              0.1525826118
+            ],
+            "max_error": 0,
+            "n": 344064,
+            "valid": 16384
+          },
+          "geometry_ok": 16384,
+          "tiles": 18
+        },
+        "mid": {
+          "blank_tiles": 0,
+          "chunk_pins_sha256": "260915f2ba918cbba973431aca76d400abf387614cdeaa17e87b5e4ff54a3ec6",
+          "different_point_and_average": 206493,
+          "geometry_ok": 16384,
+          "mid": {
+            "changed": 0,
+            "forward_reverse_ncc": [
+              0.9362830408,
+              0.1795287587
+            ],
+            "max_error": 0,
+            "n": 344064,
+            "valid": 16384
+          },
+          "point": {
+            "changed": 0,
+            "forward_reverse_ncc": [
+              0.9384732311,
+              0.1772035061
+            ],
+            "max_error": 0,
+            "n": 344064,
+            "valid": 16384
+          },
+          "quadrature_scale": {
+            "maximum_outer_shortening_um": 0.0431834463,
+            "minimum_norm": 0.9995244899,
+            "rays": 65536
+          },
+          "tiles": 61
+        }
+      },
+      "fine_bytes": 344064,
+      "fine_valid": 16384,
+      "index": 66,
+      "origin": [
+        3072,
+        2304
+      ]
+    },
+    {
+      "conditions": {
+        "coarse": {
+          "blank_tiles": 0,
+          "chunk_pins_sha256": "29730a41b7a0059945c8a6cc98d24bfb3c9758b128ab452f446d29e213eb0dc5",
+          "coarse": {
+            "changed": 0,
+            "forward_reverse_ncc": [
+              0.9341446113,
+              0.1302045204
+            ],
+            "max_error": 0,
+            "n": 344064,
+            "valid": 16384
+          },
+          "geometry_ok": 16384,
+          "tiles": 16
+        },
+        "mid": {
+          "blank_tiles": 0,
+          "chunk_pins_sha256": "78427669eb2c8be76b9ec548f24a3f680df4495ab21f39c5c2563ec41f00573c",
+          "different_point_and_average": 180579,
+          "geometry_ok": 16384,
+          "mid": {
+            "changed": 0,
+            "forward_reverse_ncc": [
+              0.9349446969,
+              0.126896621
+            ],
+            "max_error": 0,
+            "n": 344064,
+            "valid": 16384
+          },
+          "point": {
+            "changed": 0,
+            "forward_reverse_ncc": [
+              0.9356773899,
+              0.1264754496
+            ],
+            "max_error": 0,
+            "n": 344064,
+            "valid": 16384
+          },
+          "quadrature_scale": {
+            "maximum_outer_shortening_um": 0.0639772324,
+            "minimum_norm": 0.9992955213,
+            "rays": 65536
+          },
+          "tiles": 74
+        }
+      },
+      "fine_bytes": 344064,
+      "fine_valid": 16384,
+      "index": 160,
+      "origin": [
+        4352,
+        1024
+      ]
+    },
+    {
+      "conditions": {
+        "coarse": {
+          "blank_tiles": 0,
+          "chunk_pins_sha256": "35e9992a320c43f1e807be160c4eb707d248e1e3515651cfc806c424f4b07c19",
+          "coarse": {
+            "changed": 0,
+            "forward_reverse_ncc": [
+              0.8741489461,
+              0.0029798907
+            ],
+            "max_error": 0,
+            "n": 344064,
+            "valid": 16322
+          },
+          "geometry_ok": 16322,
+          "tiles": 19
+        },
+        "mid": {
+          "blank_tiles": 0,
+          "chunk_pins_sha256": "501252ab1ff771f65c531e9049c94ac127c4a233b2d96d931b3c20d563874a7e",
+          "different_point_and_average": 213361,
+          "geometry_ok": 16314,
+          "mid": {
+            "changed": 0,
+            "forward_reverse_ncc": [
+              0.8734630828,
+              0.0056125342
+            ],
+            "max_error": 0,
+            "n": 344064,
+            "valid": 16314
+          },
+          "point": {
+            "changed": 0,
+            "forward_reverse_ncc": [
+              0.8725633373,
+              0.0054464354
+            ],
+            "max_error": 0,
+            "n": 344064,
+            "valid": 16314
+          },
+          "quadrature_scale": {
+            "maximum_outer_shortening_um": 0.0680376597,
+            "minimum_norm": 0.9992508103,
+            "rays": 65256
+          },
+          "tiles": 75
+        }
+      },
+      "fine_bytes": 344064,
+      "fine_valid": 16384,
+      "index": 186,
+      "origin": [
+        4736,
+        256
+      ]
+    }
+  ],
+  "geometry_only": false,
+  "index_base": 0,
+  "plan_sha256": "3bb703c8092bf17fd6d3c17ac8810f06fd41338428c742237665b6543bd83133",
+  "totals": {
+    "ct_bytes": 5505024,
+    "different_mid_and_point": 813081,
+    "mask_pixels": 262144,
+    "maximum_reversed_ncc": 0.1795287587,
+    "minimum_forward_ncc": 0.8725633373,
+    "mismatches": 0,
+    "native_samples": 13748028
+  }
+}

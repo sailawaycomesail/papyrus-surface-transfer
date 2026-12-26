@@ -1,5 +1,11 @@
 # Release history
 
+## [2.13.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.13.0) · 26 December 2026
+
+- Added [two PHerc0500P2 grids](P2_GRID.md), a three-scan viewer and full-size score and mask TIFFs on the original fragment coordinates.
+- Tested a half-turn with an unchanged detector on all 248 fields intersecting supervised validation. [Results](P2.md) include all four regions, 45 local losses on the coarse scan, two earlier scroll comparisons and checks on the cost of extra views.
+- Added a [two-pass CPU tool](PAIR.md) for local stacks, a [separate CT calculation](P2_CHECK.md) and [reproducible rankings](P2_METHODS.md).
+
 ## [2.12.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.12.0) · 26 December 2026
 
 - Added a [local TIFF matcher](BRIDGE_TOOL.md) and [Python workflow](BRIDGE.md) that recover both possible orders from one dense centered render. The matcher can abstain and records the exact source pages.

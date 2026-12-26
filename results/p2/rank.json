@@ -1,0 +1,207 @@
+{
+  "absolute_tolerance": 2e-14,
+  "approach": "Positive score thresholds and ascending midranks",
+  "max_abs_rank_error": 0.0,
+  "mixed_tables": 640,
+  "null_ranks": 5160,
+  "numeric_ranks": 5120,
+  "panels": {
+    "common_coarse": {
+      "empty": 0,
+      "fields": 248,
+      "omitting_ap_direction": [
+        "up",
+        "up",
+        "up",
+        "up"
+      ],
+      "pooled_paired_minus_base": {
+        "ap": 0.041822605544791835,
+        "auroc": 0.029516721501291143
+      },
+      "single_class": 129,
+      "within": {
+        "ap": {
+          "down": 45,
+          "mean_change": 0.012478837040069465,
+          "mixed": 119,
+          "same": 0,
+          "up": 74
+        },
+        "auroc": {
+          "down": 46,
+          "mean_change": 0.025249911100176804,
+          "mixed": 119,
+          "same": 0,
+          "up": 73
+        }
+      }
+    },
+    "common_fine": {
+      "empty": 0,
+      "fields": 248,
+      "omitting_ap_direction": [
+        "up",
+        "up",
+        "up",
+        "up"
+      ],
+      "pooled_paired_minus_base": {
+        "ap": 0.05292200142444603,
+        "auroc": 0.019292801076975064
+      },
+      "single_class": 129,
+      "within": {
+        "ap": {
+          "down": 45,
+          "mean_change": 0.03423971395922039,
+          "mixed": 119,
+          "same": 0,
+          "up": 74
+        },
+        "auroc": {
+          "down": 41,
+          "mean_change": 0.02517368582079947,
+          "mixed": 119,
+          "same": 0,
+          "up": 78
+        }
+      }
+    },
+    "common_mid": {
+      "empty": 0,
+      "fields": 248,
+      "omitting_ap_direction": [
+        "down",
+        "up",
+        "up",
+        "up"
+      ],
+      "pooled_paired_minus_base": {
+        "ap": 0.003976492586498126,
+        "auroc": -0.0036078025228445387
+      },
+      "single_class": 129,
+      "within": {
+        "ap": {
+          "down": 57,
+          "mean_change": 0.00887611206622103,
+          "mixed": 119,
+          "same": 0,
+          "up": 62
+        },
+        "auroc": {
+          "down": 58,
+          "mean_change": -0.007624574810107478,
+          "mixed": 119,
+          "same": 0,
+          "up": 61
+        }
+      }
+    },
+    "common_point": {
+      "empty": 0,
+      "fields": 248,
+      "omitting_ap_direction": [
+        "down",
+        "down",
+        "up",
+        "up"
+      ],
+      "pooled_paired_minus_base": {
+        "ap": 0.0010596951832513302,
+        "auroc": -0.005302714218581084
+      },
+      "single_class": 129,
+      "within": {
+        "ap": {
+          "down": 57,
+          "mean_change": 0.006229628356820847,
+          "mixed": 119,
+          "same": 0,
+          "up": 62
+        },
+        "auroc": {
+          "down": 61,
+          "mean_change": -0.010847269246663072,
+          "mixed": 119,
+          "same": 0,
+          "up": 58
+        }
+      }
+    },
+    "primary": {
+      "empty": 0,
+      "fields": 248,
+      "omitting_ap_direction": [
+        "up",
+        "up",
+        "up",
+        "up"
+      ],
+      "pooled_paired_minus_base": {
+        "ap": 0.04183421484124983,
+        "auroc": 0.02952163739020519
+      },
+      "single_class": 129,
+      "within": {
+        "ap": {
+          "down": 45,
+          "mean_change": 0.012484904081486198,
+          "mixed": 119,
+          "same": 0,
+          "up": 74
+        },
+        "auroc": {
+          "down": 46,
+          "mean_change": 0.025265713645569687,
+          "mixed": 119,
+          "same": 0,
+          "up": 73
+        }
+      }
+    }
+  },
+  "population": {
+    "contexts": [
+      965,
+      151288,
+      101492,
+      2577025
+    ],
+    "coverage": {
+      "coarse": {
+        "kept": 2811313,
+        "marks": 598402,
+        "omitted": 19457
+      },
+      "fine": {
+        "kept": 2830770,
+        "marks": 602587,
+        "omitted": 0
+      },
+      "mid": {
+        "kept": 2809338,
+        "marks": 597955,
+        "omitted": 21432
+      },
+      "point": {
+        "kept": 2809338,
+        "marks": 597955,
+        "omitted": 21432
+      }
+    },
+    "eligible": 2830770,
+    "positive": 602587,
+    "shared": 2809338,
+    "shared_positive": 597955
+  },
+  "source_sha256": {
+    "classes.json": "24689619999f170b1fa460f82fcbc1cf75252ad7dc72220acc6435f77e276e86",
+    "metrics.json": "b01e4ab79640eb41af7b5b0e4df32ea1a2de83539fc32f8fa1813bacc0372aa5",
+    "plan.json": "3bb703c8092bf17fd6d3c17ac8810f06fd41338428c742237665b6543bd83133",
+    "predictions.json": "933f641522136d8e49246559fdd6e121ed91022d19c6f9e25f33c9ca62c11083",
+    "scores.json": "8c1e681d11765330b185781d1940a0601dbfc9f96289a583f44687cec1b0abc7"
+  },
+  "tables": 1285
+}

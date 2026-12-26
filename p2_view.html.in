@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>PHerc0500P2 · Three-scan inspection</title>
+<style>
+*{box-sizing:border-box} [hidden]{display:none!important}
+:root{--bg:#0a1016;--surface:#121d26;--edge:#30404c;--text:#edf3f5;--soft:#b2c2cd;--teal:#79e3c6;--blue:#abbfff;--gold:#ffe373;--mono:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+body{background:var(--bg);color:var(--text);font:15px/1.45 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums;margin:0}
+main{width:min(1320px,100%);margin:auto;padding:21px clamp(12px,2.6vw,36px) 32px}
+h1,h2,p,figure{margin:0}h1{font-size:clamp(23px,2.7vw,34px);line-height:1.16;letter-spacing:-.035em;font-weight:600}h2{font-size:17px;font-weight:620}
+header,.bar,.row,.group,.tick,.controls,.track,.detail,figcaption,.nav,.key,.sample,.legend,.under{display:flex;align-items:center;gap:10px;min-width:0}
+header,.bar,.controls,.detail,figcaption,.key,.under{justify-content:space-between}
+header{gap:15px;flex-wrap:wrap}.kicker,.unit,.meta,.stripText,.coords,#plane,.n,.foot code{font:13px/1.45 var(--mono)}.kicker{color:var(--teal);margin-bottom:5px;font-weight:600}.meta,.unit,.soft,.foot,footer,dt{color:var(--soft)}
+button,input{cursor:pointer;font:inherit;color:inherit;accent-color:var(--teal)}
+button{border:1px solid var(--edge);background:#1c2d3a;min-height:38px;padding:7px 12px;border-radius:6px;font-size:14px;font-weight:600}
+button:disabled{opacity:.46;cursor:default}button[aria-pressed=true]{background:var(--teal);color:#0b302b;border-color:var(--teal)}
+button:enabled:hover{border-color:var(--teal)}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.group{gap:4px}.group button{min-width:38px}.fieldId{font-size:14px;color:var(--soft)}
+.nav{border-block:1px solid var(--edge);padding:12px 0;margin:16px 0 10px;justify-content:space-between;flex-wrap:wrap}
+.tick{font-size:14px;gap:6px;min-height:32px}.tick input{width:16px;height:16px;margin:0}.tick:has(input:disabled){opacity:.55}
+.row{flex-wrap:wrap}.controls{background:var(--surface);border:1px solid var(--edge);border-radius:8px;padding:8px 12px;gap:12px}
+.controls .group button{font-size:14px;min-width:36px}.track{flex:1;gap:9px}.track input{display:block;margin:0;width:100%;height:30px}.track span{font:12px var(--mono);color:var(--soft)}
+#play{min-width:65px}#plane{color:var(--teal);min-width:161px;text-align:right}
+.bar{margin:10px 0;flex-wrap:wrap;gap:8px}.legend{gap:6px;flex-wrap:wrap;font-size:13px;color:var(--soft)}.ramp{display:inline-block;height:9px;width:82px;background:linear-gradient(90deg,black,white);border:1px solid var(--edge);border-radius:2px}
+#cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+article{background:var(--surface);border:1px solid var(--edge);border-radius:9px;padding:11px;min-width:0}
+figcaption{margin-bottom:8px;gap:3px}figcaption .unit{font-size:14px;color:var(--teal)}
+.window,.section,.loupe{position:relative;overflow:hidden;border-radius:4px;background:#03070a}
+.window,.section{cursor:crosshair;touch-action:none;user-select:none;-webkit-user-select:none}.window{aspect-ratio:1}.section{aspect-ratio:128/21}
+canvas{display:block;width:100%;height:100%;image-rendering:pixelated}
+.point,.aim{pointer-events:none;position:absolute;width:6%;height:6%;border:1px solid var(--teal);transform:translate(-50%,-50%);box-shadow:0 0 0 1px #0009}
+.rule,.column{pointer-events:none;position:absolute;background:var(--teal);box-shadow:0 0 0 1px #0006}.column{top:0;bottom:0;width:1px}.rule{left:0;right:0;height:1px}
+.under{margin:6px 0 4px;gap:4px;font:12px/1.4 var(--mono);color:var(--soft)}
+.sample{margin-top:10px;justify-content:space-between;gap:clamp(8px,1.5vw,22px)}
+.loupe{width:35%;aspect-ratio:1;flex-shrink:0}.aim{width:5.26%;height:5.26%;min-width:4px;min-height:4px;left:50%;top:50%}
+.quiet :is(.point,.rule,.column,.aim){display:none}
+dl,dd{margin:0}.values{flex:1;min-width:0}.values div{display:flex;justify-content:space-between;align-items:center;gap:4px;margin:3px 0}.values dt{font-size:14px}
+.values dd{font:15px/1.45 var(--mono)}.values .byte{font-weight:600}.values .paired{color:var(--teal)}
+.detail{margin:14px 0;gap:12px;flex-wrap:wrap}.coords{font-size:14px}.key{gap:5px;flex-wrap:wrap}.key button{min-width:36px;padding-inline:9px}
+#truth{font-weight:600;color:var(--gold)}.swatch{display:inline-block;width:10px;height:10px;background:#32456f;border:1px solid var(--blue);vertical-align:middle;margin-right:4px}.swatch.outline{background:var(--gold);border-color:#d39c35}
+.foot{font-size:14px;margin:7px 0}.foot b,details b{color:var(--text)}
+aside{margin:17px 0;border-block:1px solid var(--edge);padding:5px 0}summary{cursor:pointer;color:var(--text);font-size:14px;font-weight:600;padding:8px 0}summary::marker{color:var(--teal)}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:10px 23px;padding:5px 0 13px;font-size:14px;color:var(--soft)}
+footer{font-size:12px;overflow-wrap:anywhere}footer p{max-width:108ch;margin:4px 0 8px}footer summary{font-size:13px}
+#message{color:var(--gold);padding:16px 0}#size{display:none}
+@media(max-width:1000px){#cards{gap:9px}article{padding:8px}.nav{gap:8px}.values dt,.values dd{font-size:13px}.sample{gap:9px}.row{gap:8px}.tick{font-size:13px}.group button{padding-inline:10px}.unit{font-size:13px}}
+@media(max-width:800px){main{padding:16px 12px 24px}.nav{margin-top:12px;padding:9px 0;gap:6px}.controls{position:sticky;top:0;z-index:2;flex-wrap:wrap;gap:4px;padding:7px 9px}.track{flex:1 0 100%;order:3}.window{touch-action:pan-y}#size{display:block}#plane{font-size:13px;min-width:auto}button,input,.window,.section,summary{scroll-margin-top:100px}.values dt,.values dd{font-size:12px}.coords{font-size:13px}.detail{gap:7px}.info{grid-template-columns:1fr}.under{font-size:11px}
+#cards.large{grid-template-columns:1fr;max-width:500px;margin:auto;gap:12px}#cards.large article{padding:10px}#cards.large .sample{gap:18px}#cards.large .values{display:block}#cards.large .values div{display:flex;flex-direction:row}#cards.large .values dt,#cards.large .values dd{font-size:14px}#cards.large figcaption{flex-direction:row;align-items:center}#cards.large .under{font-size:12px}#cards.large .loupe{width:34%;margin:0}#cards.large h2{font-size:17px}#cards.large .unit{font-size:14px}#cards.large .sample{flex-direction:row}#cards.large .brief{display:inline}}
+@media(max-width:660px){header{gap:10px}.kicker,.meta{font-size:12px}.kicker{margin-bottom:3px}.fieldId{font-size:13px}.row{gap:8px}.group button{padding:6px 9px;min-width:37px}.tick{font-size:12px}.tick input{height:15px;width:15px}.bar{margin:8px 0;gap:5px}.legend{font-size:12px}.ramp{width:62px}.nav{margin:10px 0 7px;padding:7px 0 5px}.nav .group{width:100%}.nav button{flex:1;font-size:13px}.nav .row{gap:10px}#cards{gap:6px}article{padding:6px;border-radius:7px}figcaption{flex-direction:column;align-items:flex-start;gap:0;margin-bottom:5px}h2{font-size:14px}figcaption .unit{font-size:12px}.sample{display:flex;flex-direction:column;gap:6px;margin-top:7px}.loupe{width:100%;margin:auto}.values{width:100%}.values div{gap:1px;margin:1px 0}.values dt,.values dd{font-size:11px}.under{font-size:10px;gap:0;flex-wrap:wrap}.brief{display:none}.foot,.info{font-size:13px}.detail{margin:10px 0}.coords{font-size:12px}.key{gap:4px}.key button{min-width:32px;padding-inline:8px}#truth{font-size:13px}.controls .group button{min-width:34px;padding-inline:8px}.controls #play{min-width:56px}.controls .group{gap:3px}.controls .group button{font-size:13px}.controls #plane{font-size:12px}.nav .row{flex-wrap:wrap}.meta{overflow-wrap:anywhere}}
+@media(max-width:405px){main{padding-inline:8px}#cards{gap:4px}article{padding:4px}.values dd,.values dt{font-size:10px}.nav .group button{padding-inline:6px}.controls{padding:5px 6px}.controls .group button{min-width:28px;padding:6px 7px}.controls #play{min-width:47px}.controls #plane{font-size:11px}#site button{min-width:33px}.nav .row{gap:5px}.tick{font-size:11px}.meta,.coords,.kicker{font-size:11px}.fieldId{font-size:12px}.under{font-size:10px}.legend{font-size:11px}.values dt,.values dd{letter-spacing:-.025em}figcaption .unit{font-size:11px}h2{font-size:13px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><div class="kicker">PHerc0500P2 · 20250825181859--1</div><h1>Three scans, one surface</h1></div>
+<div class="row"><span class="fieldId" id="siteLabel">Field</span><div id="site" class="group" role="group" aria-labelledby="siteLabel"></div></div>
+</header>
+<p id="selection" class="meta" aria-live="polite"></p>
+<div class="nav">
+<div id="mode" class="group" role="group" aria-label="Image type">
+<button data-mode="ct" aria-pressed="true">CT plane</button><button data-mode="baseline" aria-pressed="false">0° score</button><button data-mode="paired" aria-pressed="false">Paired</button><button data-mode="change" aria-pressed="false">Change</button>
+</div>
+<div class="row">
+<label class="tick"><input type="checkbox" id="marks">Marks</label>
+<label class="tick"><input type="checkbox" id="cursor" checked>Cursor</label>
+<label class="tick"><input type="checkbox" id="enhance">CT contrast</label>
+<button id="size" aria-pressed="false">Enlarge</button>
+</div></div>
+<div class="controls">
+<div class="group"><button id="prev" aria-label="Previous plane">−</button><button id="play" aria-pressed="false">Play</button><button id="next" aria-label="Next plane">+</button><button id="zero">Zero</button></div>
+<div class="track"><span>0</span><input type="range" id="depth" min="0" max="20" step="1" value="10" aria-label="Depth plane"><span>20</span></div>
+<output for="depth" id="plane"></output>
+</div>
+<div class="bar">
+<div class="meta" id="address" aria-live="polite"></div>
+<div class="legend"><span id="channel"></span><span id="low"></span><span class="ramp" id="ramp"></span><span id="high"></span></div>
+</div>
+<p id="message" role="status">Loading the local data. This file needs JavaScript in a current browser.</p>
+<section id="cards" aria-label="Synchronized scans"></section>
+<section class="detail" aria-label="Shared inspection point">
+<div class="coords" id="location"></div>
+<span id="truth"></span>
+<div class="key" id="nudge"><button data-dr="-1" aria-label="Move up">↑</button><button data-dr="1" aria-label="Move down">↓</button><button data-dc="-1" aria-label="Move left">←</button><button data-dc="1" aria-label="Move right">→</button><button id="center">Center</button></div>
+</section>
+<p class="foot"><b>Pick a point</b> on any image to move all three loupes. Each strip shows the CT along that row, from plane 0 at the top to 20 at the bottom. Tap or drag a strip to select a depth and column.</p>
+<p class="foot" id="explain"></p>
+<p class="foot"><span class="swatch"></span>Blue indicates missing scan support. <span id="markKey"><span class="swatch outline"></span>Yellow outlines published marks. Hatched pixels have no supervised label.</span></p>
+<p class="foot" id="layers"></p>
+<aside>
+<details><summary>What the maps measure</summary>
+<div class="info">
+<p><b>CT.</b> The three acquisitions share the same 128 × 128 surface addresses. Each header gives the acquisition’s voxel size. Fine depth averages four supplied level-2 XY layers. The two other stacks sample the transferred surface. Volume registration and a common canvas cannot guarantee sheet identity.</p>
+<p><b>Detector.</b> The baseline uses one in-plane orientation per overlapping window. The paired map averages baseline and 180° scores with equal weight after bringing the prediction back to its original row and column order. Both use Hann blending. The depth axis stays fixed.</p>
+<p><b>Change.</b> Values are paired minus baseline, shown with a fixed diverging scale saturating at ±0.20. The score maps describe each complete stack. Moving the plane changes the CT section and its pixel readout while keeping the scores fixed.</p>
+<p><b>Limits.</b> A response is an uncalibrated detector score. High scores alone cannot establish ink, a letter or a new reading. A published mark is separate annotation evidence. Pixels outside supervision have unknown class. Use the full study for aggregate comparisons.</p>
+</div></details>
+<details><summary>Controls and coordinates</summary>
+<div class="info"><p>Choose fields with the number keys. Use C for CT, F for the 0° score, P for paired and D for change. M toggles marks. Use [ and ] for depth and 0 to return to the surface. Arrow keys move one pixel, or eight with Shift. A focused range control keeps its arrow keys.</p>
+<p>All indices start at zero. The reported global row and column are on the pooled UV canvas. Each loupe shows a 19 × 19 neighborhood at the same point. Black padding beyond the field edge is display-only. CT contrast stretches byte values 15–200 without changing their readout.</p></div>
+</details>
+</aside>
+<footer>
+Independent research · OpenAI Codex assistance · Vesuvius Challenge data and derivatives under CC BY-NC 4.0 · Offline file.
+<details><summary>Credits and changes</summary>
+<p>Giorgio Angelotti, Stephen Parsons, Sean Johnson, Elian Rafael Dal Prà, Johannes Rudolph, Paul Tafforeau, Alessandro Mirone, Paul Henderson, Hendrik Schilling, Forrest McDonald, David Josey, Youssef Nader, C. Seth Parker, W. Brent Seales. <em>Vesuvius Challenge – CT Scans of Herculaneum Papyri.</em> Vesuvius Challenge. Credit also to the segmentation, registration, annotation and detector contributors.</p>
+<p>Sources and citation at https://scrollprize.org/data. Terms at https://creativecommons.org/licenses/by-nc/4.0/. Changes include transferred grids, CT sampling and pooling, model inference, supervised mark overlays and linked displays built with OpenAI Codex agents. The data providers have not endorsed this project. Keep the attribution with redistributed derivatives.</p>
+</details></footer>
+</main>
+<script id="model" type="application/json">@@MODEL@@</script>
+<script id="payload" type="application/octet-stream">@@PAYLOAD@@</script>
+<script>@@APP@@</script>
+</body>
+</html>

@@ -1,8 +1,28 @@
 # Reuse traced papyrus surfaces on the December CT scans
 
-A surface traced in one reconstruction can miss its sheet by tens of voxels in another reconstruction of the same scan. This project moves the surface into the new volume while preserving its UV layout. Researchers can **load 94 existing surfaces on five scrolls**, convert another grid on any of **13 scan pairs**, or follow published ink coordinates on **PHerc0139, PHerc0814, PHerc0009B and PHerc0841**.
+A surface traced in one reconstruction can miss its sheet by tens of voxels in another reconstruction of the same scan. This project moves the surface into the new volume while preserving its UV layout. Researchers can **load 94 existing surfaces on five scrolls**, convert another grid on any of **13 scan pairs**, or follow published ink coordinates on **PHerc0139, PHerc0814, PHerc0009B, PHerc0841 and the fragment PHerc0500P2**.
 
 [Try PHerc0814](REPLICA.md) · [Match w016](CROSS.md) · [Get the grids](USAGE.md#download-a-scroll) · [Find a complete patch](INSPECTION.md) · [Render a TIFF](RENDER.md) · [Inspect 2,873 CT sites](PROSPECTIVE.md) · [Test an ink detector](INK_TRANSFER.md)
+
+## Compare ink scores on three scans of PHerc0500P2
+
+[Download the offline viewer · 11 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.13.0/results/p2/view.html) · [Try the two-pass TIFF kit · 601 KiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.13.0/results/p2/pair.zip) · [Load both Villa grids · 10.4 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.13.0/results/p2/grids.zip) · [Get full-size maps](P2.md#use-the-complete-overlays) · [See the evidence](P2.md)
+
+**What changes if you turn a patch upside down?** Score the original and the rotated copy, turn the second prediction back and average the two. On the 9.362 µm scan of this fragment, average precision against the published marks rose from **0.4803 to 0.5221**. We used the same detector and the same 2,811,313 supported locations. The extra pass helped in **74 of 119** fields with both classes. It hurt in 45.
+
+![All four annotated regions of the fragment, showing marks and model responses across three scans on a common mask](results/p2/regions.png)
+
+In a [follow-up on the same coarse scan](P2.md#extra-orientations-on-the-coarse-scan), four rotations reached **0.5646** and adding reflections reached **0.5889**. Eight views scored highest in all four regions and cost four times as many model calls as the pair.
+
+The fine scan still scores highest. The middle scan shows little benefit from the extra pass. [Compare all three](P2.md#three-acquisitions-at-matching-locations) or inspect the underlying CT by saving the HTML viewer and opening it locally. **A–D** were fixed before scoring. **E and F** show the largest gain and loss, selected afterward. Toggle **Marks** and **Change** at the same point in all three scans.
+
+We transferred one surface to two other acquisitions and [saved every prediction](https://github.com/sailawaycomesail/papyrus-surface-transfer/commit/05521905c1e63ce8d2422bfa2bd498fa57e3ad56) before opening the mark values. The labels are transferred annotations on a single fragment. The comparison measures how well the detector ranks those marks. It establishes no new reading. [Use your own TIFF](PAIR.md) or [reproduce the comparison](P2_METHODS.md).
+
+### Does it work on scrolls?
+
+On [previously studied areas](P2.md#what-prompted-the-test), the same change raised average precision from **0.7934 to 0.8260 on PHerc0009B** and **0.5735 to 0.5979 on PHerc0841**. These retrospective tests motivated the fragment study. The comparison below shows every region, including both declines on PHerc0841.
+
+![The same two orientations on the earlier two scrolls, including the changes in all ten annotated regions](results/p2/scrolls.png)
 
 ## Match the depth order of a Villa render
 

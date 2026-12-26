@@ -1,0 +1,348 @@
+{
+  "credit": "Vesuvius Challenge and contributors. CT, marks and derivatives under CC BY-NC 4.0. See DATA.md.",
+  "depth_um": [
+    -88.6,
+    -79.74,
+    -70.88,
+    -62.02,
+    -53.16,
+    -44.3,
+    -35.44,
+    -26.58,
+    -17.72,
+    -8.86,
+    0.0,
+    8.86,
+    17.72,
+    26.58,
+    35.44,
+    44.3,
+    53.16,
+    62.02,
+    70.88,
+    79.74,
+    88.6
+  ],
+  "encoding": "Independent base64 slices in field order. C order. Pack boolean bits least significant first within each byte.",
+  "fields": {
+    "A": {
+      "arrays": {
+        "baseline": "4e25259dbc616fbcf26986f662d0a3bd50608190ca63809ca90d2ee9c5acbbcd",
+        "ct": "b10927531389fc50db12b8230207b3ff9a8b513532215663ad83848b5d0f1825",
+        "labels": "aab58a518e1ef7a65ba35650c9a383df89124fb1c26ba00b53e6084a52dda4b9",
+        "paired": "aa73b3cd3db5caf0bf9f17606504b463a7d0cf1253574911b96e7f292053743d",
+        "support": "111ce3c2a38d83a2e4706bde4abddd509d7f8248116c6832b06745bdc349e09f",
+        "valid": "47eda198d99419c3aa80cb0420bcdf4f707a5238567cdeb4c621c2a8215e328c"
+      },
+      "base64_slice": [
+        0,
+        1914200
+      ],
+      "has_annotations": true,
+      "marked": 14561,
+      "origin": [
+        2176,
+        1280
+      ],
+      "sha256": "ecfc48d3e8d5e051979cd418417868f0a3e082295b553a53bf2bbec6ff7c63c2",
+      "supervised": 16384,
+      "valid_counts": [
+        16384,
+        16384,
+        16384
+      ]
+    },
+    "B": {
+      "arrays": {
+        "baseline": "3ac4d91b68d7b01f6403826b3ce3828e4208a199ecc995a9ae9e29d4d880b012",
+        "ct": "7cbd980051471f7db3cb19deaead4c15e4f73421e9744d24bc7403ec38d4371d",
+        "labels": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "paired": "8c9fac4f4ab27043abf7a78f10752ee5f42a694207fda6dc54ee6fb9d72e1e38",
+        "support": "111ce3c2a38d83a2e4706bde4abddd509d7f8248116c6832b06745bdc349e09f",
+        "valid": "47eda198d99419c3aa80cb0420bcdf4f707a5238567cdeb4c621c2a8215e328c"
+      },
+      "base64_slice": [
+        1914200,
+        3828400
+      ],
+      "has_annotations": true,
+      "marked": 0,
+      "origin": [
+        3072,
+        2304
+      ],
+      "sha256": "1468af7ca4eb1cd53eff8fea4043fcf24c787b68775fac39f0a284d2aef42e0f",
+      "supervised": 16384,
+      "valid_counts": [
+        16384,
+        16384,
+        16384
+      ]
+    },
+    "C": {
+      "arrays": {
+        "baseline": "a2579910f400f22740b5290ce1cfe0c9e3c29b7de4f94891a7e5ca6c65339662",
+        "ct": "0c568d8e2b8cde86579c62e37d218943e859510f2daaddeeeae6b37c93b1fbd5",
+        "labels": "27e3b7d7f2c4c9707aa47fca10828b5a22946e3180ad65c5dffe6cc51bb78d57",
+        "paired": "4dcce3a917e7ce6d73311648651488de52cababa3b3a64f51f58f2b3d0b91441",
+        "support": "111ce3c2a38d83a2e4706bde4abddd509d7f8248116c6832b06745bdc349e09f",
+        "valid": "47eda198d99419c3aa80cb0420bcdf4f707a5238567cdeb4c621c2a8215e328c"
+      },
+      "base64_slice": [
+        3828400,
+        5742600
+      ],
+      "has_annotations": true,
+      "marked": 9921,
+      "origin": [
+        4352,
+        1024
+      ],
+      "sha256": "544fc6556c9c561aada68d0552f563919ba1bb30477634fe13037e0a3b12859e",
+      "supervised": 16384,
+      "valid_counts": [
+        16384,
+        16384,
+        16384
+      ]
+    },
+    "D": {
+      "arrays": {
+        "baseline": "d3cd900c119d0ae98828e36f32da4b7e3f4f535261913d54f3017ed8a260417b",
+        "ct": "e0cdcd7747890a497e97163592200c320d404f927a3455acb81bab07b3ff310f",
+        "labels": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "paired": "abaf128a7bc62308c6bb16770ea15d9ea35f019af170e0fd8592b9ca531728ba",
+        "support": "111ce3c2a38d83a2e4706bde4abddd509d7f8248116c6832b06745bdc349e09f",
+        "valid": "369abe2a6d474170b254fa05908c1f59a83d97411bba77c4bd82d138146aa242"
+      },
+      "base64_slice": [
+        5742600,
+        7656800
+      ],
+      "has_annotations": true,
+      "marked": 0,
+      "origin": [
+        4736,
+        256
+      ],
+      "sha256": "4c09eb3e0e8cc7f5baaaaad5c970aa035b962afee7f4b6103bf726908ce7a197",
+      "supervised": 16384,
+      "valid_counts": [
+        16384,
+        16314,
+        16322
+      ]
+    },
+    "E": {
+      "arrays": {
+        "baseline": "8ecb8b3772d8b573a274b55e8149b14f786199be064bf713d12e958f24e0bbf4",
+        "ct": "5a3249261244bfc600b6ed416e46acb89e6ea098df82e0d10d1a1511d2a84513",
+        "labels": "46d5e68ddb1fa14a01e27e23c0846d59ff38f26e67bc59818b7eaa916e736b63",
+        "paired": "465f3da02744527f2ae1f329b4f2f67c8edd56baf3b7c0fe88693e96af749fef",
+        "support": "111ce3c2a38d83a2e4706bde4abddd509d7f8248116c6832b06745bdc349e09f",
+        "valid": "c870260914c03200f4f240778772bbb75d8e55ba948598d2542c726c63dfe204"
+      },
+      "base64_slice": [
+        7656800,
+        9571000
+      ],
+      "has_annotations": true,
+      "marked": 6346,
+      "origin": [
+        2944,
+        1024
+      ],
+      "sha256": "ef8892bd7cef72e82ba9543d0a00e52b7642c6bb987e3f8ad0a52b4c47592b30",
+      "supervised": 16384,
+      "valid_counts": [
+        16384,
+        16296,
+        16330
+      ]
+    },
+    "F": {
+      "arrays": {
+        "baseline": "8c1672feea5732b9c7481c5807b1899c86fa61537fa59697bfccfdf2aa6eb396",
+        "ct": "f5ddb4a3e8870254dcbab7ee8c5ff087a9a18e67adca0e87ce94bcf5974c0800",
+        "labels": "0f82a211d0301bd1b8fc0509a8d3198cc2cc199dc2a498557f8de47a3ba6b5ac",
+        "paired": "85ffbc162566943d6833ff2c40b4d29ea132c2fb86c0b5f40f8962c59f175b25",
+        "support": "111ce3c2a38d83a2e4706bde4abddd509d7f8248116c6832b06745bdc349e09f",
+        "valid": "0c34e77b1eb21713ca70fcffa3238700fcd8ea0c262133ccbc39b1b02df5c42f"
+      },
+      "base64_slice": [
+        9571000,
+        11485200
+      ],
+      "has_annotations": true,
+      "marked": 88,
+      "origin": [
+        2688,
+        1536
+      ],
+      "sha256": "9b25053d4a6f5ce807e7c279cae6d35480fceb489c084ad69a1bf3d843ca0ad4",
+      "supervised": 16384,
+      "valid_counts": [
+        16384,
+        16250,
+        16270
+      ]
+    }
+  },
+  "fine_layers_inclusive": [
+    [
+      17,
+      20
+    ],
+    [
+      21,
+      24
+    ],
+    [
+      25,
+      28
+    ],
+    [
+      29,
+      32
+    ],
+    [
+      33,
+      36
+    ],
+    [
+      37,
+      40
+    ],
+    [
+      41,
+      44
+    ],
+    [
+      45,
+      48
+    ],
+    [
+      49,
+      52
+    ],
+    [
+      53,
+      56
+    ],
+    [
+      57,
+      60
+    ],
+    [
+      61,
+      64
+    ],
+    [
+      65,
+      68
+    ],
+    [
+      69,
+      72
+    ],
+    [
+      73,
+      76
+    ],
+    [
+      77,
+      80
+    ],
+    [
+      81,
+      84
+    ],
+    [
+      85,
+      88
+    ],
+    [
+      89,
+      92
+    ],
+    [
+      93,
+      96
+    ],
+    [
+      97,
+      100
+    ]
+  ],
+  "html_bytes": 11516856,
+  "html_sha256": "44d855eb9f102f2fe87f576d98f245ba530ed08ebb9b249b0cbd01a559041a6e",
+  "order": [
+    "ct",
+    "valid",
+    "baseline",
+    "paired",
+    "support",
+    "labels"
+  ],
+  "sample": "PHerc0500P2",
+  "scans": [
+    "fine",
+    "mid",
+    "coarse"
+  ],
+  "segment": "20250825181859--1",
+  "specs": {
+    "baseline": [
+      [
+        3,
+        128,
+        128
+      ],
+      "<f4"
+    ],
+    "ct": [
+      [
+        3,
+        21,
+        128,
+        128
+      ],
+      "|u1"
+    ],
+    "labels": [
+      [
+        128,
+        128
+      ],
+      "|b1"
+    ],
+    "paired": [
+      [
+        3,
+        128,
+        128
+      ],
+      "<f4"
+    ],
+    "support": [
+      [
+        128,
+        128
+      ],
+      "|b1"
+    ],
+    "valid": [
+      [
+        3,
+        128,
+        128
+      ],
+      "|b1"
+    ]
+  },
+  "voxel_um": [
+    2.215,
+    4.317,
+    9.362
+  ]
+}

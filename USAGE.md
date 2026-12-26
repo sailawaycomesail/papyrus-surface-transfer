@@ -1,5 +1,9 @@
 # Transfer and inspect a surface
 
+## Check whether two orientations help
+
+[Save the PHerc0500P2 viewer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.13.0/results/p2/view.html) and open it locally. Choose **C**, turn on **Marks** and compare **0° score** with **Paired**. Click the same feature to track it through three scans. Compare the extremes in E and F. To repeat the operation on your own data, [unzip the kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.13.0/results/p2/pair.zip), follow the [TIFF instructions](PAIR.md) and run `python pair.py examples/fine.tif --plan`. [Full images and results](P2.md), [surface grids](P2_GRID.md) and [replay commands](P2_METHODS.md) are available separately.
+
 ## Recover signed CT pages
 
 [Download the browser matcher](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.12.0/results/bridge/match.html) for the included example or a supported TIFF pair. Save the file and open it locally. For Python, [unzip field A](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.12.0/results/bridge/kit-A.zip), install NumPy and tifffile, and run `python bridge.py demo A matched` from the kit folder. Look at `matched/aligned.tif`, `matched/valid.tif` and `matched/match.json` together. [Plan depths for another scan](BRIDGE.md), [render a local TIFXYZ crop](BRIDGE_CLI.md) or [replay all 32 fields](BRIDGE_TRIAL.md).
