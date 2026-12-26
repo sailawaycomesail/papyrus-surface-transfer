@@ -1,5 +1,12 @@
 # Transfer and inspect a surface
 
+## Compare two saved edits
+
+1. [Save the offline review](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.21.0/results/aim/review.html) and open it locally. Start with the two PHerc0211 edits or use **Compare placements** to see what happens when the same target has different surroundings.
+2. [Run the two-field example](JOIN_KIT.md) using [the two local CT crops and their saves](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.21.0/results/aim/PHerc0211-join.zip). The example preserves the original grid and writes a separate combined TIFXYZ.
+3. [Review both full surfaces in VC3D](JOIN_REVIEW.md) with the [review project](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.21.0/results/aim/PHerc0211-review.zip), or [make a viewer for your own saves](JOIN.md#see-your-own-edits).
+4. [Inspect a refused join](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.21.0/results/aim/conflict.html). Read [the comparison and limitations](AIM.md) before using any moved boundary.
+
 ## Choose an editable point
 
 1. [Save the locator](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.20.0/results/locator/locate.html) and open it locally. Choose a surface, then a parent control. The [guide](LOCATOR.md) explains the yellow point, blue center and field size.

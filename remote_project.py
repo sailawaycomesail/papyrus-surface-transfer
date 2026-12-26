@@ -139,6 +139,55 @@ def stage_return(root, binding, field, edit, include_rim=False):
     return result
 
 
+def stage_join(root, binding, parts):
+    """Recheck the inputs, then import a separate combined surface for review."""
+    from field_join import join
+    from field_return import read_doc, store_doc
+
+    out = root / "returned"
+    report = join(parts, out, results=RESULTS)
+    require(
+        report["status"] == "ok",
+        "Join refused. Run field_join.py without --output for details.",
+    )
+    source = read_doc(root / "kit" / "manifest.json")
+    original = [
+        row for row in source["grids"] if row["directory"] == report["parent_directory"]
+    ]
+    require(
+        len(original) == 1 and report["sample"] == binding["sample"],
+        "Different scan or parent",
+    )
+    row = original[0]
+    require(
+        1 <= report["changed"] <= 625,
+        "Native review requires 1 to 625 changed controls",
+    )
+    name = report["directory"]
+    require(
+        name
+        == Path(row["directory"]).stem
+        + "-field-"
+        + report["xyz_sha256"][:12]
+        + ".tifxyz"
+        and Path(name).name == name
+        and not os.path.lexists(root / "input" / name),
+        "Unexpected joined grid",
+    )
+    shutil.copytree(out / name, root / "input" / name)
+    result = {
+        "parent_directory": row["directory"],
+        "directory": name,
+        "retained": row["retained"],
+        "shape_rc": row["shape_rc"],
+        "scale": row["scale"],
+        "changed": report["changed"],
+        "xyz_sha256": report["xyz_sha256"],
+    }
+    store_doc(root / "returned-grid.json", result)
+    return result
+
+
 def run(
     sample,
     out,
@@ -148,6 +197,7 @@ def run(
     live=False,
     comparison=False,
     return_field=None,
+    parts=None,
     include_rim=False,
 ):
     """Leave a checked kit in a new folder and keep native runtime files separate."""
@@ -159,6 +209,29 @@ def run(
         not include_rim or return_field is not None,
         "Use --include-rim with --return-field",
     )
+    if parts is not None:
+        require(
+            len(parts) >= 2 and all(len(part) == 3 for part in parts),
+            "Supply at least two FIELD RETURN EDIT triples",
+        )
+        require(
+            not (
+                live
+                or comparison
+                or check_kit is not None
+                or return_field is not None
+                or include_rim
+            ),
+            "Use --part on its own for a new offline project",
+        )
+        require(
+            all(
+                not out.resolve().is_relative_to(p.resolve())
+                for part in parts
+                for p in part
+            ),
+            "Keep output outside every input",
+        )
     if return_field is not None:
         require(
             not (live or comparison or check_kit is not None),
@@ -186,10 +259,13 @@ def run(
         actions = ["check"] if check_kit is not None else ["create"]
         returned = None
         expected = binding.copy()
-        if return_field is not None:
-            returned = stage_return(
-                root, binding, *return_field, include_rim=include_rim
-            )
+        if return_field is not None or parts is not None:
+            if parts is not None:
+                returned = stage_join(root, binding, parts)
+            else:
+                returned = stage_return(
+                    root, binding, *return_field, include_rim=include_rim
+                )
             expected["stored_surfaces"] += 1
             expected["valid_controls"] += returned["retained"]
             actions = ["rejoin"]
@@ -319,6 +395,14 @@ def main(argv=None):
         help="Rebuild the original collection with an additional grid from a closed local field and its store or native export",
     )
     parser.add_argument(
+        "--part",
+        type=Path,
+        nargs=3,
+        action="append",
+        metavar=("FIELD", "RETURN", "EDIT"),
+        help="Repeat for each verified field, its separate return directory and the export or closed store. Up to 625 changes in a new review grid.",
+    )
+    parser.add_argument(
         "--include-rim",
         action="store_true",
         help="With --return-field only, check adjacent parent cells if the boundary moved",
@@ -333,6 +417,7 @@ def main(argv=None):
             live=args.live,
             comparison=args.comparison,
             return_field=args.return_field,
+            parts=args.part,
             include_rim=args.include_rim,
         )
     except (OSError, KeyError, ValueError, subprocess.CalledProcessError) as exc:
@@ -340,7 +425,7 @@ def main(argv=None):
     print(
         f"{args.sample} · {row['stored_surfaces']} surfaces · {row['valid_controls']:,} valid controls"
     )
-    if args.return_field is not None:
+    if args.return_field is not None or args.part is not None:
         q = json.loads((args.out / "returned-grid.json").read_bytes())
         print(q["directory"].removesuffix(".tifxyz"), q["changed"], "changed controls")
     print(args.out / "kit" / (args.sample + ".vcproj"))

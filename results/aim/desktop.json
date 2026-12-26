@@ -1,0 +1,97 @@
+{
+  "activated": 2,
+  "affected_cells": 172,
+  "all_xyz_match": true,
+  "appimage_sha256": "6ffe32932322610ff9cb13ea1edb3236162b9ff5886bc417f256d2444dd0145d",
+  "application": "VC3D 54e1f07-2026-12-25",
+  "bound": 2,
+  "changed": 136,
+  "closed_store_unchanged": true,
+  "credit": "Vesuvius Challenge and contributors, CC BY-NC 4.0. Transfer and test edits verified by OpenAI Codex agents.",
+  "exit_status": 0,
+  "format": "vc3d-joined-desktop-1",
+  "grids": [
+    {
+      "activated": true,
+      "directory": "20261028201525-smooth-on-20261223201402.tifxyz",
+      "exported": true,
+      "holes": 3380,
+      "role": "parent",
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "shape_rc": [
+        86,
+        300
+      ],
+      "valid": 22420,
+      "version": 1,
+      "xyz_sha256": "a1ae1c6b6271a3a96b4e3a9e44f6b563c80f3d5d6e0aa4bc23c07c632ccc663d"
+    },
+    {
+      "activated": true,
+      "directory": "20261028201525-smooth-on-20261223201402-field-52d767f814af.tifxyz",
+      "exported": true,
+      "holes": 3380,
+      "role": "joined",
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "shape_rc": [
+        86,
+        300
+      ],
+      "valid": 22420,
+      "version": 1,
+      "xyz_sha256": "52d767f814af7daa56c4251439e77f963ca1d8d03c6784c8eb88bb892d2b48a2"
+    }
+  ],
+  "join_sha256": "a69065910eb0969a2906cd331eb5de0788da92e1193ec57d62f57bf2eb67187f",
+  "limits": "Checks surface binding and exported geometry only. No fresh scan fetch, CT quality, trace correctness or ink evaluation.",
+  "listed": 2,
+  "mode": "Isolated Linux desktop, network disabled, previously cached volume metadata, no catalog.",
+  "parts": [
+    {
+      "changed": 59,
+      "edited_local_xyz_sha256": "852d85b265d818283cce2a4c82c59e5990ee2bf7e7e2108ab9034ea5a05b703f",
+      "id": "09-locator",
+      "part_id": "28b142ee4ce5e1e08a36057ae98ecba99df3cf1c74df61c0b17e015f91bfcc83",
+      "returned_xyz_sha256": "65430a52aa21713e15217d98f2b25c0e4c1c74f9cde7423d47557b741919fb02",
+      "rim": 15,
+      "target_moved": true,
+      "target_rc": [
+        16,
+        294
+      ]
+    },
+    {
+      "changed": 77,
+      "edited_local_xyz_sha256": "76081a5d99d2dfb1a493da103f92f62c34ba9afcb157adc4feb27bdf4cf7a8b2",
+      "id": "10-locator",
+      "part_id": "a86847497dc3cb49d9d6e2a0399526d5a48089362b5aaa947da2697daa0e5239",
+      "returned_xyz_sha256": "1843802c15c08674699aa076dead9d30c2bbb72d0952cf10c662ea9ec906a8a0",
+      "rim": 28,
+      "target_moved": true,
+      "target_rc": [
+        10,
+        251
+      ]
+    }
+  ],
+  "pitch_um": 9.362,
+  "prior_launch": "With full cached catalog, stopped by the local memory guard before listing.",
+  "project_sha256": "be3a5bf1378efa28cc31f5911a1d927cd4861fda6255fd95b45e0ef254d6525b",
+  "sample": "PHerc0211",
+  "save_requested": false,
+  "segment": "20261028201525",
+  "shared_cells": 0,
+  "shared_controls": 0,
+  "store_sha256": "f5bde6ce021c1cedb15987525e103cc2e05af58d9b34600291bf61d4175b2ead",
+  "unchanged": 25664,
+  "untrimmed_exports": 2,
+  "villa_commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+  "volume": "20261223201402",
+  "writable": 2
+}

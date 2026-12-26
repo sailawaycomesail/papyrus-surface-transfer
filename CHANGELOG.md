@@ -1,5 +1,12 @@
 # Release history
 
+## [2.21.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.21.0) · 26 December 2026
+
+- [Combine independent saves](JOIN.md) against a verified common parent. Check every affected cell and refuse conflicting proposals without writing a partial grid. Ten pairs retained all 1,325 changes. Keeping only each second grid would have omitted 678.
+- [Inspect the two placements](AIM.md) on 20 new requests. Both desktop brushes moved the same control to the same rounded position. With surrounding cells checked, 20 locator edits and six nearest edits returned. The largest boundary move was greater with the locator in every pair. Four pairs missed the preset step criterion on both sides.
+- [Replay two saves offline](JOIN_KIT.md) or [open the original and combined PHerc0211 surfaces in VC3D](JOIN_REVIEW.md). Added linked CT views, an example of conflicting edits and a viewer for personal saves. These edits demonstrate file handling and geometric checks. They have no independent tracing assessment.
+- Kept the [earlier studies and downloads](STUDIES.md) together and shortened the [overview](README.md).
+
 ## [2.20.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.20.0) · 26 December 2026
 
 - [Find a field around a chosen point](LOCATOR.md). Added a standalone viewer with 99 paired surface and XY views across 94 grids. The planner preserves the target, reports overlap and shift, and requires an exact choice before building.

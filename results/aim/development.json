@@ -1,0 +1,150 @@
+{
+  "format": "vc3d-aimed-gestures-v1",
+  "development": true,
+  "roster_sha256": "1cfbfbb61b4a92e11dade3fdf6d9d2faf57f3c403595b5d49c4aedbaa6c73ab2",
+  "appimage_sha256": "6ffe32932322610ff9cb13ea1edb3236162b9ff5886bc417f256d2444dd0145d",
+  "application": "VC3D 54e1f07-2026-12-25",
+  "sources_sha256": {
+    "field_return.py": "94c17c7e2fb78622eb279d06288d05389bd59ba8e054ff6cb2509ea9183ec269",
+    "gesture_replay.py": "48e9860e02e4a3edbb1ffbcce2d5cde17aad74c22f5267e4fa061a379fe1c909",
+    "field_project.py": "23d7096939a4f922e23b4d6c614a3eb24765d9fa88ebfc9d3bb41a664eecc6ac",
+    "aim_push.py": "836c8cf82c5bfb6a63a22a0acd54ef60aa7cb791de9987c388bac1be898c4615"
+  },
+  "command": {
+    "start": {
+      "direction": "push",
+      "alpha": false
+    },
+    "hover_tolerance_voxels": 0.001,
+    "wait_ms": 0,
+    "protocol": "Two consecutive newline-delimited requests on one isolated local socket. One send, no deliberate wait."
+  },
+  "cases": [
+    {
+      "pair": 5,
+      "id": "05-locator",
+      "sample": "PHerc0211",
+      "segment": "20261028201525",
+      "query": [
+        51,
+        6
+      ],
+      "method": "locator",
+      "center": [
+        51,
+        8
+      ],
+      "origin_xyz": [
+        2972,
+        3399,
+        8406
+      ],
+      "shape_zyx": [
+        208,
+        208,
+        208
+      ],
+      "surface_uuid": "45e7da83-3cb4-5fe6-8bfd-3448893b7277",
+      "ct_sha256": "6ae10ba212cc0f6d17a6976eeaeb6aeff5d1f990e24421a49f8a194ba88c4a04",
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "voxel_um": 9.362,
+      "target_local_rc": [
+        4,
+        2
+      ],
+      "target_xyz": [
+        3034.615478515625,
+        3509.639892578125,
+        8504.8486328125
+      ],
+      "parent_xyz_sha256": "a1ae1c6b6271a3a96b4e3a9e44f6b563c80f3d5d6e0aa4bc23c07c632ccc663d",
+      "initial_local_xyz_sha256": "b15e331b6b6c33ac259d1f75632ce38f60841c9c3733916d884caa03907aa723",
+      "originals_unchanged": true,
+      "bound_writable_activated": true,
+      "initial_store_and_export_match": true,
+      "closed_store_and_export_match": true,
+      "saved_revision": 2,
+      "requested_ms": 0,
+      "wait_ms": 0,
+      "pulse_ms": 18.39310600189492,
+      "interval_ms": 18.39310600189492,
+      "edited_local_xyz_sha256": "5bc9b5992d0436ae7a11156580f5c7e5159193f8e581e5f327f76f54a6d8a9c0",
+      "edited_xyz_le_f32": "5MV3QglsL0MXBQpCmumWQlPdIEN+xwJCjYayQsapEkPrlfhB+nfPQsMsBUP7MO5BkmvuQnKm8UIuNOhB/E8HQ2x72kKIceVBtXwXQ19Uw0J49OJBYEUnQ0AAq0IAyt1BEL42Q4DVkUIAhNZBtFJiQmCPJ0MG+lFCTRWMQt4BGUNkUkpCx/OmQpKECkO3aEJCbQDEQj0u+kJkJz1CWnnjQmEY4kIGBjtCdE8CQ6MtzELYOztCrLkSQ4yLtULEnjpCoHwiQyACnUIAvTdCcAsyQ0Dog0IAJjRC1nNLQq06H0PGLoxCMs59QvYAEEO2IIdCgxaZQkUvAUNGd4JCGZy2Qu2/50I2E4BCK9zWQptn0EKMFH9Cmpz5QmHevEKDJIFCWW8NQ3KZpkKLEYFCbjkdQxzwjUJvD39CoA4tQwCqakIAKXxCMl8vQpYcFkO2fa1COwdfQidEBkN5dqdC4kyKQk3c7kJ6IqNCXsmnQo9800L5S6BC2UrJQs3+vEI2fqBC7UnuQn1urUIydKRC7RgIQ2arl0I/raRCKBIYQ/pofkKiTKNCUP4nQ4BBTUIA66FCxWsQQmXiDENGAM5CRMxAQi3R+UL6jshC+fF5QhEK3UJRgsVCAjGaQq2fwEL6TMJCQ6O9QoodrELGvsNC5/PjQgQHn0JbbchC9k4DQ2sQikL7/8hCbHETQ9eHY0LiwMdCsLYjQ4DYM0IA18ZCZc/0QQbTBUO2WvJCO/QrQu+h60J5ku1CRIlmQm1kz0J68+pCfkuSQi8otUL5LOlCeZC1Qm0AoUK2RepCbSzbQv39kUKyau1CWsP9QszXeUK/oO1CSLQPQ3oLTUIiSO1CkHMgQ0DuH0KA8+xCreDhQf0kAUPjxAxD8qYfQk1w4UJbbwpDBVhYQkp6xEJjCAlDmWWLQk2fqkKbQghDS3SuQntElkIjjAhDmu3SQoG5hEKCRQlDshn3QmU+ZUKGzQlDvgUNQ/idPEIc8wlDgCAeQ8CkEUIA9wlD6BXKQcH1+EICQyBDmusVQj3X2ELZWB5DTitMQgTDukIu3hxDzQWGQh23oUIZOxxD2ieoQoHBi0LCFRxD53nNQobOd0I2whxDWHDyQte0VkIxSx1DgDYLQ0DHMUKAmR1DkFEcQ0DABkKAox1DyQTGQdLL80LGVDRD9IQRQkYS00KfmDJDWRJGQgtptEJ9MzFD2oaBQiaqmUIfVDBDspijQvJ5g0KGDDBDeCzKQhcsbUKxsTBD6uLvQv9MT0KPJDFDcAAKQ8DGKkLAaDFDMBobQ4BZ/0FAeTFD",
+      "changed": 68,
+      "changed_rim": 21,
+      "target_moved": true,
+      "target_delta_xyz": [
+        -0.12917709350585938,
+        -0.12023162841796875,
+        -0.09410858154296875
+      ],
+      "target_motion_voxels": 0.19999697767388297,
+      "max_motion_voxels": 0.19999697767388297,
+      "missing_outer_controls": 0,
+      "parent_precision_losses": 0,
+      "projected_target_moved": true,
+      "target_local_xyz": [
+        62.615478515625,
+        110.639892578125,
+        98.8486328125
+      ],
+      "hover_xyz": [
+        62.615482330322266,
+        110.639892578125,
+        98.8486328125
+      ],
+      "hover_scene_xy": [
+        200.20000457763672,
+        416.5
+      ],
+      "hover_normal_xyz": [
+        -0.6458877921104431,
+        -0.6011673212051392,
+        -0.4705599546432495
+      ],
+      "hover_error_voxels": 3.814697265625e-06,
+      "central_normal_xyz": [
+        -0.6458878126221557,
+        -0.6011673907642798,
+        -0.4705599874488212
+      ],
+      "cosine_to_hover_normal": 0.9999999999229878,
+      "cosine_to_central_normal": 0.9999999999228021,
+      "peak_rc": [
+        4,
+        2
+      ],
+      "peak_count": 1,
+      "unique_target_peak": true,
+      "single_step": true,
+      "projected_target_delta_xyz": [
+        -0.129150390625,
+        -0.1201171875,
+        -0.09375
+      ],
+      "max_rim_motion_voxels": 0.12130457035161873,
+      "started": true,
+      "stopped": true,
+      "default": {
+        "accepted": false,
+        "reason": "The brush moved outer controls. Inspect the boundary. Use --include-rim to check the adjoining parent cells as well."
+      },
+      "include_rim": {
+        "accepted": true,
+        "xyz_sha256": "36e9414ed4d554dc724a2c0a6368812c8205dccd561de4acb81b8d06ed948247",
+        "changed": 68,
+        "report_sha256": "f3175bfdb39452d7b8d39457a6c12c205ef43c367eb087ccb74b30ffec1e6ed5",
+        "outside_changed": 0,
+        "holes_preserved": true,
+        "components_rounded_to_zero": 0,
+        "max_rounding_error_voxels": 0.00048065185546875
+      },
+      "success": true,
+      "aimed_success": true
+    }
+  ],
+  "credit": "Vesuvius Challenge and contributors, CC BY-NC 4.0. Localized geometry and automated VC3D test pushes. Produced by OpenAI Codex agents. See DATA.md and AIM_METHOD.md."
+}

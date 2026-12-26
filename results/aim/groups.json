@@ -1,0 +1,656 @@
+{
+  "disjoint": {
+    "join-01-02-locator": {
+      "affected_cells": 170,
+      "changed": 134,
+      "common_changed": 0,
+      "conflicting": 0,
+      "first": 66,
+      "holes": 3962,
+      "inputs": [
+        "01-locator",
+        "02-locator"
+      ],
+      "pre_rounding_differences": 0,
+      "sample": "PHerc0009B",
+      "second": 68,
+      "segment": "20250510172639",
+      "shared_cells": 0,
+      "status": "ok",
+      "unchanged": 52551,
+      "xyz_sha256": "fdb0272805024a99077d1dd6d7bef3920db339888995643feea6459d12979d48"
+    },
+    "join-01-02-nearest": {
+      "affected_cells": 192,
+      "changed": 154,
+      "common_changed": 0,
+      "conflicting": 0,
+      "first": 77,
+      "holes": 3962,
+      "inputs": [
+        "01-nearest",
+        "02-nearest"
+      ],
+      "pre_rounding_differences": 0,
+      "sample": "PHerc0009B",
+      "second": 77,
+      "segment": "20250510172639",
+      "shared_cells": 0,
+      "status": "ok",
+      "unchanged": 52531,
+      "xyz_sha256": "79d546d7f1ff99c6ce759ecf1995205ced66952e23a371c31959975342d486d0"
+    },
+    "join-03-04-locator": {
+      "affected_cells": 192,
+      "changed": 154,
+      "common_changed": 0,
+      "conflicting": 0,
+      "first": 77,
+      "holes": 2597,
+      "inputs": [
+        "03-locator",
+        "04-locator"
+      ],
+      "pre_rounding_differences": 0,
+      "sample": "PHerc0009B",
+      "second": 77,
+      "segment": "20250510172804",
+      "shared_cells": 0,
+      "status": "ok",
+      "unchanged": 60026,
+      "xyz_sha256": "e69f2faaa46e93dfa0e34d858fe24ea500eb2407ffc2caa0cf1d83d1e71aa932"
+    },
+    "join-03-04-nearest": {
+      "affected_cells": 200,
+      "changed": 162,
+      "common_changed": 0,
+      "conflicting": 0,
+      "first": 81,
+      "holes": 2597,
+      "inputs": [
+        "03-nearest",
+        "04-nearest"
+      ],
+      "pre_rounding_differences": 0,
+      "sample": "PHerc0009B",
+      "second": 81,
+      "segment": "20250510172804",
+      "shared_cells": 0,
+      "status": "ok",
+      "unchanged": 60018,
+      "xyz_sha256": "305440c70cc6d8c15b0f9418bcfab3aa326400df9233a894d606284127cf1e9e"
+    },
+    "join-05-06-locator": {
+      "affected_cells": 152,
+      "changed": 118,
+      "common_changed": 0,
+      "conflicting": 0,
+      "first": 59,
+      "holes": 19367,
+      "inputs": [
+        "05-locator",
+        "06-locator"
+      ],
+      "pre_rounding_differences": 0,
+      "sample": "PHerc0139",
+      "second": 59,
+      "segment": "20250108000000",
+      "shared_cells": 0,
+      "status": "ok",
+      "unchanged": 117056,
+      "xyz_sha256": "531f16e47cd08d570af34e1c0d6057af14e008dc64289979ab115fa4d245ecaa"
+    },
+    "join-05-06-nearest": {
+      "inputs": [
+        "05-nearest",
+        "06-nearest"
+      ],
+      "refused": [
+        "05-nearest",
+        "06-nearest"
+      ],
+      "sample": "PHerc0139",
+      "segment": "20250108000000",
+      "status": "unavailable"
+    },
+    "join-07-08-locator": {
+      "affected_cells": 192,
+      "changed": 154,
+      "common_changed": 0,
+      "conflicting": 0,
+      "first": 77,
+      "holes": 17436,
+      "inputs": [
+        "07-locator",
+        "08-locator"
+      ],
+      "pre_rounding_differences": 0,
+      "sample": "PHerc0139",
+      "second": 77,
+      "segment": "20250108000001",
+      "shared_cells": 0,
+      "status": "ok",
+      "unchanged": 128718,
+      "xyz_sha256": "e0ea219cab68590c123262f7eb947309907ae903c12da5a2c7a1fe6170fd9a1b"
+    },
+    "join-07-08-nearest": {
+      "inputs": [
+        "07-nearest",
+        "08-nearest"
+      ],
+      "refused": [
+        "08-nearest"
+      ],
+      "sample": "PHerc0139",
+      "segment": "20250108000001",
+      "status": "unavailable"
+    },
+    "join-09-10-locator": {
+      "affected_cells": 172,
+      "changed": 136,
+      "common_changed": 0,
+      "conflicting": 0,
+      "first": 59,
+      "holes": 3380,
+      "inputs": [
+        "09-locator",
+        "10-locator"
+      ],
+      "pre_rounding_differences": 0,
+      "sample": "PHerc0211",
+      "second": 77,
+      "segment": "20261028201525",
+      "shared_cells": 0,
+      "status": "ok",
+      "unchanged": 25664,
+      "xyz_sha256": "52d767f814af7daa56c4251439e77f963ca1d8d03c6784c8eb88bb892d2b48a2"
+    },
+    "join-09-10-nearest": {
+      "inputs": [
+        "09-nearest",
+        "10-nearest"
+      ],
+      "refused": [
+        "09-nearest",
+        "10-nearest"
+      ],
+      "sample": "PHerc0211",
+      "segment": "20261028201525",
+      "status": "unavailable"
+    },
+    "join-11-12-locator": {
+      "affected_cells": 172,
+      "changed": 136,
+      "common_changed": 0,
+      "conflicting": 0,
+      "first": 77,
+      "holes": 3380,
+      "inputs": [
+        "11-locator",
+        "12-locator"
+      ],
+      "pre_rounding_differences": 0,
+      "sample": "PHerc0211",
+      "second": 59,
+      "segment": "20261028201525",
+      "shared_cells": 0,
+      "status": "ok",
+      "unchanged": 25664,
+      "xyz_sha256": "8d615560147e0da22e349d12ecd655b3c5e81266f96bdef8d34019f826043df6"
+    },
+    "join-11-12-nearest": {
+      "inputs": [
+        "11-nearest",
+        "12-nearest"
+      ],
+      "refused": [
+        "11-nearest",
+        "12-nearest"
+      ],
+      "sample": "PHerc0211",
+      "segment": "20261028201525",
+      "status": "unavailable"
+    },
+    "join-13-14-locator": {
+      "affected_cells": 162,
+      "changed": 127,
+      "common_changed": 0,
+      "conflicting": 0,
+      "first": 59,
+      "holes": 154509,
+      "inputs": [
+        "13-locator",
+        "14-locator"
+      ],
+      "pre_rounding_differences": 0,
+      "sample": "PHerc0814",
+      "second": 68,
+      "segment": "20250925161630",
+      "shared_cells": 0,
+      "status": "ok",
+      "unchanged": 244973,
+      "xyz_sha256": "f1f9646c250350e3bd52c3b23bf88840a3221e2e734fd2513892cf4152f8f0e5"
+    },
+    "join-13-14-nearest": {
+      "inputs": [
+        "13-nearest",
+        "14-nearest"
+      ],
+      "refused": [
+        "13-nearest",
+        "14-nearest"
+      ],
+      "sample": "PHerc0814",
+      "segment": "20250925161630",
+      "status": "unavailable"
+    },
+    "join-15-16-locator": {
+      "affected_cells": 162,
+      "changed": 127,
+      "common_changed": 0,
+      "conflicting": 0,
+      "first": 68,
+      "holes": 164098,
+      "inputs": [
+        "15-locator",
+        "16-locator"
+      ],
+      "pre_rounding_differences": 0,
+      "sample": "PHerc0814",
+      "second": 59,
+      "segment": "20250925182632",
+      "shared_cells": 0,
+      "status": "ok",
+      "unchanged": 258949,
+      "xyz_sha256": "652d1a7f02c28529165e1930ac9bbd2c90d6531f27755ede36dab14ae4d5f5f6"
+    },
+    "join-15-16-nearest": {
+      "inputs": [
+        "15-nearest",
+        "16-nearest"
+      ],
+      "refused": [
+        "15-nearest",
+        "16-nearest"
+      ],
+      "sample": "PHerc0814",
+      "segment": "20250925182632",
+      "status": "unavailable"
+    },
+    "join-17-18-locator": {
+      "affected_cells": 135,
+      "changed": 103,
+      "common_changed": 0,
+      "conflicting": 0,
+      "first": 59,
+      "holes": 13061,
+      "inputs": [
+        "17-locator",
+        "18-locator"
+      ],
+      "pre_rounding_differences": 0,
+      "sample": "PHerc1447",
+      "second": 44,
+      "segment": "20250502180748",
+      "shared_cells": 0,
+      "status": "ok",
+      "unchanged": 22969,
+      "xyz_sha256": "276a20deaf425436536d50728251088c98670bc97c11104e4f28ce3435e6c20a"
+    },
+    "join-17-18-nearest": {
+      "inputs": [
+        "17-nearest",
+        "18-nearest"
+      ],
+      "refused": [
+        "17-nearest"
+      ],
+      "sample": "PHerc1447",
+      "segment": "20250502180748",
+      "status": "unavailable"
+    },
+    "join-19-20-locator": {
+      "affected_cells": 172,
+      "changed": 136,
+      "common_changed": 0,
+      "conflicting": 0,
+      "first": 77,
+      "holes": 11983,
+      "inputs": [
+        "19-locator",
+        "20-locator"
+      ],
+      "pre_rounding_differences": 0,
+      "sample": "PHerc1447",
+      "second": 59,
+      "segment": "20250502182142",
+      "shared_cells": 0,
+      "status": "ok",
+      "unchanged": 23928,
+      "xyz_sha256": "44cff0278ca29e7b27891e207e9b15cd294fe751fb252528517c239ae697e990"
+    },
+    "join-19-20-nearest": {
+      "inputs": [
+        "19-nearest",
+        "20-nearest"
+      ],
+      "refused": [
+        "19-nearest",
+        "20-nearest"
+      ],
+      "sample": "PHerc1447",
+      "segment": "20250502182142",
+      "status": "unavailable"
+    }
+  },
+  "overlap_exploratory": {
+    "overlap-01": {
+      "affected_cells": 102,
+      "changed": 82,
+      "common_changed": 61,
+      "conflicting": 0,
+      "first": 77,
+      "holes": 3962,
+      "inputs": [
+        "01-nearest",
+        "01-locator"
+      ],
+      "pre_rounding_differences": 26,
+      "sample": "PHerc0009B",
+      "second": 66,
+      "segment": "20250510172639",
+      "shared_cells": 78,
+      "status": "ok",
+      "unchanged": 52603,
+      "xyz_sha256": "9617836ea48471b7a74a417c7b167bf308e32946281cf2aec48577520e5066d9"
+    },
+    "overlap-02": {
+      "affected_cells": 96,
+      "changed": 77,
+      "common_changed": 68,
+      "conflicting": 0,
+      "first": 77,
+      "holes": 3962,
+      "inputs": [
+        "02-nearest",
+        "02-locator"
+      ],
+      "pre_rounding_differences": 28,
+      "sample": "PHerc0009B",
+      "second": 68,
+      "segment": "20250510172639",
+      "shared_cells": 86,
+      "status": "ok",
+      "unchanged": 52608,
+      "xyz_sha256": "f0ee34cfffb2737e63bb7bbf1fb889c56cefbdbe57a1e40d8c3e6e3989e5d48e"
+    },
+    "overlap-03": {
+      "affected_cells": 106,
+      "changed": 86,
+      "common_changed": 72,
+      "conflicting": 0,
+      "first": 81,
+      "holes": 2597,
+      "inputs": [
+        "03-nearest",
+        "03-locator"
+      ],
+      "pre_rounding_differences": 13,
+      "sample": "PHerc0009B",
+      "second": 77,
+      "segment": "20250510172804",
+      "shared_cells": 90,
+      "status": "ok",
+      "unchanged": 60094,
+      "xyz_sha256": "fa101197d16f0d00bf59cb76ab482e4695822fedd9972248a60c8711e262cf12"
+    },
+    "overlap-04": {
+      "affected_cells": 106,
+      "changed": 86,
+      "common_changed": 72,
+      "conflicting": 0,
+      "first": 81,
+      "holes": 2597,
+      "inputs": [
+        "04-nearest",
+        "04-locator"
+      ],
+      "pre_rounding_differences": 16,
+      "sample": "PHerc0009B",
+      "second": 77,
+      "segment": "20250510172804",
+      "shared_cells": 90,
+      "status": "ok",
+      "unchanged": 60094,
+      "xyz_sha256": "faf2cc2f7990672ae65c4c8eda2b4c6e4dc7499b6639b932f71c1ed438ec252b"
+    },
+    "overlap-05": {
+      "inputs": [
+        "05-nearest",
+        "05-locator"
+      ],
+      "refused": [
+        "05-nearest"
+      ],
+      "sample": "PHerc0139",
+      "segment": "20250108000000",
+      "status": "unavailable"
+    },
+    "overlap-06": {
+      "inputs": [
+        "06-nearest",
+        "06-locator"
+      ],
+      "refused": [
+        "06-nearest"
+      ],
+      "sample": "PHerc0139",
+      "segment": "20250108000000",
+      "status": "unavailable"
+    },
+    "overlap-07": {
+      "affected_cells": 106,
+      "changed": 86,
+      "common_changed": 72,
+      "conflicting": 0,
+      "first": 81,
+      "holes": 17436,
+      "inputs": [
+        "07-nearest",
+        "07-locator"
+      ],
+      "pre_rounding_differences": 13,
+      "sample": "PHerc0139",
+      "second": 77,
+      "segment": "20250108000001",
+      "shared_cells": 90,
+      "status": "ok",
+      "unchanged": 128786,
+      "xyz_sha256": "b12e5136abc510f309c86850945ffb58fa2c4352d9edfea42b368cef0b26fc22"
+    },
+    "overlap-08": {
+      "inputs": [
+        "08-nearest",
+        "08-locator"
+      ],
+      "refused": [
+        "08-nearest"
+      ],
+      "sample": "PHerc0139",
+      "segment": "20250108000001",
+      "status": "unavailable"
+    },
+    "overlap-09": {
+      "inputs": [
+        "09-nearest",
+        "09-locator"
+      ],
+      "refused": [
+        "09-nearest"
+      ],
+      "sample": "PHerc0211",
+      "segment": "20261028201525",
+      "status": "unavailable"
+    },
+    "overlap-10": {
+      "inputs": [
+        "10-nearest",
+        "10-locator"
+      ],
+      "refused": [
+        "10-nearest"
+      ],
+      "sample": "PHerc0211",
+      "segment": "20261028201525",
+      "status": "unavailable"
+    },
+    "overlap-11": {
+      "inputs": [
+        "11-nearest",
+        "11-locator"
+      ],
+      "refused": [
+        "11-nearest"
+      ],
+      "sample": "PHerc0211",
+      "segment": "20261028201525",
+      "status": "unavailable"
+    },
+    "overlap-12": {
+      "inputs": [
+        "12-nearest",
+        "12-locator"
+      ],
+      "refused": [
+        "12-nearest"
+      ],
+      "sample": "PHerc0211",
+      "segment": "20261028201525",
+      "status": "unavailable"
+    },
+    "overlap-13": {
+      "inputs": [
+        "13-nearest",
+        "13-locator"
+      ],
+      "refused": [
+        "13-nearest"
+      ],
+      "sample": "PHerc0814",
+      "segment": "20250925161630",
+      "status": "unavailable"
+    },
+    "overlap-14": {
+      "inputs": [
+        "14-nearest",
+        "14-locator"
+      ],
+      "refused": [
+        "14-nearest"
+      ],
+      "sample": "PHerc0814",
+      "segment": "20250925161630",
+      "status": "unavailable"
+    },
+    "overlap-15": {
+      "inputs": [
+        "15-nearest",
+        "15-locator"
+      ],
+      "refused": [
+        "15-nearest"
+      ],
+      "sample": "PHerc0814",
+      "segment": "20250925182632",
+      "status": "unavailable"
+    },
+    "overlap-16": {
+      "inputs": [
+        "16-nearest",
+        "16-locator"
+      ],
+      "refused": [
+        "16-nearest"
+      ],
+      "sample": "PHerc0814",
+      "segment": "20250925182632",
+      "status": "unavailable"
+    },
+    "overlap-17": {
+      "inputs": [
+        "17-nearest",
+        "17-locator"
+      ],
+      "refused": [
+        "17-nearest"
+      ],
+      "sample": "PHerc1447",
+      "segment": "20250502180748",
+      "status": "unavailable"
+    },
+    "overlap-18": {
+      "affected_cells": 76,
+      "changed": 59,
+      "common_changed": 44,
+      "conflicting": 0,
+      "first": 59,
+      "holes": 13061,
+      "inputs": [
+        "18-nearest",
+        "18-locator"
+      ],
+      "pre_rounding_differences": 15,
+      "sample": "PHerc1447",
+      "second": 44,
+      "segment": "20250502180748",
+      "shared_cells": 59,
+      "status": "ok",
+      "unchanged": 23013,
+      "xyz_sha256": "00e7ef01a0694de80fc28fa50d761a80a15c4357d79b2387979b9d1eea787928"
+    },
+    "overlap-19": {
+      "inputs": [
+        "19-nearest",
+        "19-locator"
+      ],
+      "refused": [
+        "19-nearest"
+      ],
+      "sample": "PHerc1447",
+      "segment": "20250502182142",
+      "status": "unavailable"
+    },
+    "overlap-20": {
+      "inputs": [
+        "20-nearest",
+        "20-locator"
+      ],
+      "refused": [
+        "20-nearest"
+      ],
+      "sample": "PHerc1447",
+      "segment": "20250502182142",
+      "status": "unavailable"
+    }
+  },
+  "totals": {
+    "locator": {
+      "affected_cells": 1681,
+      "available": 10,
+      "changed": 1325,
+      "first": 678,
+      "holes": 393773,
+      "second": 647,
+      "unchanged": 960498
+    },
+    "nearest": {
+      "affected_cells": 392,
+      "available": 2,
+      "changed": 316,
+      "first": 158,
+      "holes": 6559,
+      "second": 158,
+      "unchanged": 112549
+    }
+  }
+}

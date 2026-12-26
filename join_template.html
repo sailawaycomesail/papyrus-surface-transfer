@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Review two VC3D surface edits</title>
+<style>
+:root{--ink:#172c2d;--dim:#465e5d;--paper:#f4f3ed;--green:#075e58;--line:#cad4ce;--mint:#d3f0e5;--rust:#953d23;--orange:#f5b15a;font-family:system-ui,sans-serif;color:var(--ink);background:var(--paper);font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}body{margin:0}main{max-width:1256px;margin:auto;padding:24px 32px 28px}header,.line,.tools,.space,.stats,.controls,.head,.cap,.family,.pick{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,.space,.head,.cap,.tools{justify-content:space-between}
+.overline,.eyebrow{font-size:11px;font-weight:760;letter-spacing:.15em;text-transform:uppercase;color:var(--green)}
+.overline{display:flex;align-items:center;gap:9px}.overline svg{width:31px;height:24px}h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(32px,4.4vw,51px);line-height:1.05;letter-spacing:-.042em;margin:7px 0 9px;font-weight:500}
+p{margin:0;color:var(--dim);font-size:14px;line-height:1.55}
+button,select,input{font:inherit;color:inherit}button,select,label{cursor:pointer}button,select{border:1px solid #aabcb7;background:#fffefa;min-height:38px;border-radius:7px;padding:7px 13px;font-weight:620;font-size:14px}button:hover,select:hover{border-color:var(--green);color:#07534b}select{max-width:100%}.line{gap:6px}.switch{display:flex;gap:2px;background:#dfe5df;border-radius:8px;padding:3px;flex-wrap:wrap}.switch button{border:0;min-height:33px;background:none;color:#394f4e;font-size:13px;padding:6px 13px;border-radius:6px}.switch button[aria-pressed=true]{background:var(--green);color:white}.switch button:hover{background:#c4d7cf}.switch button:focus-visible, :focus-visible{outline:3px solid #c76432;outline-offset:2px}
+header{margin-bottom:18px}.family{align-items:flex-start;flex-direction:column;gap:7px}.line select{min-width:210px}.arrow{padding:5px 11px;font-size:19px}
+.tools{padding:12px 0;border-top:1px solid var(--line)}.controls label{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:550}.controls{gap:16px}input{accent-color:var(--green);margin:0;width:17px;height:17px}.stats{background:#143f3e;color:white;border-radius:11px;padding:15px 20px;gap:26px;flex-wrap:nowrap;margin-bottom:16px}.stat{min-width:88px}.stat strong{font-size:27px;line-height:1.05;letter-spacing:-.03em;display:block;font-weight:580}.stat small{font-size:12px;color:#c4e3dc;display:block;margin-top:5px}.stats p{flex:1;color:#e7f3ef;font-size:14px;padding-left:23px;border-left:1px solid #618884;line-height:1.45}
+#cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{background:#fffefa;border:1px solid var(--line);border-radius:12px;min-width:0;overflow:hidden}.head{padding:15px 17px 12px;gap:8px}.chip{font-weight:700;color:#0d5c48;border-radius:5px;padding:5px 9px;background:var(--mint);font-size:12px}.chip.bad{background:#ffe3ce;color:#843613}.name{font-weight:680;font-size:20px;letter-spacing:-.025em}.subtitle{color:var(--dim);font-size:13px;margin-top:4px}
+.dark{color:#fff;background:#152124;padding:10px 13px 14px}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.pair canvas{display:block;width:100%;aspect-ratio:1;background:#091114;border-radius:3px;touch-action:manipulation}canvas.flat{cursor:crosshair}.cap{font-size:11px;color:#d6e4e2;padding-bottom:7px;letter-spacing:.018em;line-height:1.2;gap:4px}.cap strong{font-size:12px;color:white;font-weight:570}.pair div{min-width:0}
+.detail{padding:11px 16px 13px}.detail b{font-size:15px}.measure{font-size:15px;font-weight:700;color:#075e58}.detail p{font-size:12.5px;margin-top:4px;overflow-wrap:anywhere}.num{font-family:ui-monospace,monospace;font-size:12px;color:var(--dim)}.key{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:15px 0 13px;font-size:13px;color:#344e4e;border-bottom:1px solid var(--line)}.key span{display:flex;gap:6px;align-items:center}.key i{display:inline-block;width:12px;height:12px}.cross{border:3px solid #ae6802;border-radius:50%}.missing{display:inline-block;font-weight:bold;font-size:18px;color:var(--rust)}#outside[hidden]{display:none}.cut{border-top:3px solid #058d98;transform:translateY(5px)}.dots{background:#19806c;border-radius:50%}.extra{margin-top:12px}details{font-size:14px;color:var(--dim)}summary{font-weight:620;cursor:pointer;color:#224b48}details p{margin:9px 0;max-width:96ch}footer{margin-top:18px;color:var(--dim);font-size:12px;line-height:1.55}.digest{overflow-wrap:anywhere}#switcher[hidden],.family[hidden],#dotsInfo[hidden]{display:none}
+@media(max-width:930px){main{padding:20px}.head{padding:12px}.stats{gap:15px;padding:13px 16px}.stats p{padding-left:13px;font-size:13px}.cap{min-height:32px}.controls{gap:9px}.pair{gap:8px}.dark{padding:9px}.key{gap:10px}}
+@media(max-width:760px){#cards{grid-template-columns:1fr}.stats{flex-wrap:wrap}.stats p{flex:0 0 100%;border:0;padding:0}.cap{min-height:0}.controls{gap:14px}.pick{gap:7px}.head{padding:13px}.stat strong{font-size:24px}header{margin-bottom:12px}.family{gap:4px}.tools{gap:9px}.stats .stat{min-width:70px}.switch button{padding:8px 12px}.arrow,select{min-height:42px}.line select{min-width:0;flex:1}.line{flex-wrap:nowrap;width:100%}.family{width:100%}.key{font-size:12px}.detail{padding:12px}.controls label{min-height:28px}}
+@media(max-width:480px){main{padding:15px 12px}h1{font-size:35px}.name{font-size:18px}.stats{gap:13px;justify-content:space-between;padding:12px}.stats p{font-size:13px}.stat small{font-size:11px}.pair{gap:7px}.cap{flex-direction:column;align-items:start;gap:3px}.cap strong{font-size:12px}.dark{padding:8px}.controls{gap:11px}.switch button{font-size:12px;padding:9px}.card .head{align-items:flex-start}.detail b,.measure{font-size:14px}.chip{font-size:11px}.key{gap:10px}.subtitle{font-size:12px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div>
+<div class="overline"><svg viewBox="0 0 32 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><path d="M2 9 Q11 -3 20 5 T30 6 M2 15 Q11 3 20 11 T30 12 M2 21 Q11 9 20 17 T30 18"/></g></svg>Papyrus surface transfer</div>
+<h1 id="title">Two edits, one surface</h1>
+<p id="subtitle"></p>
+</div>
+<div class="family" id="chooser">
+<label class="eyebrow" for="select">Scroll and controls</label>
+<div class="line"><button class="arrow" id="previous" aria-label="Previous example">←</button><select id="select"></select><button class="arrow" id="next" aria-label="Next example">→</button></div>
+</div>
+</header>
+<div class="tools">
+<div class="switch" id="switcher"><button id="visits" aria-pressed="true">Join two edits</button><button id="compare" aria-pressed="false">Compare placements</button></div>
+<div class="controls">
+<div class="switch" aria-label="Surface sampled in the CT"><button id="original" aria-pressed="true">Original</button><button id="saved" aria-pressed="false">Saved</button></div>
+<label><input type="checkbox" checked id="showCut">XY trace</label>
+<label><input type="checkbox" id="motion">Movement</label>
+<label id="disputes" style="display:none"><input type="checkbox" id="disagree" checked>Conflicts</label>
+</div>
+</div>
+<section class="stats" id="stats" aria-live="polite"></section>
+<div id="cards"></div>
+<div class="key">
+<span><i class="cross"></i>Selected control</span><span><i class="cut"></i>XY intersection</span><span id="outside" hidden><b class="missing">×</b>Missing neighbor</span><span id="dotsInfo"><i class="dots"></i>Circle size shows motion</span><span>Tap a surface or use the arrow keys on it to inspect a control.</span>
+</div>
+<details class="extra"><summary>What the images and checks mean</summary>
+<p>Each left image samples the same CT along a surface before or after the local save. Contrast stays fixed before and after. The two placements at each target share the 1st and 99th percentiles of the pooled original surface samples. Distinct study targets have separate windows. A local two-edit review pools its two inputs. Surface pixels follow grid coordinates with 24 intervals per cell. Each right image is an axial section through the nearest integer Z of the original peak, using a separate window pooled across the same two slices. The slice stays fixed as you inspect controls. The ring on the slice shows projected X and Y, even when the selected point lies away from the slice. Gray padding lies outside the sampled image.</p>
+<p>The cyan lines come from intersecting the surface triangles with that fixed plane. Disconnected intersections are possible. The displacement rings on the surface show recorded distances in voxel units. Their radius is proportional to the square root of movement relative to the larger peak in the two views, with a minimum visible size. In the placement comparison, the border around the surface is a schematic of the first ring of neighbors. Red crosses mark missing controls. The unscaled outer margin contains no CT. The arrays are local saves. Combining the changes rounds to the full grid’s float32 coordinates. A saved field can still fail return. These checks do not establish sheet identity, improved alignment or a new reading.</p>
+<p id="scope"></p><p id="hash" class="digest num"></p>
+</details>
+<footer>Vesuvius Challenge and segmentation contributors · CC BY-NC 4.0 scan derivatives · Source and changes in DATA.md<br>OpenAI Codex agents created this offline viewer and ran the automated checks. No independent human validation is claimed.</footer>
+</main>
+<script>
+"use strict";
+const data=/*DATA*/null;
+const $=id=>document.getElementById(id);
+const fmt=n=>n.toLocaleString('en-US'), num=n=>String(n).padStart(2,"0"), fixed=(x,n=3)=>x.toFixed(n);
+let compare=false,index=data.experiment?4:0,visible=[],mode='original',maxMove=0,epoch=0;
+const imgCache=new Map();
+function load(key,kind){
+ const cacheKey=key+'/'+kind;
+ if(!imgCache.has(cacheKey)){
+  const i=new Image(); i.src="data:image/png;base64,"+(kind==='xy'?data.views[key].xy.png:data.views[key][kind]);
+  imgCache.set(cacheKey,i.decode().then(()=>i));
+ }
+ return imgCache.get(cacheKey);
+}
+function entry(){
+ if(!compare) return data.sets[index];
+ return {ids:[num(index+1)+'-nearest',num(index+1)+'-locator']};
+}
+function buttons(id,on){$(id).setAttribute('aria-pressed',String(on))}
+function refresh(){
+ const rows=compare?Object.keys(data.views).length/2:data.sets.length;
+ $('select').replaceChildren();
+ for(let n=0;n<rows;n++){
+  const keys=compare?[num(n+1)+'-locator']:data.sets[n].ids;
+  const f=data.views[keys[0]], label=compare?'Pair '+num(n+1):'Edits '+num(2*n+1)+' + '+num(2*n+2);
+  $('select').add(new Option(f.sample+'  ·  '+label,n));
+ }
+ $('select').value=index;
+}
+function toggle(which){
+ if(compare===which)return;
+ index=which?2*index:Math.floor(index/2);compare=which;refresh();show();
+}
+function stats(values,explain){
+ $('stats').replaceChildren();
+ for(const [amount,label] of values){
+  const box=document.createElement('div');box.className='stat';
+  const x=document.createElement('strong'),s=document.createElement('small');x.textContent=amount;s.textContent=label;box.append(x,s);$('stats').append(box);
+ }
+ const p=document.createElement('p');p.textContent=explain;$('stats').append(p);
+}
+function show(){
+ const set=entry(),[a,b]=set.ids.map(k=>data.views[k]);
+ $('outside').hidden=!compare;buttons('visits',!compare);buttons('compare',compare);
+ $('title').textContent=compare?'Same point, different crops':'Two edits, one surface';
+ $('subtitle').textContent=a.sample+'  ·  '+a.surface+'  ·  '+a.pitch.toFixed(3)+' µm/voxel';
+ $('hash').textContent=set.digest?'Combined XYZ SHA-256  '+set.digest:'';
+ $('cards').replaceChildren();
+ $('disputes').style.display=set.status==='conflict'?'flex':'none';
+ if(set.status==='conflict')$('title').textContent='Two saves disagree';
+ if(set.status==='unsafe')$('title').textContent='Combined geometry refused';
+ if(compare){
+  const results=[a,b].map(f=>f.status==='Returned');
+  const movement=f=>f.delta[f.selected[0]*f.side+f.selected[1]];
+  const diff=Math.hypot(...movement(a).map((x,i)=>x-movement(b)[i]));
+  const p=a.selected.map((x,i)=>x+a.start[i]);
+  const text=results.every(Boolean)?'Both placements passed the edge checks. Compare the number and location of the controls each brush moved.':'The nearest crop lacks '+a.missing.length+' neighboring control'+(a.missing.length===1?'':'s')+'. Both saves succeeded. Only the locator edit could be returned to the full grid.';
+  stats([['('+p.join(', ')+')','Target row, column'],[fixed(diff,6),'Target vector gap · voxels']],text);
+  $('scope').textContent='These stress cases intentionally use different crop centers around the same control. The vector gap measures the difference between the two local displacements. Both panels show the test saves, including any refused edit. The return check used explicit permission to move boundary points.';
+ }else{
+  if(set.status==='ok'){
+   stats([[fmt(set.changed),'Controls changed'],[fmt(set.cells),'Cells checked'],[fmt(set.conflicts.length),'Conflicts']],data.experiment?'Using just the second grid would leave out '+a.changed+' changes from the first. Combining the grids in either order keeps both edits.':'The two saves can be combined. Check the surface and its neighbors before using a returned grid.');
+  }else{
+   if(set.status==='conflict')stats([[fmt(set.conflicts.length),'Conflicting controls']],'The individual edits passed. Red crosses mark different proposed XYZ positions. No combined grid was written.');
+   else stats([[fmt(set.unsafe.length),'Unsafe cells']],'No grid written. Review the separate saves and the report from field_join.py.');
+  }
+  $('scope').textContent='Each local project started from the original surface. The check compares exact returned positions at shared addresses. If all proposals agree, it checks every affected cell together. The viewer never writes a new surface.';
+  if(set.conflicts.length||set.unsafe.length)$('scope').textContent+=' Affected parent addresses (row, column) '+JSON.stringify(set.conflicts.concat(set.unsafe));
+ }
+ maxMove=Math.max(...[a,b].flatMap(f=>f.delta.map(d=>Math.hypot(...d))));
+ visible=set.ids.map((id,i)=>makePanel(id,i));
+ paint();
+}
+function makePanel(id,k){
+ const f=data.views[id],box=document.createElement('section');box.className='card';
+ const name=compare?(k?'Locator':'Nearest crop'):'Edit '+(k?'B':'A');
+ const p=f.selected.map((x,i)=>x+f.start[i]);
+ box.innerHTML='<div class="head"><div><div class="name"></div><div class="subtitle"></div></div><span class="chip"></span></div><div class="dark"><div class="pair"><div><div class="cap"><strong class="caption"></strong><span class="size"></span></div><canvas class="flat" width="680" height="680" tabindex="0"></canvas></div><div><div class="cap"><strong>XY section</strong><span class="slice"></span></div><canvas class="xy" width="680" height="680" role="img"></canvas></div></div></div><div class="detail"><div class="space"><b></b><span class="measure"></span></div><p class="xyz num"></p><p class="moves"></p></div>';
+ const sel=s=>box.querySelector(s);
+ sel('.name').textContent=name+'  ·  ('+p.join(', ')+')';
+ sel('.subtitle').textContent=f.changed+' controls moved   ·   '+f.rim+' on the edge';
+ sel('.chip').textContent=f.status==='Returned'?'Return passed':'Return refused';sel('.chip').classList.toggle('bad',f.status!=='Returned');
+ sel('.size').textContent=f.side+' × '+f.side+' controls';sel('.slice').textContent='Z '+fmt(f.z);
+ const flat=sel('.flat'),xy=sel('.xy');
+ flat.setAttribute('aria-label',name+' surface. Select a control with the arrow keys. Home resets to the peak.');xy.setAttribute('aria-label',name+' projected onto axial CT, Z '+f.z);
+ $('cards').append(box);
+ const panel={f,id,sel,flat,xy,rc:[...f.selected]};
+ function pick(r,c){
+  panel.off=false;panel.rc=[r,c].map(x=>Math.min(f.side-1,Math.max(0,x)));
+  if(compare){
+   const other=visible[1-k],mapped=panel.rc.map((x,i)=>x+f.start[i]-other.f.start[i]);
+   other.off=!mapped.every(x=>x>=0&&x<other.f.side);
+   if(!other.off)other.rc=mapped;
+  }
+  paint();
+ }
+ flat.addEventListener('click',e=>{
+  const rect=flat.getBoundingClientRect();
+  const coord=t=>Math.round((t*flat.width-panel.margin)/panel.drawSize*(f.side-1));
+  pick(coord((e.clientY-rect.top)/rect.height),coord((e.clientX-rect.left)/rect.width));
+ });
+ flat.addEventListener('keydown',e=>{
+  const d={ArrowLeft:[0,-1],ArrowRight:[0,1],ArrowUp:[-1,0],ArrowDown:[1,0]}[e.key];
+  if(e.key==='Home'){e.preventDefault();pick(...f.selected)}
+  if(d){e.preventDefault();pick(panel.rc[0]+d[0],panel.rc[1]+d[1])}
+ });
+ return panel;
+}
+function draw(p,im,cut){
+ const {f,sel,flat,xy,rc}=p, i=rc[0]*f.side+rc[1],delta=f.delta[i],length=Math.hypot(...delta);
+ const local=f.base_xyz[i].map((v,j)=>v-f.origin[j]+(mode==='saved'?delta[j]:0));
+ const dist=local[2]+f.origin[2]-f.z;
+ sel('.caption').textContent=mode==='saved'?'Saved surface':'Original surface';
+ sel('b').textContent='Control  '+rc.map((x,j)=>x+f.start[j]).join(', ');
+ sel('.measure').textContent=fixed(length,5)+' vox  ·  '+fixed(length*f.pitch,3)+' µm';
+ sel('.xyz').textContent='Δ XYZ  '+delta.map(x=>fixed(x,5)).join('   ');
+ sel('.moves').textContent='Point Z minus slice Z  '+fixed(dist,2)+' vox  ·  Mean absolute CT change  '+fixed(f.abs_mean,2);
+ for(const [canvas,img,axial] of [[flat,im,false],[xy,cut,true]]){
+  if(p.off){
+   sel('b').textContent='Outside this crop';sel('.measure').textContent='';
+   sel('.xyz').textContent='No corresponding control in this field.';
+   sel('.moves').textContent='Tap a shared position to link the two views again.';
+  }
+  const ctx=canvas.getContext('2d'),size=canvas.width,pad=(!axial&&compare)?36:0,scale=(size-2*pad)/Math.max(img.width,img.height);
+  const left=(size-img.width*scale)/2,top=(size-img.height*scale)/2;
+  ctx.fillStyle='#303b3e';ctx.fillRect(0,0,size,size);ctx.drawImage(img,left,top,img.width*scale,img.height*scale);
+  const sx=x=>left+(x+.5)*scale, sy=y=>top+(y+.5)*scale;
+  if(!axial){p.margin=sx(0);p.drawSize=scale*(img.width-1)}
+  if(!axial&&compare){
+   const outer=(t)=>t<0?pad/2:t>=f.side?size-pad/2:sx(t*24);
+   for(let y=-1;y<=f.side;y++)for(let x=-1;x<=f.side;x++){
+    if(x>=0&&x<f.side&&y>=0&&y<f.side) continue;
+    const u=outer(x),v=outer(y);
+    if(f.missing.some(([r,c])=>r===y&&c===x)){
+     ctx.lineWidth=6;ctx.strokeStyle='#ff9672';ctx.beginPath();
+     ctx.moveTo(u-8,v-8);ctx.lineTo(u+8,v+8);ctx.moveTo(u+8,v-8);ctx.lineTo(u-8,v+8);ctx.stroke();
+    }else{ctx.fillStyle='#9fb5b2';ctx.beginPath();ctx.arc(u,v,4,0,Math.PI*2);ctx.fill()}
+   }
+  }
+  function ring(x,y,r,color,w){
+   ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.strokeStyle='#071916';ctx.lineWidth=w+4;ctx.stroke();ctx.lineWidth=w;ctx.strokeStyle=color;ctx.stroke();
+  }
+  if($('motion').checked&&!axial){
+   for(let j=0;j<f.delta.length;j++){
+    const move=Math.hypot(...f.delta[j]);
+    if(move>0)ring(sx(j%f.side*24),sy(Math.floor(j/f.side)*24),Math.max(4,0.28*size/(f.side-1)*Math.sqrt(move/maxMove)),'#8bffce',3);
+   }
+  }
+  if($('showCut').checked){
+   ctx.beginPath();
+   for(const [a,b] of f[mode==='original'?'before':'after']){
+    const idx=axial?2:0,mul=axial?1:24;
+    ctx.moveTo(sx(a[idx]*mul),sy(a[idx+1]*mul));ctx.lineTo(sx(b[idx]*mul),sy(b[idx+1]*mul));
+   }
+   ctx.lineCap='round';ctx.strokeStyle='rgba(0,30,34,.85)';ctx.lineWidth=8;ctx.stroke();ctx.strokeStyle='#64eff0';ctx.lineWidth=4;ctx.stroke();
+  }
+  const x=sx(axial?local[0]:rc[1]*24),y=sy(axial?local[1]:rc[0]*24);
+  if(!axial&&!compare&&$('disagree').checked){
+   for(const [ii,jj] of entry().conflicts){
+    const u=sx((jj-f.start[1])*24),v=sy((ii-f.start[0])*24);
+    ctx.beginPath();ctx.moveTo(u-9,v-9);ctx.lineTo(u+9,v+9);ctx.moveTo(u+9,v-9);ctx.lineTo(u-9,v+9);
+    ctx.lineWidth=10;ctx.strokeStyle='#402623';ctx.stroke();ctx.lineWidth=5;ctx.strokeStyle='#ff9d7f';ctx.stroke();
+   }
+  }
+  if(p.off)continue;
+  ring(x,y,16,'#ffc350',5);ctx.beginPath();ctx.arc(x,y,4,0,Math.PI*2);ctx.fillStyle='#ffc350';ctx.fill();
+ }
+}
+function paint(){
+ const current=++epoch;
+ buttons('original',mode==='original');buttons('saved',mode==='saved');
+ $('dotsInfo').hidden=!$('motion').checked;
+ window.ready=Promise.all(visible.map(async p=>{
+  const [im,cut]=await Promise.all([load(p.id,mode),load(p.id,'xy')]);
+  if(current===epoch)draw(p,im,cut);
+ }));
+}
+$('chooser').hidden=$('switcher').hidden=!data.experiment;
+$('visits').onclick=()=>toggle(false);$('compare').onclick=()=>toggle(true);
+$('select').onchange=()=>{index=Number($('select').value);show()};
+function move(d){index=(index+d+$('select').length)%$('select').length;$('select').value=index;show()}
+$('next').onclick=()=>move(1);$('previous').onclick=()=>move(-1);
+for(const k of ['original','saved'])$(k).onclick=()=>{mode=k;paint()};
+for(const k of ['showCut','motion','disagree'])$(k).onchange=paint;
+refresh();show();
+</script>
+</body>
+</html>
