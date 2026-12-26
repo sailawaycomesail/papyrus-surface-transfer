@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Recovering CT at the crop edge · PHerc0343P</title>
+<style>
+:root{--ivory:#f8f7ef;--white:#fffffc;--ink:#102e30;--soft:#445f61;--teal:#006960;--pale:#e4efe7;--rust:#ad371d;--warm:#f9e9d9;--gold:#ffc34c;--rule:#cad9d2;--mono:ui-monospace,"SFMono-Regular","Liberation Mono",Consolas,monospace}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body,h1,h2,h3,p,figure{margin:0}
+body{background:var(--ivory);font:16px/1.46 system-ui,-apple-system,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums;-webkit-text-size-adjust:100%}
+main{max-width:1190px;padding:0 32px;margin:auto}
+button,select{color:var(--ink);background:var(--white);border:1px solid #b8cbc2;border-radius:6px;min-height:37px;min-width:0;font:inherit;font-size:14px;font-weight:590;padding:6px 10px;cursor:pointer}
+button:hover,select:hover{border-color:var(--teal)}
+button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+button:disabled{color:#627574;opacity:.7;cursor:default;border-color:transparent;background:#e4e9e4}
+:focus-visible{outline:3px solid #e98f19;outline-offset:2px}
+a{color:var(--teal);text-underline-offset:3px}
+h1,h2{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.037em;font-weight:500;line-height:1.1}
+h1{font-size:clamp(34px,4.45vw,55px);margin:21px 0 8px}
+h2{font-size:clamp(28px,3vw,37px)}
+h3{font-size:17px;line-height:1.23;font-weight:680}
+.flex,.brand,.visits,.modes,.moves,.parameters,.legend,.tools,.measurement,.overviewLine,.minibar{display:flex;align-items:center;gap:10px}
+.flex,.measurement,.overviewLine,.minibar{justify-content:space-between}
+.mono,.caps{font-family:var(--mono)}
+.caps{font-weight:650;font-size:12px;letter-spacing:.055em;text-transform:uppercase;color:var(--teal)}
+.brand{gap:9px}
+.brand svg{width:35px}
+header .flex{border-bottom:1px solid var(--rule);padding:17px 0 13px}
+.jump{font-weight:610;font-size:14px;text-decoration:none;padding:7px 11px;border:1px solid #9cb9ae;border-radius:6px}
+.jump:hover{background:var(--pale)}
+header p{color:var(--soft);font-size:17px;max-width:950px}
+#loader{background:var(--pale);padding:15px 18px;border-radius:7px;margin-top:18px}
+#loader.error{background:#f8e8da;color:var(--rust)}
+#work{scroll-margin-top:12px;margin-top:20px}
+#work[aria-busy=true] .grid{opacity:.55;pointer-events:none}
+#featured{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:0 0 17px}
+#featured h3{font-size:15px;font-weight:590}
+#featured .modes button{font-size:14px;min-height:34px;padding:5px 10px}
+#featured .modes button[aria-pressed=true]{background:var(--teal);border-color:var(--teal)}
+#control{display:grid;grid-template-columns:minmax(330px,.91fr) minmax(385px,1.09fr);gap:23px;align-items:start;margin-bottom:14px}
+.visits,.modes{gap:5px}
+.visits select{font-size:15px;font-weight:610;flex:1;width:100%;height:41px}
+.visits button{font-size:20px;line-height:1.1;min-width:38px;height:41px}
+.params{margin-bottom:6px}
+#depths{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}
+#depths button{padding:6px 3px;height:41px;font-size:15px;position:relative}
+#depths .gap:after{content:"";display:block;position:absolute;right:5px;top:5px;width:6px;height:6px;background:#c95023;border-radius:50%}
+#depths .gap[aria-pressed=true]:after{background:var(--gold)}
+.grid{display:grid;grid-template-columns:minmax(300px,.80fr) minmax(500px,1.20fr);gap:16px;align-items:stretch}
+.panel{padding:19px;border:1px solid var(--rule);border-radius:12px;min-width:0;background:var(--white)}
+#overview{background:#0d2729;color:#fbfaf1;border-color:#0d2729;display:flex;flex-direction:column;gap:12px}
+#overview select{font-weight:500;font-size:13px;min-height:33px;color:var(--ink);background:var(--white);border-color:var(--white);padding:5px 8px}
+#overview .note,.note{font-size:13px;line-height:1.45}
+#overview .note{color:#c4d5cf}
+#frame,.zoom{position:relative;line-height:0}
+#frame{margin:auto 0}
+canvas{display:block;width:100%;image-rendering:pixelated;cursor:crosshair}
+#locator{position:absolute;left:0;top:0;height:100%;pointer-events:none}
+#shade{margin:0;accent-color:var(--gold);width:15px;height:15px}
+#overLegend{display:flex;align-items:center;gap:8px;font-size:13px;flex-wrap:wrap}
+#overLegend label{display:flex;align-items:center;gap:5px;cursor:pointer}
+.square{border:2px solid var(--gold);height:13px;width:13px;display:inline-block;margin-right:4px}
+.dot{background:#f26a38;width:10px;height:10px;display:inline-block;border-radius:50%;margin-right:5px}
+#overLegend span{display:flex;align-items:center}
+.minibar{gap:6px}
+.minibar .modes{gap:4px}
+.modes button{padding:3px 9px;font-size:13px;min-height:31px}
+#detail{display:flex;flex-direction:column;gap:13px}
+#zooms{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+#zooms figcaption{color:var(--soft);font-weight:630;font-size:15px;margin-bottom:6px}
+.now{display:flex;align-items:baseline;gap:6px;justify-content:space-between;margin-top:4px}
+.now span{font-size:13px;color:var(--soft)}
+.now b{font-size:25px;line-height:1.3;font-weight:650}
+#v0{color:var(--rust)}
+#v1{color:var(--teal)}
+.marker{position:absolute;border:1.8px solid var(--gold);box-shadow:0 0 0 1px #182a29;pointer-events:none;min-width:3px;min-height:3px}
+#position{font:600 14px var(--mono)}
+#state{font-size:13px;font-weight:640;background:var(--pale);color:var(--teal);border-radius:6px;padding:5px 8px}
+#state.out{background:var(--warm);color:var(--rust)}
+#trace{padding-top:11px;border-top:1px solid var(--rule);margin-top:auto}
+#trace h3{font-size:15px}
+.legend{gap:12px;flex-wrap:wrap;font-size:13px;color:var(--soft)}
+.legend span{display:flex;gap:5px;align-items:center}
+.legend i{width:18px;height:0;border-top:3px solid var(--teal)}
+.legend .dash{border-top:2px dashed var(--rust)}
+.legend .ring{height:10px;width:10px;border:1.6px solid var(--ink);border-radius:50%}
+#profile{margin-top:6px;height:116px;image-rendering:auto}
+.moves{gap:6px;flex-wrap:wrap}
+.moves button{font-size:13px;font-weight:600;padding:4px 9px;min-height:33px}
+#peak{color:var(--teal);border-color:#9fbeb5}
+#peak:disabled{color:var(--soft);border-color:transparent}
+#target{color:var(--soft);font-size:13px}
+#why{display:grid;grid-template-columns:minmax(245px,.86fr) minmax(410px,1.4fr);gap:24px;padding:18px 21px;background:#e6eee5;border-radius:10px;margin:15px 0 0}
+#why h3{margin-bottom:6px}
+#why p{font-size:15px}
+#why .left{border-right:1px solid #baccbf;padding-right:19px}
+#why .caps{margin-bottom:7px}
+#why b{font-weight:660}
+#samples{font-size:14px;color:var(--soft);margin-top:12px}
+#results{margin-top:41px;scroll-margin-top:15px}
+#results>p{margin:9px 0 15px;max-width:960px;color:var(--soft)}
+#results .modes{flex-wrap:wrap;margin-bottom:10px}
+#results .modes button{min-height:36px;padding:5px 11px;font-size:14px}
+table{width:100%;border-collapse:collapse;text-align:right;font-size:15px}
+th,td{border-bottom:1px solid var(--rule);padding:10px 8px}
+thead th{font-size:13px;color:var(--soft);font-weight:620;vertical-align:bottom}
+th:nth-child(-n+3),td:nth-child(-n+3){text-align:left}
+tr.active td{background:var(--pale)}
+td button{font-size:14px;font-family:var(--mono);font-weight:500;color:var(--teal);padding:4px 9px;border:1px solid #bad3cb;height:auto;min-height:32px}
+#tableNote{font-size:14px}
+#omissions{margin-top:22px;padding:15px 18px;background:#f6e9d8;border-radius:9px}
+#omissions h3{margin-bottom:7px;color:#6b351c}
+#omissions p{font-size:15px;max-width:980px}
+#missing{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,325px),1fr));gap:6px 16px;margin-top:13px}
+#missing li{padding:8px 0;border-top:1px solid #d8c8b6;list-style:none;font-size:14px}
+#missing li b{font:600 14px var(--mono)}
+#missing li span{display:block;color:#62391d}
+#missing{padding:0;margin-bottom:0}
+#methods{border-top:1px solid var(--rule);padding-top:21px;margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:32px}
+#methods h3{margin-bottom:6px}
+#methods p{font-size:15px;line-height:1.6}
+footer{display:grid;grid-template-columns:1fr 1fr;gap:34px;font-size:13px;color:var(--soft);margin-top:23px;padding:20px 0 34px;border-top:1px solid var(--rule)}
+footer b{color:var(--ink)}
+@media(max-width:960px){
+ main{padding:0 18px}.grid{grid-template-columns:minmax(240px,.75fr) minmax(365px,1.25fr);gap:12px}
+ .panel{padding:14px}#control{gap:12px;grid-template-columns:1fr 1.15fr}.visits select{font-size:14px}
+ #zooms{gap:8px}#zooms figcaption,.now span{font-size:13px}
+ .legend{gap:8px;font-size:12px}.moves button{font-size:12px;padding:4px 7px}
+ #overLegend{font-size:12px}#overview h3{font-size:15px}#overview select{max-width:120px}
+ #position{font-size:13px}#state{font-size:12px}#profile{height:95px}
+ #why{grid-template-columns:1fr 1.3fr;gap:15px}#why p{font-size:14px}
+ th,td{padding:8px 4px;font-size:13px}td button{font-size:12px}
+}
+@media(max-width:765px){
+ #featured{gap:6px;padding:0 0 11px}#featured h3{font-size:13px}
+ #featured .modes{display:grid;grid-template-columns:1fr 1fr 1fr;width:100%}
+ #featured .modes button{padding:3px 3px;min-height:35px;font-size:13px}
+ main{max-width:570px;padding:0 15px}.brand{font-size:11px;gap:6px}.brand svg{width:29px}
+ .jump{font-size:13px;padding:7px 8px}header .flex{padding:13px 0 11px}h1{margin-top:15px}
+ header p{font-size:15px}#work{margin-top:15px}
+ #control,.grid,#why,#methods,footer{grid-template-columns:1fr}
+ #control{margin-bottom:11px}.visits select{font-size:16px}#depths button{font-size:14px}
+ #detail{order:-1;gap:10px}#overview{gap:10px}#frame{width:min(100%,382px);align-self:center}
+ #overview select{max-width:166px}#overLegend{font-size:13px}
+ .now b{font-size:22px}.now span{font-size:12px}.legend{font-size:12px}
+ #target{font-size:12px}#trace .flex{flex-wrap:wrap;gap:6px}
+ #why{gap:12px;padding:16px}#why .left{border-right:0;border-bottom:1px solid #baccbf;padding:0 0 12px}
+ #results{margin-top:28px}#results .flex{align-items:flex-start;flex-wrap:wrap}
+ #methods,footer{gap:16px;margin-top:17px;padding-top:15px}
+ thead{display:none}table,tbody{display:block}tbody{display:grid;gap:8px}
+ tr:not([hidden]){display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--rule);border-radius:8px;background:var(--white);padding:10px;gap:8px 5px}
+ td{background:none!important;border:0;padding:0}tr.active td{background:none}tr.active{background:var(--pale)}
+ td:first-child{grid-column:span 3}td:nth-child(2){text-align:right}td:nth-child(3){grid-column:span 4;font-size:14px}
+ td:nth-child(n+4){text-align:left;font-size:16px;font-weight:620}
+ td[data-key]:before{content:attr(data-key);display:block;font-size:11px;font-weight:400;color:var(--soft)}
+ td:nth-child(2){align-self:center}td button{font-size:14px}
+}
+@media(max-width:430px){
+ .minibar h3{font-size:15px}.panel{padding:11px}.modes button{padding:3px 7px}.minibar{gap:3px}
+ .now span{display:none}.now b{font-size:21px}.now{justify-content:center}
+ #zooms{gap:7px}#zooms figcaption{text-align:center}#position{font-size:12px}#state{font-size:11px;padding:5px 6px}
+ .legend{font-size:12px;gap:9px}.measurement{gap:4px}
+ .moves{gap:4px}.moves button{padding:5px 7px}.visits button{padding:4px 8px;min-width:33px}
+ #depths{gap:4px}#depths button{font-size:13px}
+ .brand{letter-spacing:.02em}.jump{font-size:12px}
+}
+@media(max-width:355px){
+ #featured .modes button{font-size:11px} .brand svg{display:none}main{padding:0 11px}.visits select{font-size:14px}
+ .modes button{padding:3px 6px;font-size:12px}#depths button{font-size:12px}#depths .gap:after{right:3px;top:4px;height:5px;width:5px}
+ #position{font-size:11px}.minibar h3{font-size:14px}.moves button{font-size:11px}
+ #overLegend{font-size:12px}td button{font-size:13px}.legend{gap:6px}
+}
+</style>
+</head>
+<body><main>
+<header>
+<div class="flex">
+<div class="brand caps"><svg viewBox="0 0 36 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2" y="3" width="23" height="22" rx="2"/><path d="M3 17c6-2 10-1 15-6s11-6 16-6M3 22c9-2 12-3 17-7s9-5 14-5"/><path stroke="#b4381c" d="M30 3v22" stroke-dasharray="3 3"/></svg>PHerc0343P · Native CT</div>
+<a class="jump" href="#results">All comparisons ↓</a>
+</div>
+<h1>Recovering CT at the crop edge</h1>
+<p>A brush can move samples outside the local crop. Keep the edit fixed and compare the original crop, a wider crop and a separate shifted check from the same scan.</p>
+</header>
+<noscript>This offline comparison needs JavaScript and a browser with local DEFLATE decompression.</noscript>
+<div id="loader" role="status">Opening the first comparison locally…</div>
+<section id="work" aria-label="Native CT inspector" hidden>
+<div id="featured"><h3>Compare edits at (108, 69)</h3><div id="featureButtons" role="group" class="modes" aria-label="Compare three edits at the same center"></div></div>
+<div id="control">
+<div>
+<div class="flex params"><label for="case" class="caps" id="caseNumber">Comparison</label><span class="mono" id="mesh" style="font-size:13px"></span></div>
+<div class="visits"><button id="prev" aria-label="Previous comparison">‹</button><select id="case"></select><button id="next" aria-label="Next comparison">›</button></div>
+</div>
+<div>
+<div class="flex params"><div class="caps" id="planeTitle">Offset from surface · <span style="text-transform:none">µm</span></div><span class="note" id="planeNumber"></span></div>
+<div role="group" aria-labelledby="planeTitle" id="depths"></div>
+</div>
+</div>
+<div class="grid">
+<figure class="panel" id="overview">
+<div class="overviewLine"><h3>Full plane</h3><select id="layer" aria-label="Render shown in the full plane">
+<option>Original</option><option>Extended</option><option>Shifted check</option></select></div>
+<div id="frame"><canvas id="whole" width="312" height="312" tabindex="0" aria-label="Rendered CT plane. Select a location or use the arrow keys."></canvas><canvas id="locator" aria-hidden="true"></canvas></div>
+<figcaption id="overLegend"><span><i class="square"></i>Zoom area</span><label><input type="checkbox" id="shade" checked><span><i class="dot"></i>Outside original</span></label></figcaption>
+<p class="note">Select a point to move the zoom. The 312 × 312 plane uses the same coordinates in all three renders.</p>
+</figure>
+<section id="detail" class="panel" aria-label="Three aligned crops">
+<div class="minibar"><h3>Matched detail</h3><div class="modes" id="sizes" role="group" aria-label="Detail window in pixels"><button value="12">12 px</button><button value="24" aria-pressed="true">24 px</button><button value="48">48 px</button></div></div>
+<div id="zooms">
+<figure><figcaption>Original</figcaption><div class="zoom"><canvas id="z0" tabindex="0" aria-label="Original zoom"></canvas><i class="marker"></i></div><div class="now"><span>Byte</span><b id="v0"></b></div></figure>
+<figure><figcaption id="middleTitle">Extended</figcaption><div class="zoom"><canvas id="z1" tabindex="0" aria-label="Second zoom"></canvas><i class="marker"></i></div><div class="now"><span>Byte</span><b id="v1"></b></div></figure>
+<figure><figcaption>Shifted</figcaption><div class="zoom"><canvas id="z2" tabindex="0" aria-label="Shifted check zoom"></canvas><i class="marker"></i></div><div class="now"><span>Byte</span><b id="v2"></b></div></figure>
+</div>
+<div class="measurement" aria-live="polite"><span id="position"></span><span id="state"></span></div>
+<div id="trace">
+<div class="flex"><h3 id="rowTitle">Byte profile</h3>
+<div class="legend"><span><i class="dash"></i>Original</span><span><i></i><span id="lineTitle">Extended</span></span><span><i class="ring"></i>Shifted</span></div>
+</div>
+<canvas id="profile" aria-label="Select a column in the current row" tabindex="0"></canvas>
+</div>
+<div class="moves"><button id="peak">Peak difference</button><button id="step">Next outside</button><button id="range" aria-pressed="false">Detail 0–128</button></div>
+<div id="target">Read native bytes from all three renders. Select a pixel or use arrow keys.</div>
+</section>
+</div>
+<div id="why">
+<div class="left"><div id="kind" class="caps"></div><h3 id="reason"></h3><p id="meaning"></p></div>
+<div><div class="caps">Selected comparison · all five planes</div><p id="caseText"></p><p id="samples"></p></div>
+</div>
+</section>
+<section id="results">
+<div class="flex"><h2>All matched comparisons</h2><a href="#work">Back to viewer ↑</a></div>
+<p id="cohort"></p>
+<div class="modes" id="filters" role="group" aria-label="Choose comparison type"></div>
+<table aria-label="Results by comparison"><thead><tr><th>Mesh and case</th><th>Control</th><th>Motion</th><th>Outside</th><th>Original<br>mismatch</th><th>After<br>mismatch</th><th>Largest<br>error after</th></tr></thead><tbody id="rows"></tbody></table>
+<p id="tableNote">Select a mesh to inspect that comparison. “Outside” counts locations beyond the original crop in the sampling model. Both mismatch counts compare these locations with the shifted check. A dash means there were none to compare. The final column is the largest absolute byte error after the support check across all 486,720 positions.</p>
+<div id="omissions"><h3>Six other attempts have no matched render</h3>
+<p>Two extensions were blocked because moving the origin could change stored or rounded coordinates. Four other edits lacked a usable shifted check. These six are excluded from the byte comparisons. Outside counts below use geometry alone.</p>
+<ul id="missing"></ul></div>
+</section>
+<section id="methods">
+<div><h3>How to read the three views</h3><p>“Original” uses the edited surface in its original CT crop. “Extended” adds neighboring scan data for rendering only. “Unchanged” keeps the original when it already covers every sample. The shifted check moves a separate crop along Y and compensates the local coordinates to sample the same positions in the scan. It comes from the same acquisition.</p></div>
+<div><h3>What the edge shows</h3><p>Plane 2 follows the surface. The others move along its normals in steps of 25.92 µm. A dot over a depth marks at least one modeled sample outside the original crop. A byte may still agree there. The gold frame shows the shared zoom. Display adjustments leave all bytes and profile values intact. We chose the opening field after seeing its edge differences. Each comparison starts at its largest absolute original versus shifted error outside the crop, or at the middle of plane 2 when every sample fits.</p></div>
+</section>
+<footer>
+<p><b>Scope.</b> Only matched renders are shown. The actual VC3D runs used 48 pulses for the center and 68 for the directed brush. Synthetic translations moved all 25 controls directly. Neighboring positions overlap. This test concerns interpolation support and byte values. It cannot identify a papyrus sheet, establish anatomical correctness or recover text.</p>
+<p><b>Data and use.</b> PHerc0343P masked CT, 2.215 µm, volume 20260304131111. <a href="https://scrollprize.org/data">Vesuvius Challenge and contributors</a>, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. Keep credit and noncommercial terms with derivatives. OpenAI Codex agents ran the comparison and built this viewer. Code under the MIT license.</p>
+</footer>
+</main>
+<script>
+"use strict";
+const data=__PACKETS__,records=data.cases,N=312,plane=N*N,total=plane*5;
+const $=id=>document.getElementById(id);
+const put=(id,text)=>{$(id).textContent=text};
+const signed=v=>v<0?"−"+(-v):v>0?"+"+v:"0";
+const fmt=v=>v.toLocaleString("en-US");
+const pad=v=>String(v).padStart(2,"0");
+const clip=(v,lo,hi)=>Math.min(hi,Math.max(lo,v));
+const depths=["−51.84","−25.92","0","+25.92","+51.84"];
+const names={stress:"Synthetic",saved:"Center brush",directed:"Directed brush"};
+const text=(p,node,content)=>{const item=document.createElement(node);item.textContent=content;p.appendChild(item);return item};
+function motion(d){return d.mode==="stress"?"Synthetic "+signed(d.shift_y)+" Y":names[d.mode]}
+function pressed(el,b){el.setAttribute("aria-pressed",String(b))}
+function status(msg){
+ $("loader").hidden=false;$("loader").classList.add("error");put("loader",msg);
+ $("work").hidden=true;
+}
+async function decode(d){
+ if(typeof DecompressionStream!=="function")throw Error("Open this file in a current browser with DEFLATE support.");
+ const s=atob(d.data),bytes=new Uint8Array(s.length);
+ for(let i=0;i<s.length;i++)bytes[i]=s.charCodeAt(i);
+ const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream("deflate"));
+ const packet=new Uint8Array(await new Response(stream).arrayBuffer());
+ if(packet.length!==total*3+total/8)throw Error("The comparison data have an unexpected length.");
+ if(globalThis.crypto&&crypto.subtle){
+   const digest=await crypto.subtle.digest("SHA-256",packet);
+   const hex=[...new Uint8Array(digest)].map(x=>x.toString(16).padStart(2,"0")).join("");
+   if(hex!==d.hash)throw Error("The comparison does not match the stored checksum.");
+ }
+ const a=packet.subarray(0,total),b=packet.subarray(total,2*total),c=packet.subarray(2*total,3*total);
+ const outside=new Uint8Array(total);
+ // Prefix sums invert the unsigned spatial differences, separately on each plane.
+ for(let i=0;i<total;i++){
+  if(i%plane>=N)a[i]+=a[i-N];
+ }
+ for(let i=0;i<total;i++){
+  if(i%N)a[i]+=a[i-1];
+  b[i]+=a[i];c[i]+=a[i];outside[i]=(packet[3*total+(i>>3)]>>(i&7))&1;
+ }
+ return [a,b,c,outside];
+}
+let active=-1,stack,current,ticket=0,row=156,col=156,depth=2,side=24,r0=144,c0=144,windowMax=255;
+const zooms=[$("z0"),$("z1"),$("z2")];
+function paint(canvas,source,r,c,size){
+ const ctx=canvas.getContext("2d");
+ if(canvas.width!==size||canvas.height!==size){canvas.width=size;canvas.height=size}
+ const img=ctx.createImageData(size,size);
+ let j=0;
+ for(let y=r;y<r+size;y++){
+  let i=depth*plane+y*N+c;
+  for(let x=0;x<size;x++){
+   const value=Math.min(255,Math.round(source[i++]*255/windowMax));
+   img.data[j++]=value;img.data[j++]=value;img.data[j++]=value;img.data[j++]=255;
+  }
+ }
+ ctx.putImageData(img,0,0);
+}
+function full(){
+ paint($("whole"),stack[$("layer").selectedIndex],0,0,N);
+ overlay();
+}
+function overlay(){
+ const g=$("locator"),scale=3;g.width=N*scale;g.height=N*scale;
+ const ctx=g.getContext("2d");
+ if($("shade").checked){
+  ctx.fillStyle="rgba(255,99,43,.75)";
+  for(let j=0;j<plane;j++)if(stack[3][depth*plane+j])ctx.fillRect(j%N*scale,Math.floor(j/N)*scale,scale,scale);
+ }
+ const a=c0*scale+2,b=r0*scale+2,w=side*scale-4;
+ ctx.strokeStyle="#001c20";ctx.lineWidth=9;ctx.strokeRect(a,b,w,w);
+ ctx.strokeStyle="#ffca53";ctx.lineWidth=5;ctx.strokeRect(a,b,w,w);
+}
+function mark(){
+ for(const e of document.querySelectorAll(".marker")){
+  e.style.left=((col-c0)*100/side)+"%";e.style.top=((row-r0)*100/side)+"%";e.style.width=e.style.height=100/side+"%";
+ }
+}
+function chart(){
+ if(!stack)return;
+ const g=$("profile"),w=g.clientWidth,h=g.clientHeight;
+ if(!w||!h)return;
+ const scale=2;
+ g.width=Math.round(w*scale);g.height=Math.round(h*scale);
+ const t=g.getContext("2d");t.scale(scale,scale);
+ const offset=depth*plane+row*N+c0;
+ const lines=stack.slice(0,3).map(data=>data.subarray(offset,offset+side));
+ const limit=Math.max(64,32*Math.ceil(Math.max(...lines.flatMap(line=>Array.from(line)))/32));
+ const step=(w-47)/(side-1),x=j=>32+j*step,y=v=>h-23-v*(h-36)/limit;
+ t.font="12px system-ui, sans-serif";t.fillStyle="#496261";t.lineWidth=1;t.textBaseline="middle";
+ t.strokeStyle="#ccdad8";
+ for(const v of [0,limit]){
+   t.textAlign="right";t.fillText(String(v),25,y(v));
+   t.beginPath();t.moveTo(x(0),y(v));t.lineTo(x(side-1),y(v));t.stroke();
+ }
+ t.textAlign="left";t.fillText("Column "+c0,x(0)-2,h-8);
+ t.textAlign="right";t.fillText(String(c0+side-1),x(side-1)+5,h-8);
+ t.fillStyle="#ffdc97";t.fillRect(x(col-c0)-3,8,6,h-27);
+ t.lineJoin="round";
+ for(const k of [1,0]){
+  t.strokeStyle=k?"#006960":"#ad371d";t.lineWidth=k?3:2;t.setLineDash(k?[]:[5,4]);
+  t.beginPath();lines[k].forEach((v,i)=>{if(i===0)t.moveTo(x(i),y(v));else t.lineTo(x(i),y(v))});t.stroke();
+ }
+ t.setLineDash([]);t.lineWidth=1.5;t.fillStyle="#fffffc";t.strokeStyle="#102e30";
+ lines[2].forEach((v,i)=>{t.beginPath();t.arc(x(i),y(v),Math.min(3,step*.28),0,2*Math.PI);t.fill();t.stroke()});
+}
+function refresh(recenter=false){
+ const oldr=r0,oldc=c0;
+ if(recenter||row<r0||row>=r0+side||col<c0||col>=c0+side){
+   r0=clip(row-side/2,0,N-side);c0=clip(col-side/2,0,N-side);
+ }
+ if(recenter||oldr!==r0||oldc!==c0){
+   zooms.forEach((e,i)=>paint(e,stack[i],r0,c0,side));
+   overlay();
+ }
+ const index=depth*plane+row*N+col,flag=!!stack[3][index];
+ for(let i=0;i<3;i++)put("v"+i,stack[i][index]);
+ put("position","Row "+row+" · Column "+col);
+ put("state",flag?"Outside original":"Inside original");
+ $("state").classList.toggle("out",flag);
+ put("rowTitle","Row "+row+" · byte profile");
+ put("target","Window 0–"+windowMax+". Select a pixel or use the arrow keys. Numbers show raw bytes.");
+ mark();chart();
+}
+function explain(){
+ const s=current,field=s.planes[depth],stress=s.mode==="stress";
+ put("kind",(s.selection==="targeted"?"Targeted field":"Selection control")+" · "+(stress?"Synthetic motion":"VC3D brush"));
+ put("reason",stress?"All 25 controls moved "+signed(s.shift_y)+" Y voxels":s.mode==="directed"?"Brush directed toward the edge":"Brush placed at the center");
+ put("meaning",(stress?"This is simulated motion over real CT. ":"This is a saved VC3D edit. ")+"The check crop moved "+signed(s.reference_shift_y)+" voxels along Y. Its surface stayed fixed in the scan.");
+ const selected=s.status==="extended"?"Extended":"Unchanged";
+ put("middleTitle",selected);put("lineTitle",selected);$("layer").options[1].textContent=selected;
+ put("caseText",s.n?
+   fmt(s.n)+" positions fell outside the original crop. At those positions, "+fmt(s.changed)+" original bytes and "+fmt(s.remaining)+" extended bytes differed from the shifted check. The largest discrepancy went from "+s.worst+" to "+s.residual+" gray levels.":
+   "All 486,720 sample positions fit inside the original crop. "+(s.status==="unchanged"?"The middle view repeats that render. ":"")+"The largest difference from the shifted check was "+s.maximum+(s.maximum===1?" gray level.":" gray levels."));
+ put("samples","Plane "+depth+" has "+fmt(field.n)+" outside positions. "+(field.n?fmt(field.changed)+" differed from the shifted check before extension and "+fmt(field.remaining)+" after.":s.n?"Select a depth with a dot to inspect the edge.":"All five planes fit inside this crop."));
+}
+function focus(d){
+ const i=d.peak??(2*plane+156*N+156);
+ depth=Math.floor(i/plane);row=Math.floor((i%plane)/N);col=i%N;
+}
+function draw(){
+ if(!stack)return;
+ put("planeNumber","Plane "+depth);
+ for(const [k,b] of Array.from($("depths").children).entries()){
+  const n=current.planes[k].n;
+  b.classList.toggle("gap",n>0);pressed(b,k===depth);
+  b.title="Plane "+k+" · "+n+" outside";
+  b.setAttribute("aria-label",depths[k]+" micrometers, plane "+k+", "+n+" samples outside the original crop");
+ }
+ explain();full();refresh(true);
+}
+async function selectCase(index){
+ const request=++ticket;
+ $("work").setAttribute("aria-busy","true");
+ const s=records[index];
+ try{
+  const values=await decode(s);
+  if(request!==ticket)return;
+  stack=values;current=s;active=index;
+  $("loader").hidden=true;$("work").hidden=false;$("case").selectedIndex=index;
+  $("work").setAttribute("aria-busy","false");
+  put("caseNumber","Case "+pad(index+1)+" / "+records.length);
+  put("mesh",s.segment);
+  $("step").disabled=!s.n;$("peak").disabled=!s.n;
+  for(const [i,tr] of Array.from($("rows").children).entries())tr.classList.toggle("active",i===active);
+  for(const btn of $("featureButtons").children)pressed(btn,Number(btn.value)===index);
+  focus(s);draw();
+ }catch(e){if(request===ticket)status("Could not open this case. "+e.message)}
+}
+function pickIndex(i){
+ depth=Math.floor(i/plane);row=Math.floor(i%plane/N);col=i%N;draw();
+}
+function choosePoint(e){
+ const target=e.currentTarget,bounds=target.getBoundingClientRect();
+ const u=(e.clientX-bounds.left)/bounds.width,v=(e.clientY-bounds.top)/bounds.height;
+ if(target===$("profile")){
+  col=c0+clip(Math.round((e.clientX-bounds.left-32)*(side-1)/(bounds.width-47)),0,side-1);
+  refresh();return;
+ }
+ const whole=target===$("whole"),n=whole?N:side;
+ row=(whole?0:r0)+clip(Math.floor(v*n),0,n-1);col=(whole?0:c0)+clip(Math.floor(u*n),0,n-1);
+ refresh(whole);
+}
+function move(e){
+ const d={ArrowLeft:[0,-1],ArrowRight:[0,1],ArrowUp:[-1,0],ArrowDown:[1,0]}[e.key];
+ if(!d)return;
+ e.preventDefault();const step=e.shiftKey?10:1;
+ row=clip(row+step*d[0],0,N-1);col=clip(col+step*d[1],0,N-1);refresh();
+}
+for(const canvas of [$("profile"),$("whole"),...zooms]){
+ canvas.addEventListener("click",choosePoint);canvas.addEventListener("keydown",move);
+}
+$("case").onchange=()=>selectCase($("case").selectedIndex);
+for(const [id,d] of [["prev",-1],["next",1]])$(id).onclick=()=>selectCase(($("case").selectedIndex+d+records.length)%records.length);
+$("shade").onchange=overlay;
+$("layer").onchange=full;
+$("peak").onclick=()=>pickIndex(current.peak);
+$("step").onclick=()=>{
+ const start=depth*plane+row*N+col;
+ let i=stack[3].indexOf(1,start+1);
+ if(i<0)i=stack[3].indexOf(1);
+ if(i>=0)pickIndex(i);
+};
+$("range").onclick=e=>{
+ windowMax=windowMax===128?255:128;pressed(e.target,windowMax===128);full();refresh(true);
+};
+for(const btn of $("sizes").children)btn.onclick=()=>{
+ side=Number(btn.value);
+ for(const b of $("sizes").children)pressed(b,b===btn);
+ refresh(true);
+};
+for(const [i,d] of depths.entries())text($("depths"),"button",d).onclick=()=>{depth=i;draw()};
+for(const k of ["directed","saved","stress"]){
+ const i=data.featured[k];
+ if(i===undefined)continue;
+ const btn=text($("featureButtons"),"button",names[k]);btn.value=i;btn.onclick=()=>selectCase(i);
+}
+$("featured").hidden=!$("featureButtons").children.length;
+for(const [i,d] of records.entries()){
+ const at=d.center_rc.join(", ");
+ $("case").add(new Option(motion(d)+"  ·  ("+at+")",String(i)));
+ const tr=text($("rows"),"tr",""),td=text(tr,"td",""),btn=text(td,"button",pad(i+1)+" · "+d.segment);
+ btn.setAttribute("aria-label","Inspect comparison "+(i+1)+", mesh "+d.segment+", control "+at);
+ btn.onclick=async()=>{await selectCase(i);$("work").scrollIntoView({block:"start"});$("case").focus({preventScroll:true})};
+ text(tr,"td",at);text(tr,"td",motion(d));
+ const cells=[fmt(d.n),d.n?fmt(d.changed):"—",d.n?fmt(d.remaining):"—",String(d.maximum)];
+ cells.forEach((v,k)=>{text(tr,"td",v).dataset.key=["Outside","Original ≠","After ≠","Max after"][k]});
+}
+for(const [group,label] of [["all","All"],["stress","Synthetic"],["saved","Center brush"],["directed","Directed brush"]]){
+ const n=records.filter(d=>group==="all"||d.mode===group).length;
+ if(!n)continue;
+ const btn=text($("filters"),"button",label+" · "+n);
+ pressed(btn,group==="all");
+ btn.onclick=()=>{
+  for(const el of $("filters").children)pressed(el,btn===el);
+  Array.from($("rows").children).forEach((tr,i)=>{tr.hidden=group!=="all"&&records[i].mode!==group});
+ };
+}
+for(const d of data.omitted){
+ const li=text($("missing"),"li","");
+ text(li,"b",d.segment+" · ("+d.center_rc.join(", ")+")");
+ text(li,"div",names[d.mode]+" · "+fmt(d.outside)+" outside");
+ text(li,"span",d.blocked?"Extension blocked":"No shifted check");
+}
+function statement(mode,name){
+ const rows=records.filter(s=>s.mode===mode);
+ return rows.length?name+" had outside samples in "+rows.filter(s=>s.n).length+" of "+rows.length+" comparisons. ":"";
+}
+put("cohort","18 of 24 attempts had all three views. "+statement("stress","Synthetic translations")+statement("saved","Center brushes")+statement("directed","Directed brushes")+"These comparisons on selected fields do not estimate how often clipping occurs.");
+window.addEventListener("resize",chart);
+selectCase(data.first);
+</script>
+</body>
+</html>

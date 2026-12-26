@@ -1,5 +1,18 @@
 # Transfer and inspect a surface
 
+## Check the depth stack after a brush edit
+
+**[Download the offline viewer · 4.56 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.29.0/results/support/view.html)** · **[Try two saved edits · 15.91 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.29.0/results/support/PHerc0343P-rescue.zip)**
+
+[Extract the kit](SUPPORT_QUICK.md) and run these commands from its directory with the pinned packages installed. Both outputs must be new.
+
+```sh
+python support_demo.py --output directed-result
+python support_demo.py --example saved --output center-result
+```
+
+In each directory, `outside-original-4.png` marks the original gap at +51.84 µm in white. Open `after-4.png` at the same positions to see the recovered CT. [Inspect the native comparisons](SUPPORT_VIEW.md) or [check another standard or compact field](SUPPORT_RENDER.md). The [study](SUPPORT_STUDY.md) includes both refusals.
+
 ## Find a smaller crop or check a saved edit
 
 **[Inspect eight edits in XY · 5.55 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.28.0/results/compact/sections.html)** · **[Download the crop planner · 2.71 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.28.0/results/compact/view.html)** · **[Get two VC3D projects · 32.23 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.28.0/results/compact/PHerc0343P-compact.zip)**

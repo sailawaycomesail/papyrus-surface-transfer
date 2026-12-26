@@ -1,5 +1,11 @@
 # Release history
 
+## [2.29.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.29.0) · 26 December 2026
+
+- [Check a saved VC3D edit](SUPPORT_RENDER.md) for samples that leave the local CT. Restore support from the original blocks when both surfaces can be preserved exactly. Write two five-plane stacks and a mask to a new directory.
+- [Inspect 18 native comparisons offline](SUPPORT_VIEW.md) or [run two saved examples](SUPPORT_QUICK.md) on one editable field. Portable and stock renderers are available.
+- [Eight new fields](SUPPORT_TRIAL.md) gave 16 real brush edits and eight synthetic tests. The [source-block comparison](SUPPORT_WIDE.md) includes six real saves without an exact shifted check. Two edits remain blocked.
+
 ## [2.28.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.28.0) · 26 December 2026
 
 - [Recover a field after a failed border request](COMPACT.md). Check all 59,682 eligible PHerc0343P centers in a local [planner](COMPACT_VIEW.md). The optional builder keeps the original dimensions, guard and starting world coordinates. Centered projects keep their existing rules.

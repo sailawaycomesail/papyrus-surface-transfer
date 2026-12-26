@@ -2,6 +2,18 @@
 
 A point on a flattened image can fall on another sheet if you copy it to a different grid. Here you can find a documented patch, compare it with the original CT, edit it in VC3D and take the change back to the other grids.
 
+## Did the edit push a depth sample past the edge of your CT?
+
+**[Download the offline viewer · 4.56 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.29.0/results/support/view.html)** · **[Try two saved edits · 15.91 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.29.0/results/support/PHerc0343P-rescue.zip)**
+
+Save the HTML and open it locally. The first point reads **0** on the original crop and **134** after extending it. The third image checks the same point in a separately shifted crop. Switch to the center brush to see a subtler failure, **102 to 133**. Each comparison holds the saved surface fixed. [How to read the images](SUPPORT_VIEW.md).
+
+![Two real VC3D edits on PHerc0343P with tight, extended and independently shifted CT at the same points](results/support/preview.png)
+
+A [check for your own edit](SUPPORT_RENDER.md) follows all five rays per pixel. When possible, it restores the missing context from blocks you already have. The [standalone kit](SUPPORT_QUICK.md) includes the editable project, both exports and the extra CT. You can run it without a GPU or VC3D.
+
+On [eight deliberately challenging fields](SUPPORT_STUDY.md), 10 of 16 saved brush edits sent samples past the crop. Eight could be recovered without moving a control in scan coordinates. All **7,309** recovered samples matched a [separate calculation from the source blocks](SUPPORT_WIDE.md). Two edits remained blocked because moving the origin would lose precision. This measures the rendering effect on selected fields. Sheet identity and ink remain open questions.
+
 ## Open a blocked field and follow the edit into CT
 
 **[Inspect eight edits in XY · 5.55 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.28.0/results/compact/sections.html)** · **[Download the crop planner · 2.71 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.28.0/results/compact/view.html)** · **[Get two VC3D projects · 32.23 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.28.0/results/compact/PHerc0343P-compact.zip)**

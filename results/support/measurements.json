@@ -1,0 +1,5765 @@
+{
+  "credit": "PHerc0343P, Vesuvius Challenge and contributors. CT and derivatives under CC BY-NC 4.0. Measurements, experiments and code by OpenAI Codex agents. No reading claimed.",
+  "rows": [
+    {
+      "center_rc": [
+        47,
+        87
+      ],
+      "controls": null,
+      "hashes": {
+        "extended": "d086a940496a874b6594b03a4a800ec2381c6237ad81497a3db1439b5f40ecbb",
+        "outside": "5e2ce59e0915e57b9ba08fbc24ddb8c25974ac73cfec88ee21308a118316f231",
+        "shifted": "2cdb77700d56c5993f4c1bad726616f87194f8cd6859cee65745f22ddde756fd",
+        "tight": "718432d029e01d8606e350e762573d1efb96d7b0d42a530957c153eca850bbe5"
+      },
+      "mode": "stress",
+      "receipt": {
+        "center_rc": [
+          47,
+          87
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "4552110a704bba811871b70f42dfbd7c76a2c1dc399eb44f733dc2eba90a1c5c",
+        "field_sha256": "659b02dad66332923ccb5a73b00eba38e01d22ccad91c0db11b481ab499af1f0",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 3.0,
+        "original_origin_xyz": [
+          9010,
+          5900,
+          6402
+        ],
+        "original_shape_zyx": [
+          368,
+          112,
+          384
+        ],
+        "plan": {
+          "attempts_rejected": [],
+          "chunk_count": 12,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 2260992,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            9010,
+            5888,
+            6402
+          ],
+          "original": {
+            "base": {
+              "minimum": 2.005356054213866,
+              "minimum_by_depth": [
+                2.3688820529378916,
+                14.024496815939358,
+                25.101768281306228,
+                13.623301636749424,
+                2.005356054213866
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": -0.9946439457861338,
+              "minimum_by_depth": [
+                5.368882052937892,
+                17.024496815939358,
+                22.241247219284983,
+                10.623301636749424,
+                -0.9946439457861338
+              ],
+              "near": 211,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                211
+              ],
+              "outside": 210,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                210
+              ]
+            }
+          },
+          "reason": "",
+          "result": {
+            "base": {
+              "minimum": 6.368882052937892,
+              "minimum_by_depth": [
+                6.368882052937892,
+                18.024496815939358,
+                25.101768281306228,
+                21.732322387591736,
+                14.005356054213863
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 9.368882052937892,
+              "minimum_by_depth": [
+                9.368882052937892,
+                21.024496815939358,
+                25.101768281306228,
+                21.732322387591736,
+                11.005356054213863
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shape_zyx": [
+            368,
+            128,
+            384
+          ],
+          "status": "extended",
+          "strategy": "whole"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "35650065c8f136afc31f526bb9aa1345f6fe73e1f1e74892fdfec2542efb592b",
+            "fine": "574304a014ec1a23b180e4b53041b7b5609c5edfc5f3636819e9cec3bfd81ced",
+            "historical": "daf5803015a98e893b4527f6b076aeb234ac3a8b34839af13712f67000e3d22c"
+          },
+          "profile": {
+            "december": "866cd1602f50266ccac395972e6e174f444943656c6ab6777474fe15df1e1900",
+            "fine": "574304a014ec1a23b180e4b53041b7b5609c5edfc5f3636819e9cec3bfd81ced",
+            "historical": "daf5803015a98e893b4527f6b076aeb234ac3a8b34839af13712f67000e3d22c"
+          }
+        },
+        "segment": "20250511003658",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": -4,
+      "segment": "20250511003658",
+      "selection": "targeted",
+      "shift_y": -3,
+      "status": "extended",
+      "values": {
+        "inside": {
+          "extended": {
+            "absolute_sum": 3,
+            "different": 3,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486510,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 4,
+            "different": 4,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486510,
+            "zeros": 0
+          }
+        },
+        "outside": {
+          "extended": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": 0,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 210,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 5952,
+            "different": 207,
+            "maximum": 68,
+            "over_one": 204,
+            "reference_zeros": 0,
+            "samples": 210,
+            "zeros": 1
+          }
+        }
+      }
+    },
+    {
+      "center_rc": [
+        47,
+        87
+      ],
+      "controls": {
+        "changed": 25,
+        "confirmed": 48,
+        "direction": "push",
+        "max_motion": 2.4610293303113786,
+        "readback": "39997768dc91a9ff0abda5eeda3f2b734b06777c37b79ec203ce1948bf2050bd",
+        "target": {
+          "hover_error_voxels": 0.0,
+          "hover_normal_xyz": [
+            0.26906004548072815,
+            -0.960889458656311,
+            -0.06556010991334915
+          ],
+          "hover_scene_xy": [
+            357.5000076916376,
+            416.5000076916376
+          ],
+          "hover_xyz": [
+            189.4208984375,
+            59.21044921875,
+            184.2314453125
+          ],
+          "target_local_rc": [
+            2,
+            2
+          ],
+          "target_local_xyz": [
+            189.4208984375,
+            59.21044921875,
+            184.2314453125
+          ]
+        },
+        "target_dy": -2.36480712890625,
+        "version": 2
+      },
+      "hashes": {
+        "extended": "5f8c3d616502f8f0a3f55f2e75c1d5d4ec441ace5dc2beab32b212a5307b90b5",
+        "outside": "7fc9c9d326841bdf55de5418e2327f50391876d7200d1a05222237a185e84ab6",
+        "shifted": "46cdce01d8e700e75fad4a403d58de8f3453ba630a58db49317ae2ef6d54bc08",
+        "tight": "5f8c3d616502f8f0a3f55f2e75c1d5d4ec441ace5dc2beab32b212a5307b90b5"
+      },
+      "mode": "saved",
+      "receipt": {
+        "center_rc": [
+          47,
+          87
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "39997768dc91a9ff0abda5eeda3f2b734b06777c37b79ec203ce1948bf2050bd",
+        "field_sha256": "659b02dad66332923ccb5a73b00eba38e01d22ccad91c0db11b481ab499af1f0",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 2.4610293303113786,
+        "original_origin_xyz": [
+          9010,
+          5900,
+          6402
+        ],
+        "original_shape_zyx": [
+          368,
+          112,
+          384
+        ],
+        "plan": {
+          "attempts_rejected": [],
+          "chunk_count": 12,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 0,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            9010,
+            5900,
+            6402
+          ],
+          "original": {
+            "base": {
+              "minimum": 2.005356054213866,
+              "minimum_by_depth": [
+                2.3688820529378916,
+                14.024496815939358,
+                25.101768281306228,
+                13.623301636749424,
+                2.005356054213866
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 0.7189572021474291,
+              "minimum_by_depth": [
+                3.8190898441582277,
+                15.468451072019377,
+                23.970400077571963,
+                12.344678639859696,
+                0.7189572021474291
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "reason": "",
+          "result": {
+            "base": {
+              "minimum": 2.005356054213866,
+              "minimum_by_depth": [
+                2.3688820529378916,
+                14.024496815939358,
+                25.101768281306228,
+                13.623301636749424,
+                2.005356054213866
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 0.7189572021474291,
+              "minimum_by_depth": [
+                3.8190898441582277,
+                15.468451072019377,
+                23.970400077571963,
+                12.344678639859696,
+                0.7189572021474291
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shape_zyx": [
+            368,
+            112,
+            384
+          ],
+          "status": "unchanged",
+          "strategy": "unchanged"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "60688a4072e0f70ff62f8df72ac5a71ef696f5bd942150cd10e56e4f2dea8059",
+            "fine": "83c922ddbc6e898c8b3ac593c554be0fe4a23c8af1025c35541de4ecb4210a33",
+            "historical": "ab0c454d5d3f4d2c6dfdc52443358bad71add70356084644326ae9f9f701ca49"
+          },
+          "profile": {
+            "december": "6fc507f76ba3a1ad460203b53065e279eb3cbbf30141da5f6238d7d60e5772a0",
+            "fine": "83c922ddbc6e898c8b3ac593c554be0fe4a23c8af1025c35541de4ecb4210a33",
+            "historical": "ab0c454d5d3f4d2c6dfdc52443358bad71add70356084644326ae9f9f701ca49"
+          }
+        },
+        "segment": "20250511003658",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": -2,
+      "segment": "20250511003658",
+      "selection": "targeted",
+      "shift_y": null,
+      "status": "unchanged",
+      "values": {
+        "inside": {
+          "extended": {
+            "absolute_sum": 2,
+            "different": 2,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486720,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 2,
+            "different": 2,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486720,
+            "zeros": 0
+          }
+        },
+        "outside": {
+          "extended": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": null,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 0,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": null,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 0,
+            "zeros": 0
+          }
+        }
+      }
+    },
+    {
+      "center_rc": [
+        47,
+        87
+      ],
+      "controls": {
+        "changed": 25,
+        "confirmed": 68,
+        "direction": "push",
+        "max_motion": 3.4864835295782046,
+        "readback": "6a86df800fb6bfd0a46a4675d601bc0495bbdd04fcbee198002730c232a24b07",
+        "target": {
+          "hover_error_voxels": 3.0517578125e-05,
+          "hover_normal_xyz": [
+            0.14901107549667358,
+            -0.9884811639785767,
+            0.026471497491002083
+          ],
+          "hover_scene_xy": [
+            200.1999958072065,
+            573.8000118844311
+          ],
+          "hover_xyz": [
+            111.1337890625,
+            34.38720703125,
+            260.0463562011719
+          ],
+          "target_local_rc": [
+            3,
+            1
+          ],
+          "target_local_xyz": [
+            111.1337890625,
+            34.38720703125,
+            260.04638671875
+          ]
+        },
+        "target_dy": -3.446380615234375,
+        "version": 3
+      },
+      "hashes": {
+        "extended": "6f8a8a9af9d439f4c206d03d8c87596aa3040ae4e69a47da13d6a91db0817893",
+        "outside": "befafd64fc0064813160df5ef82e2cfd6cc23972505a33783db0dba34b48c8a7",
+        "shifted": "2fd4456f9e1bb3670c8189d2af5b4f40c27c907629da23f46388df1d04cfa63f",
+        "tight": "487908ea498c09c4f575ab1487b6d301a93cad9980016fd20795bed2e564d305"
+      },
+      "mode": "directed",
+      "receipt": {
+        "center_rc": [
+          47,
+          87
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "6a86df800fb6bfd0a46a4675d601bc0495bbdd04fcbee198002730c232a24b07",
+        "field_sha256": "659b02dad66332923ccb5a73b00eba38e01d22ccad91c0db11b481ab499af1f0",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 3.4864835295782046,
+        "original_origin_xyz": [
+          9010,
+          5900,
+          6402
+        ],
+        "original_shape_zyx": [
+          368,
+          112,
+          384
+        ],
+        "plan": {
+          "attempts_rejected": [],
+          "chunk_count": 12,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 2260992,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            9010,
+            5888,
+            6402
+          ],
+          "original": {
+            "base": {
+              "minimum": 2.005356054213866,
+              "minimum_by_depth": [
+                2.3688820529378916,
+                14.024496815939358,
+                25.101768281306228,
+                13.623301636749424,
+                2.005356054213866
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": -1.0496481639776363,
+              "minimum_by_depth": [
+                3.3751917103377167,
+                15.024579007233498,
+                22.199342238424023,
+                10.574847037223194,
+                -1.0496481639776363
+              ],
+              "near": 210,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                210
+              ],
+              "outside": 209,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                209
+              ]
+            }
+          },
+          "reason": "",
+          "result": {
+            "base": {
+              "minimum": 6.368882052937892,
+              "minimum_by_depth": [
+                6.368882052937892,
+                18.024496815939358,
+                25.101768281306228,
+                21.732322387591736,
+                14.005356054213863
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 7.375191710337717,
+              "minimum_by_depth": [
+                7.375191710337717,
+                19.0245790072335,
+                25.128146172725042,
+                21.64345294895154,
+                10.950351836022357
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shape_zyx": [
+            368,
+            128,
+            384
+          ],
+          "status": "extended",
+          "strategy": "whole"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "55c9e0fc697eef3fa3801b34e05119f4a161cde11b20049e53b62c3a006269e8",
+            "fine": "82df24b3578addb715a7aa84b49bafe4ba87c2fb986ab1db06e45ed8528bfb8f",
+            "historical": "218400c0721a131a4fb18c9e4eef8d9d2daa3b5e230078fe1bba79a855a4c275"
+          },
+          "profile": {
+            "december": "0067e5e8b325df4118c9a67b3550efa6e7f0bef6db75283764a5205d9c6dc55b",
+            "fine": "82df24b3578addb715a7aa84b49bafe4ba87c2fb986ab1db06e45ed8528bfb8f",
+            "historical": "218400c0721a131a4fb18c9e4eef8d9d2daa3b5e230078fe1bba79a855a4c275"
+          }
+        },
+        "segment": "20250511003658",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": -2,
+      "segment": "20250511003658",
+      "selection": "targeted",
+      "shift_y": null,
+      "status": "extended",
+      "values": {
+        "inside": {
+          "extended": {
+            "absolute_sum": 6,
+            "different": 6,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486511,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 5,
+            "different": 5,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486511,
+            "zeros": 0
+          }
+        },
+        "outside": {
+          "extended": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": 0,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 209,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 6328,
+            "different": 208,
+            "maximum": 70,
+            "over_one": 205,
+            "reference_zeros": 0,
+            "samples": 209,
+            "zeros": 3
+          }
+        }
+      }
+    },
+    {
+      "center_rc": [
+        83,
+        93
+      ],
+      "controls": null,
+      "hashes": {
+        "extended": "6483e6d3f4962eb47e979f9d51117ec4f0a0d81adda51c1aa6074366b0fc03a2",
+        "outside": "43277da70651cde05e193360c35316cbabfad9acaef50124a97027eb63acbcad",
+        "shifted": "00d180cbdcf7e8d2598486af12c8437af7fde34d4735feee7f12f366e4ccf5fd",
+        "tight": "72d1ac90cba116b77bc01bbc6d710a99426cfc1e05413469413e73e0266e21d9"
+      },
+      "mode": "stress",
+      "receipt": {
+        "center_rc": [
+          83,
+          93
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "11a18ee97b1b77efcbc47ca777e02236e178a309b1fc72f627d837a5ddc5957f",
+        "field_sha256": "4419850bbf9909c6dbea13e24998ee97e3b9481cb85b2963778e4be1508c204e",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 3.0,
+        "original_origin_xyz": [
+          9217,
+          4764,
+          10261
+        ],
+        "original_shape_zyx": [
+          384,
+          80,
+          384
+        ],
+        "plan": {
+          "attempts_rejected": [],
+          "chunk_count": 16,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 7077888,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            9217,
+            4736,
+            10261
+          ],
+          "original": {
+            "base": {
+              "minimum": 2.7138628435050975,
+              "minimum_by_depth": [
+                2.7138628435050975,
+                14.41588613424534,
+                25.631349934723403,
+                15.248111433384116,
+                3.601136080293898
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": -0.28613715649490246,
+              "minimum_by_depth": [
+                -0.28613715649490246,
+                11.41588613424534,
+                23.117909424985577,
+                18.248111433384118,
+                6.601136080293898
+              ],
+              "near": 638,
+              "near_by_depth": [
+                638,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 633,
+              "outside_by_depth": [
+                633,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "reason": "",
+          "result": {
+            "base": {
+              "minimum": 22.713862843505083,
+              "minimum_by_depth": [
+                22.713862843505083,
+                24.500218024092135,
+                25.631349934723403,
+                26.76248184535467,
+                27.61375269827495
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 19.713862843505083,
+              "minimum_by_depth": [
+                19.713862843505083,
+                24.500218024092135,
+                25.631349934723403,
+                26.76248184535467,
+                27.61375269827495
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shape_zyx": [
+            384,
+            128,
+            384
+          ],
+          "status": "extended",
+          "strategy": "whole"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "cfa56114a5211bb1c26d26c25cd4b863a2a0fea077459df282304cec4c11a1dc",
+            "fine": "de108b1975125355481b89a8a695d8afbbcceedee773d7e0528fdc142a204655",
+            "historical": "2500cfccb720684e00f00709aaa748759bf413c9886592c2e0cadfb8fc47b53b"
+          },
+          "profile": {
+            "december": "3a87319c2243fc93feb2f7bc3aea646f29db1ff712a6ec52b78d1404aa6c61ad",
+            "fine": "de108b1975125355481b89a8a695d8afbbcceedee773d7e0528fdc142a204655",
+            "historical": "2500cfccb720684e00f00709aaa748759bf413c9886592c2e0cadfb8fc47b53b"
+          }
+        },
+        "segment": "20250902170435",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": 4,
+      "segment": "20250902170435",
+      "selection": "targeted",
+      "shift_y": 3,
+      "status": "extended",
+      "values": {
+        "inside": {
+          "extended": {
+            "absolute_sum": 12,
+            "different": 12,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486087,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 8,
+            "different": 8,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486087,
+            "zeros": 0
+          }
+        },
+        "outside": {
+          "extended": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": 0,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 633,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 9116,
+            "different": 621,
+            "maximum": 40,
+            "over_one": 590,
+            "reference_zeros": 0,
+            "samples": 633,
+            "zeros": 0
+          }
+        }
+      }
+    },
+    {
+      "center_rc": [
+        83,
+        93
+      ],
+      "controls": {
+        "changed": 25,
+        "confirmed": 48,
+        "direction": "push",
+        "max_motion": 2.4612036492977856,
+        "readback": "d1ded90066c8ae15ece9f2909af5ef2d8780c3da80b180e847b3b6008110258d",
+        "target": {
+          "hover_error_voxels": 0.0,
+          "hover_normal_xyz": [
+            0.015925941988825798,
+            -0.9992236495018005,
+            0.03603436425328255
+          ],
+          "hover_scene_xy": [
+            357.5000076916376,
+            416.5000076916376
+          ],
+          "hover_xyz": [
+            191.291015625,
+            52.6328125,
+            190.2900390625
+          ],
+          "target_local_rc": [
+            2,
+            2
+          ],
+          "target_local_xyz": [
+            191.291015625,
+            52.6328125,
+            190.2900390625
+          ]
+        },
+        "target_dy": -2.45928955078125,
+        "version": 2
+      },
+      "hashes": {
+        "extended": "20a48245be494117a58b92cf49be3660b945917bc0c1b272cfd34a3c8980103d",
+        "outside": "7fc9c9d326841bdf55de5418e2327f50391876d7200d1a05222237a185e84ab6",
+        "shifted": "eb7277d96edc5fc8d5951ffc9565bc1d83ce31fb2b0ff7dcf334721dab1b1bec",
+        "tight": "20a48245be494117a58b92cf49be3660b945917bc0c1b272cfd34a3c8980103d"
+      },
+      "mode": "saved",
+      "receipt": {
+        "center_rc": [
+          83,
+          93
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "d1ded90066c8ae15ece9f2909af5ef2d8780c3da80b180e847b3b6008110258d",
+        "field_sha256": "4419850bbf9909c6dbea13e24998ee97e3b9481cb85b2963778e4be1508c204e",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 2.4612036492977856,
+        "original_origin_xyz": [
+          9217,
+          4764,
+          10261
+        ],
+        "original_shape_zyx": [
+          384,
+          80,
+          384
+        ],
+        "plan": {
+          "attempts_rejected": [],
+          "chunk_count": 16,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 0,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            9217,
+            4764,
+            10261
+          ],
+          "original": {
+            "base": {
+              "minimum": 2.7138628435050975,
+              "minimum_by_depth": [
+                2.7138628435050975,
+                14.41588613424534,
+                25.631349934723403,
+                15.248111433384116,
+                3.601136080293898
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 2.3448711786743495,
+              "minimum_by_depth": [
+                4.36097910546269,
+                16.05778932849288,
+                25.616622120656075,
+                13.989698026126733,
+                2.3448711786743495
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "reason": "",
+          "result": {
+            "base": {
+              "minimum": 2.7138628435050975,
+              "minimum_by_depth": [
+                2.7138628435050975,
+                14.41588613424534,
+                25.631349934723403,
+                15.248111433384116,
+                3.601136080293898
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 2.3448711786743495,
+              "minimum_by_depth": [
+                4.36097910546269,
+                16.05778932849288,
+                25.616622120656075,
+                13.989698026126733,
+                2.3448711786743495
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shape_zyx": [
+            384,
+            80,
+            384
+          ],
+          "status": "unchanged",
+          "strategy": "unchanged"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "84e830a9829776771176268bd91debd845f3ca5bed861c37aa3e9c21cca6cba8",
+            "fine": "3d0133c474d4bc9ff8a776af5ab815118b77f3899b0d642e580742f8386ddb82",
+            "historical": "f5529ecc9fb3ae984c0a7d065f9700a8d4932c19d62624be8be980a607fe95a1"
+          },
+          "profile": {
+            "december": "668369a9e2474d9482a74d9b1c1fbeafa8a9cbd0c1a3fddcb8a2f1e330380985",
+            "fine": "3d0133c474d4bc9ff8a776af5ab815118b77f3899b0d642e580742f8386ddb82",
+            "historical": "f5529ecc9fb3ae984c0a7d065f9700a8d4932c19d62624be8be980a607fe95a1"
+          }
+        },
+        "segment": "20250902170435",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": 2,
+      "segment": "20250902170435",
+      "selection": "targeted",
+      "shift_y": null,
+      "status": "unchanged",
+      "values": {
+        "inside": {
+          "extended": {
+            "absolute_sum": 3,
+            "different": 3,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486720,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 3,
+            "different": 3,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486720,
+            "zeros": 0
+          }
+        },
+        "outside": {
+          "extended": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": null,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 0,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": null,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 0,
+            "zeros": 0
+          }
+        }
+      }
+    },
+    {
+      "center_rc": [
+        83,
+        93
+      ],
+      "controls": {
+        "changed": 25,
+        "confirmed": 68,
+        "direction": "pull",
+        "max_motion": 3.486589531521517,
+        "readback": "71332de1f93332e765f8882ca0e321e4f0678855c16efc60c92fffa81340d56b",
+        "target": {
+          "hover_error_voxels": 3.0517578125e-05,
+          "hover_normal_xyz": [
+            -0.0009058166178874671,
+            -0.9999992847442627,
+            0.0008671502582728863
+          ],
+          "hover_scene_xy": [
+            357.5000076916376,
+            573.8000118844311
+          ],
+          "hover_xyz": [
+            185.96875,
+            52.94091796875,
+            267.4706726074219
+          ],
+          "target_local_rc": [
+            3,
+            2
+          ],
+          "target_local_xyz": [
+            185.96875,
+            52.94091796875,
+            267.470703125
+          ]
+        },
+        "target_dy": 3.4865875244140625,
+        "version": 3
+      },
+      "hashes": {
+        "extended": "fdb5bad85f222e002bca083fd0377bb41c23e098ca588bcdb1d72e66134fb5fd",
+        "outside": "5f7e90205e0b83b44b3921d9d1909f9acbca7a8dd486b787bfc49cbe01a29146",
+        "shifted": "308e6097c9560ce3a765d055e447004004ebb1cebb646b00d17d9e7077517a76",
+        "tight": "742e0217a74bd1b56300bd590dbe45d5b63d963cb6ab0156caf1e7e8286a2785"
+      },
+      "mode": "directed",
+      "receipt": {
+        "center_rc": [
+          83,
+          93
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "71332de1f93332e765f8882ca0e321e4f0678855c16efc60c92fffa81340d56b",
+        "field_sha256": "4419850bbf9909c6dbea13e24998ee97e3b9481cb85b2963778e4be1508c204e",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 3.486589531521517,
+        "original_origin_xyz": [
+          9217,
+          4764,
+          10261
+        ],
+        "original_shape_zyx": [
+          384,
+          80,
+          384
+        ],
+        "plan": {
+          "attempts_rejected": [],
+          "chunk_count": 16,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 7077888,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            9217,
+            4736,
+            10261
+          ],
+          "original": {
+            "base": {
+              "minimum": 2.7138628435050975,
+              "minimum_by_depth": [
+                2.7138628435050975,
+                14.41588613424534,
+                25.631349934723403,
+                15.248111433384116,
+                3.601136080293898
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": -0.7675488911301898,
+              "minimum_by_depth": [
+                -0.7675488911301898,
+                10.934475124060526,
+                22.636499139251235,
+                15.945673666004781,
+                4.30358454107995
+              ],
+              "near": 1340,
+              "near_by_depth": [
+                1340,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 1337,
+              "outside_by_depth": [
+                1337,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "reason": "",
+          "result": {
+            "base": {
+              "minimum": 22.713862843505083,
+              "minimum_by_depth": [
+                22.713862843505083,
+                24.500218024092135,
+                25.631349934723403,
+                26.76248184535467,
+                27.61375269827495
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 19.23245110886981,
+              "minimum_by_depth": [
+                19.23245110886981,
+                24.448444443441474,
+                25.63133573382737,
+                26.814227024213267,
+                27.870699466186583
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shape_zyx": [
+            384,
+            128,
+            384
+          ],
+          "status": "extended",
+          "strategy": "whole"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "f7a661ef6de69d38384cc3ade58ce6da86c7c07499aa681cbe64ac59f03c0dd8",
+            "fine": "60eac24274d10191ceb44041ef0143648d543f1c370ef0185647b5efd31286b6",
+            "historical": "fc84429921fbf57113e2590a78ad7744f044a52abb65940b31f27b23831a99d8"
+          },
+          "profile": {
+            "december": "9889d7d9ba375c5d041b6c4cf9b728649c82da951024cdc03cc23853fc86001e",
+            "fine": "60eac24274d10191ceb44041ef0143648d543f1c370ef0185647b5efd31286b6",
+            "historical": "fc84429921fbf57113e2590a78ad7744f044a52abb65940b31f27b23831a99d8"
+          }
+        },
+        "segment": "20250902170435",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": 4,
+      "segment": "20250902170435",
+      "selection": "targeted",
+      "shift_y": null,
+      "status": "extended",
+      "values": {
+        "inside": {
+          "extended": {
+            "absolute_sum": 5,
+            "different": 5,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 485383,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 3,
+            "different": 3,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 485383,
+            "zeros": 0
+          }
+        },
+        "outside": {
+          "extended": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": 0,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 1337,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 44483,
+            "different": 1326,
+            "maximum": 108,
+            "over_one": 1298,
+            "reference_zeros": 0,
+            "samples": 1337,
+            "zeros": 0
+          }
+        }
+      }
+    },
+    {
+      "center_rc": [
+        22,
+        46
+      ],
+      "controls": null,
+      "hashes": {
+        "extended": "345fc7d573c67b83d8e714e82dc12ea3524456cbbe53b9712ba1273aaccf4290",
+        "outside": "701c87553070734efa56ffeb162b56b0532adf522f1aa7f884b36d11af9335dd",
+        "shifted": "88bc17fdad129f8be6e0ae82f35476b79096b8b35d1cb706b713638a95a484b4",
+        "tight": "5c644ed300d39d4b07ec7290634a22c5c8d7169d0f9e6223210baedb3d1bf045"
+      },
+      "mode": "stress",
+      "receipt": {
+        "center_rc": [
+          22,
+          46
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "eacd13f2caa3d1c8e02444bd71c273b5b97db8b874291756e620e7fda14d4992",
+        "field_sha256": "4d6a294aa4a11311f301b87eeff26b297c25edc4680a5ab84307b2998b53b60c",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 3.0,
+        "original_origin_xyz": [
+          6342,
+          5812,
+          5260
+        ],
+        "original_shape_zyx": [
+          368,
+          192,
+          368
+        ],
+        "plan": {
+          "attempts_rejected": [],
+          "chunk_count": 24,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 8667136,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            6342,
+            5760,
+            5260
+          ],
+          "original": {
+            "base": {
+              "minimum": 1.934720605688284,
+              "minimum_by_depth": [
+                1.934720605688284,
+                13.62182013168345,
+                24.68673067269833,
+                15.5973156897538,
+                5.159109165629346
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": -1.0652793943116876,
+              "minimum_by_depth": [
+                -1.0652793943116876,
+                10.621820131683478,
+                22.308919657678643,
+                18.5973156897538,
+                8.159109165629346
+              ],
+              "near": 456,
+              "near_by_depth": [
+                456,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 456,
+              "outside_by_depth": [
+                456,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "reason": "",
+          "result": {
+            "base": {
+              "minimum": 13.934720605688284,
+              "minimum_by_depth": [
+                13.934720605688284,
+                21.863559068785605,
+                24.68673067269833,
+                23.546076476452583,
+                21.629011531093617
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 10.934720605688312,
+              "minimum_by_depth": [
+                10.934720605688312,
+                21.863559068785605,
+                24.68673067269833,
+                23.546076476452583,
+                21.629011531093617
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shape_zyx": [
+            368,
+            256,
+            368
+          ],
+          "status": "extended",
+          "strategy": "whole"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "9e23f9ab386410b49f4bc8aade51fb0986124e0d720c1e54e38911dfa0819a99",
+            "fine": "30dcf7583998b563813268986f256a9563ead8ff67d8c756490374b23809336a",
+            "historical": "77d31abafa30f50806de6b834ce3ca1ab16095da8ca418e0b0faeff28d55421c"
+          },
+          "profile": {
+            "december": "e886b8b78a0a16fd8e0ad9fa63a3f2250090b27ce08ea26155963cf4c23d2bf6",
+            "fine": "30dcf7583998b563813268986f256a9563ead8ff67d8c756490374b23809336a",
+            "historical": "77d31abafa30f50806de6b834ce3ca1ab16095da8ca418e0b0faeff28d55421c"
+          }
+        },
+        "segment": "20250902170441",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": 4,
+      "segment": "20250902170441",
+      "selection": "targeted",
+      "shift_y": 3,
+      "status": "extended",
+      "values": {
+        "inside": {
+          "extended": {
+            "absolute_sum": 18,
+            "different": 18,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486264,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 8,
+            "different": 8,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486264,
+            "zeros": 0
+          }
+        },
+        "outside": {
+          "extended": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": 0,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 456,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 9534,
+            "different": 453,
+            "maximum": 51,
+            "over_one": 441,
+            "reference_zeros": 0,
+            "samples": 456,
+            "zeros": 6
+          }
+        }
+      }
+    },
+    {
+      "center_rc": [
+        22,
+        46
+      ],
+      "controls": {
+        "changed": 25,
+        "confirmed": 48,
+        "direction": "push",
+        "max_motion": 2.4610692670150613,
+        "readback": "3ef1c8c8fce930e939cf298557340591f8572519d4389c1885fe63a78c740837",
+        "target": {
+          "hover_error_voxels": 0.0,
+          "hover_normal_xyz": [
+            -0.32444021105766296,
+            -0.8993101716041565,
+            -0.2932230830192566
+          ],
+          "hover_scene_xy": [
+            357.5000076916376,
+            416.5000076916376
+          ],
+          "hover_xyz": [
+            182.67626953125,
+            131.05419921875,
+            184.96337890625
+          ],
+          "target_local_rc": [
+            2,
+            2
+          ],
+          "target_local_xyz": [
+            182.67626953125,
+            131.05419921875,
+            184.96337890625
+          ]
+        },
+        "target_dy": -2.21337890625,
+        "version": 2
+      },
+      "hashes": {
+        "extended": "8e7490b4e3a4646b74cae934ca882b25e5a6576660bb6cac633bb707514aa862",
+        "outside": "7fc9c9d326841bdf55de5418e2327f50391876d7200d1a05222237a185e84ab6",
+        "shifted": "047856633ce7b7e632feb8d9f0bcc6d7bf2ef355ebd228160990df0c94549e00",
+        "tight": "8e7490b4e3a4646b74cae934ca882b25e5a6576660bb6cac633bb707514aa862"
+      },
+      "mode": "saved",
+      "receipt": {
+        "center_rc": [
+          22,
+          46
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "3ef1c8c8fce930e939cf298557340591f8572519d4389c1885fe63a78c740837",
+        "field_sha256": "4d6a294aa4a11311f301b87eeff26b297c25edc4680a5ab84307b2998b53b60c",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 2.4610692670150613,
+        "original_origin_xyz": [
+          6342,
+          5812,
+          5260
+        ],
+        "original_shape_zyx": [
+          368,
+          192,
+          368
+        ],
+        "plan": {
+          "attempts_rejected": [],
+          "chunk_count": 24,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 0,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            6342,
+            5812,
+            5260
+          ],
+          "original": {
+            "base": {
+              "minimum": 1.934720605688284,
+              "minimum_by_depth": [
+                1.934720605688284,
+                13.62182013168345,
+                24.68673067269833,
+                15.5973156897538,
+                5.159109165629346
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 3.1283973734888377,
+              "minimum_by_depth": [
+                3.1283973734888377,
+                14.813559026158629,
+                24.981523144905964,
+                14.73922639216267,
+                4.262149186879313
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "reason": "",
+          "result": {
+            "base": {
+              "minimum": 1.934720605688284,
+              "minimum_by_depth": [
+                1.934720605688284,
+                13.62182013168345,
+                24.68673067269833,
+                15.5973156897538,
+                5.159109165629346
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 3.1283973734888377,
+              "minimum_by_depth": [
+                3.1283973734888377,
+                14.813559026158629,
+                24.981523144905964,
+                14.73922639216267,
+                4.262149186879313
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shape_zyx": [
+            368,
+            192,
+            368
+          ],
+          "status": "unchanged",
+          "strategy": "unchanged"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "382df9e81bbc2c1c37e83ca73c70a3deead7a0395689a475b6beb1d34a4f09c6",
+            "fine": "30d050eb8f10b43cbfa377219431e0ceeaec307a06a6249d5385e3d27299632a",
+            "historical": "ca880ae231b18fc854c6b4cea1c4198dfb71f2b6cd41189f186d83bd0f2ee462"
+          },
+          "profile": {
+            "december": "e803c11ea03865d81374bbe3da31a191f6ad956e1f66f14b69410100d1c05938",
+            "fine": "30d050eb8f10b43cbfa377219431e0ceeaec307a06a6249d5385e3d27299632a",
+            "historical": "ca880ae231b18fc854c6b4cea1c4198dfb71f2b6cd41189f186d83bd0f2ee462"
+          }
+        },
+        "segment": "20250902170441",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": 4,
+      "segment": "20250902170441",
+      "selection": "targeted",
+      "shift_y": null,
+      "status": "unchanged",
+      "values": {
+        "inside": {
+          "extended": {
+            "absolute_sum": 14,
+            "different": 14,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486720,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 14,
+            "different": 14,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486720,
+            "zeros": 0
+          }
+        },
+        "outside": {
+          "extended": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": null,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 0,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": null,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 0,
+            "zeros": 0
+          }
+        }
+      }
+    },
+    {
+      "center_rc": [
+        22,
+        46
+      ],
+      "controls": {
+        "changed": 25,
+        "confirmed": 68,
+        "direction": "pull",
+        "max_motion": 3.486267018917989,
+        "readback": "29867293fdaaff6ee2a96bdcf229fda2881795aba97e3971795f77ebe4d8548f",
+        "target": {
+          "hover_error_voxels": 7.62939453125e-06,
+          "hover_normal_xyz": [
+            -0.02429712377488613,
+            -0.9973375201225281,
+            -0.0687563419342041
+          ],
+          "hover_scene_xy": [
+            200.1999958072065,
+            259.1999958072065
+          ],
+          "hover_xyz": [
+            111.02197265625,
+            162.94482421875,
+            109.21190643310547
+          ],
+          "target_local_rc": [
+            1,
+            1
+          ],
+          "target_local_xyz": [
+            111.02197265625,
+            162.94482421875,
+            109.2119140625
+          ]
+        },
+        "target_dy": 3.47698974609375,
+        "version": 2
+      },
+      "hashes": {
+        "extended": "23221116f58aeed5c33ac0948e99a07dfdc2cb8f7548d49eb8423d0ff25025d4",
+        "outside": "86aefb3b427f29a8499ae69762fc57653b2553070be98a6ac322b5a88a02973b",
+        "shifted": "715e6bdb40ea5745cc9c47a036927a30dc8d524167d19639ad7d34e80dd6989f",
+        "tight": "c90afe22c2340346e28548235aa4d27ba45dbf715e4ed23a987febbfeffa4d76"
+      },
+      "mode": "directed",
+      "receipt": {
+        "center_rc": [
+          22,
+          46
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "29867293fdaaff6ee2a96bdcf229fda2881795aba97e3971795f77ebe4d8548f",
+        "field_sha256": "4d6a294aa4a11311f301b87eeff26b297c25edc4680a5ab84307b2998b53b60c",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 3.486267018917989,
+        "original_origin_xyz": [
+          6342,
+          5812,
+          5260
+        ],
+        "original_shape_zyx": [
+          368,
+          192,
+          368
+        ],
+        "plan": {
+          "attempts_rejected": [],
+          "chunk_count": 24,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 8667136,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            6342,
+            5760,
+            5260
+          ],
+          "original": {
+            "base": {
+              "minimum": 1.934720605688284,
+              "minimum_by_depth": [
+                1.934720605688284,
+                13.62182013168345,
+                24.68673067269833,
+                15.5973156897538,
+                5.159109165629346
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": -1.1380743953294825,
+              "minimum_by_depth": [
+                -1.1380743953294825,
+                10.551137495999171,
+                22.240349387327853,
+                15.996146583058866,
+                5.585985123399329
+              ],
+              "near": 560,
+              "near_by_depth": [
+                560,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 560,
+              "outside_by_depth": [
+                560,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "reason": "",
+          "result": {
+            "base": {
+              "minimum": 13.934720605688284,
+              "minimum_by_depth": [
+                13.934720605688284,
+                21.863559068785605,
+                24.68673067269833,
+                23.546076476452583,
+                21.629011531093617
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 10.861925604670517,
+              "minimum_by_depth": [
+                10.861925604670517,
+                21.720857544636488,
+                24.661675532594074,
+                23.595833642256718,
+                21.70410956224931
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shape_zyx": [
+            368,
+            256,
+            368
+          ],
+          "status": "extended",
+          "strategy": "whole"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "120820c9b3cea75540491237cc90d24397aa1e9c61fffcbd31877ef626ec3868",
+            "fine": "dc185781ccb9777596e7d1d25eb9c880dba083d462c7f4475a1319aa7657c57d",
+            "historical": "bd398f17ab4989738b8b27fcc6d90ad337168a90188dab005a39a1d1ea6184d3"
+          },
+          "profile": {
+            "december": "49072cfd90d25d6fc1cfbf6025c70c44efb9d0a19e3621efed473dd2f722a6fd",
+            "fine": "dc185781ccb9777596e7d1d25eb9c880dba083d462c7f4475a1319aa7657c57d",
+            "historical": "bd398f17ab4989738b8b27fcc6d90ad337168a90188dab005a39a1d1ea6184d3"
+          }
+        },
+        "segment": "20250902170441",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": 4,
+      "segment": "20250902170441",
+      "selection": "targeted",
+      "shift_y": null,
+      "status": "extended",
+      "values": {
+        "inside": {
+          "extended": {
+            "absolute_sum": 10,
+            "different": 10,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486160,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 8,
+            "different": 8,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486160,
+            "zeros": 0
+          }
+        },
+        "outside": {
+          "extended": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": 0,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 560,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 12747,
+            "different": 554,
+            "maximum": 55,
+            "over_one": 536,
+            "reference_zeros": 0,
+            "samples": 560,
+            "zeros": 15
+          }
+        }
+      }
+    },
+    {
+      "center_rc": [
+        108,
+        69
+      ],
+      "controls": null,
+      "hashes": {
+        "extended": "e6539d1d9c521ebf6f9613c991888cb31e9f2b77e6b02fd47842ad20118431b8",
+        "outside": "0e03171cee8f78f1e6abe92abafccbadcb9de7f94de37e1c0e2df7f0c0a71d5d",
+        "shifted": "7313c357a1985c678772fec991af5c22a329fdf228b4616b7acc8c21c257155e",
+        "tight": "185091278c9e8a8744413995356129073e8aac8fe1eba9cad649325c005b7c63"
+      },
+      "mode": "stress",
+      "receipt": {
+        "center_rc": [
+          108,
+          69
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "3fc172af16d8a6830912a36594dc59dde17c23506c3c1c2cf8bf54dc2fd4f413",
+        "field_sha256": "be5e114f2b16c22e0b67bbf8fce01f6d2dbd63503543b8b0545fc1bed42c8be8",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 3.0,
+        "original_origin_xyz": [
+          6979,
+          4114,
+          10810
+        ],
+        "original_shape_zyx": [
+          384,
+          96,
+          384
+        ],
+        "plan": {
+          "attempts_rejected": [],
+          "chunk_count": 16,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 4718592,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            6979,
+            4096,
+            10810
+          ],
+          "original": {
+            "base": {
+              "minimum": 1.1045674914475967,
+              "minimum_by_depth": [
+                3.1005855650476377,
+                14.531510964816093,
+                24.24884939286334,
+                12.67670844215547,
+                1.1045674914475967
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": -1.8954325085524033,
+              "minimum_by_depth": [
+                6.100585565047638,
+                17.531510964816093,
+                21.24884939286334,
+                9.67670844215547,
+                -1.8954325085524033
+              ],
+              "near": 536,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                536
+              ],
+              "outside": 535,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                535
+              ]
+            }
+          },
+          "reason": "",
+          "result": {
+            "base": {
+              "minimum": 17.100585565047638,
+              "minimum_by_depth": [
+                17.100585565047638,
+                25.973241255113315,
+                27.528982888932443,
+                27.106015237679685,
+                19.104567491447604
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 16.104567491447604,
+              "minimum_by_depth": [
+                20.100585565047638,
+                25.973241255113315,
+                27.528982888932443,
+                27.106015237679685,
+                16.104567491447604
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shape_zyx": [
+            384,
+            128,
+            384
+          ],
+          "status": "extended",
+          "strategy": "whole"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "0626272abdf23517b2af02c71444b74a612ae354ae0884d06a9a07b625d58e8e",
+            "fine": "fc67898336cb3fdc9fd31b3c34919bf6cc0f4bdab599397245a358aa1edd109c",
+            "historical": "746d0bd147a7ace2e2f2fd39a5a4ee2310ced35e898a9df9ec1a5cbd3e840b6c"
+          },
+          "profile": {
+            "december": "1f5c4ee5d634460be61d1ca3781a50e77906e17da195f5905eb6eac71764d862",
+            "fine": "fc67898336cb3fdc9fd31b3c34919bf6cc0f4bdab599397245a358aa1edd109c",
+            "historical": "746d0bd147a7ace2e2f2fd39a5a4ee2310ced35e898a9df9ec1a5cbd3e840b6c"
+          }
+        },
+        "segment": "20250902170447",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": -4,
+      "segment": "20250902170447",
+      "selection": "targeted",
+      "shift_y": -3,
+      "status": "extended",
+      "values": {
+        "inside": {
+          "extended": {
+            "absolute_sum": 4,
+            "different": 4,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486185,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": 0,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486185,
+            "zeros": 0
+          }
+        },
+        "outside": {
+          "extended": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": 0,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 535,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 36114,
+            "different": 535,
+            "maximum": 135,
+            "over_one": 529,
+            "reference_zeros": 0,
+            "samples": 535,
+            "zeros": 139
+          }
+        }
+      }
+    },
+    {
+      "center_rc": [
+        108,
+        69
+      ],
+      "controls": {
+        "changed": 25,
+        "confirmed": 48,
+        "direction": "push",
+        "max_motion": 2.4610723799118643,
+        "readback": "c9555190bc06f4535210138be77e623e5e6d642c3dc88f36d743b902bcc8bcab",
+        "target": {
+          "hover_error_voxels": 0.0,
+          "hover_normal_xyz": [
+            -0.05023746192455292,
+            -0.9925916194915771,
+            0.11062630265951157
+          ],
+          "hover_scene_xy": [
+            357.5000076916376,
+            416.5000076916376
+          ],
+          "hover_xyz": [
+            190.96435546875,
+            50.08447265625,
+            189.9677734375
+          ],
+          "target_local_rc": [
+            2,
+            2
+          ],
+          "target_local_xyz": [
+            190.96435546875,
+            50.08447265625,
+            189.9677734375
+          ]
+        },
+        "target_dy": -2.44281005859375,
+        "version": 2
+      },
+      "hashes": {
+        "extended": "ad2cc8e2b61d963179ba48ccd871dbc0dd37f23bb81a6495386dff9a12786318",
+        "outside": "b910528da9282f4aa745808693fcc919f663884c5aecbc0bea9731ddc55301d6",
+        "shifted": "1bc79e95b0f95289a69872cd0bdcd9e49a0c7102d5f227e8eec587a6c86c3a2b",
+        "tight": "262e795235eb69dcf381bbcd6fcee09652e936ca1596597e1d74ba8e1852d8e9"
+      },
+      "mode": "saved",
+      "receipt": {
+        "center_rc": [
+          108,
+          69
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "c9555190bc06f4535210138be77e623e5e6d642c3dc88f36d743b902bcc8bcab",
+        "field_sha256": "be5e114f2b16c22e0b67bbf8fce01f6d2dbd63503543b8b0545fc1bed42c8be8",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 2.4610723799118643,
+        "original_origin_xyz": [
+          6979,
+          4114,
+          10810
+        ],
+        "original_shape_zyx": [
+          384,
+          96,
+          384
+        ],
+        "plan": {
+          "attempts_rejected": [],
+          "chunk_count": 16,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 4718592,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            6979,
+            4096,
+            10810
+          ],
+          "original": {
+            "base": {
+              "minimum": 1.1045674914475967,
+              "minimum_by_depth": [
+                3.1005855650476377,
+                14.531510964816093,
+                24.24884939286334,
+                12.67670844215547,
+                1.1045674914475967
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": -0.22889776597150657,
+              "minimum_by_depth": [
+                4.03594683183249,
+                15.451298541623004,
+                22.93616116115374,
+                11.353631697591117,
+                -0.22889776597150657
+              ],
+              "near": 16,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                16
+              ],
+              "outside": 16,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                16
+              ]
+            }
+          },
+          "reason": "",
+          "result": {
+            "base": {
+              "minimum": 17.100585565047638,
+              "minimum_by_depth": [
+                17.100585565047638,
+                25.973241255113315,
+                27.528982888932443,
+                27.106015237679685,
+                19.104567491447604
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 17.7711022340285,
+              "minimum_by_depth": [
+                18.03594683183249,
+                26.135658858718966,
+                27.629857479573122,
+                26.942601494910264,
+                17.7711022340285
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shape_zyx": [
+            384,
+            128,
+            384
+          ],
+          "status": "extended",
+          "strategy": "whole"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "990361dedd5b841336203a217ecfb0fed23cc40e195b9d151b3183d66a38d0e6",
+            "fine": "0edec57be91bbee7bb2fefaa422b7f09727eaa0280aa9aa1500c98e72b4b809b",
+            "historical": "08ea942630d56dae0d513b55b57fb3e871c518a93ba3e5b8375b7d6eebe21899"
+          },
+          "profile": {
+            "december": "17bc1f8a0db96a90efd2b23f752d5259b6f82fc4cc7980cd62e317f7e9dcc860",
+            "fine": "0edec57be91bbee7bb2fefaa422b7f09727eaa0280aa9aa1500c98e72b4b809b",
+            "historical": "08ea942630d56dae0d513b55b57fb3e871c518a93ba3e5b8375b7d6eebe21899"
+          }
+        },
+        "segment": "20250902170447",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": -4,
+      "segment": "20250902170447",
+      "selection": "targeted",
+      "shift_y": null,
+      "status": "extended",
+      "values": {
+        "inside": {
+          "extended": {
+            "absolute_sum": 5,
+            "different": 5,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486704,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 2,
+            "different": 2,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486704,
+            "zeros": 0
+          }
+        },
+        "outside": {
+          "extended": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": 0,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 16,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 204,
+            "different": 16,
+            "maximum": 31,
+            "over_one": 14,
+            "reference_zeros": 0,
+            "samples": 16,
+            "zeros": 0
+          }
+        }
+      }
+    },
+    {
+      "center_rc": [
+        108,
+        69
+      ],
+      "controls": {
+        "changed": 25,
+        "confirmed": 68,
+        "direction": "push",
+        "max_motion": 3.486501565093122,
+        "readback": "e9816eef4338a2d9993b15db464c9a97547a1dd5fdf96bb2879e63aa833b68ef",
+        "target": {
+          "hover_error_voxels": 3.1687255336448955e-05,
+          "hover_normal_xyz": [
+            -0.10435552150011063,
+            -0.9944983124732971,
+            -0.009107387624680996
+          ],
+          "hover_scene_xy": [
+            514.8000118844311,
+            259.1999958072065
+          ],
+          "hover_xyz": [
+            271.4154968261719,
+            35.284183502197266,
+            115.04686737060547
+          ],
+          "target_local_rc": [
+            1,
+            3
+          ],
+          "target_local_xyz": [
+            271.41552734375,
+            35.2841796875,
+            115.046875
+          ]
+        },
+        "target_dy": -3.4673919677734375,
+        "version": 3
+      },
+      "hashes": {
+        "extended": "7620d6fed7f592dd33476973e36036d9195b3e27519e465adf80051e709b9c5a",
+        "outside": "f26e2dbdb7acf4ea941b5264e4104fe9ee832cd836dc976ff1faa977ff7a29d0",
+        "shifted": "d305ce819e35045f8ab27601d61d6225918737490552d2b2606b18cb779e8d2c",
+        "tight": "d4148d779821ddeda71d3446cce1fa3ec66596df40f661c85e24af8240396b00"
+      },
+      "mode": "directed",
+      "receipt": {
+        "center_rc": [
+          108,
+          69
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "e9816eef4338a2d9993b15db464c9a97547a1dd5fdf96bb2879e63aa833b68ef",
+        "field_sha256": "be5e114f2b16c22e0b67bbf8fce01f6d2dbd63503543b8b0545fc1bed42c8be8",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 3.486501565093122,
+        "original_origin_xyz": [
+          6979,
+          4114,
+          10810
+        ],
+        "original_shape_zyx": [
+          384,
+          96,
+          384
+        ],
+        "plan": {
+          "attempts_rejected": [],
+          "chunk_count": 16,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 4718592,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            6979,
+            4096,
+            10810
+          ],
+          "original": {
+            "base": {
+              "minimum": 1.1045674914475967,
+              "minimum_by_depth": [
+                3.1005855650476377,
+                14.531510964816093,
+                24.24884939286334,
+                12.67670844215547,
+                1.1045674914475967
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": -1.972813350451954,
+              "minimum_by_depth": [
+                3.493754178116305,
+                14.912863914222882,
+                21.188528005195632,
+                9.607857327371839,
+                -1.972813350451954
+              ],
+              "near": 536,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                536
+              ],
+              "outside": 535,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                535
+              ]
+            }
+          },
+          "reason": "",
+          "result": {
+            "base": {
+              "minimum": 17.100585565047638,
+              "minimum_by_depth": [
+                17.100585565047638,
+                25.973241255113315,
+                27.528982888932443,
+                27.106015237679685,
+                19.104567491447604
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 16.027186649548035,
+              "minimum_by_depth": [
+                17.493754178116305,
+                25.98705186615372,
+                27.51984085044833,
+                26.987544548466246,
+                16.027186649548035
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shape_zyx": [
+            384,
+            128,
+            384
+          ],
+          "status": "extended",
+          "strategy": "whole"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "d1552b795c2e37e62948e20fadc688e3ec2238c35f02583e48c63e265f6311f3",
+            "fine": "deba601da68a30577b33b6992307183c2b480260112bcede574cef8e9c921745",
+            "historical": "f0e22c9f768822c24edc866faad290ae257afb10f6ffba13e1caf264482d3ef0"
+          },
+          "profile": {
+            "december": "4a3e652a2bba260a9cf18ffee659feb3303af37146b95a81a5eed82ae1165fcb",
+            "fine": "deba601da68a30577b33b6992307183c2b480260112bcede574cef8e9c921745",
+            "historical": "f0e22c9f768822c24edc866faad290ae257afb10f6ffba13e1caf264482d3ef0"
+          }
+        },
+        "segment": "20250902170447",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": -2,
+      "segment": "20250902170447",
+      "selection": "targeted",
+      "shift_y": null,
+      "status": "extended",
+      "values": {
+        "inside": {
+          "extended": {
+            "absolute_sum": 4,
+            "different": 4,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486185,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 2,
+            "different": 2,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486185,
+            "zeros": 0
+          }
+        },
+        "outside": {
+          "extended": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": 0,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 535,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 36671,
+            "different": 534,
+            "maximum": 134,
+            "over_one": 532,
+            "reference_zeros": 0,
+            "samples": 535,
+            "zeros": 149
+          }
+        }
+      }
+    },
+    {
+      "center_rc": [
+        59,
+        62
+      ],
+      "controls": null,
+      "hashes": {
+        "extended": "25b499c4199a2d75a3bece364e13cabfb0efc505112a80db69dd22638b12af20",
+        "outside": "e9b51bb90f0a704f974fcc00d4adec69f63f181c5b84719472a7d14373aed5dd",
+        "shifted": "d9fad6cacb57b4327f3237834eb3eac99f7799ae7391e2fbb1e8490e53d4c9e3",
+        "tight": "57b9804badb09eb7a0d5c88e6b8dd5485c2571a2b2b170604a7411212645a9d0"
+      },
+      "mode": "stress",
+      "receipt": {
+        "center_rc": [
+          59,
+          62
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "d4e1580bb7bef3adde6232ca85ffb4823216d7a12351c09f7a661b181c1d838b",
+        "field_sha256": "91f123e5c5a1126bbf0707654ef55a14d7c2ac587b952adc1e6eeea10f38654b",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 3.0,
+        "original_origin_xyz": [
+          7808,
+          4304,
+          7330
+        ],
+        "original_shape_zyx": [
+          400,
+          144,
+          384
+        ],
+        "plan": {
+          "attempts_rejected": [],
+          "chunk_count": 24,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 17203200,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            7808,
+            4224,
+            7330
+          ],
+          "original": {
+            "base": {
+              "minimum": 1.4804798843832323,
+              "minimum_by_depth": [
+                3.5246205518405134,
+                14.502847155297474,
+                24.41929479271547,
+                12.94988733854935,
+                1.4804798843832323
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": -1.5195201156167677,
+              "minimum_by_depth": [
+                6.524620551840513,
+                17.502847155297474,
+                21.41929479271547,
+                9.94988733854935,
+                -1.5195201156167677
+              ],
+              "near": 90,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                90
+              ],
+              "outside": 90,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                90
+              ]
+            }
+          },
+          "reason": "",
+          "result": {
+            "base": {
+              "minimum": 18.537097106609394,
+              "minimum_by_depth": [
+                22.667320382567198,
+                23.869850056884687,
+                25.07237973120218,
+                22.263121031148273,
+                18.537097106609394
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 18.537097106609394,
+              "minimum_by_depth": [
+                22.667320382567198,
+                23.869850056884687,
+                25.07237973120218,
+                22.263121031148273,
+                18.537097106609394
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shape_zyx": [
+            400,
+            256,
+            384
+          ],
+          "status": "extended",
+          "strategy": "whole"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "90d734ed42d5bfa88a884bf91cb67f291bca2315b2354e5cf1948e5da97be5ef",
+            "fine": "ef4d2fc285909c211ccc5d7ac17c29947c93ba9616455e5a39c7167e9e256ef0",
+            "historical": "abdd780be4d2806dfc34320cbbca4df4985a0421964fdd436664a5f03fd1305e"
+          },
+          "profile": {
+            "december": "801311c13dee0c70dd777841a23f0a2d588eb14e67c073f7fef3fc46d3b12741",
+            "fine": "ef4d2fc285909c211ccc5d7ac17c29947c93ba9616455e5a39c7167e9e256ef0",
+            "historical": "abdd780be4d2806dfc34320cbbca4df4985a0421964fdd436664a5f03fd1305e"
+          }
+        },
+        "segment": "20250902171202",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": -4,
+      "segment": "20250902171202",
+      "selection": "targeted",
+      "shift_y": -3,
+      "status": "extended",
+      "values": {
+        "inside": {
+          "extended": {
+            "absolute_sum": 16,
+            "different": 16,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486630,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 6,
+            "different": 6,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486630,
+            "zeros": 0
+          }
+        },
+        "outside": {
+          "extended": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": 0,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 90,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 4863,
+            "different": 90,
+            "maximum": 113,
+            "over_one": 88,
+            "reference_zeros": 0,
+            "samples": 90,
+            "zeros": 13
+          }
+        }
+      }
+    },
+    {
+      "center_rc": [
+        59,
+        62
+      ],
+      "controls": {
+        "changed": 25,
+        "confirmed": 48,
+        "direction": "push",
+        "max_motion": 2.461032211661001,
+        "readback": "34d19dac170f9a36aef4f930b3367223ee0b4d7196aa6a899e8e9a9a79f29e17",
+        "target": {
+          "hover_error_voxels": 0.0,
+          "hover_normal_xyz": [
+            0.0645708441734314,
+            -0.9874431490898132,
+            -0.14417532086372375
+          ],
+          "hover_scene_xy": [
+            357.5000076916376,
+            416.5000076916376
+          ],
+          "hover_xyz": [
+            195.0263671875,
+            61.93701171875,
+            197.46337890625
+          ],
+          "target_local_rc": [
+            2,
+            2
+          ],
+          "target_local_xyz": [
+            195.0263671875,
+            61.93701171875,
+            197.46337890625
+          ]
+        },
+        "target_dy": -2.43017578125,
+        "version": 2
+      },
+      "hashes": {
+        "extended": "317410f6e4fdd549b73e4c4f8887427bf1193e295075c72929dae62f0f7c3728",
+        "outside": "7fc9c9d326841bdf55de5418e2327f50391876d7200d1a05222237a185e84ab6",
+        "shifted": "79963f8078af72c81115374ec3893de65cae86e2d5e5d024b97fc95a8f5bc8bf",
+        "tight": "317410f6e4fdd549b73e4c4f8887427bf1193e295075c72929dae62f0f7c3728"
+      },
+      "mode": "saved",
+      "receipt": {
+        "center_rc": [
+          59,
+          62
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "34d19dac170f9a36aef4f930b3367223ee0b4d7196aa6a899e8e9a9a79f29e17",
+        "field_sha256": "91f123e5c5a1126bbf0707654ef55a14d7c2ac587b952adc1e6eeea10f38654b",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 2.461032211661001,
+        "original_origin_xyz": [
+          7808,
+          4304,
+          7330
+        ],
+        "original_shape_zyx": [
+          400,
+          144,
+          384
+        ],
+        "plan": {
+          "attempts_rejected": [],
+          "chunk_count": 24,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 0,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            7808,
+            4304,
+            7330
+          ],
+          "original": {
+            "base": {
+              "minimum": 1.4804798843832323,
+              "minimum_by_depth": [
+                3.5246205518405134,
+                14.502847155297474,
+                24.41929479271547,
+                12.94988733854935,
+                1.4804798843832323
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 0.5490257431562782,
+              "minimum_by_depth": [
+                4.480423113331682,
+                15.430461997249594,
+                23.519777350514474,
+                12.034401546835376,
+                0.5490257431562782
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "reason": "",
+          "result": {
+            "base": {
+              "minimum": 1.4804798843832323,
+              "minimum_by_depth": [
+                3.5246205518405134,
+                14.502847155297474,
+                24.41929479271547,
+                12.94988733854935,
+                1.4804798843832323
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 0.5490257431562782,
+              "minimum_by_depth": [
+                4.480423113331682,
+                15.430461997249594,
+                23.519777350514474,
+                12.034401546835376,
+                0.5490257431562782
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shape_zyx": [
+            400,
+            144,
+            384
+          ],
+          "status": "unchanged",
+          "strategy": "unchanged"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "1f60805589451b5acb7bfa7eca62427dd7718e8e1308854fef5150f6d92686ae",
+            "fine": "5459e9f268fd194eee04772ffb2613a8b95ed11b41385ad845a7e41c22791d4e",
+            "historical": "c489ca0fe3eae231829f58bf8ca8bf387c209856e7ef7504d77d5e82935d197f"
+          },
+          "profile": {
+            "december": "c1a48a182bbe290bb683964d277721d8dd1b20f644e495eb1e3cc98a3c5da444",
+            "fine": "5459e9f268fd194eee04772ffb2613a8b95ed11b41385ad845a7e41c22791d4e",
+            "historical": "c489ca0fe3eae231829f58bf8ca8bf387c209856e7ef7504d77d5e82935d197f"
+          }
+        },
+        "segment": "20250902171202",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": -4,
+      "segment": "20250902171202",
+      "selection": "targeted",
+      "shift_y": null,
+      "status": "unchanged",
+      "values": {
+        "inside": {
+          "extended": {
+            "absolute_sum": 6,
+            "different": 6,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486720,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 6,
+            "different": 6,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486720,
+            "zeros": 0
+          }
+        },
+        "outside": {
+          "extended": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": null,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 0,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": null,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 0,
+            "zeros": 0
+          }
+        }
+      }
+    },
+    {
+      "center_rc": [
+        59,
+        62
+      ],
+      "controls": {
+        "changed": 25,
+        "confirmed": 68,
+        "direction": "push",
+        "max_motion": 3.4866573382661303,
+        "readback": "46c107ec3e60822462514007c6dfd8637ca35b1eff46dfe663afb4dae437033d",
+        "target": {
+          "hover_error_voxels": 3.0755072587198445e-05,
+          "hover_normal_xyz": [
+            0.08585406839847565,
+            -0.9790656566619873,
+            -0.18455247581005096
+          ],
+          "hover_scene_xy": [
+            200.1999958072065,
+            573.8000118844311
+          ],
+          "hover_xyz": [
+            110.251953125,
+            43.477054595947266,
+            266.8871765136719
+          ],
+          "target_local_rc": [
+            3,
+            1
+          ],
+          "target_local_xyz": [
+            110.251953125,
+            43.47705078125,
+            266.88720703125
+          ]
+        },
+        "target_dy": -3.4136962890625,
+        "version": 3
+      },
+      "hashes": {
+        "extended": "eb3f741d35c18b425c0457b339bda2bbabaae78d8c3a502f6d8ced3b17235ada",
+        "outside": "37240f1b3aa6abf4d85bc40c40a24a28e7cc7fb8ed57ba8093ceb6063c381399",
+        "shifted": "13cfae8adf37cc9656f0438d776769ce3dddc446ed2982bc478f6a820eac33ad",
+        "tight": "021cbd5826fe777221faabcfc1477c12f5c1bca2ef2bc1457f02c031e372b392"
+      },
+      "mode": "directed",
+      "receipt": {
+        "center_rc": [
+          59,
+          62
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "46c107ec3e60822462514007c6dfd8637ca35b1eff46dfe663afb4dae437033d",
+        "field_sha256": "91f123e5c5a1126bbf0707654ef55a14d7c2ac587b952adc1e6eeea10f38654b",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 3.4866573382661303,
+        "original_origin_xyz": [
+          7808,
+          4304,
+          7330
+        ],
+        "original_shape_zyx": [
+          400,
+          144,
+          384
+        ],
+        "plan": {
+          "attempts_rejected": [],
+          "chunk_count": 24,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 17203200,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            7808,
+            4224,
+            7330
+          ],
+          "original": {
+            "base": {
+              "minimum": 1.4804798843832323,
+              "minimum_by_depth": [
+                3.5246205518405134,
+                14.502847155297474,
+                24.41929479271547,
+                12.94988733854935,
+                1.4804798843832323
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": -1.2108292691817866,
+              "minimum_by_depth": [
+                3.9328709979606913,
+                14.889111886421574,
+                21.75592435594051,
+                10.272547543379362,
+                -1.2108292691817866
+              ],
+              "near": 63,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                63
+              ],
+              "outside": 63,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                63
+              ]
+            }
+          },
+          "reason": "",
+          "result": {
+            "base": {
+              "minimum": 18.537097106609394,
+              "minimum_by_depth": [
+                22.667320382567198,
+                23.869850056884687,
+                25.07237973120218,
+                22.263121031148273,
+                18.537097106609394
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 18.411783192686414,
+              "minimum_by_depth": [
+                23.014801308769897,
+                24.160335668932717,
+                25.305870029095537,
+                22.18471727131771,
+                18.411783192686414
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shape_zyx": [
+            400,
+            256,
+            384
+          ],
+          "status": "extended",
+          "strategy": "whole"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "765afb6be33469ff0311dda7e03a4c89752a77a8670e57fea21fe5d6a0bd3c65",
+            "fine": "3ab0fbd1b7a4c26f1ce4bdcecccb4b4a495ff1b3f15181dcfb71ae67c53bf9a9",
+            "historical": "2e7192ff3c0af83e68b673551a7a6a74c98da0d3fbaaccb60748d04ed0855ae5"
+          },
+          "profile": {
+            "december": "616e64b5b946980b9288da54783a35db2434d68048697843d0b5d45a30162207",
+            "fine": "3ab0fbd1b7a4c26f1ce4bdcecccb4b4a495ff1b3f15181dcfb71ae67c53bf9a9",
+            "historical": "2e7192ff3c0af83e68b673551a7a6a74c98da0d3fbaaccb60748d04ed0855ae5"
+          }
+        },
+        "segment": "20250902171202",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": -2,
+      "segment": "20250902171202",
+      "selection": "targeted",
+      "shift_y": null,
+      "status": "extended",
+      "values": {
+        "inside": {
+          "extended": {
+            "absolute_sum": 17,
+            "different": 17,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486657,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 8,
+            "different": 8,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486657,
+            "zeros": 0
+          }
+        },
+        "outside": {
+          "extended": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": 0,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 63,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 2925,
+            "different": 62,
+            "maximum": 109,
+            "over_one": 61,
+            "reference_zeros": 0,
+            "samples": 63,
+            "zeros": 4
+          }
+        }
+      }
+    },
+    {
+      "center_rc": [
+        62,
+        66
+      ],
+      "controls": null,
+      "hashes": {
+        "extended": "a92107e1fa4f2c5cb039d99d78f06e740cc4a8f5dfb06124dc0a7d2603fb40f0",
+        "outside": "f8dacc8f408ace24b975d0e163be80935752834d1b0e4d659e2c738cdd1e6fff",
+        "shifted": "331091a32f00935365996fb08c0d8ecf68da305abd1c8307010634b3df878adf",
+        "tight": "55d39c99a1b9789a100d1808a3746d3f37564ab9f037501de7e866aefeb1be4e"
+      },
+      "mode": "stress",
+      "receipt": {
+        "center_rc": [
+          62,
+          66
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "49b83a0b7517bb4b63fd8fce1a6a79010866be6fa92d2629094a4f7bed8c3c4b",
+        "field_sha256": "411bf6ed45afbe3026955341a3ff96750fcd07b2e67bb4d57e571b2977ecb7e2",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 3.0,
+        "original_origin_xyz": [
+          7559,
+          4248,
+          8127
+        ],
+        "original_shape_zyx": [
+          384,
+          176,
+          368
+        ],
+        "plan": {
+          "attempts_rejected": [],
+          "chunk_count": 24,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 11304960,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            7559,
+            4224,
+            8127
+          ],
+          "original": {
+            "base": {
+              "minimum": 2.3475486497696174,
+              "minimum_by_depth": [
+                4.240568028579446,
+                15.10697299621421,
+                25.286458266312575,
+                13.817003458041096,
+                2.3475486497696174
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": -0.6524513502303826,
+              "minimum_by_depth": [
+                7.240568028579446,
+                18.10697299621421,
+                22.286458266312575,
+                10.817003458041096,
+                -0.6524513502303826
+              ],
+              "near": 16,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                16
+              ],
+              "outside": 16,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                16
+              ]
+            }
+          },
+          "reason": "",
+          "result": {
+            "base": {
+              "minimum": 24.021081830900826,
+              "minimum_by_depth": [
+                26.83904115126859,
+                27.40421251021928,
+                26.72830303442749,
+                25.37469243266416,
+                24.021081830900826
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 23.34754864976962,
+              "minimum_by_depth": [
+                26.83904115126859,
+                27.40421251021928,
+                26.72830303442749,
+                25.37469243266416,
+                23.34754864976962
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shape_zyx": [
+            384,
+            256,
+            368
+          ],
+          "status": "extended",
+          "strategy": "whole"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "df66b0e9be0f8e507f7f2c2cd0853967ab7f3bed0ac9dcef9986b0ee74b36320",
+            "fine": "a81a1bbc3613647cbba9985efbfa9cd21d21af2ec6ea1ad496dd1a344e7c67c3",
+            "historical": "1093689a10381cb4a87d10130c711e289427b8c8edd5ec1d6c2a21a706d0c2f0"
+          },
+          "profile": {
+            "december": "bf5d033da8573acf76d8d52c30a41ea5e320ea2161e937fededa6825216faf89",
+            "fine": "a81a1bbc3613647cbba9985efbfa9cd21d21af2ec6ea1ad496dd1a344e7c67c3",
+            "historical": "1093689a10381cb4a87d10130c711e289427b8c8edd5ec1d6c2a21a706d0c2f0"
+          }
+        },
+        "segment": "20250902171204",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": -4,
+      "segment": "20250902171204",
+      "selection": "targeted",
+      "shift_y": -3,
+      "status": "extended",
+      "values": {
+        "inside": {
+          "extended": {
+            "absolute_sum": 10,
+            "different": 10,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486704,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 5,
+            "different": 5,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 486704,
+            "zeros": 0
+          }
+        },
+        "outside": {
+          "extended": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": 0,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 16,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 572,
+            "different": 16,
+            "maximum": 82,
+            "over_one": 16,
+            "reference_zeros": 0,
+            "samples": 16,
+            "zeros": 0
+          }
+        }
+      }
+    },
+    {
+      "center_rc": [
+        62,
+        66
+      ],
+      "controls": {
+        "changed": 25,
+        "confirmed": 48,
+        "direction": "push",
+        "max_motion": 2.46084302993375,
+        "readback": "13617702d2d42565a0193d03f6cb647a7220bfbd465d35f8aba00195c54ee759",
+        "target": {
+          "hover_error_voxels": 0.0,
+          "hover_normal_xyz": [
+            0.35725754499435425,
+            -0.9275138974189758,
+            -0.10993244498968124
+          ],
+          "hover_scene_xy": [
+            357.5000076916376,
+            416.5000076916376
+          ],
+          "hover_xyz": [
+            184.56884765625,
+            79.3466796875,
+            189.267578125
+          ],
+          "target_local_rc": [
+            2,
+            2
+          ],
+          "target_local_xyz": [
+            184.56884765625,
+            79.3466796875,
+            189.267578125
+          ]
+        },
+        "target_dy": -2.2825927734375,
+        "version": 2
+      },
+      "mode": "saved",
+      "receipt": {
+        "center_rc": [
+          62,
+          66
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "13617702d2d42565a0193d03f6cb647a7220bfbd465d35f8aba00195c54ee759",
+        "field_sha256": "411bf6ed45afbe3026955341a3ff96750fcd07b2e67bb4d57e571b2977ecb7e2",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 2.46084302993375,
+        "original_origin_xyz": [
+          7559,
+          4248,
+          8127
+        ],
+        "original_shape_zyx": [
+          384,
+          176,
+          368
+        ],
+        "plan": {
+          "attempts_rejected": [],
+          "chunk_count": 24,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 0,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            7559,
+            4248,
+            8127
+          ],
+          "original": {
+            "base": {
+              "minimum": 2.3475486497696174,
+              "minimum_by_depth": [
+                4.240568028579446,
+                15.10697299621421,
+                25.286458266312575,
+                13.817003458041096,
+                2.3475486497696174
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 1.470508344836091,
+              "minimum_by_depth": [
+                5.5321178013429915,
+                16.364262589533325,
+                24.441564896170767,
+                12.95603662050343,
+                1.470508344836091
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "reason": "",
+          "result": {
+            "base": {
+              "minimum": 2.3475486497696174,
+              "minimum_by_depth": [
+                4.240568028579446,
+                15.10697299621421,
+                25.286458266312575,
+                13.817003458041096,
+                2.3475486497696174
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 1.470508344836091,
+              "minimum_by_depth": [
+                5.5321178013429915,
+                16.364262589533325,
+                24.441564896170767,
+                12.95603662050343,
+                1.470508344836091
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shape_zyx": [
+            384,
+            176,
+            368
+          ],
+          "status": "unchanged",
+          "strategy": "unchanged"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "5550fd7dbc6140530cec525b6ccc85f4ade72785a15541378c6b31de98814941",
+            "fine": "ab3f2b9cc6644b5b58f3a7fe567f646970387be1225f67c06df933784be7eee1",
+            "historical": "64debc1a2f534def9601efa2720b10c6220dc335b84ae6255d7866f0d4fef619"
+          },
+          "profile": {
+            "december": "b64e2d1880886153f941273bbf43b7a766b050cff817266ebf95bcbbd22424ac",
+            "fine": "ab3f2b9cc6644b5b58f3a7fe567f646970387be1225f67c06df933784be7eee1",
+            "historical": "64debc1a2f534def9601efa2720b10c6220dc335b84ae6255d7866f0d4fef619"
+          }
+        },
+        "segment": "20250902171204",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": null,
+      "segment": "20250902171204",
+      "selection": "targeted",
+      "shift_y": null,
+      "status": "unchanged"
+    },
+    {
+      "center_rc": [
+        62,
+        66
+      ],
+      "controls": {
+        "changed": 25,
+        "confirmed": 68,
+        "direction": "push",
+        "max_motion": 3.4864614120617636,
+        "readback": "5e94c489fd9fee30ad23595365530013cfc06d53a0a28860bc9b33a13ae9ad4a",
+        "target": {
+          "hover_error_voxels": 3.0755072587198445e-05,
+          "hover_normal_xyz": [
+            0.20212996006011963,
+            -0.969708263874054,
+            -0.13714689016342163
+          ],
+          "hover_scene_xy": [
+            200.1999958072065,
+            573.8000118844311
+          ],
+          "hover_xyz": [
+            108.77001953125,
+            44.706058502197266,
+            262.0644226074219
+          ],
+          "target_local_rc": [
+            3,
+            1
+          ],
+          "target_local_xyz": [
+            108.77001953125,
+            44.7060546875,
+            262.064453125
+          ]
+        },
+        "target_dy": -3.381011962890625,
+        "version": 3
+      },
+      "mode": "directed",
+      "receipt": {
+        "center_rc": [
+          62,
+          66
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "5e94c489fd9fee30ad23595365530013cfc06d53a0a28860bc9b33a13ae9ad4a",
+        "field_sha256": "411bf6ed45afbe3026955341a3ff96750fcd07b2e67bb4d57e571b2977ecb7e2",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 3.4864614120617636,
+        "original_origin_xyz": [
+          7559,
+          4248,
+          8127
+        ],
+        "original_shape_zyx": [
+          384,
+          176,
+          368
+        ],
+        "plan": {
+          "attempts_rejected": [
+            {
+              "reason": "Rebasing would change float32 controls or rounded addresses",
+              "strategy": "whole"
+            },
+            {
+              "reason": "Rebasing would change float32 controls or rounded addresses",
+              "strategy": "minimal"
+            }
+          ],
+          "chunk_count": 24,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 0,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            7559,
+            4248,
+            8127
+          ],
+          "original": {
+            "base": {
+              "minimum": 2.3475486497696174,
+              "minimum_by_depth": [
+                4.240568028579446,
+                15.10697299621421,
+                25.286458266312575,
+                13.817003458041096,
+                2.3475486497696174
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": -0.3192497185811618,
+              "minimum_by_depth": [
+                4.975657451226255,
+                15.80855284378643,
+                22.648556761180366,
+                11.164653521299602,
+                -0.3192497185811618
+              ],
+              "near": 6,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                6
+              ],
+              "outside": 5,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                5
+              ]
+            }
+          },
+          "reason": "Rebasing would change float32 controls or rounded addresses",
+          "result": null,
+          "shape_zyx": [
+            384,
+            176,
+            368
+          ],
+          "status": "blocked",
+          "strategy": "blocked"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "28c816cadd2a245c071ac6f7770840c8fb661c949d8be83123828f2eb747e61c",
+            "fine": "de450b23a41830d70d7803df07c1ebe29d14ea88d21564f3389f53740ad49cc4",
+            "historical": "7cdcc133de9b7399d9b07fd3035d8babc660e34ce2b6d5dd080623999acb4e54"
+          },
+          "profile": {
+            "december": "df9a30447254c66df4e242c303bd8042bb109bc77b16ff42bc9fe61010bcaadd",
+            "fine": "de450b23a41830d70d7803df07c1ebe29d14ea88d21564f3389f53740ad49cc4",
+            "historical": "7cdcc133de9b7399d9b07fd3035d8babc660e34ce2b6d5dd080623999acb4e54"
+          }
+        },
+        "segment": "20250902171204",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": null,
+      "segment": "20250902171204",
+      "selection": "targeted",
+      "shift_y": null,
+      "status": "blocked"
+    },
+    {
+      "center_rc": [
+        44,
+        82
+      ],
+      "controls": null,
+      "hashes": {
+        "extended": "e72ef5bdc0a8fb4407a4194d2ce25cdb3fcd26917187d77f9beca6f57439cd6b",
+        "outside": "a7b849b7389c395d7fd7963dadf6bfb38a898001ff5cb173e411081976b66e7f",
+        "shifted": "6c16297e273f6c4a78b31b3ffe75854d4de9710ff30ae718400337ac208b63c8",
+        "tight": "97904d58800b9b3d8d2840bb3b00f2cafc0b88c29bd037117a13fb9713955d58"
+      },
+      "mode": "stress",
+      "receipt": {
+        "center_rc": [
+          44,
+          82
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "15a33a790a1fbcfd90d8eb5df77f1543776b02fcb9c93279671aea001204f38c",
+        "field_sha256": "05d044da5515cf16410379dd2db393df5945efd0bfa8abeb949baddddc28849a",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 3.0,
+        "original_origin_xyz": [
+          8719,
+          4758,
+          6175
+        ],
+        "original_shape_zyx": [
+          400,
+          80,
+          416
+        ],
+        "plan": {
+          "attempts_rejected": [],
+          "chunk_count": 16,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 7987200,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            8719,
+            4736,
+            6175
+          ],
+          "original": {
+            "base": {
+              "minimum": 0.842745291458975,
+              "minimum_by_depth": [
+                1.075858904516167,
+                12.723819583873563,
+                24.230180576582715,
+                12.536462934020845,
+                0.842745291458975
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": -2.157254708541025,
+              "minimum_by_depth": [
+                4.075858904516167,
+                15.723819583873556,
+                21.230180576582715,
+                9.536462934020845,
+                -2.157254708541025
+              ],
+              "near": 2197,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                2197
+              ],
+              "outside": 2195,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                2195
+              ]
+            }
+          },
+          "reason": "",
+          "result": {
+            "base": {
+              "minimum": 22.84274529145898,
+              "minimum_by_depth": [
+                27.075858904516167,
+                27.12347980889454,
+                26.5036978192154,
+                25.88391582953626,
+                22.84274529145898
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 19.84274529145898,
+              "minimum_by_depth": [
+                27.203838699117185,
+                27.12347980889454,
+                26.5036978192154,
+                25.88391582953626,
+                19.84274529145898
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shape_zyx": [
+            400,
+            128,
+            416
+          ],
+          "status": "extended",
+          "strategy": "whole"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "517734023c5061602a9ee0f9d56d0a5de95a4540ce1a477a2f2edf82f4df96f4",
+            "fine": "cf4849727494f16a64f6711812efb76e218d67fbc907a6a6eff2ff725305fe3a",
+            "historical": "6e4a95e4f61cf88276ff64bfab3044721828902b7c0fc0f7d55ecd0528a8c24c"
+          },
+          "profile": {
+            "december": "806b0f09e9223db14c6f44a6a7d63f2c0be3ccbab4ca6468c6d1d55ab28621a3",
+            "fine": "cf4849727494f16a64f6711812efb76e218d67fbc907a6a6eff2ff725305fe3a",
+            "historical": "6e4a95e4f61cf88276ff64bfab3044721828902b7c0fc0f7d55ecd0528a8c24c"
+          }
+        },
+        "segment": "20250904233748",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": -4,
+      "segment": "20250904233748",
+      "selection": "control",
+      "shift_y": -3,
+      "status": "extended",
+      "values": {
+        "inside": {
+          "extended": {
+            "absolute_sum": 5,
+            "different": 5,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 484525,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 1,
+            "different": 1,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 484525,
+            "zeros": 0
+          }
+        },
+        "outside": {
+          "extended": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": 0,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 2195,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 183978,
+            "different": 2188,
+            "maximum": 183,
+            "over_one": 2167,
+            "reference_zeros": 0,
+            "samples": 2195,
+            "zeros": 656
+          }
+        }
+      }
+    },
+    {
+      "center_rc": [
+        44,
+        82
+      ],
+      "controls": {
+        "changed": 25,
+        "confirmed": 48,
+        "direction": "push",
+        "max_motion": 2.461127798352183,
+        "readback": "7bc3b46e7ad20a99d8157ea9b3aca0692e9eadfa4c938dbf6a4b4cb6d565655b",
+        "target": {
+          "hover_error_voxels": 0.0,
+          "hover_normal_xyz": [
+            -0.07570639997720718,
+            -0.9938812255859375,
+            0.08042749017477036
+          ],
+          "hover_scene_xy": [
+            357.5000076916376,
+            416.5000076916376
+          ],
+          "hover_xyz": [
+            206.7880859375,
+            40.54736328125,
+            198.8408203125
+          ],
+          "target_local_rc": [
+            2,
+            2
+          ],
+          "target_local_xyz": [
+            206.7880859375,
+            40.54736328125,
+            198.8408203125
+          ]
+        },
+        "target_dy": -2.44610595703125,
+        "version": 2
+      },
+      "mode": "saved",
+      "receipt": {
+        "center_rc": [
+          44,
+          82
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "7bc3b46e7ad20a99d8157ea9b3aca0692e9eadfa4c938dbf6a4b4cb6d565655b",
+        "field_sha256": "05d044da5515cf16410379dd2db393df5945efd0bfa8abeb949baddddc28849a",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 2.461127798352183,
+        "original_origin_xyz": [
+          8719,
+          4758,
+          6175
+        ],
+        "original_shape_zyx": [
+          400,
+          80,
+          416
+        ],
+        "plan": {
+          "attempts_rejected": [
+            {
+              "reason": "Rebasing would change float32 controls or rounded addresses",
+              "strategy": "whole"
+            },
+            {
+              "reason": "Rebasing would change float32 controls or rounded addresses",
+              "strategy": "minimal"
+            }
+          ],
+          "chunk_count": 16,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 0,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            8719,
+            4758,
+            6175
+          ],
+          "original": {
+            "base": {
+              "minimum": 0.842745291458975,
+              "minimum_by_depth": [
+                1.075858904516167,
+                12.723819583873563,
+                24.230180576582715,
+                12.536462934020845,
+                0.842745291458975
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": -0.47463539920247655,
+              "minimum_by_depth": [
+                2.5820080046005387,
+                14.220443951983654,
+                22.919404801875913,
+                11.222384701336718,
+                -0.47463539920247655
+              ],
+              "near": 149,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                149
+              ],
+              "outside": 149,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                149
+              ]
+            }
+          },
+          "reason": "Rebasing would change float32 controls or rounded addresses",
+          "result": null,
+          "shape_zyx": [
+            400,
+            80,
+            416
+          ],
+          "status": "blocked",
+          "strategy": "blocked"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "b1c15e9d0d224a8850a8057547ba7f5c6f8e363f381123bd18ce16dc099c1083",
+            "fine": "64f7b16538e3995505d40d3c95cfbe62c64d966a96a8fd4b252507c6f3b9c563",
+            "historical": "c68f6cf503df8d1f68cbd5f2e612d9255310b902c7ecdfbdc8d181c82ba76946"
+          },
+          "profile": {
+            "december": "2cdd8281c554a8be576d6572895ce6ce79714b72501ca4acf59acd4c83964a7c",
+            "fine": "64f7b16538e3995505d40d3c95cfbe62c64d966a96a8fd4b252507c6f3b9c563",
+            "historical": "c68f6cf503df8d1f68cbd5f2e612d9255310b902c7ecdfbdc8d181c82ba76946"
+          }
+        },
+        "segment": "20250904233748",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": null,
+      "segment": "20250904233748",
+      "selection": "control",
+      "shift_y": null,
+      "status": "blocked"
+    },
+    {
+      "center_rc": [
+        44,
+        82
+      ],
+      "controls": {
+        "changed": 25,
+        "confirmed": 68,
+        "direction": "push",
+        "max_motion": 3.48655301742444,
+        "readback": "f984fe8965bd82afb1d6b003771176de454f59f096e832dd65cb215c1143060a",
+        "target": {
+          "hover_error_voxels": 3.411968959808029e-05,
+          "hover_normal_xyz": [
+            -0.0233752503991127,
+            -0.998367428779602,
+            0.05211639031767845
+          ],
+          "hover_scene_xy": [
+            514.8000118844311,
+            259.1999958072065
+          ],
+          "hover_xyz": [
+            294.7138366699219,
+            26.73486328125,
+            131.71629333496094
+          ],
+          "target_local_rc": [
+            1,
+            3
+          ],
+          "target_local_xyz": [
+            294.7138671875,
+            26.73486328125,
+            131.71630859375
+          ]
+        },
+        "target_dy": -3.4808807373046875,
+        "version": 3
+      },
+      "mode": "directed",
+      "receipt": {
+        "center_rc": [
+          44,
+          82
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "f984fe8965bd82afb1d6b003771176de454f59f096e832dd65cb215c1143060a",
+        "field_sha256": "05d044da5515cf16410379dd2db393df5945efd0bfa8abeb949baddddc28849a",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 3.48655301742444,
+        "original_origin_xyz": [
+          8719,
+          4758,
+          6175
+        ],
+        "original_shape_zyx": [
+          400,
+          80,
+          416
+        ],
+        "plan": {
+          "attempts_rejected": [],
+          "chunk_count": 16,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 7987200,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            8719,
+            4736,
+            6175
+          ],
+          "original": {
+            "base": {
+              "minimum": 0.842745291458975,
+              "minimum_by_depth": [
+                1.075858904516167,
+                12.723819583873563,
+                24.230180576582715,
+                12.536462934020845,
+                0.842745291458975
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": -2.2332244248440745,
+              "minimum_by_depth": [
+                2.103950876683996,
+                13.738456269211028,
+                21.157857524373455,
+                9.46231654976469,
+                -2.2332244248440745
+              ],
+              "near": 2592,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                2592
+              ],
+              "outside": 2590,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                2590
+              ]
+            }
+          },
+          "reason": "",
+          "result": {
+            "base": {
+              "minimum": 22.84274529145898,
+              "minimum_by_depth": [
+                27.075858904516167,
+                27.12347980889454,
+                26.5036978192154,
+                25.88391582953626,
+                22.84274529145898
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 19.766775575155926,
+              "minimum_by_depth": [
+                27.298640208823723,
+                27.21364118418589,
+                26.556066235528125,
+                25.89849128687036,
+                19.766775575155926
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shape_zyx": [
+            400,
+            128,
+            416
+          ],
+          "status": "extended",
+          "strategy": "whole"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "fd8ae7302f227c9ae907665531f74545d636e977e49b33d923592278f45f52a4",
+            "fine": "c4789580d7b49f456cbd0f27e910e9cddb41127a8754bf3e2650abbaee856a7e",
+            "historical": "ef8656637da025f0dcda6b9265ba3b731df991e9b44df45eb716219d3e5b2ce5"
+          },
+          "profile": {
+            "december": "cb521e16c11e58bd0430993023ad89dbbd99a2d012a9c13379cd4f56b0788b34",
+            "fine": "c4789580d7b49f456cbd0f27e910e9cddb41127a8754bf3e2650abbaee856a7e",
+            "historical": "ef8656637da025f0dcda6b9265ba3b731df991e9b44df45eb716219d3e5b2ce5"
+          }
+        },
+        "segment": "20250904233748",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": null,
+      "segment": "20250904233748",
+      "selection": "control",
+      "shift_y": null,
+      "status": "extended"
+    },
+    {
+      "center_rc": [
+        59,
+        89
+      ],
+      "controls": null,
+      "hashes": {
+        "extended": "611598d8265cce4a742c892ff2cda442483518c27a50a2b2191bc1745fb6dd2d",
+        "outside": "9c253466c4ff234dfcc4959c2b38f3c2ddd4dba59d17679ce59ee2aa5894b30c",
+        "shifted": "91515f76776f77b32f5ef389e255c96587e6e5cfb85194ff8dfab04532553806",
+        "tight": "c503e2096d09e2c8158b5d139b0a3c06c5e924fbdc097d0da151685a4863f0eb"
+      },
+      "mode": "stress",
+      "receipt": {
+        "center_rc": [
+          59,
+          89
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "9ca6b72c6947e99ebe92b16b238cabea0dad0a1e715f6e248cddd65a261a712d",
+        "field_sha256": "689156cdbfe5bb972a3591fe4f8f3e83a70b5384cec011c235557b0364431b87",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 3.0,
+        "original_origin_xyz": [
+          9370,
+          4886,
+          8136
+        ],
+        "original_shape_zyx": [
+          400,
+          96,
+          400
+        ],
+        "plan": {
+          "attempts_rejected": [],
+          "chunk_count": 16,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 5120000,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            9370,
+            4864,
+            8136
+          ],
+          "original": {
+            "base": {
+              "minimum": 0.7250057700511547,
+              "minimum_by_depth": [
+                0.7250057700511547,
+                12.38894401817437,
+                24.0528822662976,
+                12.776658136912335,
+                1.3052322183031109
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": -2.2749942299488453,
+              "minimum_by_depth": [
+                -2.2749942299488453,
+                9.38894401817437,
+                21.0528822662976,
+                15.776658136912335,
+                4.305232218303111
+              ],
+              "near": 2002,
+              "near_by_depth": [
+                2002,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 2001,
+              "outside_by_depth": [
+                2001,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "reason": "",
+          "result": {
+            "base": {
+              "minimum": 10.725005770051155,
+              "minimum_by_depth": [
+                10.725005770051155,
+                22.38894401817437,
+                25.092775744387836,
+                24.73910898516789,
+                22.974330888852876
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 7.725005770051155,
+              "minimum_by_depth": [
+                7.725005770051155,
+                19.38894401817437,
+                25.092775744387836,
+                24.73910898516789,
+                22.974330888852876
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shape_zyx": [
+            400,
+            128,
+            400
+          ],
+          "status": "extended",
+          "strategy": "whole"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "f1ca28b1f31d565f7b67a5b0c955fba2bb4fa356fb06570b40cd32732fbc4b1e",
+            "fine": "e8040f6d2bdec5864598a0ef894a4b6a64f258066aaf6b0bbca945df61cc6e7c",
+            "historical": "c97efc8febb495f92499b4b419e1430ac96cd00e3b9e85d8154fce6c492fb4f7"
+          },
+          "profile": {
+            "december": "4d8dc35c5d1dbf4db4a152c6079ed206cd5a35f285001919ed253bf1ac8f012b",
+            "fine": "e8040f6d2bdec5864598a0ef894a4b6a64f258066aaf6b0bbca945df61cc6e7c",
+            "historical": "c97efc8febb495f92499b4b419e1430ac96cd00e3b9e85d8154fce6c492fb4f7"
+          }
+        },
+        "segment": "20250905172054",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": 4,
+      "segment": "20250905172054",
+      "selection": "control",
+      "shift_y": 3,
+      "status": "extended",
+      "values": {
+        "inside": {
+          "extended": {
+            "absolute_sum": 6,
+            "different": 6,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 484719,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 6,
+            "different": 6,
+            "maximum": 1,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 484719,
+            "zeros": 0
+          }
+        },
+        "outside": {
+          "extended": {
+            "absolute_sum": 0,
+            "different": 0,
+            "maximum": 0,
+            "over_one": 0,
+            "reference_zeros": 0,
+            "samples": 2001,
+            "zeros": 0
+          },
+          "tight": {
+            "absolute_sum": 159280,
+            "different": 1996,
+            "maximum": 146,
+            "over_one": 1980,
+            "reference_zeros": 0,
+            "samples": 2001,
+            "zeros": 732
+          }
+        }
+      }
+    },
+    {
+      "center_rc": [
+        59,
+        89
+      ],
+      "controls": {
+        "changed": 25,
+        "confirmed": 48,
+        "direction": "push",
+        "max_motion": 2.4611663451570656,
+        "readback": "cfd09a82c2e887b5a69c9aca4d8c898aec8caeb51fcbef3ed359f6cda30ba443",
+        "target": {
+          "hover_error_voxels": 0.0,
+          "hover_normal_xyz": [
+            0.1320527195930481,
+            -0.9903055429458618,
+            0.043090738356113434
+          ],
+          "hover_scene_xy": [
+            357.5000076916376,
+            416.5000076916376
+          ],
+          "hover_xyz": [
+            198.029296875,
+            64.5771484375,
+            198.7734375
+          ],
+          "target_local_rc": [
+            2,
+            2
+          ],
+          "target_local_xyz": [
+            198.029296875,
+            64.5771484375,
+            198.7734375
+          ]
+        },
+        "target_dy": -2.437274932861328,
+        "version": 2
+      },
+      "mode": "saved",
+      "receipt": {
+        "center_rc": [
+          59,
+          89
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "cfd09a82c2e887b5a69c9aca4d8c898aec8caeb51fcbef3ed359f6cda30ba443",
+        "field_sha256": "689156cdbfe5bb972a3591fe4f8f3e83a70b5384cec011c235557b0364431b87",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 2.4611663451570656,
+        "original_origin_xyz": [
+          9370,
+          4886,
+          8136
+        ],
+        "original_shape_zyx": [
+          400,
+          96,
+          400
+        ],
+        "plan": {
+          "attempts_rejected": [],
+          "chunk_count": 16,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 0,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            9370,
+            4886,
+            8136
+          ],
+          "original": {
+            "base": {
+              "minimum": 0.7250057700511547,
+              "minimum_by_depth": [
+                0.7250057700511547,
+                12.38894401817437,
+                24.0528822662976,
+                12.776658136912335,
+                1.3052322183031109
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 0.37341998577952396,
+              "minimum_by_depth": [
+                2.0438380541760353,
+                13.703127926565827,
+                23.345916592916964,
+                11.859668289348244,
+                0.37341998577952396
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "reason": "",
+          "result": {
+            "base": {
+              "minimum": 0.7250057700511547,
+              "minimum_by_depth": [
+                0.7250057700511547,
+                12.38894401817437,
+                24.0528822662976,
+                12.776658136912335,
+                1.3052322183031109
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 0.37341998577952396,
+              "minimum_by_depth": [
+                2.0438380541760353,
+                13.703127926565827,
+                23.345916592916964,
+                11.859668289348244,
+                0.37341998577952396
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shape_zyx": [
+            400,
+            96,
+            400
+          ],
+          "status": "unchanged",
+          "strategy": "unchanged"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "d64e028d347bc73c61706655340353c58f301a0a3fc255eedec1984c5989a885",
+            "fine": "2aea9df4fb70dc67480deafee6be93cc2768905c93a916846d293dbeba7571da",
+            "historical": "ecd34fb8501840889979dd536a4377ee1a0b7581a66ddf907d0a8090b1f86369"
+          },
+          "profile": {
+            "december": "72b0da046744a908e23121b7da5d1ae2d8101d9ebe2b5eb2f4cf568985d53190",
+            "fine": "2aea9df4fb70dc67480deafee6be93cc2768905c93a916846d293dbeba7571da",
+            "historical": "ecd34fb8501840889979dd536a4377ee1a0b7581a66ddf907d0a8090b1f86369"
+          }
+        },
+        "segment": "20250905172054",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": null,
+      "segment": "20250905172054",
+      "selection": "control",
+      "shift_y": null,
+      "status": "unchanged"
+    },
+    {
+      "center_rc": [
+        59,
+        89
+      ],
+      "controls": {
+        "changed": 25,
+        "confirmed": 68,
+        "direction": "pull",
+        "max_motion": 3.486453499129133,
+        "readback": "be0e68bffb45689305c9b9a4df5fab1afc0e71e102d33aee51bf70d5902f16ae",
+        "target": {
+          "hover_error_voxels": 4.315837287515549e-05,
+          "hover_normal_xyz": [
+            -0.10293540358543396,
+            -0.9910406470298767,
+            0.08510439842939377
+          ],
+          "hover_scene_xy": [
+            514.8000118844311,
+            573.8000118844311
+          ],
+          "hover_xyz": [
+            265.7929382324219,
+            65.75244140625,
+            285.7021179199219
+          ],
+          "target_local_rc": [
+            3,
+            3
+          ],
+          "target_local_xyz": [
+            265.79296875,
+            65.75244140625,
+            285.7021484375
+          ]
+        },
+        "target_dy": 3.4552001953125,
+        "version": 2
+      },
+      "mode": "directed",
+      "receipt": {
+        "center_rc": [
+          59,
+          89
+        ],
+        "changed_controls": 25,
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Render recovery by OpenAI Codex agents. No inference of ink or sheet identity.",
+        "edit_sha256": "be0e68bffb45689305c9b9a4df5fab1afc0e71e102d33aee51bf70d5902f16ae",
+        "field_sha256": "689156cdbfe5bb972a3591fe4f8f3e83a70b5384cec011c235557b0364431b87",
+        "format": "pherc0343p-support-1",
+        "input_mode": "export",
+        "max_motion_voxels": 3.486453499129133,
+        "original_origin_xyz": [
+          9370,
+          4886,
+          8136
+        ],
+        "original_shape_zyx": [
+          400,
+          96,
+          400
+        ],
+        "plan": {
+          "attempts_rejected": [],
+          "chunk_count": 16,
+          "depths_um": [
+            -51.84,
+            -25.92,
+            0.0,
+            25.92,
+            51.84
+          ],
+          "extra_ct_bytes": 5120000,
+          "extra_source_chunks": 0,
+          "margin_voxels": 0.001,
+          "origin_xyz": [
+            9370,
+            4864,
+            8136
+          ],
+          "original": {
+            "base": {
+              "minimum": 0.7250057700511547,
+              "minimum_by_depth": [
+                0.7250057700511547,
+                12.38894401817437,
+                24.0528822662976,
+                12.776658136912335,
+                1.3052322183031109
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": -2.332476067950651,
+              "minimum_by_depth": [
+                -2.332476067950651,
+                9.335521817761972,
+                21.003519703474595,
+                13.787561383495493,
+                2.330404608486891
+              ],
+              "near": 1999,
+              "near_by_depth": [
+                1999,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 1999,
+              "outside_by_depth": [
+                1999,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "reason": "",
+          "result": {
+            "base": {
+              "minimum": 10.725005770051155,
+              "minimum_by_depth": [
+                10.725005770051155,
+                22.38894401817437,
+                25.092775744387836,
+                24.73910898516789,
+                22.974330888852876
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "edited": {
+              "minimum": 7.667523932049349,
+              "minimum_by_depth": [
+                7.667523932049349,
+                19.335521817761972,
+                24.9883217283342,
+                25.030420678711153,
+                23.32619219353728
+              ],
+              "near": 0,
+              "near_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outside": 0,
+              "outside_by_depth": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "shape_zyx": [
+            400,
+            128,
+            400
+          ],
+          "status": "extended",
+          "strategy": "whole"
+        },
+        "returned_xyz_sha256": {
+          "axial": {
+            "december": "db47ddee6b6b7264b8b1967f1ea0aa8d36ecb8f8559a92c72f933beb838ebf42",
+            "fine": "35422ed9633afe9cb5e29f861b5257203adc4b5e16972737822ac4153aac210e",
+            "historical": "2e80153a3610b94760737dcb687e040f8c9aae1a19c283fdcf042fb30d7ee97a"
+          },
+          "profile": {
+            "december": "c16928374294ca73351d25cc9b90b079540a6e928b59772f6cfb3c70577d62c5",
+            "fine": "35422ed9633afe9cb5e29f861b5257203adc4b5e16972737822ac4153aac210e",
+            "historical": "2e80153a3610b94760737dcb687e040f8c9aae1a19c283fdcf042fb30d7ee97a"
+          }
+        },
+        "segment": "20250905172054",
+        "source_kind": "standard"
+      },
+      "reference_shift_y": null,
+      "segment": "20250905172054",
+      "selection": "control",
+      "shift_y": null,
+      "status": "extended"
+    }
+  ]
+}
