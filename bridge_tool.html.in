@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>CT depth matcher · 82 to 21 planes</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#0d141b;--panel:#15212b;--line:#324552;--fg:#f0f6f7;--soft:#b3c4ce;--mint:#7de4c0;--amber:#f4be7c;--blue:#b1d9ff;--fixed:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);margin:0;font:15px/1.5 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1180px;margin:auto;padding:24px clamp(13px,3vw,40px) 36px}
+h1,h2,h3,p,figure{margin:0}h1{font:400 clamp(32px,4vw,48px)/1.17 Georgia,serif;letter-spacing:-.035em;margin:6px 0}h2{font-size:18px}h3{font-size:16px}
+.row,.head,.buttons,.controls,.inline,.title,.actions,.resultHead,.track{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.row,.head,.title,.resultHead,.actions{justify-content:space-between}.head{align-items:flex-end}.stamp{font:600 12px/1.3 var(--fixed);letter-spacing:.08em;color:var(--mint);display:flex;align-items:center;gap:9px}
+.stamp::before{content:"";display:block;width:20px;height:12px;border-block:2px solid;transform:skewY(-18deg);background:linear-gradient(transparent 42%,currentColor 42% 58%,transparent 58%)}
+.sub{max-width:74ch;color:var(--soft);font-size:15px}.privacy{font:13px var(--fixed);color:var(--mint)}
+button,input{font:inherit;cursor:pointer;color:inherit;accent-color:var(--mint)}button{font-size:14px;font-weight:650;border-radius:7px;background:#213442;border:1px solid #435969;padding:8px 14px;min-height:39px}
+button:hover:enabled{border-color:var(--mint)}button:disabled{opacity:.48;cursor:default}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.primary{background:var(--mint);color:#08352c;border-color:var(--mint)}.primary:hover:enabled{background:#a2f6da}
+[hidden]{display:none!important}.box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:18px}
+.inlet{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:12px 0 9px}
+.inlet label{font-size:14px;font-weight:600;display:block;min-width:0}.inlet small{color:var(--soft);font-size:12px;font-weight:400}
+input[type=file]{display:block;min-width:0;width:100%;margin-top:6px;padding:4px;border:1px solid #3c5263;border-radius:7px;background:#0e1922;font:13px system-ui,sans-serif;color:var(--soft)}
+input::file-selector-button{margin-right:9px;padding:6px 9px;border-radius:4px;border:1px solid var(--line);background:#243744;color:var(--fg);font-weight:600;cursor:pointer}
+.actions{gap:9px}.actions p{font-size:13px;max-width:70ch;color:var(--soft)}.buttons{gap:6px}.minor{font-size:13px;background:transparent;border:1px solid var(--line);color:var(--soft)}
+summary{font-size:14px;color:var(--fg);font-weight:600;cursor:pointer;padding:9px 0}summary::marker{color:var(--mint)}
+details p,.note{font-size:13px;color:var(--soft)}details p+p{margin-top:7px}.inbox details{margin-top:4px}
+#state{font:13px var(--fixed);color:var(--blue);margin-bottom:4px}#message{margin:16px 0;padding:12px;border:1px solid var(--amber);border-radius:8px;color:var(--amber)}
+.resultHead{margin:22px 0 13px}#verdict{font-size:clamp(21px,2.2vw,26px);line-height:1.22;letter-spacing:-.025em}
+#answer{color:var(--mint)}#answer.warn{color:var(--amber)}#reason{font-size:14px;color:var(--soft);margin-top:5px;max-width:69ch}
+#downloads{gap:6px}.controls{gap:13px;padding:11px 14px;background:var(--panel);border:1px solid var(--line);border-radius:9px;margin-bottom:12px}
+.controls button{min-width:38px;padding-inline:10px}.controls .inline{gap:4px}.track{gap:10px;flex-wrap:nowrap;flex:1;min-width:0}.track input{margin:0;width:100%;min-height:27px;display:block}.track span{font-size:13px;color:var(--soft)}
+#plane{font:14px var(--fixed);color:var(--mint);min-width:165px;text-align:right}
+#triptych{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+figure{border:1px solid var(--line);padding:11px;background:var(--panel);border-radius:11px;min-width:0}
+figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:5px;margin-bottom:9px;flex-wrap:wrap;font-weight:650;color:var(--blue)}
+figure:nth-child(2) figcaption{color:var(--amber)}figure:last-child figcaption{color:var(--mint)}
+figcaption span:last-child,.mono,code{font:13px/1.5 var(--fixed)}
+canvas{display:block;width:100%;height:auto;aspect-ratio:1;image-rendering:pixelated;border-radius:4px;background:#000}
+.caption{font-size:13px;color:var(--soft);margin:10px 0}.caption strong{color:var(--fg)}
+.evidence{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:20px;margin-top:19px}
+table{border-collapse:collapse;width:100%;font-size:14px;text-align:right}td,th{padding:8px 6px;border-bottom:1px solid var(--line)}
+th{color:var(--soft);font-weight:500}td{font-family:var(--fixed)}th:first-child,td:first-child{text-align:left}
+tr.selected td{color:var(--mint);background:#132d2c}#counts{margin-top:8px}
+#method{font-size:14px;color:var(--soft)}#method h3{color:var(--fg);margin-bottom:4px}
+#indices{color:var(--blue);font:13px/1.6 var(--fixed);margin-top:8px}
+#record{white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;font:12px/1.6 var(--fixed);color:var(--soft);background:#101b24;border-radius:8px;padding:12px}
+.notes{margin:13px 0;border-block:1px solid var(--line);padding:4px 0}.notes details[open]{padding-bottom:10px}
+footer{font-size:12px;color:var(--soft);overflow-wrap:anywhere}footer p,footer summary{font-size:13px}
+@media(max-width:850px){.head{align-items:flex-start;flex-direction:column;gap:8px}.inlet{gap:8px}.inlet small{display:block}.actions p{max-width:none}.evidence{grid-template-columns:1fr}.controls{gap:6px}.controls button{min-width:35px}#triptych{gap:9px}figure{padding:8px}figcaption{font-size:14px}.track{gap:6px}#plane{font-size:13px;min-width:151px}figcaption span:last-child{font-size:12px}.evidence{gap:11px}.inbox{padding:13px}}
+@media(max-width:650px){main{padding:16px 12px 25px}.sub{font-size:14px}.privacy{font-size:12px}.stamp{font-size:11px}.box{margin-top:12px;padding:11px}.inlet{display:grid;grid-template-columns:1fr;gap:7px;margin:8px 0}.inlet small{display:inline}.inlet label{font-size:13px}input[type=file]{margin-top:3px;padding:3px}button{padding:7px 10px;font-size:13px}.minor{font-size:12px}.actions{gap:7px}.actions p{font-size:12px}.actions .buttons{width:100%}#match{flex:1}.resultHead{margin:15px 0 10px;gap:8px}#reason{font-size:13px}#state{font-size:12px}.controls{padding:7px 9px;position:sticky;top:0;z-index:1}.track{order:3;flex:1 0 100%}#plane{margin-left:auto;min-width:auto;font-size:12px}#triptych{gap:7px}figure{padding:5px;border-radius:7px}figcaption{font-size:12px;gap:0;align-items:flex-start;flex-direction:column;line-height:1.45;margin-bottom:6px}figcaption span:last-child{font-size:11px}.title{gap:6px}.title h2{font-size:16px}.caption,.note{font-size:12px}#method{font-size:13px}table{font-size:13px}.evidence{margin-top:12px}td,th{padding-inline:3px}.inline{gap:6px}button,input,summary{scroll-margin-top:91px}}
+@media(max-width:365px){main{padding-inline:8px}#triptych{gap:4px}figcaption{font-size:11px}figcaption span:last-child{font-size:10px}figure{padding:4px}.inbox{padding:9px}#downloads button{padding-inline:7px}.controls{gap:5px;padding:5px 7px}.controls button{padding:6px 8px;min-width:30px}#plane{font-size:11px}.stamp{letter-spacing:.02em}.actions .buttons button{min-width:0}.inlet small{font-size:11px}}
+
+#spacing{margin:6px 0 2px}
+#zoom{display:none}
+[data-decision=abstain] figure:last-child figcaption{color:var(--amber)}
+@media(max-width:650px){
+#zoom{display:block}
+#zoom[aria-pressed=true]{background:var(--mint);color:#08352c}
+#triptych.large{grid-template-columns:1fr;margin:auto;max-width:480px}
+#triptych.large figcaption{flex-direction:row;font-size:15px}
+#triptych.large figcaption span:last-child{font-size:13px}
+}
+</style>
+</head>
+<body>
+<main>
+<header class="head">
+<div>
+<div class="stamp">OFFLINE CT LAB · 82 → 21</div>
+<h1>Match depth order</h1>
+<p class="sub">Find which way a dense CT stack runs against an aligned reference. Keep the reference’s starting depth when you extract the 21 matching planes.</p>
+</div>
+<div class="privacy">Local files only · No uploads</div>
+</header>
+<section class="inbox box" aria-label="Local files">
+<div class="title"><h2>Your TIFF stacks</h2><button id="example">Try field A</button></div>
+<div class="inlet">
+<label>Dense source <small>· 82 pages</small><input type="file" id="source" accept=".tif,.tiff,image/tiff"></label>
+<label>Reference <small>· 21 pages</small><input type="file" id="reference" accept=".tif,.tiff,image/tiff"></label>
+<label>Support mask <small>· 1 page, optional</small><input type="file" id="mask" accept=".tif,.tiff,image/tiff"></label>
+</div>
+<div class="actions"><p>128 × 128 · 8-bit grayscale · uncompressed TIFF. With no mask, every ray counts.</p>
+<div class="buttons"><button id="clear" class="minor">Clear files</button><button class="primary" id="match" disabled>Match my files</button></div></div>
+<p class="note" id="spacing">The tool assumes 2.403 µm source steps and 9.612 µm reference steps starting at −94.9185 µm.</p>
+<details><summary>Check the required depth convention</summary>
+<p>Use the same top-left field, row and column order and lateral scale. The dense source must be centered between pages 40 and 41 with a nominal step of 2.403 µm. The reference starts at −94.9185 µm and advances 9.612 µm per page. Its middle page is at +1.2015 µm. Both page orders are tested for the source.</p>
+<p>The tool assumes this physical convention and uses the TIFF page chain as stored. It cannot infer spacing, registration or axis order from file contents. Supply one stack per file, with one image per directory, black at zero, top left first. A common support mask may contain only 0, 1 or 255. A nonzero pixel asserts that the entire ray is valid in both stacks.</p>
+</details>
+</section>
+<p id="message" role="status">Loading the included example. This tool requires JavaScript in a current browser.</p>
+<div id="results" hidden>
+<section class="resultHead" aria-live="polite">
+<div><div id="state"></div><h2 id="verdict">Decision · <span id="answer"></span></h2><p id="reason"></p></div>
+<div class="buttons" id="downloads"><button id="save" class="primary">Aligned TIFF</button><button id="saveMask">Mask TIFF</button><button id="saveRecord">JSON</button></div>
+</section>
+<section class="controls" aria-label="Preview controls">
+<div class="inline"><button id="back" aria-label="Previous plane">−</button><button id="middle">Mid</button><button id="next" aria-label="Next plane">+</button><button id="zoom" aria-pressed="false">Size +</button></div>
+<div class="track"><span>0</span><input id="depth" aria-label="Reference plane" type="range" min="0" max="20" value="4" step="1"><span>20</span></div>
+<output id="plane" for="depth"></output>
+</section>
+<section id="triptych" aria-label="Stack comparison">
+<figure><figcaption><span>Reference</span><span id="refIndex"></span></figcaption><canvas id="refImage" width="128" height="128" aria-label="Reference plane"></canvas></figure>
+<figure><figcaption><span id="beforeName">Forward</span><span id="beforeIndex"></span></figcaption><canvas id="before" width="128" height="128" aria-label="Forward candidate"></canvas></figure>
+<figure><figcaption><span id="afterName">Matched</span><span id="afterIndex"></span></figcaption><canvas id="after" width="128" height="128" aria-label="Matched plane"></canvas></figure>
+</section>
+<p class="caption" id="legend"></p>
+<p class="caption"><strong>A direction match cannot verify spatial registration or sheet identity.</strong> Check the field position and supporting structure independently.</p>
+<section class="evidence" aria-label="Decision evidence">
+<div>
+<table><thead><tr><th>Order</th><th>Profile</th><th>Spatial</th></tr></thead>
+<tbody><tr id="forward"><td>Forward</td><td></td><td></td></tr>
+<tr id="reverse"><td>Reverse</td><td></td><td></td></tr></tbody></table>
+<p class="note" id="counts"></p>
+</div>
+<div id="method"><h3>How the decision works</h3>
+<p>Both orders need measurable depth and lateral contrast, 64 supported rays and 64 neighbor pairs. The stronger profile must reach 0.50 and lead by at least 0.20. Its spatial score must reach 0.20.</p>
+<p id="indices"></p></div>
+</section>
+<details><summary>Inspect decision record</summary><pre id="record"></pre></details>
+</div>
+<div class="notes">
+<details><summary>Why not just reverse 21 pages?</summary>
+<p>Forward selects zero-based pages 1, 5, …, 81. Reverse selects 80, 76, …, 0 from the full 82 pages. Reversing the forward subset alone would start at 81, one dense step away from the intended physical depth.</p>
+<p>Profile compares each supported ray after subtracting its depth mean. Spatial compares differences four pixels apart along either axis where both endpoints are supported. Both scores are cosines pooled over the complete volume. An accepted direction is a consistency check. A mismatched or repetitive field can still pass.</p>
+</details>
+<details><summary>What is saved and what stays private?</summary>
+<p>The browser reads only the files you select. All computation runs in this page. No uploads, remote scripts, analytics or browser storage are used. File names and original TIFF metadata stay out of the exports. Clear files to remove the current results from the interface.</p>
+<p>An accepted result enables three local downloads. The aligned TIFF contains 21 grayscale pages in reference order with unsupported pixels set to zero. Always keep the mask TIFF, where 255 means supported. The JSON records the selection, scores and byte hashes when available. These outputs contain no calibrated TIFF scale tags. No downloads are enabled for an abstention.</p>
+</details>
+</div>
+<footer>
+Independent exploratory research · OpenAI Codex assistance · Included CT data and derivatives under CC BY-NC 4.0.
+<details><summary>Included example and attribution</summary>
+<p>PHerc0841 · segment 20260220213127 · origin 640, 3328. The example pairs a bicubic Villa render of donor scan 20250821151531 with pooled depth layers from fine scan 20260319124803. The sign in this example does not establish a universal surface convention. The tool does not identify ink.</p>
+<p>Giorgio Angelotti, Stephen Parsons, Sean Johnson, Elian Rafael Dal Prà, Johannes Rudolph, Paul Tafforeau, Alessandro Mirone, Paul Henderson, Hendrik Schilling, Forrest McDonald, David Josey, Youssef Nader, C. Seth Parker, W. Brent Seales. <em>Vesuvius Challenge – CT Scans of Herculaneum Papyri.</em> Vesuvius Challenge. Credit also to the segmentation, registration and Villa contributors.</p>
+<p>Sources and citation at https://scrollprize.org/data. Terms at https://creativecommons.org/licenses/by-nc/4.0/. Changes include transferred geometry, cropped donor CT, pooled reference layers, native resampling and browser-based matching developed with OpenAI Codex agents. The data providers have not endorsed this work. Keep this notice with redistributed copies of the example.</p>
+</details></footer>
+</main>
+<script id="model" type="application/json">@@MODEL@@</script>
+<script id="payload" type="application/octet-stream">@@EXAMPLE@@</script>
+<script>@@APP@@</script>
+</body>
+</html>

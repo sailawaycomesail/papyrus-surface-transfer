@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Which way through the sheet? · PHerc0841</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;--bg:#0c1219;--surface:#141e28;--line:#2c3d4b;--mid:#aabcca;--bright:#edf4f5;--mint:#74e4c3;--amber:#ffc178;--soft:#1d3039;--mono:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+body{margin:0;background:var(--bg);color:var(--bright);font:15px/1.45 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1392px,100%);margin:auto;padding:25px clamp(12px,2.7vw,38px) 36px}
+h1,h2,h3,p,figure,dl,dd{margin:0}h1{font:normal clamp(28px,3.4vw,47px)/1.13 Georgia,serif;letter-spacing:-.035em;margin:8px 0}
+h2{font-size:16px}header,.row,.tools,.group,.controls,.views,.bar,.title,.key,.setting{display:flex;align-items:center;gap:10px}
+header,.bar,.title,.key{justify-content:space-between}header{align-items:flex-end;gap:20px}
+.mast,.eyebrow{font:600 12px/1.32 var(--mono);letter-spacing:.08em;color:var(--mint)}
+.mast{display:flex;gap:10px;align-items:center}.mark{width:23px;height:14px;transform:skewY(-14deg);border-block:2px solid currentColor;display:grid;align-items:center}.mark:after{content:"";border-top:2px solid currentColor}
+.sub,.muted,small,footer,dt{color:var(--mid)}.sub{max-width:64ch}.tools{flex-wrap:wrap;align-items:flex-end;justify-content:flex-end;flex-shrink:0}
+button,select,input{font:inherit;color:inherit;accent-color:var(--mint);cursor:pointer}button,select{padding:7px 13px;background:var(--soft);border:1px solid var(--line);border-radius:7px;min-height:38px;font-weight:600;font-size:14px}
+button:disabled{opacity:.5;cursor:default}button:hover:enabled,select:hover{border-color:#89a2b2}button[aria-pressed=true]{background:var(--mint);border-color:var(--mint);color:#0a302b}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,.field:focus-visible,.strip:focus-visible{outline:3px solid #ffdc9c;outline-offset:3px}
+.group{gap:3px}.group button{min-width:39px}.setting{align-items:flex-start;flex-direction:column;gap:5px}.setting>span{color:var(--mid);font-size:12px;font-weight:600}
+#mode{min-width:124px}.panel{margin:20px 0 14px;padding:13px 16px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.bar{gap:14px}.bar p{flex:1;font-size:14px;color:var(--mid)}.bar p strong{color:var(--bright);font-weight:600}
+.controls{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);gap:15px}.controls .row{gap:5px}.controls button{font-size:15px;padding-inline:11px;min-width:39px}#play{min-width:64px}#depth{width:100%;margin:0;min-height:31px;display:block}
+.track{flex:1;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;min-width:0}.track span{font:12px var(--mono);color:var(--mid)}.depthLabel{font:14px var(--mono);display:flex;align-items:center;justify-content:space-between;gap:9px}.depthLabel b{font-weight:500;color:var(--mint);min-width:102px;text-align:right}
+#plane{font-weight:600;min-width:75px}.key{font-size:13px;gap:6px;flex-wrap:wrap;margin:10px 0}
+#address{font:13px/1.45 var(--mono)}.key label{display:inline-flex;align-items:center;min-height:28px;gap:5px}.key input{width:16px;height:16px;margin:0}
+#cards,.readout{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+article{padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:12px;min-width:0;--accent:#b8d4ee}
+article[data-slot="1"]{--accent:var(--amber)}article[data-slot="2"]{--accent:var(--mint)}article[data-slot="3"]{--accent:#ceb8ff}
+article h2{font-size:clamp(15px,1.4vw,19px);line-height:1.2;letter-spacing:-.025em;color:var(--accent)}
+article .note{font-size:13px;line-height:1.4;color:var(--mid);margin:4px 0 9px}
+.label,.badge{font:600 11px/1.25 var(--mono);letter-spacing:.05em;color:var(--mid)}
+.badge{border:1px solid var(--line);color:var(--accent);padding:3px 5px;border-radius:5px;white-space:nowrap}
+.field,.strip,.loupe{position:relative;background:#030609;border-radius:5px;isolation:isolate;overflow:hidden}
+.field,.strip{cursor:crosshair;touch-action:none;user-select:none;-webkit-user-select:none}.field{aspect-ratio:1}.strip{margin-top:4px;aspect-ratio:128/21}.loupe{width:37%;aspect-ratio:1;flex-shrink:0}
+canvas{display:block;width:100%;height:100%;image-rendering:pixelated}
+.point,.aim{position:absolute;border:1px solid var(--mint);box-shadow:0 0 0 1px #07141aae;pointer-events:none;width:7%;height:7%;transform:translate(-50%,-50%)}
+.aim{top:50%;left:50%;width:5.26%;height:5.26%;min-width:4px;min-height:4px}
+.line,.column{position:absolute;pointer-events:none;box-shadow:0 0 0 1px #07141a6e;background:var(--mint)}
+.line{height:1px;left:0;right:0}.column{width:1px;top:0;bottom:0}
+.no-marker .point,.no-marker .column,.no-marker .line,.no-marker .aim{display:none}
+.under{display:flex;align-items:center;justify-content:space-between;gap:3px;margin:7px 0 2px;color:var(--mid);font:12px/1.4 var(--mono)}
+.depth{color:var(--accent);white-space:nowrap}.sample{margin-top:10px;display:flex;gap:clamp(8px,1vw,15px);align-items:center}.values{flex:1;display:grid;gap:4px;min-width:0}
+.values .row{justify-content:space-between;gap:4px;font-size:13px;color:var(--mid)}.values b{font:14px var(--mono);color:var(--bright)}.values .byte{font-size:18px;color:var(--accent);font-weight:bold}
+.foot{font-size:13px;margin:10px 0;color:var(--mid)}.foot b{color:var(--bright)}
+.info{margin:18px 0 14px;padding:14px 0;border-block:1px solid var(--line)}
+.readout{margin-top:10px}.readout dt{font-size:13px}.readout dd{font:13px/1.55 var(--mono);overflow-wrap:anywhere;margin-top:3px}
+#position{color:var(--mint)}#nudge{display:none}summary{font-size:14px;font-weight:600;cursor:pointer;padding:8px 0;color:var(--bright)}summary::marker{color:var(--mint)}
+.details{display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;margin:7px 0 12px;font-size:14px;color:var(--mid)}.details b{color:var(--bright)}
+footer{border-top:1px solid var(--line);margin-top:15px;padding-top:12px;font-size:12px;overflow-wrap:anywhere}footer summary{font-size:13px}footer p{max-width:100ch;margin-bottom:7px}
+#failure{padding:12px;color:var(--amber);border:1px solid currentColor;margin-top:10px}
+body[aria-busy=true] #cards{opacity:.45;pointer-events:none}
+@media(max-width:1090px){.tools{gap:7px}header{align-items:flex-start}.sub{font-size:14px}.controls{gap:10px}.panel{padding:11px 13px}#cards,.readout{gap:9px}article{padding:9px}.badge{display:none}.values .row,.values b,.under{font-size:12px}.values .byte{font-size:16px}.track{gap:6px}.readout dd{font-size:12px}}
+@media(max-width:940px){#cards,.readout{grid-template-columns:repeat(2,minmax(0,1fr))}.badge{display:block}.values .row,.values b{font-size:14px}.values .byte{font-size:20px}article h2{font-size:18px}.under{font-size:13px}.controls{flex-wrap:wrap}.track{order:3;flex:1 0 100%}.depthLabel{margin-left:auto}.bar p{font-size:13px}.readout dd{font-size:14px}.key{align-items:flex-start}header{flex-wrap:wrap;gap:14px}.tools{justify-content:flex-start;gap:14px}.setting{flex-direction:row;align-items:center}.panel{margin-top:15px}}
+@media(max-width:660px){main{padding:16px 11px 26px}.mast{font-size:11px}.sub{font-size:13px}header{gap:11px}.setting{flex-direction:column;align-items:flex-start;gap:3px}.tools{justify-content:space-between;width:100%}.bar{flex-direction:column;align-items:flex-start;gap:8px}.bar .group{width:100%}.bar button{flex:1}.controls{gap:6px;padding-top:9px;margin-top:9px}.panel{margin:10px 0 6px;padding:10px}.controls button{font-size:14px;min-width:35px;padding-inline:8px}#play{min-width:55px}.depthLabel{font-size:13px;flex-direction:column;align-items:flex-end;gap:1px}#plane{min-width:auto}.key{font-size:12px;gap:3px;margin:5px 0}.key .row{gap:12px;flex-wrap:wrap}#address{font-size:12px}.badge{display:none}#cards,.readout{gap:7px}article{padding:8px;border-radius:8px}article h2{font-size:15px}.note{min-height:0}article .note{font-size:12px;margin:2px 0 6px}.under{font-size:11px}.sample{margin-top:7px;gap:6px}.values{gap:1px}.values .row,.values b{font-size:11px}.values .byte{font-size:14px}.foot{font-size:12px}.info{margin:13px 0 9px}.readout dd{font-size:12px}.readout dt{font-size:12px}.details{grid-template-columns:1fr}.extra{display:none}#nudge{display:flex;gap:3px}#nudge button{padding:5px;min-width:33px}#address{width:100%}.setting>span{font-size:11px}.title{gap:3px}}
+@media(max-width:375px){.group button{padding:6px 9px;min-width:35px}#mode{min-width:111px}.tools{gap:5px}main{padding-inline:8px}article{padding:6px}article h2{font-size:14px}article .note{font-size:11px}.under{font-size:10px}.depthLabel{font-size:12px}.controls .row{gap:3px}.controls button{padding-inline:6px;min-width:31px}.values .row,.values b{font-size:10px}.values .byte{font-size:13px}.sample{gap:4px}.loupe{width:33%}.readout dd{line-height:1.65}.panel{padding:8px}.controls{gap:4px}.foot{line-height:1.6}}
+
+[hidden]{display:none!important}
+@media(max-width:940px){
+.panel{display:contents}
+.bar{margin-top:12px;padding:10px;background:var(--surface);border:1px solid var(--line);border-bottom:none;border-radius:12px 12px 0 0}
+.controls{position:sticky;top:0;z-index:2;margin:0;padding:7px 10px 4px;background:var(--surface);border:1px solid var(--line);border-radius:0 0 12px 12px;box-shadow:0 4px 10px #0003}
+.field{touch-action:pan-y}
+button,input,select,summary,.strip,.field{scroll-margin-top:105px}
+}
+@media(max-width:660px){.sub{display:none}header{gap:2px}.controls{gap:3px}.bar p{min-height:38px}.depthLabel{min-width:89px}.bar{margin-top:8px}.controls .row{gap:2px}}
+</style>
+</head>
+<body aria-busy="true">
+<main>
+<header>
+<div>
+<div class="mast"><span class="mark" aria-hidden="true"></span>PHerc0841 · OFFLINE CT LAB</div>
+<h1>Which way through the sheet?</h1>
+<p class="sub">Compare one papyrus surface across two scans. Step away from its center to see what changes when the sampling direction reverses.</p>
+</div>
+<div class="tools">
+<div class="setting"><span id="siteLabel">Field</span><div class="group" role="group" aria-labelledby="siteLabel" id="site"><button aria-pressed="true">A</button><button aria-pressed="false">B</button><button aria-pressed="false">C</button></div></div>
+<label class="setting"><span>Surface interpolation</span><select id="mode"><option value="bicubic">Bicubic</option><option value="linear">Linear</option></select></label>
+</div>
+</header>
+<section aria-label="Comparison and depth" class="panel">
+<div class="bar">
+<div class="group" role="group" aria-label="Comparison"><button id="direction" aria-pressed="true">Direction</button><button id="phase" aria-pressed="false">Phase</button></div>
+<p id="question"></p>
+</div>
+<div class="controls">
+<div class="row"><button id="back" aria-label="Previous plane">−</button><button id="play" aria-pressed="false">Play</button><button id="next" aria-label="Next plane">+</button><button id="middle" title="Go to plane 10">Mid</button></div>
+<div class="track"><span>0</span><input aria-label="Study plane" type="range" id="depth" min="0" max="20" value="4" step="1"><span>20</span></div>
+<div class="depthLabel"><span id="plane"></span><b id="offset"></b></div>
+</div>
+</section>
+<div class="key"><span id="address" aria-live="polite"></span><div class="row">
+<label><input type="checkbox" checked id="marker"> Cursor</label>
+<label><input type="checkbox" id="raw"> Raw gray</label>
+<label><input type="checkbox" id="delta"> Native differences</label>
+</div></div>
+<p id="failure" role="status">Opening the local CT stacks. This page needs JavaScript and a browser with DecompressionStream support.</p>
+<section id="cards" aria-label="Linked CT planes"></section>
+<p class="foot"><b>Pick a point</b> on any image to move all four loupes. Tap the strip below to change column and plane. <span id="contrast"></span></p>
+<p class="foot">Each strip follows the selected row from planes 0 to 20, top to bottom. <b>r</b> compares the whole stack with the fine reference. <b>MAE</b> is its mean absolute byte difference from the study target.</p>
+<section class="info" aria-label="Location and geometry">
+<div class="title"><h2>Linked point</h2><div class="row" id="nudge"><button data-dr="-1" aria-label="Move up">↑</button><button data-dr="1" aria-label="Move down">↓</button><button data-dc="-1" aria-label="Move left">←</button><button data-dc="1" aria-label="Move right">→</button></div></div>
+<dl class="readout">
+<div><dt>Global row, column</dt><dd id="rc"></dd></div>
+<div><dt>Donor surface XYZ</dt><dd id="xyz"></dd></div>
+<div><dt>Increasing normal XYZ</dt><dd id="normal"></dd></div>
+<div><dt>Target sample XYZ</dt><dd id="position"></dd></div>
+</dl>
+<p class="foot" id="recipe"></p>
+<div class="key"><span class="muted" id="mismatch"></span><button id="find">Next mismatch</button></div>
+</section>
+<details><summary>How to read the comparison</summary><div class="details">
+<p><b>Fine reference.</b> Scan 20260319124803 has 2.403 µm voxels. Each plane averages four supplied depth layers on the level-2 UV grid. It shows the corresponding field in a separate acquisition.</p>
+<p><b>Native Villa.</b> Scan 20250821151531 has 9.366 µm voxels. Both interpolation settings refer to the surface. CT interpolation is trilinear. The native path uses a local crop and the selected normal convention.</p>
+<p><b>Direction.</b> For these fields the flipped normal advances in study order. The unflipped panel goes the other way. Different surfaces can have a different sign. Reversing the 21 selected frames alone would also shift their depth.</p>
+<p><b>Phase.</b> The 21-plane centered control has zero offset at plane 10. The study target starts 1.2015 µm farther in the increasing direction at every plane. Selecting layers 1, 5, …, 81 in an 82-layer native render reproduces that phase.</p>
+<p><b>Study target.</b> A separate float64 calculation samples the same donor CT with Villa’s XYZ and flipped normals at the exact study offsets. XYZ are global donor voxels. The target point is the surface plus its normal times the signed offset divided by 9.366 µm.</p>
+<p><b>Limits.</b> These three retrospective examples test a sampling convention. The scans differ in resolution, contrast and registration. Correlation alone cannot establish that two images show the same sheet. This demonstration makes no claim about reading ink.</p>
+</div></details>
+<details><summary>Controls and display</summary><div class="details">
+<p><b>Keyboard.</b> Use [ and ] to change plane, 0 for the middle, and the arrow keys to move the point. Shift with arrows moves eight pixels. Use 1–3 for fields, D or P for comparison, B or L for interpolation. Native controls keep their usual keys.</p>
+<p><b>Navigation.</b> Click or tap a plane. Drag on a strip to scrub depth. Shift-scroll over the images to step through depth. Play runs back and forth until paused. The loupe shows a 19 × 19 neighborhood with dark padding at the boundary. Raw gray maps each CT byte directly to screen gray. Use Native differences to replace the two Villa images, strips and loupes with 12 times their absolute difference from the target, clipped to white. CT always reports the original byte. Next mismatch visits pixels where the 82-layer flipped selection and the target differ.</p>
+<p><b>Metrics.</b> Both statistics use all 344,064 values in the 21 × 128 × 128 stack, before display contrast. Pearson r is undefined for a constant stack. CT gives the unmodified byte at the selected pixel. All indices are zero-based.</p>
+<p><b>Geometry.</b> Row and column refer to the pooled surface canvas. Geometry values are in XYZ order and displayed rounded. Upper and lower edges in the section show the first and final study indices, even when the actual direction differs.</p>
+</div></details>
+<footer>
+Independent exploratory research · OpenAI Codex assistance · Vesuvius Challenge data and derivatives under CC BY-NC 4.0 · No external requests.
+<details><summary>Credits and changes</summary>
+<p>Giorgio Angelotti, Stephen Parsons, Sean Johnson, Elian Rafael Dal Prà, Johannes Rudolph, Paul Tafforeau, Alessandro Mirone, Paul Henderson, Hendrik Schilling, Forrest McDonald, David Josey, Youssef Nader, C. Seth Parker, W. Brent Seales. <em>Vesuvius Challenge – CT Scans of Herculaneum Papyri.</em> Vesuvius Challenge. Credit also to the segmentation, registration and Villa contributors.</p>
+<p>Sources and citation at https://scrollprize.org/data. Terms at https://creativecommons.org/licenses/by-nc/4.0/. Changes include transferred geometry, cropped and pooled CT, native and independent resampling, and linked interactive views developed with OpenAI Codex agents. The data providers have not endorsed this work. Keep this notice with any redistribution.</p>
+</details></footer>
+</main>
+<script id="model" type="application/json">@@MODEL@@</script>
+<script id="payload" type="application/octet-stream">@@PAYLOAD@@</script>
+<script>@@APP@@</script>
+</body>
+</html>

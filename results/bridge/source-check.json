@@ -1,0 +1,128 @@
+{
+  "parent_grids_sha256": "c92d9332f63556fb0891ac642a9a3425b428c92cec5a13b67f0f4a3c88ef1417",
+  "parent_studies_sha256": {
+    "20260220213127": "6837a14ac6aeb97a184fe6c36983923140a5ac13da5b217995ab8e10e5558f37",
+    "20260220214732": "222eab99f542f4f15fb6271d6aabd813b2e99736bb87248ac3aa59e90772454d",
+    "20260221022814": "9f71767f6d0c10d49c13155035a865214998923caa3e99e286bce03002a001c1"
+  },
+  "parent_volumes_sha256": "e492254a8ed6ccbb154abb502abe774dfcd2dc060762dd699a449d208f08f1cc",
+  "sites": {
+    "A": {
+      "controls": 1122,
+      "donor_origin_xyz": [
+        4068,
+        4070,
+        13147
+      ],
+      "donor_sha256": "6c3936b22d3e9eb8261823df6447bd05eeb5270c6101ee36a12d332e46edf9f4",
+      "donor_voxels": 7151235,
+      "ledger_sha256": "a9dce051bf5a008bf79dda352d30f92826abbfe875faca29508e8766a673308e",
+      "local_origin_rc": [
+        15,
+        18
+      ],
+      "local_tiles": 48,
+      "max_center_error_voxels": 0.0,
+      "max_control_error_voxels": 0,
+      "padding_bytes": 5431677,
+      "parent_grid_start_rc": [
+        125,
+        662
+      ],
+      "parent_origin_rc": [
+        640,
+        3328
+      ],
+      "positions_with_halo": 24336,
+      "reference_sha256": "fff4c5ab0b870c286f07e521b6c94b4f0b227df4849a08585bb8a457216655a9",
+      "reference_voxels": 344064,
+      "segment": "20260220213127",
+      "source_chunks": 64,
+      "study_chunks": 51,
+      "ties_down": 42797,
+      "ties_up": 42855
+    },
+    "B": {
+      "controls": 1122,
+      "donor_origin_xyz": [
+        3804,
+        3072,
+        12789
+      ],
+      "donor_sha256": "c8e63fa03bcd060bee1ffc352e34c92b940c5b7ff92ca8d6c8d4b5509cb6a8a5",
+      "donor_voxels": 6468336,
+      "ledger_sha256": "a6b08a1643e42376c7c808be0bfe0220e45d51ae8589e711e8c5a7175d4a988b",
+      "local_origin_rc": [
+        15,
+        18
+      ],
+      "local_tiles": 36,
+      "max_center_error_voxels": 4.547473508864641e-13,
+      "max_control_error_voxels": 0,
+      "padding_bytes": 2968848,
+      "parent_grid_start_rc": [
+        125,
+        406
+      ],
+      "parent_origin_rc": [
+        640,
+        2048
+      ],
+      "positions_with_halo": 24336,
+      "reference_sha256": "92f4f56142c191aca2310417eb26f70904ccd94c3941cbc6fd2b28076e467891",
+      "reference_voxels": 344064,
+      "segment": "20260220214732",
+      "source_chunks": 60,
+      "study_chunks": 42,
+      "ties_down": 43007,
+      "ties_up": 43107
+    },
+    "C": {
+      "controls": 1089,
+      "donor_origin_xyz": [
+        3997,
+        3195,
+        13292
+      ],
+      "donor_sha256": "ce6230862b89d7cf156cd842d5a338fcecaa3b248cc41082f3003ca8294cbbb9",
+      "donor_voxels": 5537550,
+      "ledger_sha256": "2429f0ec8d41e94308553fd44f70ec4919f5dbbaa4688a6c2da0280c97e8e540",
+      "local_origin_rc": [
+        16,
+        17
+      ],
+      "local_tiles": 36,
+      "max_center_error_voxels": 4.547473508864641e-13,
+      "max_control_error_voxels": 0,
+      "padding_bytes": 3899634,
+      "parent_grid_start_rc": [
+        48,
+        483
+      ],
+      "parent_origin_rc": [
+        256,
+        2432
+      ],
+      "positions_with_halo": 24336,
+      "reference_sha256": "4099ac70d33761434a8ac565483de220500d728802891bb8f230cf0b35f38fdb",
+      "reference_voxels": 344064,
+      "segment": "20260221022814",
+      "source_chunks": 60,
+      "study_chunks": 37,
+      "ties_down": 43193,
+      "ties_up": 42707
+    }
+  },
+  "totals": {
+    "controls": 3333,
+    "donor_voxels": 19157121,
+    "local_tiles": 120,
+    "padding_bytes": 12300159,
+    "positions_with_halo": 73008,
+    "reference_voxels": 1032192,
+    "source_chunks": 184,
+    "study_chunks": 130,
+    "ties_down": 128997,
+    "ties_up": 128669
+  }
+}

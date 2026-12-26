@@ -1,5 +1,9 @@
 # Transfer and inspect a surface
 
+## Recover signed CT pages
+
+[Download the browser matcher](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.12.0/results/bridge/match.html) for the included example or a supported TIFF pair. Save the file and open it locally. For Python, [unzip field A](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.12.0/results/bridge/kit-A.zip), install NumPy and tifffile, and run `python bridge.py demo A matched` from the kit folder. Look at `matched/aligned.tif`, `matched/valid.tif` and `matched/match.json` together. [Plan depths for another scan](BRIDGE.md), [render a local TIFXYZ crop](BRIDGE_CLI.md) or [replay all 32 fields](BRIDGE_TRIAL.md).
+
 ## Start with PHerc0841
 
 [Download the small kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.11.0/results/eight/kit.zip) and follow [the quick start](EIGHT_QUICKSTART.md). The included examples open without a model. To look beyond those areas, [choose a surface and load its full-size TIFFs](EIGHT.md#try-the-full-size-overlays), [inspect the offline atlas](EIGHT_VIEW.md) or [export a new CT field](EIGHT_GRID.md). These three grids connect two acquisitions and are separate from the five-scroll December reconstruction bundles.

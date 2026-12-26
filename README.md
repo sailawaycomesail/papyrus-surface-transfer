@@ -4,6 +4,18 @@ A surface traced in one reconstruction can miss its sheet by tens of voxels in a
 
 [Try PHerc0814](REPLICA.md) · [Match w016](CROSS.md) · [Get the grids](USAGE.md#download-a-scroll) · [Find a complete patch](INSPECTION.md) · [Render a TIFF](RENDER.md) · [Inspect 2,873 CT sites](PROSPECTIVE.md) · [Test an ink detector](INK_TRANSFER.md)
 
+## Match the depth order of a Villa render
+
+[Download the offline TIFF matcher](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.12.0/results/bridge/match.html) · [See the two directions](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.12.0/results/bridge/view.html) · [Try kit A · 7.7 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.12.0/results/bridge/kit-A.zip) · [Use your own data](BRIDGE.md) · [Inspect all 32 test fields](BRIDGE_TRIAL.md)
+
+If a fiber disappears when you change scans, check which way the pages run. A centered stack can also start at the wrong depth. **One dense render covers both directions.** With an aligned reference, the matcher selects the 21 pages at the requested offsets or declines to choose. Save either HTML file and open it locally. [The browser version](BRIDGE_TOOL.md) includes a working example. The Python version can plan other physical offsets and invoke Villa directly.
+
+On 32 new PHerc0009B fields in deliberately mixed file orders, the tool recovered the expected order **24 times, chose the wrong order 0 times and declined 8**. Six references were missing. It rejected all 96 control comparisons. [Small spatial shifts often passed](BRIDGE_TRIAL.md#a-deliberate-failure-test), so a selected direction cannot certify registration.
+
+![PHerc0841 at the same nominal depth with the original fine scan, reversed and matching native directions, and the underlying XY slice](results/bridge/guide.png)
+
+In field A the opening and curved edge reappear at the right depth. The strips show the same row through the sheet. All three examples use real [Villa CPU renders](BRIDGE_CLI.md). The following ink experiment uses a separate sampling rule on the same transferred grids.
+
 ## Compare isolated and overlapping predictions on PHerc0841
 
 [Download the starter kit · 17.4 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.11.0/results/eight/kit.zip) · [Open the offline atlas · 8 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.11.0/results/eight/view.html) · [Try three Villa fields · 2.1 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.11.0/results/eight/examples.zip) · [Get the full grids · 15.1 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.11.0/results/eight/grids.zip)

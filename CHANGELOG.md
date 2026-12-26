@@ -1,5 +1,11 @@
 # Release history
 
+## [2.12.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.12.0) · 26 December 2026
+
+- Added a [local TIFF matcher](BRIDGE_TOOL.md) and [Python workflow](BRIDGE.md) that recover both possible orders from one dense centered render. The matcher can abstain and records the exact source pages.
+- Added three real PHerc0841 OME-Zarr and TIFXYZ kits, a [linked depth viewer](BRIDGE_VIEW.md) and [native replay](BRIDGE_REPLAY.md). The pinned CPU CLI and library agreed on 1,110 planes after byte conversion.
+- Recorded a [32-field test](BRIDGE_TRIAL.md) and 96 controls on PHerc0009B. The test retained six missing-reference cases after the first sparse read failed. A follow-up documents the limits under spatial shifts.
+
 ## [2.11.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.11.0) · 25 December 2026
 
 - Transferred [three PHerc0841 surfaces](EIGHT_GRID.md) to a second acquisition while preserving the fine annotation canvas. Added a [small starter kit](EIGHT_QUICKSTART.md) with three CT examples, a field exporter and a continuous crop tool.
