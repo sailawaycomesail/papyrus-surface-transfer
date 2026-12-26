@@ -1,0 +1,38 @@
+{
+  "question": "At a fixed budget of four detector passes per window, does alternating the axial mirrors with their quarter-turned versions increase pooled AP over always using axial mirrors?",
+  "status": "Set locally after exploring earlier specimens and the published support masks, before reading these CT windows, predicting or reading mark values. No external timestamp. The upstream checkpoint monitored this segment. This is new to this comparison, not an unseen specimen for model development.",
+  "specimen": "PHerc1667",
+  "segment": "20251212185248-w029_20251212185248662_flatboi",
+  "support_sha256": "4594885e0035f7739a9afd15c63421c160092c50693d6ef1b3be5654970b3187",
+  "starting_centers": 380810,
+  "fields": 42,
+  "windows": 130,
+  "coverage": "All released 20260918 level 2 validation AND supervision centers. Keep positions with any signal in pooled planes 2 through 18. No intensity cutoff. All methods share the same mask. No CT outside the 42 complete 128-square fields.",
+  "render": "Published non-t2 level 2 ZYX surface volume at 2.399 micrometers through depth, 9.596 in XY. Zero-based layers [13,97) in 21 groups of four. Mean and round ties to even, uint8. No additional offset or resampling.",
+  "model_sha256": "e635558ae6a1a807a7e5ec1e83adfd45bc3c0ac53883ea43f1d4e085d62a9cab",
+  "scoring": "All eight restored symmetries per 128-square window run once on CPU, float32, batch size one. Group scores by arithmetic mean of sigmoid probabilities in each window. Blend complete stride 64 windows in row-major order with the floored nonperiodic Hann taper. Schedule by absolute row and column divided by 64. All predictions frozen before accessing the class shard.",
+  "primary": "Pooled unrounded non-interpolated average precision of weave minus mirror. Positive favors weave. Mirror means original plus row, column and both flips. Weave uses this group on even checkerboard parity and its quarter-turn on odd parity. Every nonzero mark counts as positive. Do not tune parameters or reverse parity after evaluation.",
+  "secondary": "AUROC, either parity, full eight views, four rotations, four diagonal group elements, one pass, paired and one cycled pass. Report all modes even when weaker. Score the two connected areas separately, every field, four contexts versus fewer, and centers with no supervised nonvalidation neighbor within Chebyshev distance 127. Check seams at positions 0, 32, 64 and 96 mod 128 against matched offsets ±16. Report undefined metrics as null.",
+  "examples": "Each area’s complete 3 by 3 block with most joint support, ties resolved in row-column order. One centered field per block. Use the first block for a standalone TIFF example. Display the entire areas as well.",
+  "blocks_rc": [
+    [
+      3200,
+      6912
+    ],
+    [
+      4736,
+      4864
+    ]
+  ],
+  "centers_rc": [
+    [
+      3328,
+      7040
+    ],
+    [
+      4864,
+      4992
+    ]
+  ],
+  "exclusions": "No new training, re-registration, text reading, post-label selection or extrapolation to other scrolls. Adjacent observations are correlated. A model pass counts one input view even when batched. Speed depends on hardware and I/O."
+}
