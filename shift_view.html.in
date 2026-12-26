@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>Registration on 224 new CT blocks · Papyrus surface transfer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f2eb;color:#182e30;font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1120px;margin:auto;padding:1.6rem}h1,h2,p{margin:0}h1{font:500 clamp(30px,4.4vw,56px)/1.05 Georgia,serif;letter-spacing:-.035em;margin:.5rem 0 .65rem}h2{font:500 24px/1.18 Georgia,serif}
+.eyebrow,small{display:block;font-size:12px;font-weight:650;letter-spacing:.075em;text-transform:uppercase}.eyebrow{color:#186661}header p{max-width:780px}
+nav,.tools,.layers,.stats,.split,header,.toolbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap}header{justify-content:space-between;gap:18px}nav{margin:1.3rem 0 .8rem;gap:8px}
+button,select{appearance:auto;background:#fffef8;border:1px solid #b6c2bf;color:#1c3537;border-radius:7px;min-height:41px;font:inherit;font-size:14px;padding:.4rem .7rem;max-width:100%;cursor:pointer}
+button:hover,select:hover{border-color:#15605a}button[aria-pressed=true]{background:#164f4f;color:white}button:focus-visible,select:focus-visible,#plot:focus-visible,summary:focus-visible{outline:3px solid #c35c17;outline-offset:2px}
+label{display:inline-flex;align-items:center;gap:6px}input{accent-color:#176962;min-height:20px;min-width:18px}section,article,details{background:#fffef9;border:1px solid #d6dbd5;padding:17px;border-radius:12px}section{margin:.9rem 0}.stats{gap:0;margin-top:13px}.stats div{flex:1;min-width:120px;padding:3px 12px;border-left:2px solid #cfdbd5}.stats b{font-weight:550;font-size:1.48rem;display:block}.stats span,.note,figcaption,footer,.tools{color:#4b6060;font-size:14px}
+#plot{display:block;width:100%;height:166px;cursor:crosshair;touch-action:manipulation}.chart{position:relative;margin:.6rem 0}.key{display:inline-block;border-radius:10px;height:.74em;width:.74em;background:#147e76;margin-right:4px}.loss{background:#a54b24}.key.orange{background:#f08034}
+.toolbar{justify-content:space-between}.tools{gap:7px}.tools button{font-size:13px;padding:.36rem .58rem;min-height:38px}
+.inset{display:grid;grid-template-columns:1.15fr 1fr;gap:14px}figure{margin:0;min-width:0}figcaption{margin:.35rem 0;font-size:13px}
+.xy,.pairs{display:grid;gap:9px;grid-template-columns:1fr 1fr}.xy canvas,.pairs canvas{width:100%;height:auto;background:#142628;border-radius:6px;display:block;image-rendering:pixelated}.layers{margin:12px 0;font-size:14px;gap:10px}.layers label{cursor:pointer}.layers button{min-height:36px;padding:.3rem .55rem}
+.pairs{grid-template-columns:repeat(5,1fr);gap:6px;margin:.8rem 0}.pairs figcaption{font-size:12px;line-height:1.2;overflow-wrap:anywhere;text-align:center}.warn{color:#963b17}table{width:100%;border-collapse:collapse;font-size:14px;text-align:right}th,td{padding:7px 4px;border-bottom:1px solid #dbe2dc}th:first-child,td:first-child{text-align:left}th{font-weight:550}thead{color:#496062;font-size:13px}tr.featured{background:#e2f0eb}.big{margin:10px 0;line-height:1.35}article{min-width:0}
+details{margin:14px 0;overflow-wrap:anywhere}summary{cursor:pointer;font-weight:600}details p{margin:.65em 0}code{font-size:13px;overflow-wrap:anywhere}footer{margin:22px 0}#position{font-weight:600}#permalink{color:#155954}.spacer{flex:1}
+@media(max-width:820px){.inset{grid-template-columns:1fr}header{gap:10px}main{max-width:680px;padding:14px}.stats div{flex:1 1 25%;min-width:112px}.stats{row-gap:8px}section,article,details{padding:13px}.stats b{font-size:20px}}
+@media(max-width:535px){.stats div{flex-basis:48%;padding:2px 8px}.stats span,figcaption{font-size:12px}.stats b{font-size:19px}button,select{min-height:42px}.tools button{min-height:40px}main{padding:12px}nav{margin:.8rem 0}section{margin:.7rem 0}.pairs{gap:4px}article,section,details{padding:11px}td,th{font-size:13px;padding:6px 2px}thead th{font-size:12px}.note,footer,.layers{font-size:13px}.layers{gap:7px}article h2,section h2{font-size:22px}#plot{height:145px}h1{font-size:34px}.toolbar{gap:8px}}
+</style></head>
+<body><main>
+<header><div><div class="eyebrow">Papyrus surface transfer &nbsp; / &nbsp; 224 new blocks</div>
+<h1>Where does the surface land?</h1>
+<p>Compare a smooth correction with an affine fit on two pairs of CT scans. Each point is a different block near a traced surface. Positive values favor the correction.</p></div></header>
+<nav aria-label="Choose a set of sites">
+<select id="sample" aria-label="Sample"><option value="PHerc0343">PHerc0343 · Scroll</option><option value="PHerc0343P">PHerc0343P · Fragment</option></select>
+<select id="scope" aria-label="Region"><option value="interior">Interior · 64 sites</option><option value="edge">Edge · 48 sites</option><option value="all">All · 112 sites</option></select>
+<select id="metric" aria-label="Comparison"><option value="error">3D error · voxels</option><option value="sheet">Surface correlation</option><option value="cube">Cube correlation</option></select></nav>
+<section>
+<div class="toolbar"><h2 id="headline">Error by scan height</h2><div class="note"><span class="key"></span>Profile wins &nbsp; <span class="key loss"></span>Affine wins</div></div>
+<div class="stats" id="summary"></div>
+<div class="chart"><canvas id="plot" tabindex="0" role="img" aria-label="Paired gains by historical Z. Select a point or use left and right keys."></canvas></div>
+<div class="toolbar"><span id="missing" class="note"></span><div class="tools"><button id="best">Largest gain</button><button id="worst">Largest loss</button><button id="failed">Missing</button></div></div>
+</section>
+<div class="toolbar" style="margin:1.2rem 0 .7rem"><div><small id="where"></small><div aria-live="polite" id="position"></div></div>
+<div class="tools"><button id="prev" aria-label="Previous site">←</button><select id="site" aria-label="Site number"></select><button id="next" aria-label="Next site">→</button><a id="permalink" href="#">Link</a></div></div>
+<div class="inset">
+<article><h2>Native XY sections</h2>
+<div class="layers"><label>December line <select id="layer"><option value="profile">Profile</option><option value="affine">Affine</option><option value="axial">Z shift</option><option value="identity">Unchanged</option></select></label><label><input type="checkbox" id="lines" checked>Show traces</label></div>
+<div class="xy"><figure><canvas id="src" width="512" height="512" aria-label="Historical XY slice"></canvas><figcaption id="srcText"></figcaption></figure><figure><canvas width="512" height="512" id="dst" aria-label="December XY slice"></canvas><figcaption id="dstText"></figcaption></figure></div>
+<div class="layers"><label><input id="stretch" type="checkbox" checked>Shared contrast per pair</label></div>
+<p class="note" id="crossing"></p>
+<p class="note" style="margin-top:.6em">Each panel covers 64 × 64 voxels. One fixed December plane passes nearest the profile center. Switching traces preserves the underlying CT. A missing line can mean this small grid misses the plane.</p></article>
+<article><h2>Control neighborhood</h2><p class="big" id="outcome"></p>
+<div class="pairs" id="strip"></div>
+<table aria-label="Scores for the selected site"><thead><tr><th>Placement</th><th>Error ↓</th><th>Cube ↑</th><th>Surface ↑</th></tr></thead><tbody id="scores"></tbody></table>
+<p class="note" style="margin:.75em 0" id="issue"></p>
+<p class="note">The five 17 × 17 patches follow the original control grid and four placements. Scores use unwindowed values before display rounding. The automatic match measures the nearby cube center, which can differ from the control.</p>
+</article></div>
+<details id="coordinates"><summary>Control coordinates and lookup command</summary><div id="coords"></div>
+<p>Unzip the matching full local grid kit and run this command inside. The coordinates below use level-zero XYZ in voxels, with 8.64 µm per voxel.</p><code id="lookup"></code></details>
+<details><summary>How to read this test</summary>
+<p>Every placement uses the same historical grid. The Z shift is a single fitted offset. The affine fit also permits rotation, stretch and shear. The profile adds a smooth 3D correction, weighted more strongly by height. It was selected from training data before reading these blocks. The opening site is an example chosen for visible contrast. Use Largest loss and Missing to inspect failures.</p>
+<p>The 64 interior neighborhoods on each scan have all nine controls inside the training hull and pass a legacy object check. The remaining 48 edge sites include mixed neighborhoods. Some regions share tissue and storage shards with the first study. Each new block has distinct input payloads.</p>
+<p>Error is distance to an automatic 3D template match, with boundary peaks, constant windows and weak correlations excluded. Cube and surface scores are Pearson correlations on 17³ voxels and 17² samples respectively. Each metric requires common support for all four placements. Medians are per method. Points show paired differences. The comparisons measure geometric consistency. They cannot identify a sheet or verify ink.</p>
+<p>Source and December XY use their own nearest integer Z, with X right and Y down. The lines are intersections of triangles with the section, clipped to the frame. The surface images interpolate the 3 × 3 control grid. Contrast uses the paired 1st and 99th percentiles, separately for the XY and surface sets.</p></details>
+<footer>Vesuvius Challenge and contributors · CT and derived data under CC BY-NC 4.0 · See DATA.md for attribution. Code under MIT. Research, implementation and automated validation by OpenAI Codex agents. No external data requests.</footer>
+</main>
+<script>
+"use strict";
+const DATA=__SITES__;
+const $=id=>document.getElementById(id);
+const methods=["identity","axial","affine","profile"], captions={source:"Source",identity:"Same XYZ",axial:"Z shift",affine:"Affine",profile:"Profile"};
+let rows=[],valid=[],active,marks=[];
+function fmt(n){return Number.isFinite(n)?n.toFixed(3):"—"}
+function median(x){let a=x.slice().sort((x,y)=>x-y),i=Math.floor(a.length/2);return (a[i]+a[a.length-1-i])/2}
+function gain(s){let k=$("metric").value,v=s[k];return (v.profile-v.affine)*(k==="error"?-1:1)}
+function height(s){return s.origin[2]+31.5}
+function chart(){
+ const c=$("plot"),w=c.clientWidth,h=c.clientHeight,d=window.devicePixelRatio||1,x=c.getContext("2d");
+ c.width=w*d;c.height=h*d;x.scale(d,d);
+ const lo=Math.min(...rows.map(height)),hi=Math.max(...rows.map(height)),p=Math.max(...valid.map(gain),.001),q=Math.min(...valid.map(gain),-.001),L=49,R=w-16,T=13,B=h-29;
+ const X=v=>L+(R-L)*(v-lo)/(hi-lo||1),Y=v=>T+(B-T)*(p-v)/(p-q);
+ x.font="11px system-ui";x.textAlign="right";x.fillStyle="#536463";
+ for(const v of [p,0,q]){
+  x.beginPath();x.moveTo(L,Y(v));x.lineTo(R,Y(v));x.strokeStyle=v?"#d4dcd7":"#859c99";x.stroke();
+  if(!v||Math.abs(Y(v)-Y(0))>13)x.fillText(v.toFixed(2),L-7,Y(v)+4);
+ }
+ x.textAlign="left";x.fillText(Math.floor(lo),L-4,h-7);x.textAlign="right";x.fillText(Math.ceil(hi),R+5,h-7);
+ x.textAlign="center";x.fillText("Historical Z",(L+R)/2,h-7);
+ marks=valid.map(s=>[s,X(height(s)),Y(gain(s))]);
+ for(const [s,a,b] of marks){
+  x.beginPath();x.arc(a,b,w<400?3.3:4.2,0,Math.PI*2);x.fillStyle=gain(s)>0?"#147e76c9":gain(s)<0?"#a54b24d9":"#839697";x.fill()
+ }
+ const m=marks.find(t=>t[0]===active);
+ if(m){x.beginPath();x.arc(m[1],m[2],7.7,0,Math.PI*2);x.lineWidth=2;x.strokeStyle="#101f2a";x.stroke()}
+}
+function decode(raw){return raw?Uint8Array.from(atob(raw),x=>x.charCodeAt(0)):null}
+function limits(all){
+ const v=all.filter(Boolean).flatMap(x=>Array.from(x)).sort((a,b)=>a-b);
+ const low=v[Math.floor(v.length*.01)],high=v[Math.floor(v.length*.99)];
+ return $("stretch").checked&&high>low?[low,high]:[0,255]
+}
+function paint(c,data,n,bounds,lines=[],color="#5effe2"){
+ const g=c.getContext("2d"),size=c.width;
+ g.fillStyle="#142628";g.fillRect(0,0,size,size);
+ if(!data){g.fillStyle="#fff";g.font="12px system-ui";g.textAlign="center";g.fillText("N/A",size/2,size/2);return}
+ const tmp=document.createElement("canvas");tmp.width=tmp.height=n;const ctx=tmp.getContext("2d"),img=ctx.createImageData(n,n);
+ data.forEach((v,i)=>{const y=255*(v-bounds[0])/(bounds[1]-bounds[0]);img.data.set([y,y,y,255],i*4)});
+ ctx.putImageData(img,0,0);g.imageSmoothingEnabled=false;g.drawImage(tmp,0,0,size,size);
+ if(!$("lines").checked)return;
+ for(const [a,b] of lines){g.lineCap="round";g.beginPath();g.moveTo((a[0]+.5)*size/n,(a[1]+.5)*size/n);g.lineTo((b[0]+.5)*size/n,(b[1]+.5)*size/n);g.lineWidth=6;g.strokeStyle="#081414c0";g.stroke();g.lineWidth=3;g.strokeStyle=color;g.stroke()}
+}
+function show(s){
+ active=s;$("site").value=String(s.i);
+ const k=$("metric").value,m=$("layer").value,d=gain(s);
+ $("where").textContent=s.group+" · Segment "+s.seg;
+ $("position").textContent="Row "+s.rc[0]+" · Column "+s.rc[1];
+ $("permalink").href="#"+[$("sample").value,s.i,k,m].join("/");
+ $("outcome").textContent=Number.isFinite(d)?(d===0?"Tie":(d>0?"Profile":"Affine")+" wins by "+fmt(Math.abs(d))+(k==="error"?" voxels":" in correlation")):"No common measurement";
+ $("outcome").className="big"+(!(d>=0)?" warn":"");
+ $("scores").innerHTML=methods.map(t=>'<tr class="'+(t===m?'featured':'')+'"><th>'+captions[t]+"</th>"+["error","cube","sheet"].map(key=>"<td>"+fmt(s[key][t])+"</td>").join("")+"</tr>").join("");
+ const issues=Object.entries(s.issues).map(([field,why])=>field+" — "+(typeof why==="string"?why:[...new Set(Object.values(why))].join(", ").replaceAll("_"," ")));
+ $("issue").textContent="Peak NCC "+fmt(s.ncc)+(issues.length?" · "+issues.join(" · "):" · All three metrics available");
+ $("issue").className="note"+(issues.length?" warn":"");
+ const aa=decode(s.source.pixels),bb=decode(s.target.pixels),bounds=limits([aa,bb]);
+ paint($("src"),aa,64,bounds,s.source.traces.source);paint($("dst"),bb,64,bounds,s.target.traces[m],"#ffb14e");
+ $("srcText").textContent="Historical · Z "+s.source.z;$("dstText").textContent="December · Z "+s.target.z;
+ $("crossing").textContent=$("lines").checked?"Triangle intersections · historical "+s.source.traces.source.length+" · "+captions[m]+" "+s.target.traces[m].length:"Traces hidden";
+ const keys=["source",...methods],data=keys.map(t=>decode(s.panels[t])),bd=limits(data);
+ $("strip").innerHTML=keys.map(t=>'<figure><canvas width="136" height="136" aria-label="'+captions[t]+' surface"></canvas><figcaption>'+captions[t]+"</figcaption></figure>").join("");
+ $("strip").querySelectorAll("canvas").forEach((c,i)=>paint(c,data[i],17,bd));
+ $("coords").innerHTML="<p>XY frame begins at X "+s.origin[0]+", Y "+s.origin[1]+". Index "+s.i+" is zero-based within this sample.</p>"+keys.map(t=>"<p>"+captions[t]+" · <code>"+s.centers[t].map(fmt).join(" &nbsp; ")+"</code></p>").join("");
+ $("lookup").textContent="python region_point.py "+s.seg+" "+s.rc.join(" ");
+ chart();
+}
+function refresh(index){
+ const k=$("metric").value;
+ rows=DATA[$("sample").value].filter(s=>$("scope").value==="all"||s.group===$("scope").value);
+ valid=rows.filter(s=>Number.isFinite(gain(s)));
+ $("headline").textContent=(k==="error"?"Error reduction":k==="cube"?"Cube correlation gain":"Surface correlation gain")+" by height";
+ const stats=[["Affine median",fmt(median(valid.map(s=>s[k].affine)))],["Profile median",fmt(median(valid.map(s=>s[k].profile)))],["Profile wins",valid.filter(s=>gain(s)>0).length+" / "+valid.length],["Missing",rows.length-valid.length+" / "+rows.length]];
+ $("summary").innerHTML=stats.map(([a,b])=>"<div><span>"+a+"</span><b>"+b+"</b></div>").join("");
+ $("missing").textContent=valid.length+" measured · tap a point or choose a site";
+ $("failed").hidden=valid.length===rows.length;
+ $("site").innerHTML=rows.map(s=>'<option value="'+s.i+'">Site '+s.i+(Number.isFinite(gain(s))?"":" · missing")+"</option>").join("");
+ show(rows.find(s=>s.i===index)||rows[0]);
+}
+function step(by,which=rows){const i=which.indexOf(active);show(which[i<0?0:(i+by+which.length)%which.length])}
+$("sample").onchange=()=>refresh(2);
+for(const t of ["scope","metric"])$(t).onchange=()=>refresh(active.i);
+for(const t of ["layer","stretch","lines"])$(t).onchange=()=>show(active);
+$("site").onchange=()=>show(rows.find(s=>s.i===Number($("site").value)));
+$("prev").onclick=()=>step(-1);$("next").onclick=()=>step(1);
+$("failed").onclick=()=>step(1,rows.filter(s=>!Number.isFinite(gain(s))));
+$("best").onclick=()=>show(valid.reduce((a,b)=>gain(a)>=gain(b)?a:b));
+$("worst").onclick=()=>show(valid.reduce((a,b)=>gain(a)<=gain(b)?a:b));
+$("plot").onclick=e=>{const r=e.currentTarget.getBoundingClientRect(),dist=m=>Math.hypot(m[1]-e.clientX+r.left,m[2]-e.clientY+r.top);show(marks.reduce((a,b)=>dist(a)<dist(b)?a:b)[0])};
+$("plot").onkeydown=e=>{if(["ArrowRight","ArrowLeft"].includes(e.key)){e.preventDefault();step(e.key==="ArrowRight"?1:-1,valid.slice().sort((a,b)=>height(a)-height(b)))}};
+window.addEventListener("resize",chart);
+function fromHash(){
+ const [s,i,k,m]=location.hash.slice(1).split("/");
+ if(Object.hasOwn(DATA,s)&&/^\d+$/.test(i)&&DATA[s][+i]&&["error","cube","sheet"].includes(k)&&methods.includes(m)){
+  $("sample").value=s;$("metric").value=k;$("layer").value=m;$("scope").value=DATA[s][+i].group;refresh(+i)
+ }else refresh(2)
+}
+window.addEventListener("hashchange",fromHash);fromHash();
+</script></body></html>

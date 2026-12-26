@@ -1,0 +1,5655 @@
+{
+  "PHerc0343": {
+    "all": {
+      "n": 112,
+      "error": {
+        "measured": 112,
+        "missing": [],
+        "median": {
+          "identity": 22.100903317279958,
+          "axial": 1.1712186279289492,
+          "affine": 0.5733437253271277,
+          "profile": 0.21073625188054546
+        },
+        "p95": {
+          "identity": 24.412866087278687,
+          "axial": 2.554846122872711,
+          "affine": 1.014705162854164,
+          "profile": 0.6085024812781037
+        },
+        "profile_against": {
+          "identity": {
+            "wins": 112,
+            "ties": 0,
+            "losses": 0,
+            "median_gain": 21.81216751712785,
+            "worst_gain": 19.12083663507623,
+            "worst_index": 94
+          },
+          "axial": {
+            "wins": 100,
+            "ties": 0,
+            "losses": 12,
+            "median_gain": 0.9297860871100888,
+            "worst_gain": -0.29975348927183443,
+            "worst_index": 43
+          },
+          "affine": {
+            "wins": 104,
+            "ties": 0,
+            "losses": 8,
+            "median_gain": 0.3087892155582886,
+            "worst_gain": -0.18638084239644365,
+            "worst_index": 48
+          }
+        }
+      },
+      "cube": {
+        "measured": 112,
+        "missing": [],
+        "median": {
+          "identity": 0.01194500734866467,
+          "axial": 0.8680488464803948,
+          "affine": 0.944286891880407,
+          "profile": 0.9725145847221675
+        },
+        "p05": {
+          "identity": -0.27624850960758873,
+          "axial": 0.3724381482424564,
+          "affine": 0.7994846159375586,
+          "profile": 0.858958941160274
+        },
+        "profile_against": {
+          "identity": {
+            "wins": 112,
+            "ties": 0,
+            "losses": 0,
+            "median_gain": 0.935825899770939,
+            "worst_gain": 0.4546816012720756,
+            "worst_index": 42
+          },
+          "axial": {
+            "wins": 106,
+            "ties": 0,
+            "losses": 6,
+            "median_gain": 0.08724956404161621,
+            "worst_gain": -0.10983305431561641,
+            "worst_index": 43
+          },
+          "affine": {
+            "wins": 96,
+            "ties": 0,
+            "losses": 16,
+            "median_gain": 0.018276241410577987,
+            "worst_gain": -0.06623361238701198,
+            "worst_index": 37
+          }
+        }
+      },
+      "sheet": {
+        "measured": 112,
+        "missing": [],
+        "median": {
+          "identity": 0.03984951996643995,
+          "axial": 0.841389468619753,
+          "affine": 0.9049003467488141,
+          "profile": 0.9432750057932857
+        },
+        "p05": {
+          "identity": -0.436962721969098,
+          "axial": 0.3153951648611401,
+          "affine": 0.6518291621084216,
+          "profile": 0.7423460639034275
+        },
+        "profile_against": {
+          "identity": {
+            "wins": 112,
+            "ties": 0,
+            "losses": 0,
+            "median_gain": 0.8856002110524772,
+            "worst_gain": 0.36189011255835424,
+            "worst_index": 10
+          },
+          "axial": {
+            "wins": 97,
+            "ties": 0,
+            "losses": 15,
+            "median_gain": 0.07195267363814095,
+            "worst_gain": -0.08119528021682154,
+            "worst_index": 43
+          },
+          "affine": {
+            "wins": 87,
+            "ties": 0,
+            "losses": 25,
+            "median_gain": 0.01251224030931064,
+            "worst_gain": -0.03594461735226395,
+            "worst_index": 28
+          }
+        }
+      }
+    },
+    "group": {
+      "edge": {
+        "n": 48,
+        "error": {
+          "measured": 48,
+          "missing": [],
+          "median": {
+            "identity": 22.029098000367036,
+            "axial": 0.7200001026555769,
+            "affine": 0.6304971655773595,
+            "profile": 0.23074520058518
+          },
+          "p95": {
+            "identity": 24.389851463618783,
+            "axial": 2.5513986820624632,
+            "affine": 1.011126839225083,
+            "profile": 0.6354418816765662
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 48,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 21.710583218170385,
+              "worst_gain": 19.12083663507623,
+              "worst_index": 94
+            },
+            "axial": {
+              "wins": 42,
+              "ties": 0,
+              "losses": 6,
+              "median_gain": 0.5665383253258578,
+              "worst_gain": -0.23537323484459693,
+              "worst_index": 73
+            },
+            "affine": {
+              "wins": 45,
+              "ties": 0,
+              "losses": 3,
+              "median_gain": 0.33937366361771815,
+              "worst_gain": -0.15639241701053308,
+              "worst_index": 64
+            }
+          }
+        },
+        "cube": {
+          "measured": 48,
+          "missing": [],
+          "median": {
+            "identity": -0.0045784304749171565,
+            "axial": 0.8752641919691478,
+            "affine": 0.9436128851438281,
+            "profile": 0.9711720830303413
+          },
+          "p05": {
+            "identity": -0.3299375595051753,
+            "axial": 0.29425392107983894,
+            "affine": 0.7719178150210861,
+            "profile": 0.8655310574672199
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 48,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.9631848480682454,
+              "worst_gain": 0.5406948898633277,
+              "worst_index": 71
+            },
+            "axial": {
+              "wins": 46,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.07429285647643774,
+              "worst_gain": -0.003339483802297538,
+              "worst_index": 74
+            },
+            "affine": {
+              "wins": 40,
+              "ties": 0,
+              "losses": 8,
+              "median_gain": 0.01882577431947463,
+              "worst_gain": -0.020906229163015322,
+              "worst_index": 90
+            }
+          }
+        },
+        "sheet": {
+          "measured": 48,
+          "missing": [],
+          "median": {
+            "identity": 0.05269231045622172,
+            "axial": 0.8660144837638448,
+            "affine": 0.8877312145807501,
+            "profile": 0.9411810082121812
+          },
+          "p05": {
+            "identity": -0.4319432640557711,
+            "axial": 0.31528921754957173,
+            "affine": 0.6429301149495646,
+            "profile": 0.7477902204652794
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 48,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.8544481185697242,
+              "worst_gain": 0.3791048166022159,
+              "worst_index": 72
+            },
+            "axial": {
+              "wins": 40,
+              "ties": 0,
+              "losses": 8,
+              "median_gain": 0.06160944902740456,
+              "worst_gain": -0.06838831149804969,
+              "worst_index": 88
+            },
+            "affine": {
+              "wins": 39,
+              "ties": 0,
+              "losses": 9,
+              "median_gain": 0.015437840726622187,
+              "worst_gain": -0.032292030561698604,
+              "worst_index": 78
+            }
+          }
+        }
+      },
+      "interior": {
+        "n": 64,
+        "error": {
+          "measured": 64,
+          "missing": [],
+          "median": {
+            "identity": 22.170184011315467,
+            "axial": 1.290216868592653,
+            "affine": 0.5527218501848663,
+            "profile": 0.19045482393609392
+          },
+          "p95": {
+            "identity": 24.39070993052123,
+            "axial": 2.5248319566247135,
+            "affine": 1.0081603577802014,
+            "profile": 0.5329102827787289
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 64,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 21.870510326078275,
+              "worst_gain": 19.66371150981539,
+              "worst_index": 58
+            },
+            "axial": {
+              "wins": 58,
+              "ties": 0,
+              "losses": 6,
+              "median_gain": 0.9885087985757269,
+              "worst_gain": -0.29975348927183443,
+              "worst_index": 43
+            },
+            "affine": {
+              "wins": 59,
+              "ties": 0,
+              "losses": 5,
+              "median_gain": 0.28825518240662096,
+              "worst_gain": -0.18638084239644365,
+              "worst_index": 48
+            }
+          }
+        },
+        "cube": {
+          "measured": 64,
+          "missing": [],
+          "median": {
+            "identity": 0.030602204053459592,
+            "axial": 0.8654247962863185,
+            "affine": 0.9443288454159149,
+            "profile": 0.9735597172810164
+          },
+          "p05": {
+            "identity": -0.20722911557071702,
+            "axial": 0.4575547319611732,
+            "affine": 0.820275323962792,
+            "profile": 0.8480021992432047
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 64,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.9125787373912455,
+              "worst_gain": 0.4546816012720756,
+              "worst_index": 42
+            },
+            "axial": {
+              "wins": 60,
+              "ties": 0,
+              "losses": 4,
+              "median_gain": 0.09240437836266852,
+              "worst_gain": -0.10983305431561641,
+              "worst_index": 43
+            },
+            "affine": {
+              "wins": 56,
+              "ties": 0,
+              "losses": 8,
+              "median_gain": 0.015459106525841315,
+              "worst_gain": -0.06623361238701198,
+              "worst_index": 37
+            }
+          }
+        },
+        "sheet": {
+          "measured": 64,
+          "missing": [],
+          "median": {
+            "identity": 0.01808007641221924,
+            "axial": 0.8336435499481052,
+            "affine": 0.9189063031904121,
+            "profile": 0.9448427287977915
+          },
+          "p05": {
+            "identity": -0.47927731889983705,
+            "axial": 0.4088058183092659,
+            "affine": 0.7271444772087884,
+            "profile": 0.7417154580762658
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 64,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.8946948843271108,
+              "worst_gain": 0.36189011255835424,
+              "worst_index": 10
+            },
+            "axial": {
+              "wins": 57,
+              "ties": 0,
+              "losses": 7,
+              "median_gain": 0.0807988644166584,
+              "worst_gain": -0.08119528021682154,
+              "worst_index": 43
+            },
+            "affine": {
+              "wins": 48,
+              "ties": 0,
+              "losses": 16,
+              "median_gain": 0.011987529984534617,
+              "worst_gain": -0.03594461735226395,
+              "worst_index": 28
+            }
+          }
+        }
+      }
+    },
+    "segment": {
+      "20261007213123": {
+        "n": 112,
+        "error": {
+          "measured": 112,
+          "missing": [],
+          "median": {
+            "identity": 22.100903317279958,
+            "axial": 1.1712186279289492,
+            "affine": 0.5733437253271277,
+            "profile": 0.21073625188054546
+          },
+          "p95": {
+            "identity": 24.412866087278687,
+            "axial": 2.554846122872711,
+            "affine": 1.014705162854164,
+            "profile": 0.6085024812781037
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 112,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 21.81216751712785,
+              "worst_gain": 19.12083663507623,
+              "worst_index": 94
+            },
+            "axial": {
+              "wins": 100,
+              "ties": 0,
+              "losses": 12,
+              "median_gain": 0.9297860871100888,
+              "worst_gain": -0.29975348927183443,
+              "worst_index": 43
+            },
+            "affine": {
+              "wins": 104,
+              "ties": 0,
+              "losses": 8,
+              "median_gain": 0.3087892155582886,
+              "worst_gain": -0.18638084239644365,
+              "worst_index": 48
+            }
+          }
+        },
+        "cube": {
+          "measured": 112,
+          "missing": [],
+          "median": {
+            "identity": 0.01194500734866467,
+            "axial": 0.8680488464803948,
+            "affine": 0.944286891880407,
+            "profile": 0.9725145847221675
+          },
+          "p05": {
+            "identity": -0.27624850960758873,
+            "axial": 0.3724381482424564,
+            "affine": 0.7994846159375586,
+            "profile": 0.858958941160274
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 112,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.935825899770939,
+              "worst_gain": 0.4546816012720756,
+              "worst_index": 42
+            },
+            "axial": {
+              "wins": 106,
+              "ties": 0,
+              "losses": 6,
+              "median_gain": 0.08724956404161621,
+              "worst_gain": -0.10983305431561641,
+              "worst_index": 43
+            },
+            "affine": {
+              "wins": 96,
+              "ties": 0,
+              "losses": 16,
+              "median_gain": 0.018276241410577987,
+              "worst_gain": -0.06623361238701198,
+              "worst_index": 37
+            }
+          }
+        },
+        "sheet": {
+          "measured": 112,
+          "missing": [],
+          "median": {
+            "identity": 0.03984951996643995,
+            "axial": 0.841389468619753,
+            "affine": 0.9049003467488141,
+            "profile": 0.9432750057932857
+          },
+          "p05": {
+            "identity": -0.436962721969098,
+            "axial": 0.3153951648611401,
+            "affine": 0.6518291621084216,
+            "profile": 0.7423460639034275
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 112,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.8856002110524772,
+              "worst_gain": 0.36189011255835424,
+              "worst_index": 10
+            },
+            "axial": {
+              "wins": 97,
+              "ties": 0,
+              "losses": 15,
+              "median_gain": 0.07195267363814095,
+              "worst_gain": -0.08119528021682154,
+              "worst_index": 43
+            },
+            "affine": {
+              "wins": 87,
+              "ties": 0,
+              "losses": 25,
+              "median_gain": 0.01251224030931064,
+              "worst_gain": -0.03594461735226395,
+              "worst_index": 28
+            }
+          }
+        }
+      }
+    },
+    "shard": {
+      "10/3/3": {
+        "n": 2,
+        "error": {
+          "measured": 2,
+          "missing": [],
+          "median": {
+            "identity": 19.50124487045973,
+            "axial": 2.457338194457889,
+            "affine": 0.5542709164231467,
+            "profile": 0.2505001229202275
+          },
+          "p95": {
+            "identity": 19.593873559715053,
+            "axial": 2.5560998600775533,
+            "affine": 0.6577214000450821,
+            "profile": 0.27478873488185257
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 19.250744747539503,
+              "worst_gain": 19.12083663507623,
+              "worst_index": 94
+            },
+            "axial": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 2.2068380715376614,
+              "worst_gain": 2.1240902341398398,
+              "worst_index": 65
+            },
+            "affine": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.30377079350291925,
+              "worst_gain": 0.21581315832479667,
+              "worst_index": 65
+            }
+          }
+        },
+        "cube": {
+          "measured": 2,
+          "missing": [],
+          "median": {
+            "identity": 0.03839202342694919,
+            "axial": 0.610676080468312,
+            "affine": 0.9182162347912948,
+            "profile": 0.9445726677686597
+          },
+          "p05": {
+            "identity": -0.0010929166254214934,
+            "axial": 0.5434395952001246,
+            "affine": 0.8959710331962827,
+            "profile": 0.9279596603110496
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.9061806443417104,
+              "worst_gain": 0.8807673859030876,
+              "worst_index": 94
+            },
+            "axial": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.3338965873003477,
+              "worst_gain": 0.27764827862192853,
+              "worst_index": 94
+            },
+            "affine": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.026356432977364896,
+              "worst_gain": 0.020098439491362585,
+              "worst_index": 94
+            }
+          }
+        },
+        "sheet": {
+          "measured": 2,
+          "missing": [],
+          "median": {
+            "identity": 0.23252499333505083,
+            "axial": 0.6361058626640473,
+            "affine": 0.9044948426904911,
+            "profile": 0.906840636027011
+          },
+          "p05": {
+            "identity": 0.17528466297359735,
+            "axial": 0.48463309060897075,
+            "affine": 0.8492558446555176,
+            "profile": 0.8518049823702344
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.6743156426919602,
+              "worst_gain": 0.5495645493383712,
+              "worst_index": 65
+            },
+            "axial": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.2707347733629637,
+              "worst_gain": 0.16358241958707487,
+              "worst_index": 94
+            },
+            "affine": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.002345793336520019,
+              "worst_gain": 0.002119855138523641,
+              "worst_index": 94
+            }
+          }
+        }
+      },
+      "10/3/4": {
+        "n": 10,
+        "error": {
+          "measured": 10,
+          "missing": [],
+          "median": {
+            "identity": 21.92986636202547,
+            "axial": 0.30497904009643234,
+            "affine": 0.5426959014551187,
+            "profile": 0.3454618796408595
+          },
+          "p95": {
+            "identity": 22.07976243647543,
+            "axial": 1.3083104751881194,
+            "affine": 1.001686231608255,
+            "profile": 0.5517803269286781
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 21.632151943028358,
+              "worst_gain": 19.66371150981539,
+              "worst_index": 58
+            },
+            "axial": {
+              "wins": 3,
+              "ties": 0,
+              "losses": 7,
+              "median_gain": -0.037056160282494505,
+              "worst_gain": -0.29975348927183443,
+              "worst_index": 43
+            },
+            "affine": {
+              "wins": 8,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.29212899358042826,
+              "worst_gain": -0.14715338036952863,
+              "worst_index": 21
+            }
+          }
+        },
+        "cube": {
+          "measured": 10,
+          "missing": [],
+          "median": {
+            "identity": 0.049356091982622516,
+            "axial": 0.9546703733877846,
+            "affine": 0.9435664486589566,
+            "profile": 0.9695357336993943
+          },
+          "p05": {
+            "identity": -0.22966500755969357,
+            "axial": 0.7710130083092097,
+            "affine": 0.79709675972913,
+            "profile": 0.8606429631937204
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.9162157562162908,
+              "worst_gain": 0.7071896413993306,
+              "worst_index": 43
+            },
+            "axial": {
+              "wins": 7,
+              "ties": 0,
+              "losses": 3,
+              "median_gain": 0.00855394320206776,
+              "worst_gain": -0.10983305431561641,
+              "worst_index": 43
+            },
+            "affine": {
+              "wins": 6,
+              "ties": 0,
+              "losses": 4,
+              "median_gain": 0.0032455467592107934,
+              "worst_gain": -0.020906229163015322,
+              "worst_index": 90
+            }
+          }
+        },
+        "sheet": {
+          "measured": 10,
+          "missing": [],
+          "median": {
+            "identity": -0.15168641312317277,
+            "axial": 0.935318795490293,
+            "affine": 0.8823751339106907,
+            "profile": 0.9383940040844224
+          },
+          "p05": {
+            "identity": -0.58233001234272,
+            "axial": 0.6045831785497038,
+            "affine": 0.6430239806699187,
+            "profile": 0.7996009454703878
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 1.0823052720909931,
+              "worst_gain": 0.5207216591558839,
+              "worst_index": 58
+            },
+            "axial": {
+              "wins": 5,
+              "ties": 0,
+              "losses": 5,
+              "median_gain": -0.002851722158333514,
+              "worst_gain": -0.08119528021682154,
+              "worst_index": 43
+            },
+            "affine": {
+              "wins": 7,
+              "ties": 0,
+              "losses": 3,
+              "median_gain": 0.048243725057129816,
+              "worst_gain": -0.032292030561698604,
+              "worst_index": 78
+            }
+          }
+        }
+      },
+      "10/3/5": {
+        "n": 14,
+        "error": {
+          "measured": 14,
+          "missing": [],
+          "median": {
+            "identity": 21.657395887640092,
+            "axial": 0.5408226120572877,
+            "affine": 0.5887043584159498,
+            "profile": 0.14805326645673944
+          },
+          "p95": {
+            "identity": 21.90305182937293,
+            "axial": 1.0680222913925734,
+            "affine": 0.8850632063477897,
+            "profile": 0.35040625067385084
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 21.513284330953425,
+              "worst_gain": 20.5326453852313,
+              "worst_index": 92
+            },
+            "axial": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.35030116927230065,
+              "worst_gain": 0.288181246131049,
+              "worst_index": 83
+            },
+            "affine": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.4330142559679756,
+              "worst_gain": -0.04442670476305688,
+              "worst_index": 76
+            }
+          }
+        },
+        "cube": {
+          "measured": 14,
+          "missing": [],
+          "median": {
+            "identity": 0.0026157244546847324,
+            "axial": 0.9109122134172027,
+            "affine": 0.9628485761838141,
+            "profile": 0.9811944906948735
+          },
+          "p05": {
+            "identity": -0.18669669467624359,
+            "axial": 0.7530194667022904,
+            "affine": 0.7926032213494228,
+            "profile": 0.9027233183559462
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.9605680124400202,
+              "worst_gain": 0.7525118670304368,
+              "worst_index": 67
+            },
+            "axial": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.06742624002648262,
+              "worst_gain": 0.024140034750344985,
+              "worst_index": 25
+            },
+            "affine": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.019298256467932096,
+              "worst_gain": -0.00019417499400342653,
+              "worst_index": 76
+            }
+          }
+        },
+        "sheet": {
+          "measured": 14,
+          "missing": [],
+          "median": {
+            "identity": 0.13782164605499903,
+            "axial": 0.8976154296717995,
+            "affine": 0.9208494211499021,
+            "profile": 0.958017440967711
+          },
+          "p05": {
+            "identity": -0.3864194926027997,
+            "axial": 0.700546701125485,
+            "affine": 0.7491459017004247,
+            "profile": 0.861727624969071
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.8226004625878824,
+              "worst_gain": 0.48764796501559154,
+              "worst_index": 83
+            },
+            "axial": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.05784697483791934,
+              "worst_gain": -0.020115170377803193,
+              "worst_index": 67
+            },
+            "affine": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.020639616506762215,
+              "worst_gain": -0.0034036554231695604,
+              "worst_index": 25
+            }
+          }
+        }
+      },
+      "10/4/4": {
+        "n": 24,
+        "error": {
+          "measured": 24,
+          "missing": [],
+          "median": {
+            "identity": 20.68638259836478,
+            "axial": 1.331402030651583,
+            "affine": 0.4855446871873357,
+            "profile": 0.15509192066124486
+          },
+          "p95": {
+            "identity": 22.404457543556017,
+            "axial": 1.7930282747342385,
+            "affine": 0.8443746941940711,
+            "profile": 0.5791796021510482
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 24,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 20.586682708297737,
+              "worst_gain": 19.665214363702425,
+              "worst_index": 108
+            },
+            "axial": {
+              "wins": 20,
+              "ties": 0,
+              "losses": 4,
+              "median_gain": 1.2317021405845359,
+              "worst_gain": -0.23537323484459693,
+              "worst_index": 73
+            },
+            "affine": {
+              "wins": 23,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.2520343927850305,
+              "worst_gain": -0.18638084239644365,
+              "worst_index": 48
+            }
+          }
+        },
+        "cube": {
+          "measured": 24,
+          "missing": [],
+          "median": {
+            "identity": -0.025586511596589482,
+            "axial": 0.8748475395688631,
+            "affine": 0.9655995608402923,
+            "profile": 0.9775688584844664
+          },
+          "p05": {
+            "identity": -0.28916839808203165,
+            "axial": 0.7167699123715575,
+            "affine": 0.8406102792667339,
+            "profile": 0.8717338246295286
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 24,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.9928748598059698,
+              "worst_gain": 0.4546816012720756,
+              "worst_index": 42
+            },
+            "axial": {
+              "wins": 22,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.07430979874842625,
+              "worst_gain": -0.003339483802297538,
+              "worst_index": 74
+            },
+            "affine": {
+              "wins": 20,
+              "ties": 0,
+              "losses": 4,
+              "median_gain": 0.00936904452067222,
+              "worst_gain": -0.004539418156701447,
+              "worst_index": 48
+            }
+          }
+        },
+        "sheet": {
+          "measured": 24,
+          "missing": [],
+          "median": {
+            "identity": 0.040642456673962726,
+            "axial": 0.8432476205286112,
+            "affine": 0.9328044717027301,
+            "profile": 0.9527399423380911
+          },
+          "p05": {
+            "identity": -0.5176392402463519,
+            "axial": 0.6816057485956943,
+            "affine": 0.8317648702151001,
+            "profile": 0.8394549669711167
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 24,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.9008068090895902,
+              "worst_gain": 0.5100477087643001,
+              "worst_index": 86
+            },
+            "axial": {
+              "wins": 18,
+              "ties": 0,
+              "losses": 6,
+              "median_gain": 0.1025120398665646,
+              "worst_gain": -0.03239442784526203,
+              "worst_index": 74
+            },
+            "affine": {
+              "wins": 15,
+              "ties": 0,
+              "losses": 9,
+              "median_gain": 0.003502994204347909,
+              "worst_gain": -0.02554913913615009,
+              "worst_index": 20
+            }
+          }
+        }
+      },
+      "10/4/5": {
+        "n": 10,
+        "error": {
+          "measured": 10,
+          "missing": [],
+          "median": {
+            "identity": 21.126264438130725,
+            "axial": 0.9319395834345037,
+            "affine": 0.6962083593478847,
+            "profile": 0.17025796679860766
+          },
+          "p95": {
+            "identity": 21.845936224756034,
+            "axial": 1.2587884452980576,
+            "affine": 0.8899420814826955,
+            "profile": 0.3885771975348382
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 21.0408009158349,
+              "worst_gain": 20.62392767042978,
+              "worst_index": 77
+            },
+            "axial": {
+              "wins": 9,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.8464760611386822,
+              "worst_gain": -0.05791012686805064,
+              "worst_index": 9
+            },
+            "affine": {
+              "wins": 9,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.5613125998955502,
+              "worst_gain": -0.11011864966483065,
+              "worst_index": 30
+            }
+          }
+        },
+        "cube": {
+          "measured": 10,
+          "missing": [],
+          "median": {
+            "identity": 0.05925614142300854,
+            "axial": 0.8854660544411044,
+            "affine": 0.9365371692449818,
+            "profile": 0.9761855358512956
+          },
+          "p05": {
+            "identity": -0.27733886259051194,
+            "axial": 0.8145592354311388,
+            "affine": 0.8609334949371653,
+            "profile": 0.9162200205214802
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.8595715581946428,
+              "worst_gain": 0.593626913274999,
+              "worst_index": 68
+            },
+            "axial": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.06491032910047301,
+              "worst_gain": 0.02389356422679323,
+              "worst_index": 9
+            },
+            "affine": {
+              "wins": 9,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.022074023068319626,
+              "worst_gain": -0.0012884592274778894,
+              "worst_index": 23
+            }
+          }
+        },
+        "sheet": {
+          "measured": 10,
+          "missing": [],
+          "median": {
+            "identity": -0.022573525462259728,
+            "axial": 0.8830091347881275,
+            "affine": 0.9089518576215982,
+            "profile": 0.9454595627487707
+          },
+          "p05": {
+            "identity": -0.4093176291369222,
+            "axial": 0.7955740598863014,
+            "affine": 0.7641409309739702,
+            "profile": 0.8357041547316353
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.9484599445895905,
+              "worst_gain": 0.4907937457315193,
+              "worst_index": 5
+            },
+            "axial": {
+              "wins": 9,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.059772196529747745,
+              "worst_gain": -0.009138446539260325,
+              "worst_index": 28
+            },
+            "affine": {
+              "wins": 9,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.04200335399212468,
+              "worst_gain": -0.03594461735226395,
+              "worst_index": 28
+            }
+          }
+        }
+      },
+      "9/3/4": {
+        "n": 11,
+        "error": {
+          "measured": 11,
+          "missing": [],
+          "median": {
+            "identity": 22.270247068767855,
+            "axial": 0.6922211613839319,
+            "affine": 0.5718327501262829,
+            "profile": 0.1679699520460829
+          },
+          "p95": {
+            "identity": 23.705257389865984,
+            "axial": 1.8789273833773912,
+            "affine": 0.6893378624600592,
+            "profile": 0.3063768211166139
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 11,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 22.155194666523784,
+              "worst_gain": 21.687566953762314,
+              "worst_index": 41
+            },
+            "axial": {
+              "wins": 11,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.5743676846275332,
+              "worst_gain": 0.0771825379355407,
+              "worst_index": 57
+            },
+            "affine": {
+              "wins": 11,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.4341701849171335,
+              "worst_gain": 0.07080542479821222,
+              "worst_index": 0
+            }
+          }
+        },
+        "cube": {
+          "measured": 11,
+          "missing": [],
+          "median": {
+            "identity": -0.0668460314759119,
+            "axial": 0.9280480595183885,
+            "affine": 0.9291996239398751,
+            "profile": 0.9763113152200539
+          },
+          "p05": {
+            "identity": -0.19801994528118316,
+            "axial": 0.5124920280770041,
+            "affine": 0.826825484374504,
+            "profile": 0.839447418678397
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 11,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.9400578967615447,
+              "worst_gain": 0.61674665648893,
+              "worst_index": 0
+            },
+            "axial": {
+              "wins": 11,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.049633334267286555,
+              "worst_gain": 0.006062730137421313,
+              "worst_index": 57
+            },
+            "affine": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.013196470472179311,
+              "worst_gain": -0.014753100188566126,
+              "worst_index": 40
+            }
+          }
+        },
+        "sheet": {
+          "measured": 11,
+          "missing": [],
+          "median": {
+            "identity": -0.20532172875158614,
+            "axial": 0.8334232283604983,
+            "affine": 0.8845154557303906,
+            "profile": 0.8792095846331918
+          },
+          "p05": {
+            "identity": -0.3805878144024052,
+            "axial": 0.6607624248366348,
+            "affine": 0.8068953119818205,
+            "profile": 0.8153372622691084
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 11,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 1.11484525065283,
+              "worst_gain": 0.5461978612077353,
+              "worst_index": 13
+            },
+            "axial": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.019274308255949224,
+              "worst_gain": -0.007443334787103351,
+              "worst_index": 41
+            },
+            "affine": {
+              "wins": 8,
+              "ties": 0,
+              "losses": 3,
+              "median_gain": 0.00793360773398366,
+              "worst_gain": -0.02871583107123732,
+              "worst_index": 0
+            }
+          }
+        }
+      },
+      "9/3/5": {
+        "n": 5,
+        "error": {
+          "measured": 5,
+          "missing": [],
+          "median": {
+            "identity": 23.078041607843414,
+            "axial": 1.6466635853508065,
+            "affine": 0.5723877593040361,
+            "profile": 0.17285837215738586
+          },
+          "p95": {
+            "identity": 24.724771410989305,
+            "axial": 2.8304215946880866,
+            "affine": 0.7760840630201613,
+            "profile": 0.5359307273666877
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 5,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 22.989631140956448,
+              "worst_gain": 22.118908317657702,
+              "worst_index": 79
+            },
+            "axial": {
+              "wins": 5,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 1.3234706093035569,
+              "worst_gain": 0.5542358062540976,
+              "worst_index": 79
+            },
+            "affine": {
+              "wins": 5,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.3995293871466502,
+              "worst_gain": 0.05231531375421375,
+              "worst_index": 61
+            }
+          }
+        },
+        "cube": {
+          "measured": 5,
+          "missing": [],
+          "median": {
+            "identity": 0.048952816328678844,
+            "axial": 0.7844270250112411,
+            "affine": 0.8920485927220004,
+            "profile": 0.9268979599438857
+          },
+          "p05": {
+            "identity": -0.20001015609342193,
+            "axial": 0.2174592924997132,
+            "affine": 0.8674348432333577,
+            "profile": 0.8828454937214022
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 5,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.831302676643444,
+              "worst_gain": 0.6698745737789229,
+              "worst_index": 110
+            },
+            "axial": {
+              "wins": 5,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.10379020760145508,
+              "worst_gain": 0.021058254734915405,
+              "worst_index": 79
+            },
+            "affine": {
+              "wins": 5,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.02593503923274154,
+              "worst_gain": 0.001156903996519132,
+              "worst_index": 4
+            }
+          }
+        },
+        "sheet": {
+          "measured": 5,
+          "missing": [],
+          "median": {
+            "identity": 0.09074379866541321,
+            "axial": 0.6337732133954238,
+            "affine": 0.8539999644295733,
+            "profile": 0.850161501472155
+          },
+          "p05": {
+            "identity": -0.07742185334750738,
+            "axial": 0.2692031806531944,
+            "affine": 0.6634727865734461,
+            "profile": 0.6949837757658569
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 5,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.7693711701110102,
+              "worst_gain": 0.5554018817055365,
+              "worst_index": 66
+            },
+            "axial": {
+              "wins": 5,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.047082461249124186,
+              "worst_gain": 0.016906610562477775,
+              "worst_index": 79
+            },
+            "affine": {
+              "wins": 3,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.040078582991140754,
+              "worst_gain": -0.015060224360619046,
+              "worst_index": 79
+            }
+          }
+        }
+      },
+      "9/4/3": {
+        "n": 3,
+        "error": {
+          "measured": 3,
+          "missing": [],
+          "median": {
+            "identity": 23.242451267173962,
+            "axial": 1.347747154493536,
+            "affine": 0.5583046636253276,
+            "profile": 0.2648062927470381
+          },
+          "p95": {
+            "identity": 23.99297264919367,
+            "axial": 2.1269791410939582,
+            "affine": 0.8097027406843403,
+            "profile": 0.3672595819867879
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 3,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 22.863807986382756,
+              "worst_gain": 22.73262996258809,
+              "worst_index": 56
+            },
+            "axial": {
+              "wins": 3,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.9691038737023314,
+              "worst_gain": 0.8117376577212172,
+              "worst_index": 56
+            },
+            "affine": {
+              "wins": 3,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.45899257956635947,
+              "worst_gain": 0.20260870461270453,
+              "worst_index": 75
+            }
+          }
+        },
+        "cube": {
+          "measured": 3,
+          "missing": [],
+          "median": {
+            "identity": 0.16169082761776227,
+            "axial": 0.7366813451198442,
+            "affine": 0.9229189397441576,
+            "profile": 0.9548261663279896
+          },
+          "p05": {
+            "identity": 0.028699674226854703,
+            "axial": 0.5879105437669506,
+            "affine": 0.8868497495096981,
+            "profile": 0.9165088455319342
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 3,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.7931353387102273,
+              "worst_gain": 0.7491993657914631,
+              "worst_index": 75
+            },
+            "axial": {
+              "wins": 3,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.21814482120814538,
+              "worst_gain": 0.07873477530162021,
+              "worst_index": 56
+            },
+            "affine": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.029241227831390604,
+              "worst_gain": -0.010667574300673999,
+              "worst_index": 75
+            }
+          }
+        },
+        "sheet": {
+          "measured": 3,
+          "missing": [],
+          "median": {
+            "identity": 0.309672457183984,
+            "axial": 0.8310351301613299,
+            "affine": 0.9195705247207396,
+            "profile": 0.9671070668250757
+          },
+          "p05": {
+            "identity": 0.15196376619497023,
+            "axial": 0.5914669212088766,
+            "affine": 0.8805944908054782,
+            "profile": 0.8947118076393815
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 3,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.6574346096410917,
+              "worst_gain": 0.4646370222971331,
+              "worst_index": 75
+            },
+            "axial": {
+              "wins": 3,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.13607193666374584,
+              "worst_gain": 0.07301149145881347,
+              "worst_index": 56
+            },
+            "affine": {
+              "wins": 3,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.03373805134875585,
+              "worst_gain": 0.010404069581632869,
+              "worst_index": 75
+            }
+          }
+        }
+      },
+      "9/4/4": {
+        "n": 24,
+        "error": {
+          "measured": 24,
+          "missing": [],
+          "median": {
+            "identity": 23.48098297956636,
+            "axial": 1.5663904670344033,
+            "affine": 0.6242260398057291,
+            "profile": 0.17804294964809664
+          },
+          "p95": {
+            "identity": 24.818018438997008,
+            "axial": 2.918603227981519,
+            "affine": 1.0081603577802014,
+            "profile": 0.4398604264315461
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 24,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 23.354139055063715,
+              "worst_gain": 21.852090861778933,
+              "worst_index": 35
+            },
+            "axial": {
+              "wins": 24,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 1.446366102949695,
+              "worst_gain": 0.07374450867002336,
+              "worst_index": 35
+            },
+            "affine": {
+              "wins": 23,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.3118578648438707,
+              "worst_gain": -0.05474522826083317,
+              "worst_index": 35
+            }
+          }
+        },
+        "cube": {
+          "measured": 24,
+          "missing": [],
+          "median": {
+            "identity": 0.002475443733846585,
+            "axial": 0.7963649285369547,
+            "affine": 0.9533070807830275,
+            "profile": 0.9765398022623527
+          },
+          "p05": {
+            "identity": -0.3196043429619596,
+            "axial": 0.32111594239798463,
+            "affine": 0.8018252232590793,
+            "profile": 0.8979535541153678
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 24,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.9422887860877003,
+              "worst_gain": 0.5674795408907403,
+              "worst_index": 26
+            },
+            "axial": {
+              "wins": 23,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.15459092654417983,
+              "worst_gain": -0.0510892057189124,
+              "worst_index": 37
+            },
+            "affine": {
+              "wins": 22,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.019025746959203282,
+              "worst_gain": -0.06623361238701198,
+              "worst_index": 37
+            }
+          }
+        },
+        "sheet": {
+          "measured": 24,
+          "missing": [],
+          "median": {
+            "identity": 0.024981784576077228,
+            "axial": 0.7358371634446527,
+            "affine": 0.918942582179946,
+            "profile": 0.9526917497756753
+          },
+          "p05": {
+            "identity": -0.3793462649281764,
+            "axial": -0.005136968895138086,
+            "affine": 0.6259447716650953,
+            "profile": 0.6802939528148735
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 24,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.8974870489387463,
+              "worst_gain": 0.36189011255835424,
+              "worst_index": 10
+            },
+            "axial": {
+              "wins": 23,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.12354978259591792,
+              "worst_gain": -0.040206645739788605,
+              "worst_index": 27
+            },
+            "affine": {
+              "wins": 20,
+              "ties": 0,
+              "losses": 4,
+              "median_gain": 0.011653479646231923,
+              "worst_gain": -0.031192128558653054,
+              "worst_index": 31
+            }
+          }
+        }
+      },
+      "9/4/5": {
+        "n": 8,
+        "error": {
+          "measured": 8,
+          "missing": [],
+          "median": {
+            "identity": 24.110810139454482,
+            "axial": 2.3119756833216965,
+            "affine": 1.0036862393299113,
+            "profile": 0.6063389369250951
+          },
+          "p95": {
+            "identity": 24.511378537161253,
+            "axial": 2.665309358810384,
+            "affine": 1.1818184906489577,
+            "profile": 0.9790748610747189
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 8,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 23.443185386923012,
+              "worst_gain": 21.777340429261077,
+              "worst_index": 64
+            },
+            "axial": {
+              "wins": 8,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 1.6443509307902269,
+              "worst_gain": 0.012923057215003642,
+              "worst_index": 64
+            },
+            "affine": {
+              "wins": 6,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.2663872730066115,
+              "worst_gain": -0.15639241701053308,
+              "worst_index": 64
+            }
+          }
+        },
+        "cube": {
+          "measured": 8,
+          "missing": [],
+          "median": {
+            "identity": 0.07714745517050345,
+            "axial": 0.6467726117907056,
+            "affine": 0.8833832536824882,
+            "profile": 0.8774839693057874
+          },
+          "p05": {
+            "identity": -0.17892076123356424,
+            "axial": 0.1856614668675735,
+            "affine": 0.6484643009707429,
+            "profile": 0.7641055111760525
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 8,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.8087163289031363,
+              "worst_gain": 0.5406948898633277,
+              "worst_index": 71
+            },
+            "axial": {
+              "wins": 8,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.27789370049498413,
+              "worst_gain": 0.027475653393910338,
+              "worst_index": 64
+            },
+            "affine": {
+              "wins": 6,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.017159535488507516,
+              "worst_gain": -0.01770720402881698,
+              "worst_index": 64
+            }
+          }
+        },
+        "sheet": {
+          "measured": 8,
+          "missing": [],
+          "median": {
+            "identity": 0.041876122326012885,
+            "axial": 0.5656928921037662,
+            "affine": 0.8381012799592302,
+            "profile": 0.865956399269324
+          },
+          "p05": {
+            "identity": -0.24049545303960676,
+            "axial": 0.03133812533660546,
+            "affine": 0.4704441330756123,
+            "profile": 0.5769919175402817
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 8,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.778558993584538,
+              "worst_gain": 0.3791048166022159,
+              "worst_index": 72
+            },
+            "axial": {
+              "wins": 8,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.18912228199661638,
+              "worst_gain": 0.008902859552337272,
+              "worst_index": 63
+            },
+            "affine": {
+              "wins": 6,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.022403679299847434,
+              "worst_gain": -0.005555268409806247,
+              "worst_index": 62
+            }
+          }
+        }
+      },
+      "9/5/5": {
+        "n": 1,
+        "error": {
+          "measured": 1,
+          "missing": [],
+          "median": {
+            "identity": 23.706103234865342,
+            "axial": 1.8696892913648444,
+            "affine": 1.0060277364823877,
+            "profile": 0.3024899724208612
+          },
+          "p95": {
+            "identity": 23.706103234865342,
+            "axial": 1.8696892913648444,
+            "affine": 1.0060277364823877,
+            "profile": 0.3024899724208612
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 23.40361326244448,
+              "worst_gain": 23.40361326244448,
+              "worst_index": 100
+            },
+            "axial": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 1.5671993189439832,
+              "worst_gain": 1.5671993189439832,
+              "worst_index": 100
+            },
+            "affine": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.7035377640615266,
+              "worst_gain": 0.7035377640615266,
+              "worst_index": 100
+            }
+          }
+        },
+        "cube": {
+          "measured": 1,
+          "missing": [],
+          "median": {
+            "identity": -0.06566696946802629,
+            "axial": 0.6589538284703202,
+            "affine": 0.909798208092488,
+            "profile": 0.9571564447570703
+          },
+          "p05": {
+            "identity": -0.06566696946802629,
+            "axial": 0.6589538284703202,
+            "affine": 0.909798208092488,
+            "profile": 0.9571564447570703
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 1.0228234142250965,
+              "worst_gain": 1.0228234142250965,
+              "worst_index": 100
+            },
+            "axial": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.29820261628675004,
+              "worst_gain": 0.29820261628675004,
+              "worst_index": 100
+            },
+            "affine": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.047358236664582276,
+              "worst_gain": 0.047358236664582276,
+              "worst_index": 100
+            }
+          }
+        },
+        "sheet": {
+          "measured": 1,
+          "missing": [],
+          "median": {
+            "identity": 0.43752597723648584,
+            "axial": 0.7830697117132046,
+            "affine": 0.922756585965788,
+            "profile": 0.9582687258959566
+          },
+          "p05": {
+            "identity": 0.43752597723648584,
+            "axial": 0.7830697117132046,
+            "affine": 0.922756585965788,
+            "profile": 0.9582687258959566
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.5207427486594707,
+              "worst_gain": 0.5207427486594707,
+              "worst_index": 100
+            },
+            "axial": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.17519901418275197,
+              "worst_gain": 0.17519901418275197,
+              "worst_index": 100
+            },
+            "affine": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.03551213993016855,
+              "worst_gain": 0.03551213993016855,
+              "worst_index": 100
+            }
+          }
+        }
+      }
+    }
+  },
+  "PHerc0343P": {
+    "all": {
+      "n": 112,
+      "error": {
+        "measured": 105,
+        "missing": [
+          24,
+          64,
+          72,
+          84,
+          107,
+          108,
+          109
+        ],
+        "median": {
+          "identity": 7.4560893690290815,
+          "axial": 2.3990528723340847,
+          "affine": 0.2962654289797666,
+          "profile": 0.1295452435729661
+        },
+        "p95": {
+          "identity": 11.366024394345054,
+          "axial": 4.28810887963762,
+          "affine": 0.7681169876132847,
+          "profile": 0.41998824093792486
+        },
+        "profile_against": {
+          "identity": {
+            "wins": 105,
+            "ties": 0,
+            "losses": 0,
+            "median_gain": 7.326062973992562,
+            "worst_gain": 0.4321089781103016,
+            "worst_index": 34
+          },
+          "axial": {
+            "wins": 103,
+            "ties": 0,
+            "losses": 2,
+            "median_gain": 2.1716244808437564,
+            "worst_gain": -0.11849098586697676,
+            "worst_index": 56
+          },
+          "affine": {
+            "wins": 87,
+            "ties": 0,
+            "losses": 18,
+            "median_gain": 0.1788540085378654,
+            "worst_gain": -0.4491443154653607,
+            "worst_index": 0
+          }
+        }
+      },
+      "cube": {
+        "measured": 108,
+        "missing": [
+          64,
+          72,
+          107,
+          109
+        ],
+        "median": {
+          "identity": 0.26372867239941505,
+          "axial": 0.7542911918870785,
+          "affine": 0.9556114568246793,
+          "profile": 0.9623238211352445
+        },
+        "p05": {
+          "identity": -0.17752016380153793,
+          "axial": 0.1563963206121379,
+          "affine": 0.6636115420059392,
+          "profile": 0.7495848069950926
+        },
+        "profile_against": {
+          "identity": {
+            "wins": 108,
+            "ties": 0,
+            "losses": 0,
+            "median_gain": 0.6325887801379451,
+            "worst_gain": 0.011859107094864738,
+            "worst_index": 108
+          },
+          "axial": {
+            "wins": 106,
+            "ties": 0,
+            "losses": 2,
+            "median_gain": 0.19293053521806586,
+            "worst_gain": -0.012980795702201686,
+            "worst_index": 108
+          },
+          "affine": {
+            "wins": 92,
+            "ties": 0,
+            "losses": 16,
+            "median_gain": 0.007781955724447065,
+            "worst_gain": -0.05136824736442136,
+            "worst_index": 41
+          }
+        }
+      },
+      "sheet": {
+        "measured": 107,
+        "missing": [
+          64,
+          72,
+          107,
+          108,
+          109
+        ],
+        "median": {
+          "identity": 0.19460243335890925,
+          "axial": 0.6683937212561356,
+          "affine": 0.9257485314228978,
+          "profile": 0.9397172986074105
+        },
+        "p05": {
+          "identity": -0.32864398458823074,
+          "axial": 0.10093140085371086,
+          "affine": 0.7250202209675343,
+          "profile": 0.7299974368706196
+        },
+        "profile_against": {
+          "identity": {
+            "wins": 104,
+            "ties": 0,
+            "losses": 3,
+            "median_gain": 0.7165991494509762,
+            "worst_gain": -0.07296999053626763,
+            "worst_index": 69
+          },
+          "axial": {
+            "wins": 102,
+            "ties": 0,
+            "losses": 5,
+            "median_gain": 0.24721111343374236,
+            "worst_gain": -0.0085024856971736,
+            "worst_index": 65
+          },
+          "affine": {
+            "wins": 82,
+            "ties": 0,
+            "losses": 25,
+            "median_gain": 0.0077427330679267214,
+            "worst_gain": -0.06689147956105645,
+            "worst_index": 80
+          }
+        }
+      }
+    },
+    "group": {
+      "edge": {
+        "n": 48,
+        "error": {
+          "measured": 42,
+          "missing": [
+            64,
+            72,
+            84,
+            107,
+            108,
+            109
+          ],
+          "median": {
+            "identity": 5.639646821690231,
+            "axial": 2.8956787812332836,
+            "affine": 0.3446792606637672,
+            "profile": 0.1391672687070924
+          },
+          "p95": {
+            "identity": 11.385080336506181,
+            "axial": 6.195976582563398,
+            "affine": 0.7746985020429196,
+            "profile": 0.4198139604735303
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 42,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 5.4916975341989325,
+              "worst_gain": 0.5203306725300039,
+              "worst_index": 77
+            },
+            "axial": {
+              "wins": 42,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 2.717542174464532,
+              "worst_gain": 0.06030263622628425,
+              "worst_index": 65
+            },
+            "affine": {
+              "wins": 36,
+              "ties": 0,
+              "losses": 6,
+              "median_gain": 0.19278257253190528,
+              "worst_gain": -0.2387847392263237,
+              "worst_index": 80
+            }
+          }
+        },
+        "cube": {
+          "measured": 44,
+          "missing": [
+            64,
+            72,
+            107,
+            109
+          ],
+          "median": {
+            "identity": 0.1981351481599105,
+            "axial": 0.6111987334734639,
+            "affine": 0.9595799111283134,
+            "profile": 0.9629163170345182
+          },
+          "p05": {
+            "identity": -0.284545761019901,
+            "axial": 0.0724842270905122,
+            "affine": 0.621226878429374,
+            "profile": 0.6914578225638894
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 44,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.6461299346091169,
+              "worst_gain": 0.011859107094864738,
+              "worst_index": 108
+            },
+            "axial": {
+              "wins": 43,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.32730629409885786,
+              "worst_gain": -0.012980795702201686,
+              "worst_index": 108
+            },
+            "affine": {
+              "wins": 38,
+              "ties": 0,
+              "losses": 6,
+              "median_gain": 0.008018101216900053,
+              "worst_gain": -0.005826798714458792,
+              "worst_index": 80
+            }
+          }
+        },
+        "sheet": {
+          "measured": 43,
+          "missing": [
+            64,
+            72,
+            107,
+            108,
+            109
+          ],
+          "median": {
+            "identity": 0.27039083615755066,
+            "axial": 0.5755754776713409,
+            "affine": 0.9227099855604434,
+            "profile": 0.9358534217796316
+          },
+          "p05": {
+            "identity": -0.3189388580251619,
+            "axial": -0.1421503991813992,
+            "affine": 0.7284944658716057,
+            "profile": 0.7544969119144139
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 40,
+              "ties": 0,
+              "losses": 3,
+              "median_gain": 0.6400095570495266,
+              "worst_gain": -0.07296999053626763,
+              "worst_index": 69
+            },
+            "axial": {
+              "wins": 42,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.34718691915067973,
+              "worst_gain": -0.0085024856971736,
+              "worst_index": 65
+            },
+            "affine": {
+              "wins": 35,
+              "ties": 0,
+              "losses": 8,
+              "median_gain": 0.009299515657696822,
+              "worst_gain": -0.06689147956105645,
+              "worst_index": 80
+            }
+          }
+        }
+      },
+      "interior": {
+        "n": 64,
+        "error": {
+          "measured": 63,
+          "missing": [
+            24
+          ],
+          "median": {
+            "identity": 7.858009562987658,
+            "axial": 1.8690626666386594,
+            "affine": 0.27334677360603465,
+            "profile": 0.12658777494797838
+          },
+          "p95": {
+            "identity": 11.15807337573167,
+            "axial": 3.7191689035457505,
+            "affine": 0.7397813929980773,
+            "profile": 0.3954698390510857
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 63,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 7.712084683271426,
+              "worst_gain": 0.4321089781103016,
+              "worst_index": 34
+            },
+            "axial": {
+              "wins": 61,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 1.7950648909854507,
+              "worst_gain": -0.11849098586697676,
+              "worst_index": 56
+            },
+            "affine": {
+              "wins": 51,
+              "ties": 0,
+              "losses": 12,
+              "median_gain": 0.16423334323432387,
+              "worst_gain": -0.4491443154653607,
+              "worst_index": 0
+            }
+          }
+        },
+        "cube": {
+          "measured": 64,
+          "missing": [],
+          "median": {
+            "identity": 0.30404627811757606,
+            "axial": 0.8151050653623677,
+            "affine": 0.9554007493877525,
+            "profile": 0.9613441209511182
+          },
+          "p05": {
+            "identity": -0.1727723676902793,
+            "axial": 0.49351636031406443,
+            "affine": 0.8754373438033821,
+            "profile": 0.8748403246539459
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 64,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.6086123856731218,
+              "worst_gain": 0.01631639577385713,
+              "worst_index": 34
+            },
+            "axial": {
+              "wins": 63,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.13752946111252368,
+              "worst_gain": -0.00010495886460437642,
+              "worst_index": 56
+            },
+            "affine": {
+              "wins": 54,
+              "ties": 0,
+              "losses": 10,
+              "median_gain": 0.007695299297074021,
+              "worst_gain": -0.05136824736442136,
+              "worst_index": 41
+            }
+          }
+        },
+        "sheet": {
+          "measured": 64,
+          "missing": [],
+          "median": {
+            "identity": 0.15817875496420108,
+            "axial": 0.6892394202487159,
+            "affine": 0.928674770383084,
+            "profile": 0.9404820977537754
+          },
+          "p05": {
+            "identity": -0.3165382743577507,
+            "axial": 0.341813241928469,
+            "affine": 0.7266204288579863,
+            "profile": 0.7284884509190379
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 64,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.7272708142210259,
+              "worst_gain": 0.07249535100841498,
+              "worst_index": 34
+            },
+            "axial": {
+              "wins": 60,
+              "ties": 0,
+              "losses": 4,
+              "median_gain": 0.1913137485037512,
+              "worst_gain": -0.0037136642293569277,
+              "worst_index": 56
+            },
+            "affine": {
+              "wins": 47,
+              "ties": 0,
+              "losses": 17,
+              "median_gain": 0.00620964754247566,
+              "worst_gain": -0.024242351465752154,
+              "worst_index": 47
+            }
+          }
+        }
+      }
+    },
+    "segment": {
+      "20250511003658": {
+        "n": 15,
+        "error": {
+          "measured": 12,
+          "missing": [
+            24,
+            64,
+            72
+          ],
+          "median": {
+            "identity": 9.12112981397025,
+            "axial": 2.3178588707721977,
+            "affine": 0.23359297299308968,
+            "profile": 0.18911079025131977
+          },
+          "p95": {
+            "identity": 11.168771234518065,
+            "axial": 3.664939108351298,
+            "affine": 0.34000124183270797,
+            "profile": 0.4345212136925186
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 8.672534066073842,
+              "worst_gain": 4.130601852708612,
+              "worst_index": 8
+            },
+            "axial": {
+              "wins": 11,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 2.2227625250549097,
+              "worst_gain": -0.11849098586697676,
+              "worst_index": 56
+            },
+            "affine": {
+              "wins": 7,
+              "ties": 0,
+              "losses": 5,
+              "median_gain": 0.060866621355667214,
+              "worst_gain": -0.4491443154653607,
+              "worst_index": 0
+            }
+          }
+        },
+        "cube": {
+          "measured": 13,
+          "missing": [
+            64,
+            72
+          ],
+          "median": {
+            "identity": 0.5499131014824418,
+            "axial": 0.8907523854759235,
+            "affine": 0.9736692913830621,
+            "profile": 0.9777098182338234
+          },
+          "p05": {
+            "identity": 0.04380167873095207,
+            "axial": 0.5762098689323015,
+            "affine": 0.9485574112327306,
+            "profile": 0.954834306486454
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.4089165844767473,
+              "worst_gain": 0.08681497085816459,
+              "worst_index": 24
+            },
+            "axial": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.06218659055704656,
+              "worst_gain": -0.00010495886460437642,
+              "worst_index": 56
+            },
+            "affine": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 3,
+              "median_gain": 0.0043909843739212695,
+              "worst_gain": -0.005826798714458792,
+              "worst_index": 80
+            }
+          }
+        },
+        "sheet": {
+          "measured": 13,
+          "missing": [
+            64,
+            72
+          ],
+          "median": {
+            "identity": 0.38441183404306073,
+            "axial": 0.6599229210152302,
+            "affine": 0.9355753275778902,
+            "profile": 0.9412468969001404
+          },
+          "p05": {
+            "identity": -0.20790810662590092,
+            "axial": 0.18930235731201606,
+            "affine": 0.7318680188835448,
+            "profile": 0.7530165810313149
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.5387832039859588,
+              "worst_gain": 0.3294144827957327,
+              "worst_index": 16
+            },
+            "axial": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.20053641271242695,
+              "worst_gain": -0.0037136642293569277,
+              "worst_index": 56
+            },
+            "affine": {
+              "wins": 5,
+              "ties": 0,
+              "losses": 8,
+              "median_gain": -0.0023729963690057865,
+              "worst_gain": -0.06689147956105645,
+              "worst_index": 80
+            }
+          }
+        }
+      },
+      "20250902170435": {
+        "n": 14,
+        "error": {
+          "measured": 14,
+          "missing": [],
+          "median": {
+            "identity": 7.019231222208337,
+            "axial": 1.8330361568189115,
+            "affine": 0.3864069858629209,
+            "profile": 0.1285826604441206
+          },
+          "p95": {
+            "identity": 9.334256945824757,
+            "axial": 3.5211942786316834,
+            "affine": 0.7506565063029675,
+            "profile": 0.4346619157785097
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 6.895746145943624,
+              "worst_gain": 3.1264522431064075,
+              "worst_index": 89
+            },
+            "axial": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 1.4523962573956353,
+              "worst_gain": 0.06030263622628425,
+              "worst_index": 65
+            },
+            "affine": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.2275642590682478,
+              "worst_gain": -0.2828817086017333,
+              "worst_index": 41
+            }
+          }
+        },
+        "cube": {
+          "measured": 14,
+          "missing": [],
+          "median": {
+            "identity": 0.11479134267976263,
+            "axial": 0.738566210100055,
+            "affine": 0.8921170899706012,
+            "profile": 0.8978244743537204
+          },
+          "p05": {
+            "identity": -0.23811230763987232,
+            "axial": 0.2332248794496782,
+            "affine": 0.7433087182065123,
+            "profile": 0.785748522733615
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.7848463746801617,
+              "worst_gain": 0.3756395986952222,
+              "worst_index": 89
+            },
+            "axial": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.11503290212940293,
+              "worst_gain": 0.0038663102510572145,
+              "worst_index": 65
+            },
+            "affine": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.013556261245081414,
+              "worst_gain": -0.05136824736442136,
+              "worst_index": 41
+            }
+          }
+        },
+        "sheet": {
+          "measured": 14,
+          "missing": [],
+          "median": {
+            "identity": 0.07292954540747797,
+            "axial": 0.7710008137057293,
+            "affine": 0.887661728040686,
+            "profile": 0.8911650499500451
+          },
+          "p05": {
+            "identity": -0.3877942247269611,
+            "axial": 0.3401905565285364,
+            "affine": 0.7456907901065762,
+            "profile": 0.7649528150185785
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.788204086913275,
+              "worst_gain": 0.3640212311762777,
+              "worst_index": 73
+            },
+            "axial": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.09059776293359273,
+              "worst_gain": -0.0085024856971736,
+              "worst_index": 65
+            },
+            "affine": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 4,
+              "median_gain": 0.01165753599480468,
+              "worst_gain": -0.007309072275551887,
+              "worst_index": 57
+            }
+          }
+        }
+      },
+      "20250902170441": {
+        "n": 14,
+        "error": {
+          "measured": 14,
+          "missing": [],
+          "median": {
+            "identity": 5.277013904174769,
+            "axial": 2.9906104609348487,
+            "affine": 0.44149574307237216,
+            "profile": 0.12754017528283323
+          },
+          "p95": {
+            "identity": 11.247820366546465,
+            "axial": 6.129019406026253,
+            "affine": 0.8967608111169836,
+            "profile": 0.5304818736852767
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 4.978843747306558,
+              "worst_gain": 0.4321089781103016,
+              "worst_index": 34
+            },
+            "axial": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 2.822039852171268,
+              "worst_gain": 0.3587950005837651,
+              "worst_index": 18
+            },
+            "affine": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.3045448504242628,
+              "worst_gain": -0.11675824588688943,
+              "worst_index": 58
+            }
+          }
+        },
+        "cube": {
+          "measured": 14,
+          "missing": [],
+          "median": {
+            "identity": 0.4994836441497224,
+            "axial": 0.7387183860629378,
+            "affine": 0.9538644116626332,
+            "profile": 0.962624062136717
+          },
+          "p05": {
+            "identity": -0.03450978921272706,
+            "axial": 0.425161553750823,
+            "affine": 0.8921801830157375,
+            "profile": 0.9166825622097768
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.44335182402398987,
+              "worst_gain": 0.01631639577385713,
+              "worst_index": 34
+            },
+            "axial": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.24545552038639973,
+              "worst_gain": 0.030472945562463716,
+              "worst_index": 18
+            },
+            "affine": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.009719599116056021,
+              "worst_gain": -0.006088098952655607,
+              "worst_index": 10
+            }
+          }
+        },
+        "sheet": {
+          "measured": 14,
+          "missing": [],
+          "median": {
+            "identity": 0.22764077529511015,
+            "axial": 0.7003601371185821,
+            "affine": 0.9163535949848678,
+            "profile": 0.9359551167235042
+          },
+          "p05": {
+            "identity": -0.07659201209355847,
+            "axial": -0.038330679364879966,
+            "affine": 0.8146301470207875,
+            "profile": 0.8652311071598564
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.6933852021171352,
+              "worst_gain": 0.07249535100841498,
+              "worst_index": 34
+            },
+            "axial": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.2646397247628123,
+              "worst_gain": 0.08420441884124164,
+              "worst_index": 18
+            },
+            "affine": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.015110630982575868,
+              "worst_gain": -0.0001806219558436739,
+              "worst_index": 2
+            }
+          }
+        }
+      },
+      "20250902170447": {
+        "n": 14,
+        "error": {
+          "measured": 13,
+          "missing": [
+            107
+          ],
+          "median": {
+            "identity": 5.602746242726915,
+            "axial": 2.5354952054698408,
+            "affine": 0.25405356207293994,
+            "profile": 0.15405835267051532
+          },
+          "p95": {
+            "identity": 10.494610501392803,
+            "axial": 3.900614437533612,
+            "affine": 0.6283382226705506,
+            "profile": 0.28096151815874604
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 5.5135081806119945,
+              "worst_gain": 3.144507019471333,
+              "worst_index": 67
+            },
+            "axial": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 2.3919822735016463,
+              "worst_gain": 0.23277588299266055,
+              "worst_index": 3
+            },
+            "affine": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 3,
+              "median_gain": 0.13226858819788923,
+              "worst_gain": -0.09281257127279108,
+              "worst_index": 11
+            }
+          }
+        },
+        "cube": {
+          "measured": 13,
+          "missing": [
+            107
+          ],
+          "median": {
+            "identity": 0.3270899284087306,
+            "axial": 0.7010618900956637,
+            "affine": 0.9520037078411089,
+            "profile": 0.9527905393695381
+          },
+          "p05": {
+            "identity": -0.11296464346423266,
+            "axial": 0.2984929640159295,
+            "affine": 0.7127554258213784,
+            "profile": 0.7515812257105258
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.5798268180191002,
+              "worst_gain": 0.2310018158941216,
+              "worst_index": 67
+            },
+            "axial": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.20634475242075556,
+              "worst_gain": 0.00023993323081905604,
+              "worst_index": 43
+            },
+            "affine": {
+              "wins": 9,
+              "ties": 0,
+              "losses": 4,
+              "median_gain": 0.002884506592729319,
+              "worst_gain": -0.003366284268699782,
+              "worst_index": 51
+            }
+          }
+        },
+        "sheet": {
+          "measured": 13,
+          "missing": [
+            107
+          ],
+          "median": {
+            "identity": 0.18169682773937856,
+            "axial": 0.7537953603417413,
+            "affine": 0.9228705348110703,
+            "profile": 0.9358534217796316
+          },
+          "p05": {
+            "identity": -0.12404102941244212,
+            "axial": 0.33601731992082995,
+            "affine": 0.6719224689316703,
+            "profile": 0.6931391232602083
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.7165991494509762,
+              "worst_gain": 0.3702617399595658,
+              "worst_index": 51
+            },
+            "axial": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 3,
+              "median_gain": 0.2059476581111095,
+              "worst_gain": -0.002450639923917697,
+              "worst_index": 3
+            },
+            "affine": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 3,
+              "median_gain": 0.007536655935873604,
+              "worst_gain": -0.003541889933017406,
+              "worst_index": 51
+            }
+          }
+        }
+      },
+      "20250902171202": {
+        "n": 14,
+        "error": {
+          "measured": 12,
+          "missing": [
+            84,
+            108
+          ],
+          "median": {
+            "identity": 6.64373126367852,
+            "axial": 2.557523277798398,
+            "affine": 0.28522210016715877,
+            "profile": 0.11386223902479582
+          },
+          "p95": {
+            "identity": 11.382418052121162,
+            "axial": 3.8791144839094827,
+            "affine": 0.7264759834366459,
+            "profile": 0.17386838748671388
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 6.588776045552243,
+              "worst_gain": 4.4705125051936925,
+              "worst_index": 52
+            },
+            "axial": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 2.4312665189598253,
+              "worst_gain": 0.21110096965476416,
+              "worst_index": 4
+            },
+            "affine": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.18805972748139294,
+              "worst_gain": -0.059307748924856254,
+              "worst_index": 52
+            }
+          }
+        },
+        "cube": {
+          "measured": 14,
+          "missing": [],
+          "median": {
+            "identity": 0.1786213947976546,
+            "axial": 0.708986011930633,
+            "affine": 0.9608282458622661,
+            "profile": 0.9656347393652196
+          },
+          "p05": {
+            "identity": -0.2839621510399425,
+            "axial": 0.11012132484610437,
+            "affine": 0.368402493468221,
+            "profile": 0.4031511577585374
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.5967594666476352,
+              "worst_gain": 0.011859107094864738,
+              "worst_index": 108
+            },
+            "axial": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.17766518778840912,
+              "worst_gain": -0.012980795702201686,
+              "worst_index": 108
+            },
+            "affine": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.006957531015797856,
+              "worst_gain": -0.00159912201788881,
+              "worst_index": 76
+            }
+          }
+        },
+        "sheet": {
+          "measured": 13,
+          "missing": [
+            108
+          ],
+          "median": {
+            "identity": 0.1087577130440455,
+            "axial": 0.6342993134802473,
+            "affine": 0.9544817970165318,
+            "profile": 0.9642081314547155
+          },
+          "p05": {
+            "identity": -0.3541164508060551,
+            "axial": -0.0013997469917260141,
+            "affine": 0.6399690276260469,
+            "profile": 0.6722972535368892
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.634644226612243,
+              "worst_gain": 0.2257179524198195,
+              "worst_index": 20
+            },
+            "axial": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.3270074821119229,
+              "worst_gain": 0.0004760010463715769,
+              "worst_index": 4
+            },
+            "affine": {
+              "wins": 9,
+              "ties": 0,
+              "losses": 4,
+              "median_gain": 0.011080859150497502,
+              "worst_gain": -0.01280848772787957,
+              "worst_index": 76
+            }
+          }
+        }
+      },
+      "20250902171204": {
+        "n": 14,
+        "error": {
+          "measured": 13,
+          "missing": [
+            109
+          ],
+          "median": {
+            "identity": 5.731054752437151,
+            "axial": 2.7395589301547356,
+            "affine": 0.3377869122995374,
+            "profile": 0.1058800684906902
+          },
+          "p95": {
+            "identity": 11.285589931399677,
+            "axial": 6.343353940195789,
+            "affine": 0.8519189303090946,
+            "profile": 0.4419148312123438
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 5.697275941233481,
+              "worst_gain": 0.5203306725300039,
+              "worst_index": 77
+            },
+            "axial": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 2.6862642975539717,
+              "worst_gain": -0.02755490165322813,
+              "worst_index": 45
+            },
+            "affine": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.21792959827616526,
+              "worst_gain": -0.028079769084710313,
+              "worst_index": 45
+            }
+          }
+        },
+        "cube": {
+          "measured": 13,
+          "missing": [
+            109
+          ],
+          "median": {
+            "identity": 0.55287346058736,
+            "axial": 0.7250120121311753,
+            "affine": 0.9555916008368381,
+            "profile": 0.9716144674273306
+          },
+          "p05": {
+            "identity": -0.08682548032377232,
+            "axial": 0.14355102540120834,
+            "affine": 0.8016000562386735,
+            "profile": 0.9002374809834587
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.4190998536936251,
+              "worst_gain": 0.05796196629363026,
+              "worst_index": 77
+            },
+            "axial": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.24424700569625235,
+              "worst_gain": 0.010568526721682625,
+              "worst_index": 45
+            },
+            "affine": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.007818351347357977,
+              "worst_gain": -0.0022297972636708963,
+              "worst_index": 101
+            }
+          }
+        },
+        "sheet": {
+          "measured": 13,
+          "missing": [
+            109
+          ],
+          "median": {
+            "identity": 0.32347832553437916,
+            "axial": 0.688635057710545,
+            "affine": 0.918944911125359,
+            "profile": 0.929069402141967
+          },
+          "p05": {
+            "identity": -0.15455513726724696,
+            "axial": 0.20228804564714054,
+            "affine": 0.7989434696701099,
+            "profile": 0.8476505246576749
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 11,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.5969302675935119,
+              "worst_gain": -0.07296999053626763,
+              "worst_index": 69
+            },
+            "axial": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.233684382773512,
+              "worst_gain": 0.01884024738076029,
+              "worst_index": 45
+            },
+            "affine": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.01227322109446971,
+              "worst_gain": 0.000614964607154822,
+              "worst_index": 13
+            }
+          }
+        }
+      },
+      "20250904233748": {
+        "n": 14,
+        "error": {
+          "measured": 14,
+          "missing": [],
+          "median": {
+            "identity": 8.26394118081092,
+            "axial": 1.8653954433526243,
+            "affine": 0.2390375591587697,
+            "profile": 0.16929179152876087
+          },
+          "p95": {
+            "identity": 10.374890889654596,
+            "axial": 4.842543165544469,
+            "affine": 0.6503108163697973,
+            "profile": 0.336324262930129
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 7.999930929288743,
+              "worst_gain": 0.584586110199325,
+              "worst_index": 94
+            },
+            "axial": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 1.6598397747754867,
+              "worst_gain": 0.12765671003553147,
+              "worst_index": 14
+            },
+            "affine": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.1731392829815575,
+              "worst_gain": -0.19766354321266394,
+              "worst_index": 54
+            }
+          }
+        },
+        "cube": {
+          "measured": 14,
+          "missing": [],
+          "median": {
+            "identity": -0.02811138132463665,
+            "axial": 0.6911947661973936,
+            "affine": 0.9395875549790964,
+            "profile": 0.9559412563384284
+          },
+          "p05": {
+            "identity": -0.22346350497871448,
+            "axial": 0.08978287594390894,
+            "affine": 0.7959738691178231,
+            "profile": 0.8214555107467786
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.9869560180468112,
+              "worst_gain": 0.03003266133409388,
+              "worst_index": 94
+            },
+            "axial": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.25631542484733055,
+              "worst_gain": 0.022034022204616255,
+              "worst_index": 14
+            },
+            "affine": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.009355114727925384,
+              "worst_gain": -0.008281763088046845,
+              "worst_index": 46
+            }
+          }
+        },
+        "sheet": {
+          "measured": 14,
+          "missing": [],
+          "median": {
+            "identity": 0.16588475253806423,
+            "axial": 0.6133008286180192,
+            "affine": 0.923865058728272,
+            "profile": 0.9421905313895284
+          },
+          "p05": {
+            "identity": -0.06849177946352761,
+            "axial": -0.2866704331015926,
+            "affine": 0.5826147173569033,
+            "profile": 0.647081072473621
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.7426112911048623,
+              "worst_gain": -0.023301263409178707,
+              "worst_index": 94
+            },
+            "axial": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.2707477020496881,
+              "worst_gain": 0.034636496710108045,
+              "worst_index": 54
+            },
+            "affine": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.015026571725852755,
+              "worst_gain": -0.008653094117807791,
+              "worst_index": 70
+            }
+          }
+        }
+      },
+      "20250905172054": {
+        "n": 13,
+        "error": {
+          "measured": 13,
+          "missing": [],
+          "median": {
+            "identity": 8.20584872307635,
+            "axial": 3.020310379021447,
+            "affine": 0.19161512171594614,
+            "profile": 0.1112837637379003
+          },
+          "p95": {
+            "identity": 11.377304586713183,
+            "axial": 3.8735938071811375,
+            "affine": 0.5672932580082526,
+            "profile": 0.21487501140969112
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 8.09388403281072,
+              "worst_gain": 4.341510601448917,
+              "worst_index": 63
+            },
+            "axial": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 2.9938050937127647,
+              "worst_gain": 0.5347180798348501,
+              "worst_index": 31
+            },
+            "affine": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.1640517183737088,
+              "worst_gain": -0.008561697437010907,
+              "worst_index": 39
+            }
+          }
+        },
+        "cube": {
+          "measured": 13,
+          "missing": [],
+          "median": {
+            "identity": 0.3838438251489743,
+            "axial": 0.7058309929458844,
+            "affine": 0.9634844577678475,
+            "profile": 0.97199305563308
+          },
+          "p05": {
+            "identity": -0.15212133869126532,
+            "axial": 0.29361204886890147,
+            "affine": 0.9047072967069414,
+            "profile": 0.9228755546654547
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.584425696868661,
+              "worst_gain": 0.1993033857823825,
+              "worst_index": 39
+            },
+            "axial": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.22135617377219619,
+              "worst_gain": 0.014746438999569289,
+              "worst_index": 31
+            },
+            "affine": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.007542162819289766,
+              "worst_gain": -0.0012250361513570507,
+              "worst_index": 23
+            }
+          }
+        },
+        "sheet": {
+          "measured": 13,
+          "missing": [],
+          "median": {
+            "identity": -0.07927489797608395,
+            "axial": 0.5575480965939498,
+            "affine": 0.9313854039407349,
+            "profile": 0.9517037878420447
+          },
+          "p05": {
+            "identity": -0.34196654521925385,
+            "axial": 0.2746358714665643,
+            "affine": 0.8321710328374712,
+            "profile": 0.8545732079957966
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.949485142146913,
+              "worst_gain": 0.4732367830849068,
+              "worst_index": 103
+            },
+            "axial": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.35144629455851895,
+              "worst_gain": 0.023494157240859126,
+              "worst_index": 31
+            },
+            "affine": {
+              "wins": 9,
+              "ties": 0,
+              "losses": 4,
+              "median_gain": 0.002554231651721861,
+              "worst_gain": -0.024242351465752154,
+              "worst_index": 47
+            }
+          }
+        }
+      }
+    },
+    "shard": {
+      "0/1/2": {
+        "n": 1,
+        "error": {
+          "measured": 1,
+          "missing": [],
+          "median": {
+            "identity": 11.385734125313551,
+            "axial": 3.882151842077994,
+            "affine": 0.3390993044857611,
+            "profile": 0.14553208358331937
+          },
+          "p95": {
+            "identity": 11.385734125313551,
+            "axial": 3.882151842077994,
+            "affine": 0.3390993044857611,
+            "profile": 0.14553208358331937
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 11.240202041730232,
+              "worst_gain": 11.240202041730232,
+              "worst_index": 86
+            },
+            "axial": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 3.7366197584946743,
+              "worst_gain": 3.7366197584946743,
+              "worst_index": 86
+            },
+            "affine": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.19356722090244172,
+              "worst_gain": 0.19356722090244172,
+              "worst_index": 86
+            }
+          }
+        },
+        "cube": {
+          "measured": 1,
+          "missing": [],
+          "median": {
+            "identity": -0.015806188686542218,
+            "axial": 0.06729463243449318,
+            "affine": 0.9249162892961349,
+            "profile": 0.9505311605887593
+          },
+          "p05": {
+            "identity": -0.015806188686542218,
+            "axial": 0.06729463243449318,
+            "affine": 0.9249162892961349,
+            "profile": 0.9505311605887593
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.9663373492753016,
+              "worst_gain": 0.9663373492753016,
+              "worst_index": 86
+            },
+            "axial": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.8832365281542661,
+              "worst_gain": 0.8832365281542661,
+              "worst_index": 86
+            },
+            "affine": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.025614871292624408,
+              "worst_gain": 0.025614871292624408,
+              "worst_index": 86
+            }
+          }
+        },
+        "sheet": {
+          "measured": 1,
+          "missing": [],
+          "median": {
+            "identity": 0.32281825933793973,
+            "axial": -0.3022071942476022,
+            "affine": 0.9094843369183996,
+            "profile": 0.9405440961250011
+          },
+          "p05": {
+            "identity": 0.32281825933793973,
+            "axial": -0.3022071942476022,
+            "affine": 0.9094843369183996,
+            "profile": 0.9405440961250011
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.6177258367870614,
+              "worst_gain": 0.6177258367870614,
+              "worst_index": 86
+            },
+            "axial": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 1.2427512903726032,
+              "worst_gain": 1.2427512903726032,
+              "worst_index": 86
+            },
+            "affine": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.031059759206601534,
+              "worst_gain": 0.031059759206601534,
+              "worst_index": 86
+            }
+          }
+        }
+      },
+      "0/2/2": {
+        "n": 7,
+        "error": {
+          "measured": 6,
+          "missing": [
+            108
+          ],
+          "median": {
+            "identity": 11.372283992417053,
+            "axial": 3.86893278719514,
+            "affine": 0.14117350747280688,
+            "profile": 0.06269362482012235
+          },
+          "p95": {
+            "identity": 11.41807797807866,
+            "axial": 3.91429896235274,
+            "affine": 0.319646163887096,
+            "profile": 0.16783232617495006
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 6,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 11.315487021116205,
+              "worst_gain": 11.029964686068904,
+              "worst_index": 96
+            },
+            "axial": {
+              "wins": 6,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 3.81208133323186,
+              "worst_gain": 3.5261090874178236,
+              "worst_index": 96
+            },
+            "affine": {
+              "wins": 6,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.0795445059011112,
+              "worst_gain": 0.03651058951494621,
+              "worst_index": 79
+            }
+          }
+        },
+        "cube": {
+          "measured": 7,
+          "missing": [],
+          "median": {
+            "identity": 0.0052337167273676264,
+            "axial": 0.5510867821331754,
+            "affine": 0.9793215541482709,
+            "profile": 0.9814333426671537
+          },
+          "p05": {
+            "identity": -0.45149699301423507,
+            "axial": 0.11676702604403716,
+            "affine": 0.29660189572913453,
+            "profile": 0.3022705552079758
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 7,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.8181957569566278,
+              "worst_gain": 0.011859107094864738,
+              "worst_index": 108
+            },
+            "axial": {
+              "wins": 6,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.3841472770642874,
+              "worst_gain": -0.012980795702201686,
+              "worst_index": 108
+            },
+            "affine": {
+              "wins": 6,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.002111788518882718,
+              "worst_gain": -0.00159912201788881,
+              "worst_index": 76
+            }
+          }
+        },
+        "sheet": {
+          "measured": 6,
+          "missing": [
+            108
+          ],
+          "median": {
+            "identity": 0.28804030514007806,
+            "axial": 0.5316203334224262,
+            "affine": 0.9766186598650779,
+            "profile": 0.9782826296525384
+          },
+          "p05": {
+            "identity": -0.27873777321596993,
+            "axial": -0.03396246739984765,
+            "affine": 0.9538584829651274,
+            "profile": 0.9426553072903459
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 6,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.6918875845833243,
+              "worst_gain": 0.43916420927134125,
+              "worst_index": 2
+            },
+            "axial": {
+              "wins": 6,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.4473085514574756,
+              "worst_gain": 0.26440046945959284,
+              "worst_index": 2
+            },
+            "affine": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 4,
+              "median_gain": -0.0006564890826427638,
+              "worst_gain": -0.01280848772787957,
+              "worst_index": 76
+            }
+          }
+        }
+      },
+      "0/2/3": {
+        "n": 1,
+        "error": {
+          "measured": 1,
+          "missing": [],
+          "median": {
+            "identity": 11.39434657795505,
+            "axial": 3.890586694125376,
+            "affine": 0.35578610933852095,
+            "profile": 0.1295452435729661
+          },
+          "p95": {
+            "identity": 11.39434657795505,
+            "axial": 3.890586694125376,
+            "affine": 0.35578610933852095,
+            "profile": 0.1295452435729661
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 11.264801334382083,
+              "worst_gain": 11.264801334382083,
+              "worst_index": 100
+            },
+            "axial": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 3.76104145055241,
+              "worst_gain": 3.76104145055241,
+              "worst_index": 100
+            },
+            "affine": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.22624086576555485,
+              "worst_gain": 0.22624086576555485,
+              "worst_index": 100
+            }
+          }
+        },
+        "cube": {
+          "measured": 1,
+          "missing": [],
+          "median": {
+            "identity": 0.15544371909355706,
+            "axial": 0.4635810115590044,
+            "affine": 0.9751236735726038,
+            "profile": 0.983108253385263
+          },
+          "p05": {
+            "identity": 0.15544371909355706,
+            "axial": 0.4635810115590044,
+            "affine": 0.9751236735726038,
+            "profile": 0.983108253385263
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.8276645342917059,
+              "worst_gain": 0.8276645342917059,
+              "worst_index": 100
+            },
+            "axial": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.5195272418262586,
+              "worst_gain": 0.5195272418262586,
+              "worst_index": 100
+            },
+            "affine": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.00798457981265921,
+              "worst_gain": 0.00798457981265921,
+              "worst_index": 100
+            }
+          }
+        },
+        "sheet": {
+          "measured": 1,
+          "missing": [],
+          "median": {
+            "identity": -0.15465964709408353,
+            "axial": 0.3735445895100405,
+            "affine": 0.9544817970165318,
+            "profile": 0.9687083421936935
+          },
+          "p05": {
+            "identity": -0.15465964709408353,
+            "axial": 0.3735445895100405,
+            "affine": 0.9544817970165318,
+            "profile": 0.9687083421936935
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 1.123367989287777,
+              "worst_gain": 1.123367989287777,
+              "worst_index": 100
+            },
+            "axial": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.5951637526836531,
+              "worst_gain": 0.5951637526836531,
+              "worst_index": 100
+            },
+            "affine": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.014226545177161709,
+              "worst_gain": 0.014226545177161709,
+              "worst_index": 100
+            }
+          }
+        }
+      },
+      "1/1/1": {
+        "n": 1,
+        "error": {
+          "measured": 1,
+          "missing": [],
+          "median": {
+            "identity": 8.92419407280899,
+            "axial": 1.4269440007707952,
+            "affine": 0.2260889107987247,
+            "profile": 0.03409098663735589
+          },
+          "p95": {
+            "identity": 8.92419407280899,
+            "axial": 1.4269440007707952,
+            "affine": 0.2260889107987247,
+            "profile": 0.03409098663735589
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 8.890103086171635,
+              "worst_gain": 8.890103086171635,
+              "worst_index": 102
+            },
+            "axial": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 1.3928530141334392,
+              "worst_gain": 1.3928530141334392,
+              "worst_index": 102
+            },
+            "affine": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.19199792416136882,
+              "worst_gain": 0.19199792416136882,
+              "worst_index": 102
+            }
+          }
+        },
+        "cube": {
+          "measured": 1,
+          "missing": [],
+          "median": {
+            "identity": -0.07619239587304999,
+            "axial": 0.8592982881837795,
+            "affine": 0.9686576680630543,
+            "profile": 0.9725912982001297
+          },
+          "p05": {
+            "identity": -0.07619239587304999,
+            "axial": 0.8592982881837795,
+            "affine": 0.9686576680630543,
+            "profile": 0.9725912982001297
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 1.0487836940731796,
+              "worst_gain": 1.0487836940731796,
+              "worst_index": 102
+            },
+            "axial": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.11329301001635017,
+              "worst_gain": 0.11329301001635017,
+              "worst_index": 102
+            },
+            "affine": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.003933630137075372,
+              "worst_gain": 0.003933630137075372,
+              "worst_index": 102
+            }
+          }
+        },
+        "sheet": {
+          "measured": 1,
+          "missing": [],
+          "median": {
+            "identity": 0.19079804690628266,
+            "axial": 0.8922985272833077,
+            "affine": 0.9533001786309832,
+            "profile": 0.9539842525998941
+          },
+          "p05": {
+            "identity": 0.19079804690628266,
+            "axial": 0.8922985272833077,
+            "affine": 0.9533001786309832,
+            "profile": 0.9539842525998941
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.7631862056936114,
+              "worst_gain": 0.7631862056936114,
+              "worst_index": 102
+            },
+            "axial": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.06168572531658634,
+              "worst_gain": 0.06168572531658634,
+              "worst_index": 102
+            },
+            "affine": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.0006840739689109032,
+              "worst_gain": 0.0006840739689109032,
+              "worst_index": 102
+            }
+          }
+        }
+      },
+      "1/1/2": {
+        "n": 7,
+        "error": {
+          "measured": 7,
+          "missing": [],
+          "median": {
+            "identity": 10.03845895872498,
+            "axial": 2.5354952054698408,
+            "affine": 0.41111149937791475,
+            "profile": 0.18378059026968105
+          },
+          "p95": {
+            "identity": 11.178582244346522,
+            "axial": 3.675633374074625,
+            "affine": 0.6434461088929146,
+            "profile": 0.31900422181010335
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 7,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 9.841100594084502,
+              "worst_gain": 8.396984553140973,
+              "worst_index": 54
+            },
+            "axial": {
+              "wins": 7,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 2.3381368408293612,
+              "worst_gain": 0.8950825676968082,
+              "worst_index": 54
+            },
+            "affine": {
+              "wins": 6,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.26132960715790776,
+              "worst_gain": -0.19766354321266394,
+              "worst_index": 54
+            }
+          }
+        },
+        "cube": {
+          "measured": 7,
+          "missing": [],
+          "median": {
+            "identity": 0.11147581608567195,
+            "axial": 0.7403806066130524,
+            "affine": 0.9520037078411089,
+            "profile": 0.9595253829460487
+          },
+          "p05": {
+            "identity": -0.20644155240757012,
+            "axial": 0.2939777499552066,
+            "affine": 0.9350772664936625,
+            "profile": 0.9508190444814516
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 7,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.8458566541256674,
+              "worst_gain": 0.2535721474775763,
+              "worst_index": 59
+            },
+            "axial": {
+              "wins": 7,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.24506028843026317,
+              "worst_gain": 0.05623111636451272,
+              "worst_index": 6
+            },
+            "affine": {
+              "wins": 7,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.009775925825553644,
+              "worst_gain": 0.00042121577725628967,
+              "worst_index": 59
+            }
+          }
+        },
+        "sheet": {
+          "measured": 7,
+          "missing": [],
+          "median": {
+            "identity": 0.18169682773937856,
+            "axial": 0.7234839154998719,
+            "affine": 0.8969170596111373,
+            "profile": 0.941491672563208
+          },
+          "p05": {
+            "identity": -0.2784334027776769,
+            "axial": -0.11488659801811266,
+            "affine": 0.828595200043272,
+            "profile": 0.8416220525156197
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 7,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.7974341737174123,
+              "worst_gain": 0.4250044564243662,
+              "worst_index": 59
+            },
+            "axial": {
+              "wins": 6,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.2059476581111095,
+              "worst_gain": -0.0008942675438705638,
+              "worst_index": 59
+            },
+            "affine": {
+              "wins": 7,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.012790768183475021,
+              "worst_gain": 0.00025436629560582347,
+              "worst_index": 59
+            }
+          }
+        }
+      },
+      "1/1/3": {
+        "n": 5,
+        "error": {
+          "measured": 5,
+          "missing": [],
+          "median": {
+            "identity": 8.137847080496867,
+            "axial": 0.6442339598151213,
+            "affine": 0.32314891089463676,
+            "profile": 0.11245288393837717
+          },
+          "p95": {
+            "identity": 9.853151916779963,
+            "axial": 2.350538326617864,
+            "affine": 0.6476627096060358,
+            "profile": 0.23269165816166676
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 5,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 8.025394196558489,
+              "worst_gain": 7.549261521477914,
+              "worst_index": 65
+            },
+            "axial": {
+              "wins": 5,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.5317810758767442,
+              "worst_gain": 0.06030263622628425,
+              "worst_index": 65
+            },
+            "affine": {
+              "wins": 4,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.2643205080939156,
+              "worst_gain": -0.09521820577702594,
+              "worst_index": 105
+            }
+          }
+        },
+        "cube": {
+          "measured": 5,
+          "missing": [],
+          "median": {
+            "identity": 0.19147774266094114,
+            "axial": 0.8256477833523929,
+            "affine": 0.8967349842160783,
+            "profile": 0.9213299097810149
+          },
+          "p05": {
+            "identity": 0.036332743990561626,
+            "axial": 0.6946466777272968,
+            "affine": 0.6657925886156044,
+            "profile": 0.7231471016274651
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 5,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.6400871914542827,
+              "worst_gain": 0.4364842532195691,
+              "worst_index": 10
+            },
+            "axial": {
+              "wins": 5,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.018953533001005995,
+              "worst_gain": 0.0038663102510572145,
+              "worst_index": 65
+            },
+            "affine": {
+              "wins": 3,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.007949702515306578,
+              "worst_gain": -0.006088098952655607,
+              "worst_index": 10
+            }
+          }
+        },
+        "sheet": {
+          "measured": 5,
+          "missing": [],
+          "median": {
+            "identity": 0.19460243335890925,
+            "axial": 0.7809033030915372,
+            "affine": 0.9109257531615651,
+            "profile": 0.9245392168880229
+          },
+          "p05": {
+            "identity": -0.01749984358725514,
+            "axial": 0.623279776204145,
+            "affine": 0.7482465382406942,
+            "profile": 0.7698586080480332
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 5,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.7429946201949679,
+              "worst_gain": 0.3812319480480589,
+              "worst_index": 105
+            },
+            "axial": {
+              "wins": 4,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.01659167885257662,
+              "worst_gain": -0.0085024856971736,
+              "worst_index": 65
+            },
+            "affine": {
+              "wins": 3,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.007870371255311537,
+              "worst_gain": -0.0008515595933065168,
+              "worst_index": 105
+            }
+          }
+        }
+      },
+      "1/2/1": {
+        "n": 2,
+        "error": {
+          "measured": 2,
+          "missing": [],
+          "median": {
+            "identity": 8.506567773407163,
+            "axial": 1.0035899266912858,
+            "affine": 0.2324809476609904,
+            "profile": 0.06893860757647946
+          },
+          "p95": {
+            "identity": 8.777214918704892,
+            "axial": 1.2749385137715652,
+            "affine": 0.2692601910115302,
+            "profile": 0.10766208199671438
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 8.437629165830682,
+              "worst_gain": 8.09388403281072,
+              "worst_index": 7
+            },
+            "axial": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.9346513191148065,
+              "worst_gain": 0.5901268063364572,
+              "worst_index": 7
+            },
+            "affine": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.16354234008451093,
+              "worst_gain": 0.07965043145031675,
+              "worst_index": 7
+            }
+          }
+        },
+        "cube": {
+          "measured": 2,
+          "missing": [],
+          "median": {
+            "identity": 0.11108872735371245,
+            "axial": 0.8722288270042755,
+            "affine": 0.9620034902184775,
+            "profile": 0.9718378516394846
+          },
+          "p05": {
+            "identity": -0.19416368028522707,
+            "axial": 0.7938119430886319,
+            "affine": 0.9565269576643934,
+            "profile": 0.9662073389723966
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.8607491242857721,
+              "worst_gain": 0.5278359076503815,
+              "worst_index": 7
+            },
+            "axial": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.09960902463520915,
+              "worst_gain": 0.018735278803480693,
+              "worst_index": 7
+            },
+            "affine": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.00983436142100702,
+              "worst_gain": 0.009663272406558399,
+              "worst_index": 42
+            }
+          }
+        },
+        "sheet": {
+          "measured": 2,
+          "missing": [],
+          "median": {
+            "identity": 0.14821975134549503,
+            "axial": 0.816045445518912,
+            "affine": 0.9416508477854761,
+            "profile": 0.9537892670155821
+          },
+          "p05": {
+            "identity": -0.036234902551946994,
+            "axial": 0.7024639490600892,
+            "affine": 0.9185995946818694,
+            "profile": 0.9387283333001244
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.805569515670087,
+              "worst_gain": 0.6173542710234379,
+              "worst_index": 7
+            },
+            "axial": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.13774382149667008,
+              "worst_gain": 0.028276529559597807,
+              "worst_index": 7
+            },
+            "affine": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.01213841923010589,
+              "worst_gain": 0.003260286576606819,
+              "worst_index": 7
+            }
+          }
+        }
+      },
+      "1/2/2": {
+        "n": 17,
+        "error": {
+          "measured": 17,
+          "missing": [],
+          "median": {
+            "identity": 9.368255939844973,
+            "axial": 1.8656358121696588,
+            "affine": 0.15947160383052988,
+            "profile": 0.15405835267051532
+          },
+          "p95": {
+            "identity": 11.19855643499393,
+            "axial": 3.6957364644604,
+            "affine": 0.4086235606187006,
+            "profile": 0.4355594884986583
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 17,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 9.040236120906249,
+              "worst_gain": 8.144159154017649,
+              "worst_index": 33
+            },
+            "axial": {
+              "wins": 17,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 1.537615993230935,
+              "worst_gain": 0.6537134425412257,
+              "worst_index": 33
+            },
+            "affine": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 7,
+              "median_gain": 0.028091486455169845,
+              "worst_gain": -0.4491443154653607,
+              "worst_index": 0
+            }
+          }
+        },
+        "cube": {
+          "measured": 17,
+          "missing": [],
+          "median": {
+            "identity": 0.043114434291714035,
+            "axial": 0.804450954074207,
+            "affine": 0.972403586431492,
+            "profile": 0.9741885360463469
+          },
+          "p05": {
+            "identity": -0.16136593545493622,
+            "axial": 0.42779817886514154,
+            "affine": 0.9092648051867498,
+            "profile": 0.9050899194102153
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 17,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.8928587685168675,
+              "worst_gain": 0.14249382534661192,
+              "worst_index": 16
+            },
+            "axial": {
+              "wins": 17,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.14762690510138154,
+              "worst_gain": 0.008177097134251632,
+              "worst_index": 16
+            },
+            "affine": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 4,
+              "median_gain": 0.0036754678148060993,
+              "worst_gain": -0.05136824736442136,
+              "worst_index": 41
+            }
+          }
+        },
+        "sheet": {
+          "measured": 17,
+          "missing": [],
+          "median": {
+            "identity": 3.104735194088947e-05,
+            "axial": 0.6624762129007041,
+            "affine": 0.9251992389044343,
+            "profile": 0.9251280438822076
+          },
+          "p05": {
+            "identity": -0.31359001521614127,
+            "axial": 0.14079531196332812,
+            "affine": 0.8286198917253139,
+            "profile": 0.8111471809161613
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 17,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.9205719932474663,
+              "worst_gain": 0.3294144827957327,
+              "worst_index": 16
+            },
+            "axial": {
+              "wins": 17,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.24669068638289682,
+              "worst_gain": 0.015438454673285196,
+              "worst_index": 44
+            },
+            "affine": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 4,
+              "median_gain": 0.002554231651721861,
+              "worst_gain": -0.06689147956105645,
+              "worst_index": 80
+            }
+          }
+        }
+      },
+      "1/2/3": {
+        "n": 4,
+        "error": {
+          "measured": 4,
+          "missing": [],
+          "median": {
+            "identity": 10.901140012317743,
+            "axial": 3.397182822824818,
+            "affine": 0.5200673556777133,
+            "profile": 0.11461697503710491
+          },
+          "p95": {
+            "identity": 11.195165691726631,
+            "axial": 3.6915417628825886,
+            "affine": 0.7115471576523157,
+            "profile": 0.2071712326060848
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 4,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 10.786523037280638,
+              "worst_gain": 10.106316199412547,
+              "worst_index": 32
+            },
+            "axial": {
+              "wins": 4,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 3.282565847787713,
+              "worst_gain": 2.6026243077606006,
+              "worst_index": 32
+            },
+            "affine": {
+              "wins": 4,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.42962861211042497,
+              "worst_gain": 0.07381820831070124,
+              "worst_index": 32
+            }
+          }
+        },
+        "cube": {
+          "measured": 4,
+          "missing": [],
+          "median": {
+            "identity": 0.3470222728496548,
+            "axial": 0.7353393477863864,
+            "affine": 0.9494945988118426,
+            "profile": 0.964863682933584
+          },
+          "p05": {
+            "identity": 0.23072570149617222,
+            "axial": 0.6513174744413737,
+            "affine": 0.9114248876215405,
+            "profile": 0.9451513773235133
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 4,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.6159719013007579,
+              "worst_gain": 0.5619691020454487,
+              "worst_index": 36
+            },
+            "axial": {
+              "wins": 4,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.22511720036629046,
+              "worst_gain": 0.11282317242933593,
+              "worst_index": 32
+            },
+            "affine": {
+              "wins": 4,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.015704818462323467,
+              "worst_gain": 0.007818351347357977,
+              "worst_index": 13
+            }
+          }
+        },
+        "sheet": {
+          "measured": 4,
+          "missing": [],
+          "median": {
+            "identity": 0.21878790615478633,
+            "axial": 0.779709976904307,
+            "affine": 0.949243859169101,
+            "profile": 0.9699692135155834
+          },
+          "p05": {
+            "identity": -0.28228938104394147,
+            "axial": 0.5570026286969858,
+            "affine": 0.9271641262518425,
+            "profile": 0.952917174240764
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 4,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.7468948997261571,
+              "worst_gain": 0.3120854702871302,
+              "worst_index": 36
+            },
+            "axial": {
+              "wins": 4,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.183617497073658,
+              "worst_gain": 0.10691839372140377,
+              "worst_index": 13
+            },
+            "affine": {
+              "wins": 4,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.015460686733928197,
+              "worst_gain": 0.000614964607154822,
+              "worst_index": 13
+            }
+          }
+        }
+      },
+      "2/1/2": {
+        "n": 8,
+        "error": {
+          "measured": 8,
+          "missing": [],
+          "median": {
+            "identity": 5.020420297128203,
+            "axial": 2.4844473096282274,
+            "affine": 0.37501626282803086,
+            "profile": 0.2251021368522938
+          },
+          "p95": {
+            "identity": 8.110658738696621,
+            "axial": 2.8551094433434554,
+            "affine": 0.7655660547822031,
+            "profile": 0.4000586795781268
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 8,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 4.773103491747856,
+              "worst_gain": 4.4705125051936925,
+              "worst_index": 52
+            },
+            "axial": {
+              "wins": 8,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 2.2371305042478804,
+              "worst_gain": 0.3000379569429047,
+              "worst_index": 60
+            },
+            "affine": {
+              "wins": 5,
+              "ties": 0,
+              "losses": 3,
+              "median_gain": 0.21489927482136723,
+              "worst_gain": -0.11675824588688943,
+              "worst_index": 58
+            }
+          }
+        },
+        "cube": {
+          "measured": 8,
+          "missing": [],
+          "median": {
+            "identity": 0.20891539322381547,
+            "axial": 0.8204934293035969,
+            "affine": 0.963761314133746,
+            "profile": 0.9704233015269863
+          },
+          "p05": {
+            "identity": -0.05648260599725294,
+            "axial": 0.5150173708790219,
+            "affine": 0.9183210290694931,
+            "profile": 0.9607604529334893
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 8,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.7576990463255305,
+              "worst_gain": 0.14696254464269276,
+              "worst_index": 106
+            },
+            "axial": {
+              "wins": 8,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.14670239705048865,
+              "worst_gain": 0.03033840495836193,
+              "worst_index": 60
+            },
+            "affine": {
+              "wins": 6,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.006717362474744082,
+              "worst_gain": -0.002150416643543429,
+              "worst_index": 27
+            }
+          }
+        },
+        "sheet": {
+          "measured": 8,
+          "missing": [],
+          "median": {
+            "identity": 0.12487651359510486,
+            "axial": 0.8052227387353745,
+            "affine": 0.944238728253562,
+            "profile": 0.959349359236138
+          },
+          "p05": {
+            "identity": -0.2337747898907871,
+            "axial": 0.3858026097322328,
+            "affine": 0.848493458067703,
+            "profile": 0.8828276765072554
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 8,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.7739244413020363,
+              "worst_gain": 0.10103216752252686,
+              "worst_index": 106
+            },
+            "axial": {
+              "wins": 8,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.1551156647584499,
+              "worst_gain": 0.029439367920915727,
+              "worst_index": 60
+            },
+            "affine": {
+              "wins": 6,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.008211325755624665,
+              "worst_gain": -0.007432407474410652,
+              "worst_index": 52
+            }
+          }
+        }
+      },
+      "2/2/1": {
+        "n": 13,
+        "error": {
+          "measured": 13,
+          "missing": [],
+          "median": {
+            "identity": 5.641657228394306,
+            "axial": 1.8651550745355898,
+            "affine": 0.42855755587027394,
+            "profile": 0.13164903694657157
+          },
+          "p95": {
+            "identity": 7.062024509932766,
+            "axial": 2.319651955290784,
+            "affine": 0.6105145875233868,
+            "profile": 0.34610776591477294
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 5.5135081806119945,
+              "worst_gain": 4.644987204563319,
+              "worst_index": 81
+            },
+            "axial": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 1.7126168909957038,
+              "worst_gain": -0.02755490165322813,
+              "worst_index": 45
+            },
+            "affine": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.19020712639922766,
+              "worst_gain": -0.028079769084710313,
+              "worst_index": 45
+            }
+          }
+        },
+        "cube": {
+          "measured": 13,
+          "missing": [],
+          "median": {
+            "identity": 0.08277963303626418,
+            "axial": 0.7058309929458844,
+            "affine": 0.9229209218685697,
+            "profile": 0.9498649621444905
+          },
+          "p05": {
+            "identity": -0.23672669882402475,
+            "axial": 0.05706678727933803,
+            "affine": 0.6789000595397793,
+            "profile": 0.7834150076101025
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.7844483389342399,
+              "worst_gain": 0.13748709920822477,
+              "worst_index": 93
+            },
+            "axial": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.22135617377219619,
+              "worst_gain": 0.010568526721682625,
+              "worst_index": 45
+            },
+            "affine": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.016693763094848157,
+              "worst_gain": 0.0018874277052890465,
+              "worst_index": 70
+            }
+          }
+        },
+        "sheet": {
+          "measured": 13,
+          "missing": [],
+          "median": {
+            "identity": 0.1087577130440455,
+            "axial": 0.7234173229385313,
+            "affine": 0.9064767257386506,
+            "profile": 0.920408593127891
+          },
+          "p05": {
+            "identity": -0.46339184044963533,
+            "axial": 0.10842210461113515,
+            "affine": 0.7205636663727606,
+            "profile": 0.7382680649300041
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.8228306553750938,
+              "worst_gain": 0.37339061070468627,
+              "worst_index": 48
+            },
+            "axial": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.23198864203573566,
+              "worst_gain": 0.006192992534577502,
+              "worst_index": 48
+            },
+            "affine": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 3,
+              "median_gain": 0.017139937898225432,
+              "worst_gain": -0.008653094117807791,
+              "worst_index": 70
+            }
+          }
+        }
+      },
+      "2/2/2": {
+        "n": 14,
+        "error": {
+          "measured": 14,
+          "missing": [],
+          "median": {
+            "identity": 5.654844901555538,
+            "axial": 1.8535445066855378,
+            "affine": 0.2089302531576426,
+            "profile": 0.09264076969555446
+          },
+          "p95": {
+            "identity": 8.059114033667312,
+            "axial": 2.76805016618195,
+            "affine": 0.6856351905309164,
+            "profile": 0.3073318947773115
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 5.5157454758570195,
+              "worst_gain": 4.45853547804746,
+              "worst_index": 47
+            },
+            "axial": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 1.716603483402027,
+              "worst_gain": 0.12765671003553147,
+              "worst_index": 14
+            },
+            "affine": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.16006157896879808,
+              "worst_gain": -0.008561697437010907,
+              "worst_index": 39
+            }
+          }
+        },
+        "cube": {
+          "measured": 14,
+          "missing": [],
+          "median": {
+            "identity": 0.3020129332226324,
+            "axial": 0.8660149505981939,
+            "affine": 0.9573749900213553,
+            "profile": 0.9606400480942414
+          },
+          "p05": {
+            "identity": -0.06541849152746353,
+            "axial": 0.519374474720508,
+            "affine": 0.7870318090013677,
+            "profile": 0.7951337280743456
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.6170406497248124,
+              "worst_gain": 0.1993033857823825,
+              "worst_index": 39
+            },
+            "axial": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.11433525537638528,
+              "worst_gain": 0.014746438999569289,
+              "worst_index": 31
+            },
+            "affine": {
+              "wins": 12,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.005474056358411472,
+              "worst_gain": -0.001990610380800173,
+              "worst_index": 30
+            }
+          }
+        },
+        "sheet": {
+          "measured": 14,
+          "missing": [],
+          "median": {
+            "identity": 0.15817875496420108,
+            "axial": 0.6059343608893547,
+            "affine": 0.942580427384734,
+            "profile": 0.9453131567789286
+          },
+          "p05": {
+            "identity": -0.11529867593768524,
+            "axial": 0.32140757561105054,
+            "affine": 0.5826147173569033,
+            "profile": 0.647081072473621
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 14,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.7466291886183457,
+              "worst_gain": 0.27048196772520594,
+              "worst_index": 28
+            },
+            "axial": {
+              "wins": 13,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.3156044147305891,
+              "worst_gain": -0.002450639923917697,
+              "worst_index": 3
+            },
+            "affine": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 4,
+              "median_gain": 0.007639694501900163,
+              "worst_gain": -0.024242351465752154,
+              "worst_index": 47
+            }
+          }
+        }
+      },
+      "2/2/3": {
+        "n": 9,
+        "error": {
+          "measured": 9,
+          "missing": [],
+          "median": {
+            "identity": 5.256728499551797,
+            "axial": 2.264665693571853,
+            "affine": 0.5171253056850733,
+            "profile": 0.14885009252249054
+          },
+          "p95": {
+            "identity": 7.699862489066933,
+            "axial": 2.774344327337909,
+            "affine": 0.724234128223021,
+            "profile": 0.40013226467293583
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 9,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 4.954283812061777,
+              "worst_gain": 4.612185340307098,
+              "worst_index": 20
+            },
+            "axial": {
+              "wins": 8,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 1.9483825773495553,
+              "worst_gain": -0.11849098586697676,
+              "worst_index": 56
+            },
+            "affine": {
+              "wins": 7,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.32160056074201865,
+              "worst_gain": -0.1466416348055004,
+              "worst_index": 56
+            }
+          }
+        },
+        "cube": {
+          "measured": 9,
+          "missing": [],
+          "median": {
+            "identity": 0.6002550103008387,
+            "axial": 0.8351985896360375,
+            "affine": 0.9456690627961853,
+            "profile": 0.957660607977929
+          },
+          "p05": {
+            "identity": 0.05860000037626453,
+            "axial": 0.5002640783076726,
+            "affine": 0.5953891298938759,
+            "profile": 0.6358800555603649
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 9,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.36019861348705184,
+              "worst_gain": 0.1333688219101874,
+              "worst_index": 61
+            },
+            "axial": {
+              "wins": 8,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.10302892576219325,
+              "worst_gain": -0.00010495886460437642,
+              "worst_index": 56
+            },
+            "affine": {
+              "wins": 7,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.012208171722210448,
+              "worst_gain": -0.0028076690132482485,
+              "worst_index": 40
+            }
+          }
+        },
+        "sheet": {
+          "measured": 9,
+          "missing": [],
+          "median": {
+            "identity": 0.4428957926795105,
+            "axial": 0.8221650378540302,
+            "affine": 0.906573600105591,
+            "profile": 0.9188468212000607
+          },
+          "p05": {
+            "identity": -0.11798094462902263,
+            "axial": 0.41614401433547904,
+            "affine": 0.6187605524568134,
+            "profile": 0.6236113336857714
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 9,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.5268904063573187,
+              "worst_gain": 0.2257179524198195,
+              "worst_index": 20
+            },
+            "axial": {
+              "wins": 7,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.07744900726387405,
+              "worst_gain": -0.0037136642293569277,
+              "worst_index": 56
+            },
+            "affine": {
+              "wins": 5,
+              "ties": 0,
+              "losses": 4,
+              "median_gain": 0.0019534667189943233,
+              "worst_gain": -0.007309072275551887,
+              "worst_index": 57
+            }
+          }
+        }
+      },
+      "3/1/2": {
+        "n": 2,
+        "error": {
+          "measured": 2,
+          "missing": [],
+          "median": {
+            "identity": 4.530907683656942,
+            "axial": 2.97319947533746,
+            "affine": 0.4287920891040623,
+            "profile": 0.09717806002743784
+          },
+          "p95": {
+            "identity": 4.6463569713707695,
+            "axial": 3.088661240937705,
+            "affine": 0.4484640716262224,
+            "profile": 0.1483178668379091
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 4.433729623629503,
+              "worst_gain": 4.362274644847996,
+              "worst_index": 73
+            },
+            "axial": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 2.8760214153100225,
+              "worst_gain": 2.6909085570758937,
+              "worst_index": 92
+            },
+            "affine": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.3316140290766244,
+              "worst_gain": 0.29664977986738983,
+              "worst_index": 92
+            }
+          }
+        },
+        "cube": {
+          "measured": 2,
+          "missing": [],
+          "median": {
+            "identity": 0.5413018426003862,
+            "axial": 0.7166742549753192,
+            "affine": 0.9559046213117812,
+            "profile": 0.9727816337053372
+          },
+          "p05": {
+            "identity": 0.3844926734312438,
+            "axial": 0.6252935035504129,
+            "affine": 0.9396070878491931,
+            "profile": 0.9640810970262542
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.43147979110495116,
+              "worst_gain": 0.2669146438937742,
+              "worst_index": 92
+            },
+            "axial": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.25610737873001804,
+              "worst_gain": 0.1642404734568811,
+              "worst_index": 92
+            },
+            "affine": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.01687701239355599,
+              "worst_gain": 0.008435904856328058,
+              "worst_index": 92
+            }
+          }
+        },
+        "sheet": {
+          "measured": 2,
+          "missing": [],
+          "median": {
+            "identity": 0.5347404088926166,
+            "axial": 0.7868479972031583,
+            "affine": 0.9723577356009037,
+            "profile": 0.9820693681656669
+          },
+          "p05": {
+            "identity": 0.45299852792931244,
+            "axial": 0.7442676605206039,
+            "affine": 0.964360505997534,
+            "profile": 0.9753044424894581
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.44732895927305033,
+              "worst_gain": 0.3640212311762777,
+              "worst_index": 73
+            },
+            "axial": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.19522137096250863,
+              "worst_gain": 0.15542646984434694,
+              "worst_index": 73
+            },
+            "affine": {
+              "wins": 2,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.009711632564763317,
+              "worst_gain": 0.008342405979029133,
+              "worst_index": 73
+            }
+          }
+        }
+      },
+      "3/2/1": {
+        "n": 2,
+        "error": {
+          "measured": 1,
+          "missing": [
+            64
+          ],
+          "median": {
+            "identity": 4.8880629346876,
+            "axial": 2.619355114491588,
+            "affine": 0.3335450125826545,
+            "profile": 0.10473457945361081
+          },
+          "p95": {
+            "identity": 4.8880629346876,
+            "axial": 2.619355114491588,
+            "affine": 0.3335450125826545,
+            "profile": 0.10473457945361081
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 4.783328355233989,
+              "worst_gain": 4.783328355233989,
+              "worst_index": 91
+            },
+            "axial": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 2.514620535037977,
+              "worst_gain": 2.514620535037977,
+              "worst_index": 91
+            },
+            "affine": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.2288104331290437,
+              "worst_gain": 0.2288104331290437,
+              "worst_index": 91
+            }
+          }
+        },
+        "cube": {
+          "measured": 1,
+          "missing": [
+            64
+          ],
+          "median": {
+            "identity": 0.3270899284087306,
+            "axial": 0.7010618900956637,
+            "affine": 0.970727334550896,
+            "profile": 0.972619289162208
+          },
+          "p05": {
+            "identity": 0.3270899284087306,
+            "axial": 0.7010618900956637,
+            "affine": 0.970727334550896,
+            "profile": 0.972619289162208
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.6455293607534773,
+              "worst_gain": 0.6455293607534773,
+              "worst_index": 91
+            },
+            "axial": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.2715573990665443,
+              "worst_gain": 0.2715573990665443,
+              "worst_index": 91
+            },
+            "affine": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.0018919546113119745,
+              "worst_gain": 0.0018919546113119745,
+              "worst_index": 91
+            }
+          }
+        },
+        "sheet": {
+          "measured": 1,
+          "missing": [
+            64
+          ],
+          "median": {
+            "identity": 0.3431878648766718,
+            "axial": 0.7537953603417413,
+            "affine": 0.9813876461171519,
+            "profile": 0.9831974219261983
+          },
+          "p05": {
+            "identity": 0.3431878648766718,
+            "axial": 0.7537953603417413,
+            "affine": 0.9813876461171519,
+            "profile": 0.9831974219261983
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.6400095570495266,
+              "worst_gain": 0.6400095570495266,
+              "worst_index": 91
+            },
+            "axial": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.22940206158445697,
+              "worst_gain": 0.22940206158445697,
+              "worst_index": 91
+            },
+            "affine": {
+              "wins": 1,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.001809775809046399,
+              "worst_gain": 0.001809775809046399,
+              "worst_index": 91
+            }
+          }
+        }
+      },
+      "3/2/2": {
+        "n": 9,
+        "error": {
+          "measured": 4,
+          "missing": [
+            24,
+            72,
+            84,
+            107,
+            109
+          ],
+          "median": {
+            "identity": 4.334042220184324,
+            "axial": 3.1708195795517877,
+            "affine": 0.41943944526466576,
+            "profile": 0.07416447803617982
+          },
+          "p95": {
+            "identity": 4.712886956018791,
+            "axial": 4.089095196534606,
+            "affine": 0.6358023339932161,
+            "profile": 0.11571541956852088
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 4,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 4.259877742148145,
+              "worst_gain": 3.144507019471333,
+              "worst_index": 67
+            },
+            "axial": {
+              "wins": 4,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 3.0966551015156076,
+              "worst_gain": 2.6862642975539717,
+              "worst_index": 101
+            },
+            "affine": {
+              "wins": 4,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.33775407218770603,
+              "worst_gain": 0.13226858819788923,
+              "worst_index": 67
+            }
+          }
+        },
+        "cube": {
+          "measured": 6,
+          "missing": [
+            72,
+            107,
+            109
+          ],
+          "median": {
+            "identity": 0.6251280629682445,
+            "axial": 0.7085902672086178,
+            "affine": 0.9548952122521035,
+            "profile": 0.9658485683735916
+          },
+          "p05": {
+            "identity": 0.21590984784285516,
+            "axial": 0.2674123514328132,
+            "affine": 0.6564840098784461,
+            "profile": 0.6971492313062104
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 6,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.3447999452584357,
+              "worst_gain": 0.08681497085816459,
+              "worst_index": 24
+            },
+            "axial": {
+              "wins": 6,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.2572583011649738,
+              "worst_gain": 0.041836677020359425,
+              "worst_index": 24
+            },
+            "affine": {
+              "wins": 5,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.01226473906181369,
+              "worst_gain": -0.0022297972636708963,
+              "worst_index": 101
+            }
+          }
+        },
+        "sheet": {
+          "measured": 6,
+          "missing": [
+            72,
+            107,
+            109
+          ],
+          "median": {
+            "identity": 0.23424498334552132,
+            "axial": 0.47357614500823514,
+            "affine": 0.8657199851329139,
+            "profile": 0.8733818851002423
+          },
+          "p05": {
+            "identity": -0.23579886646195036,
+            "axial": 0.17983034518199587,
+            "affine": 0.6343094665430269,
+            "profile": 0.6799693480771205
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 6,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.6448544944031959,
+              "worst_gain": 0.44607090150842654,
+              "worst_index": 67
+            },
+            "axial": {
+              "wins": 6,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.44542221180675684,
+              "worst_gain": 0.18199666732510256,
+              "worst_index": 24
+            },
+            "affine": {
+              "wins": 5,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.0253974388197023,
+              "worst_gain": -0.022488190736186575,
+              "worst_index": 63
+            }
+          }
+        }
+      },
+      "3/2/3": {
+        "n": 10,
+        "error": {
+          "measured": 10,
+          "missing": [],
+          "median": {
+            "identity": 2.3503149836497963,
+            "axial": 5.155279304481558,
+            "affine": 0.3206913564987416,
+            "profile": 0.14379176598621843
+          },
+          "p95": {
+            "identity": 4.234267072778987,
+            "axial": 6.591748754726045,
+            "affine": 1.0503163226252032,
+            "profile": 0.595020340585998
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 2.248671711568538,
+              "worst_gain": 0.4321089781103016,
+              "worst_index": 34
+            },
+            "axial": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 4.924102365116549,
+              "worst_gain": 3.1716509640264796,
+              "worst_index": 8
+            },
+            "affine": {
+              "wins": 8,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.20393914246577485,
+              "worst_gain": -0.0724513086349219,
+              "worst_index": 51
+            }
+          }
+        },
+        "cube": {
+          "measured": 10,
+          "missing": [],
+          "median": {
+            "identity": 0.7989265042935603,
+            "axial": 0.44901993677626717,
+            "affine": 0.9186757210424621,
+            "profile": 0.9422382837639822
+          },
+          "p05": {
+            "identity": 0.5035425364647474,
+            "axial": 0.12831233811559786,
+            "affine": 0.8465751118684997,
+            "profile": 0.8874128797034564
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.15886622687532825,
+              "worst_gain": 0.01631639577385713,
+              "worst_index": 34
+            },
+            "axial": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.4608323100369658,
+              "worst_gain": 0.15712818827999953,
+              "worst_index": 8
+            },
+            "affine": {
+              "wins": 8,
+              "ties": 0,
+              "losses": 2,
+              "median_gain": 0.020163423735622632,
+              "worst_gain": -0.003366284268699782,
+              "worst_index": 51
+            }
+          }
+        },
+        "sheet": {
+          "measured": 10,
+          "missing": [],
+          "median": {
+            "identity": 0.6474863544711933,
+            "axial": 0.3003632331993354,
+            "affine": 0.9015446541757737,
+            "profile": 0.9254051060885461
+          },
+          "p05": {
+            "identity": 0.20110024611086466,
+            "axial": -0.10465353684847029,
+            "affine": 0.7855040249229798,
+            "profile": 0.8108105661147367
+          },
+          "profile_against": {
+            "identity": {
+              "wins": 7,
+              "ties": 0,
+              "losses": 3,
+              "median_gain": 0.23778777995996342,
+              "worst_gain": -0.07296999053626763,
+              "worst_index": 69
+            },
+            "axial": {
+              "wins": 10,
+              "ties": 0,
+              "losses": 0,
+              "median_gain": 0.5351319611019314,
+              "worst_gain": 0.2613741099672433,
+              "worst_index": 51
+            },
+            "affine": {
+              "wins": 9,
+              "ties": 0,
+              "losses": 1,
+              "median_gain": 0.015094336603898195,
+              "worst_gain": -0.003541889933017406,
+              "worst_index": 51
+            }
+          }
+        }
+      }
+    }
+  }
+}

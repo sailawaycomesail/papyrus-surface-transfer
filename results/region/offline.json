@@ -1,0 +1,264 @@
+{
+  "credit": "Vesuvius Challenge and contributors, CC BY-NC 4.0. Local transfers, masks and checks by OpenAI Codex agents.",
+  "format": "local-ct-pairs-1",
+  "sample_kits": {
+    "PHerc0343": {
+      "archive": "PHerc0343-offline.zip",
+      "bytes": 11878933,
+      "center_rc": [
+        53,
+        149
+      ],
+      "grid_origin_rc": [
+        50,
+        146
+      ],
+      "origin_xyz": [
+        5779,
+        4436,
+        10393
+      ],
+      "parent_block": {
+        "nonzero": 15728640,
+        "sha256": "291a7f8b45bd0775222e185539bdaa7dcbd629d63b4e8a619ee9893bcf5ad535",
+        "size": 15728640,
+        "zyx_shape": [
+          320,
+          256,
+          192
+        ],
+        "zyx_start": [
+          10368,
+          4416,
+          5760
+        ]
+      },
+      "projects": {
+        "axial": {
+          "center_xyz": [
+            5855.8154296875,
+            4531.84033203125,
+            10501.6806640625
+          ],
+          "example_edit": {
+            "boundary_moved": true,
+            "changed": 49,
+            "local_xyz_sha256": "87f9e1783d9e052a120f6254ff79c97fb76fb85035529c272c41546ce28d2131",
+            "max_motion_voxels": 0.20000197259551364,
+            "max_rounding_error_voxels": 0.000457763671875,
+            "returned_xyz_sha256": "7eaf9d66538b9647549a1cc67f410bc137a17bc54a3c6519fa811e6c85739641",
+            "sha256": {
+              "meta.json": "76ede4a2874d5ee8c8a19cd66375197a19dc64ceffb480ac14c32da95b353fbc",
+              "x.tif": "bb94f8d7d357d9f035d2f85aa9b8d39a99f9244ab50ed7ba3671fe4d82acac96",
+              "y.tif": "aa40323dfd591395b2eacc8bc8ba7b8e91b90d3ea040d1c3c15645d7f3b1f011",
+              "z.tif": "b45c8c00fec01d1a913aad365507f09a1740ad92138fb0228350c06f5dd3b570"
+            }
+          },
+          "grid": "20261007213123-axial-clipped-on-20261223155043.tifxyz",
+          "native": {
+            "controls": 49,
+            "ct_bytes": 6339300,
+            "ct_sha256": "3f1bf4326745f505d813122cc227f00bbde3103a28d27c5d651a8786027182fe",
+            "sample": "PHerc0343",
+            "scale": [
+              0.05,
+              0.05
+            ],
+            "shape_zyx": [
+              226,
+              187,
+              150
+            ],
+            "surface_uuid": "0bc518b7-2dc8-52c6-ae64-728dabb443a3",
+            "volume": "ct-PHerc0343-20261223155043-x5779-y4436-z10393-3f1bf4326745",
+            "voxel_um": 8.64
+          },
+          "project_sha256": "f49ce880f7d7fe93b45d1da1d5264df00f2166946ef3bb22087d8ba6a2af4cb2",
+          "store_sha256": "c17d7716c682490d36103c97149997363772551e1ffdec214e3c5c5b0392b0c9"
+        },
+        "profile": {
+          "center_xyz": [
+            5855.474609375,
+            4531.6142578125,
+            10502.6279296875
+          ],
+          "example_edit": {
+            "boundary_moved": true,
+            "changed": 49,
+            "local_xyz_sha256": "9828fe9701855c91c1024d3d62afa993a8598c30d51aa51c3ff78cbf9b3a9c45",
+            "max_motion_voxels": 0.20000029971684224,
+            "max_rounding_error_voxels": 0.00046539306640625,
+            "returned_xyz_sha256": "8415599551606a01c81e1e8aeaa3bde74da5312f61074db6ccc107929dce41c8",
+            "sha256": {
+              "meta.json": "eb68fa90c9933a040c6685ee9202227cee3a32876c4e05a93f32748a48223028",
+              "x.tif": "aacd168de05d9cdb9dbc66fc2e7b3046391910f3d1dd3d58acc525663912e168",
+              "y.tif": "1af5bfbe726722934dcf3a4714632cf6dc0a918be08580c5d4752cc5a819ad3d",
+              "z.tif": "b94e435ab555aaf551e3854a941865e2b6c4e57f0becaf4a42b7bfad7cbe0e4b"
+            }
+          },
+          "grid": "20261007213123-profile-clipped-on-20261223155043.tifxyz",
+          "native": {
+            "controls": 49,
+            "ct_bytes": 6339300,
+            "ct_sha256": "3f1bf4326745f505d813122cc227f00bbde3103a28d27c5d651a8786027182fe",
+            "sample": "PHerc0343",
+            "scale": [
+              0.05,
+              0.05
+            ],
+            "shape_zyx": [
+              226,
+              187,
+              150
+            ],
+            "surface_uuid": "6fdb7d88-fd51-5375-a8dc-8797900e795a",
+            "volume": "ct-PHerc0343-20261223155043-x5779-y4436-z10393-3f1bf4326745",
+            "voxel_um": 8.64
+          },
+          "project_sha256": "4fac696afa617d81455ceb2ed3174d99f8d7aaad5831f6ff47828af835e6a061",
+          "store_sha256": "6a8f473c295cd154c7e73f0a38156ca444835151404c2b914b7f40ec5b876eb6"
+        }
+      },
+      "sample": "PHerc0343",
+      "segment": "20261007213123",
+      "sha256": "bca6948ba2ce044fcd7c6a80a65991952d5b3da04f52a5b99b55cb112f4c2734",
+      "shape_zyx": [
+        226,
+        187,
+        150
+      ],
+      "source_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0343/volumes/20261223155043-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "target": "20261223155043",
+      "voxel_um": 8.64
+    },
+    "PHerc0343P": {
+      "archive": "PHerc0343P-offline.zip",
+      "bytes": 9193798,
+      "center_rc": [
+        85,
+        75
+      ],
+      "grid_origin_rc": [
+        82,
+        72
+      ],
+      "origin_xyz": [
+        2812,
+        1873,
+        2293
+      ],
+      "parent_block": {
+        "nonzero": 15728640,
+        "sha256": "fc0efe42932b84e476dcbb8cca304f918abfd31c19e7a42f83651a815afed6fc",
+        "size": 15728640,
+        "zyx_shape": [
+          320,
+          192,
+          256
+        ],
+        "zyx_start": [
+          2240,
+          1856,
+          2752
+        ]
+      },
+      "projects": {
+        "axial": {
+          "center_xyz": [
+            2889.79443359375,
+            1945.9315185546875,
+            2393.811767578125
+          ],
+          "example_edit": {
+            "boundary_moved": true,
+            "changed": 49,
+            "local_xyz_sha256": "bde5f6d172ebe68211c85475a23b14892a532580575f6d37a7a6104f84f35060",
+            "max_motion_voxels": 0.20000056150523354,
+            "max_rounding_error_voxels": 0.00011444091796875,
+            "returned_xyz_sha256": "216ecdaa12cd9e45173d1adbc8a0e63bf1d7def45c04cbe6529d0976ef5c11b0",
+            "sha256": {
+              "meta.json": "b1271b51f8fbb9e7169220968d4b05e93aa04651db7e59ae6cbdcb9d5b519214",
+              "x.tif": "d9b82ba48f8696bdd18497b56307408bc4a94c2fe21ba3256993ad5569769963",
+              "y.tif": "8fbe16b1e361b33e56db549c68b9b4592837f8f8889c962ba001318454308792",
+              "z.tif": "12c9111ae541b0749a9416217565f6f11dba69b08081007814b7920f1ee44582"
+            }
+          },
+          "grid": "20250902170441-axial-clipped-on-20261223151716.tifxyz",
+          "native": {
+            "controls": 49,
+            "ct_bytes": 4751040,
+            "ct_sha256": "c2d1938c7eea73b36bbb9b2ccf43b8f30d67ed8fcf65174be3da55ae8770793a",
+            "sample": "PHerc0343P",
+            "scale": [
+              0.05,
+              0.05
+            ],
+            "shape_zyx": [
+              202,
+              140,
+              168
+            ],
+            "surface_uuid": "c27fc916-449a-577e-b1cb-2527d2f55127",
+            "volume": "ct-PHerc0343P-20261223151716-x2812-y1873-z2293-c2d1938c7eea",
+            "voxel_um": 8.64
+          },
+          "project_sha256": "330f01f58cd632d924d9f41dd1f09ecab1ee9c8f517f336875ab1fbb15224031",
+          "store_sha256": "ebac749266a6b963a7058956cf56c661af8434eafd56aa0475fe17c19d32a0ed"
+        },
+        "profile": {
+          "center_xyz": [
+            2889.847900390625,
+            1945.8988037109375,
+            2394.17333984375
+          ],
+          "example_edit": {
+            "boundary_moved": true,
+            "changed": 49,
+            "local_xyz_sha256": "cc0994bdc3d1cb336a18b545b71a07a86cfbdcafd45d023a0a5cd221b9002ef7",
+            "max_motion_voxels": 0.19999968257009007,
+            "max_rounding_error_voxels": 0.00011444091796875,
+            "returned_xyz_sha256": "6b163247115da033cceb33f15bc26f5ac8666355249479374ae6f8d5486ce35b",
+            "sha256": {
+              "meta.json": "b14b8b562510b5f125bf8aeb221da11d2aabda615101781cba1b356cfd89e789",
+              "x.tif": "bf2368efbb60226465d4eb7cc0a7b1fefe887620aa688b2ec6f216671b3434ea",
+              "y.tif": "70a2eb7a15b3aa7eed816fb0ecc8d35a26859507f886426f1c67591f474f3b1f",
+              "z.tif": "d8c01b4daf791c9495f40ce78a5fed4078f67c15dc6b8bff7024c67f426edd27"
+            }
+          },
+          "grid": "20250902170441-profile-clipped-on-20261223151716.tifxyz",
+          "native": {
+            "controls": 49,
+            "ct_bytes": 4751040,
+            "ct_sha256": "c2d1938c7eea73b36bbb9b2ccf43b8f30d67ed8fcf65174be3da55ae8770793a",
+            "sample": "PHerc0343P",
+            "scale": [
+              0.05,
+              0.05
+            ],
+            "shape_zyx": [
+              202,
+              140,
+              168
+            ],
+            "surface_uuid": "f83a8f74-3000-5b26-857b-a2e62e734d9d",
+            "volume": "ct-PHerc0343P-20261223151716-x2812-y1873-z2293-c2d1938c7eea",
+            "voxel_um": 8.64
+          },
+          "project_sha256": "2e1520eab78df426e2940232553a46f7ab1d9f0938e8302f19368754a6651624",
+          "store_sha256": "5fc4aa858f62ded98dec79cf5a633bf3e29fe68f99cfef13e34d680b56530efc"
+        }
+      },
+      "sample": "PHerc0343P",
+      "segment": "20250902170441",
+      "sha256": "6fd4889bf67b7a2790185d70caa6fc13b0fbd52fcdcd1c9fa35e2c4dbdbdf420",
+      "shape_zyx": [
+        202,
+        140,
+        168
+      ],
+      "source_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "target": "20261223151716",
+      "voxel_um": 8.64
+    }
+  }
+}

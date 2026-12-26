@@ -1,5 +1,12 @@
 # Transfer and inspect a surface
 
+## Try a local transfer
+
+1. [Save the follow-up viewer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.22.0/results/shift/review.html) and open the file in a browser. Switch between the scroll and fragment. Select **Largest loss** to see a case where affine is closer. [Follow the surface and the XY slice](LOCAL_VIEW.md) for the nine larger examples.
+2. [Compare the two offline projects](LOCAL_DEMO.md) for one scan. Both use the same CT crop. To look up a historical control outside these crops, choose the appropriate [full local project](LOCAL_GRIDS.md). Full CT viewing there requires a network connection or an existing cache.
+3. [Return the recorded stroke to both scans](SHIFT_RETURN.md). The command checks the original field, keeps all unchanged points and writes new grids. Keep the exact scan IDs with both outputs.
+4. [Reproduce the alignment results](SHIFT.md) or start with the [first study](LOCAL_METHOD.md). Use the raw CT commands only if you want to remeasure the image data.
+
 ## Compare two saved edits
 
 1. [Save the offline review](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.21.0/results/aim/review.html) and open it locally. Start with the two PHerc0211 edits or use **Compare placements** to see what happens when the same target has different surroundings.

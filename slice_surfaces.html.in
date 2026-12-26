@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Follow the traced surface · December CT</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f6f0;color:#1e3330;font:15px/1.48 system-ui,sans-serif;--line:#c6d0c9;--teal:#126457;--rust:#93421f}
+main{max-width:1440px;margin:auto;padding:23px 32px 35px}
+a{color:#0e6256;text-underline-offset:.2em}
+header,.flex,.tools,.sister,.subheading,.legend{display:flex;align-items:center;justify-content:space-between;gap:9px 14px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:15px;font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:750;color:var(--teal)}
+header svg{width:30px;height:18px;vertical-align:middle;margin-right:8px}
+h1,h3{font:normal clamp(34px,4.2vw,52px)/1.08 Georgia,serif;letter-spacing:-.04em;margin:0}
+p{margin:8px 0 14px} .intro{font-size:16px;color:#415854}
+button,select,label{font:600 14px/1.35 system-ui;color:inherit;cursor:pointer}
+button,select{background:#fffefa;max-width:100%;border:1px solid #adbfb4;border-radius:7px;min-height:37px;padding:8px 11px}
+button:hover,select:hover{border-color:#13685b;background:#e1f2eb}
+button:focus-visible,input:focus-visible,select:focus-visible,.flat:focus-visible{outline:3px solid #cc742f;outline-offset:2px}
+.tools{background:#e5ebe3;border-radius:10px;padding:11px 14px}
+.flex{gap:7px}.tools label{display:flex;gap:5px;align-items:center}.switches{gap:14px}
+input{accent-color:var(--teal);width:16px;height:16px;margin:0}
+#meta,.meta,footer{font-size:13px;color:#50625e;overflow-wrap:anywhere}#meta{font-variant-numeric:tabular-nums;margin:10px 0}
+#panels{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+article{min-width:0;overflow:hidden;border:1px solid #c7d3cc;background:#fff;border-radius:9px}
+h2{background:#243e3a;color:white;font:600 15px/1.3 system-ui;padding:10px 11px;margin:0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px}
+h2 small{font-size:13px;font-weight:500;color:#bcddd5;font-variant-numeric:tabular-nums}
+article:first-child h2{background:#514538}article:first-child h2 small{color:#efd8c6}article:last-child h2{background:#23586b}
+section{position:relative;background:#121d20;line-height:0}
+.flat{cursor:crosshair}
+img{width:100%;height:auto;display:block;image-rendering:pixelated}
+section svg{position:absolute;inset:0;height:100%;width:100%;fill:none;stroke-linecap:round;pointer-events:none}
+section svg path{vector-effect:non-scaling-stroke}
+#panels[data-lines=no] path{display:none}
+.detail,.xyz{padding:7px 10px;font-size:13px;font-variant-numeric:tabular-nums;color:#40574e}
+.detail{display:flex;align-items:center;justify-content:space-between;gap:2px;flex-wrap:wrap}
+.detail strong{color:#162f2d}
+.xyz{color:#1f3833;border-top:1px solid #d8e2db;background:#f1f6f4}
+.xyz em{font-weight:650;font-style:normal}
+.xyz .axes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-top:5px}
+.axes span{display:flex;flex-direction:column}.axes b{font-size:11px;color:#536960}
+#pickMethod{display:none}
+.legend{margin:10px 0 5px;font-size:13px;color:#415854}
+#clear{padding:3px 8px;font-size:12px;min-height:26px}
+.key{display:inline-block;vertical-align:middle;width:20px;height:6px;background:#5af5dc;border:1px solid #0a5b50;margin-right:5px;border-radius:5px}
+.note{padding-left:11px;border-left:3px solid var(--teal);font-size:16px;margin:13px 0 6px}
+.reversal{border-top:1px solid var(--line);margin:20px 0 12px;padding-top:16px}
+h3{font-size:27px}
+.reversal button{font-size:13px;min-height:32px;border-radius:20px;padding:7px 11px}
+.reversal p{max-width:100ch;margin:9px 0}
+details{padding:12px 0;border-top:1px solid var(--line)}
+details p{max-width:94ch}
+summary{cursor:pointer;font-weight:650}
+.sister{background:#e4ebe4;border-radius:9px;padding:12px 14px;margin:3px 0 15px;font-size:14px}
+footer{font-size:12px}
+@media(max-width:1080px){main{max-width:850px;padding:20px}#panels{grid-template-columns:repeat(2,minmax(0,1fr))}article:not(:first-child):not(.active){display:none}#pickMethod{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin-bottom:10px}
+#pickMethod button{font-size:13px;padding:6px 2px;min-width:0}#pickMethod button[aria-pressed=true]{background:#145449;color:white}#pickMethod small{display:block;font-weight:500;font-size:13px}
+.tools{justify-content:flex-start}.xyz .axes{font-size:14px}.wide{display:none}}
+@media(max-width:600px){main{padding:14px 12px 24px}header{gap:5px;font-size:10px;letter-spacing:.08em;margin-bottom:11px;padding-bottom:9px}header svg{width:22px;margin-right:3px}.intro{font-size:14px;margin-bottom:12px}.tools{padding:8px;gap:10px}.flex{width:100%}select{flex:1;min-width:0;font-size:13px;padding:8px 5px}.tools button{padding:7px 9px}
+#meta{font-size:12px}.tools label{font-size:13px}.switches{gap:9px;justify-content:start}.switches label+label{margin-left:auto}
+#panels{gap:8px}#pickMethod{gap:5px}#pickMethod small{font-size:12px}h2,.detail{font-size:13px;padding:8px 7px}.detail{font-size:12px;padding:7px}h2 small{font-size:12px}.xyz{font-size:12px;padding:7px}.xyz .axes{display:block;font-size:12px}.axes span{display:block}.axes b{display:inline-block;width:18px}.note,.reversal p{font-size:14px}.legend,.meta,.sister{font-size:12px}}
+@media(max-width:400px){header{display:block}header span{display:block}header span+span{margin-left:29px;margin-top:3px}.tools label{font-size:12px}h2{font-size:13px}.detail{font-size:11px}#pickMethod button{font-size:12px}.flex{gap:5px}h2 small{font-size:11px}}
+</style>
+<main>
+<header><span><svg viewBox="0 0 36 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 7 Q11 -2 19 5 T35 4 M1 12 Q11 3 19 10 T35 9 M1 17 Q11 8 19 15 T35 14"/></svg> Papyrus surface transfer</span><span>9 fitting regions · Exploratory</span></header>
+<h1>Follow the traced surface</h1>
+<p class="intro">The top row follows the same patch of papyrus in each placement. The turquoise line connects it to the horizontal CT slice below.</p>
+<div class="tools"><div class="flex"><button id="back" aria-label="Previous surface">←</button><select aria-label="Surface" id="pick"></select><button id="forward" aria-label="Next surface">→</button></div><div class="flex switches"><label><input type="checkbox" checked id="trace"> Show crossings</label><label><input type="checkbox" id="probe"> Inspect controls</label></div></div>
+<p id="meta"></p>
+<div id="pickMethod" aria-label="December placement"></div>
+<div id="panels" data-lines="yes"></div>
+<div class="legend"><span id="hint"><span class="key"></span> Select a point on a surface to inspect the nearest grid control.</span><button hidden id="clear">Hide controls</button></div>
+<p id="note" class="note" role="status"></p>
+<p id="ranges" class="meta"></p>
+<div class="reversal">
+<div class="subheading"><h3>Why the ranking changes</h3><button id="loss">See the largest profile loss vs Z →</button></div>
+<p>On all eight fragment surfaces, Z shift gives higher correlation than affine. Their order reverses in the pooled held-out 3D patches. Profile beats Z shift on six fragment surfaces and trails on two. These regions come from fitting blocks, and the samples follow a surface instead of filling a cube. No placement wins everywhere.</p>
+</div>
+<details><summary>Sampling, controls and limits</summary>
+<p>Each surface shows 161 × 161 samples on a 9 × 9 grid, with 20 intervals per cell. The diagonal runs from upper left to lower right. CT is sampled by trilinear interpolation. The value <b>r</b> compares unscaled surface intensities with the original by Pearson correlation. The five panels share a contrast range and surface coordinates.</p>
+<p>All four December placements use one XY plane through the rounded affine center. The historical volume uses its own center plane. Each turquoise crossing appears in both coordinate systems. Tap a top image or use its arrow keys to move the control. The amber ring below is the XY projection of that control, which can lie off the slice. The signed Z difference gives its distance above or below the selected index, in voxels.</p>
+<p>Each region sits near a segment midpoint in one training block. The centers were selected by geometry after the reserved-site test. A Z shift translates a whole grid. Affine also allows rotation, scale and shear. The later exploratory profile adds a smooth local correction to the affine fit, learned in the same training regions. No region here supplies an independent test.</p>
+<p>The scroll and fragment have separate registrations to December. Each old and new pair shares an acquisition. Texture similarity cannot establish sheet identity, legibility or the presence of ink.</p></details>
+<div class="sister"><b>Inspect the original held-out comparison</b><span>Open <a href="compare.html">compare.html →</a> from this folder for all 128 sites.</span></div>
+<footer>CT and surfaces from <a href="https://scrollprize.org/data">Vesuvius Challenge contributors</a>. Resampled views, grid positions and crossings under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. Original code and explanations under MIT. OpenAI Codex agents produced and checked the results. No independent human review.</footer>
+</main>
+<script id="data" type="application/json">@@DATA@@</script>
+<script>
+"use strict";
+const get=id=>document.getElementById(id), data=JSON.parse(get('data').textContent), keys=Object.keys(data);
+const pick=get('pick'),deck=get('panels'),methods=['Original scan','Same XYZ','Z shift','Affine','Profile'];
+let method=4,col=4,row=4;
+const entry=()=>data[keys[Number(pick.value)]],fmt=n=>n==null?'—':n.toFixed(4).replace(/^-/,'−');
+keys.forEach((k,i)=>pick.add(new Option((i+1)+' / '+keys.length+' · '+k.replace('/',' · '),String(i))));
+function image(s,label){const img=new Image();img.alt=label;img.src="data:image/png;base64,"+s;return img}
+function overlay(k,r,flat){
+ const path=r.lines[k].map(e=>e.map(([u,v,x,y],i)=>(i===0?'M':'L')+((flat?20*u:x)+.5)+' '+((flat?20*v:y)+.5)).join(' ')).join(' ');
+ const [height,width]=flat?[161,161]:r.shape;
+ return '<svg viewBox="0 0 '+width+' '+height+'" preserveAspectRatio="none" aria-hidden="true"><path stroke="#062d2b" stroke-width="3.2" opacity=".65" d="'+path+'"/><path stroke="#5af5dc" stroke-width="1.6" d="'+path+'"/><g style="display:none" stroke-width="1.8"><circle r="5.5" stroke="#422204" stroke-width="3"/><circle r="5.5" stroke="#ffcc62"/></g></svg>'
+}
+function showControl(){
+ const r=entry(),active=get('probe').checked;
+ get('clear').hidden=!active;
+ if(active)get('hint').textContent='Control row '+(r.center[0]+row-4)+', column '+(r.center[1]+col-4)+' · Amber rings show the control and its XY projection. ΔZ = control Z − slice Z.';
+ else get('hint').innerHTML='<span class="key"></span> Select a point on a surface to inspect the nearest grid control.';
+ [...deck.children].forEach((el,k)=>{
+  const pos=r.controls[k][row][col],gap=pos[2]-r.zh[Number(k>0)],box=el.querySelector('.xyz');
+  box.hidden=!active;
+  box.innerHTML='<em>ΔZ '+(gap>0?'+':'')+gap.toFixed(2).replace(/^-/,'−')+'</em> voxels<div class="axes">'+pos.map((x,i)=>'<span><b>'+('XYZ'[i])+'</b>'+x.toFixed(2)+'</span>').join('')+'</div>';
+  el.querySelectorAll('svg g').forEach((g,j)=>{
+   const xy=j===0?[20*col,20*row]:[pos[0]-r.xy_origin[0],pos[1]-r.xy_origin[1]];
+   g.setAttribute('transform','translate('+(xy[0]+.5)+' '+(xy[1]+.5)+')');
+   g.style.display=active?'':'none'
+  })
+ });
+}
+function probe(x,y){
+ col=Math.max(0,Math.min(8,Math.round(x)));row=Math.max(0,Math.min(8,Math.round(y)));get('probe').checked=true;showControl()
+}
+function activate(k){
+ method=k;
+ [...deck.children].forEach((el,i)=>el.classList.toggle('active',k===i));
+ [...get('pickMethod').children].forEach((button,i)=>button.setAttribute('aria-pressed',String(i+1===k)))
+}
+function draw(){
+ const i=Number(pick.value), r=entry(), [s,g]=keys[i].split('/');
+ get("meta").textContent=s+' · '+r.scans.join(' → ')+' · Surface '+g+' · Center row '+r.center[0]+', column '+r.center[1]+' · Approx. '+r.height_width_mm.slice().reverse().map(n=>n.toFixed(2)).join(' × ')+' mm';
+ deck.replaceChildren();get('pickMethod').replaceChildren();col=row=4;
+ methods.forEach((label,k)=>{
+  const el=document.createElement('article'),summary=k===0?'Reference':'r '+fmt(r.corr[k]);
+  el.innerHTML='<h2>'+label+'<small>'+summary+'</small></h2><section class="flat" role="button" tabindex="0" aria-label="'+label+' surface. Choose a control or use arrow keys.">'+overlay(k,r,true)+'</section><div class="detail"><span>XY slice</span><strong>Z '+r.zh[Number(k>0)]+'</strong></div><section class="xy">'+overlay(k,r,false)+'</section><div class="xyz" hidden></div>';
+  const f=el.querySelector('.flat');
+  f.prepend(image(r.flat[k],label+' surface'));
+  f.onclick=e=>{const b=f.getBoundingClientRect();probe(((e.clientX-b.left)*161/b.width-.5)/20,((e.clientY-b.top)*161/b.height-.5)/20)};
+  f.onkeydown=e=>{
+   const d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1],Enter:[0,0],' ':[0,0]}[e.key];
+   if(e.key==='Escape')get('clear').click();
+   if(!d)return;e.preventDefault();probe(col+d[0],row+d[1])
+  };
+  el.querySelector('.xy').prepend(image(r.cuts[Number(k>0)],label+' axial section'));
+  deck.append(el);
+  if(k){const b=document.createElement('button');b.innerHTML=label+'<small>'+summary+'</small>';b.onclick=()=>activate(k);get('pickMethod').append(b)}
+ });
+ activate(method);showControl();
+ const [,,z,a,p]=r.corr;
+ get("note").textContent='On this surface, '+(a>z?'affine':'Z shift')+' gives higher correlation than '+(a>z?'Z shift':'affine')+'. The exploratory profile scores '+fmt(p)+', '+(p>z?'above':'below')+' Z shift ('+fmt(z)+').';
+ get("ranges").textContent='Shared surface range '+r.flat_window.map(x=>x.toFixed(1)).join('–')+' · Shared XY range '+r.xy_window.map(x=>x.toFixed(1)).join('–')+' · Region '+r.region.join('/')+' · 1st–99th percentiles · XY pitch 8.64 µm';
+}
+function step(delta){pick.value=String((Number(pick.value)+keys.length+delta)%keys.length);draw()}
+get('back').onclick=()=>step(-1);get('forward').onclick=()=>step(1);pick.onchange=draw;
+get('trace').onchange=()=>{deck.dataset.lines=get('trace').checked?'yes':'no'};
+get('clear').onclick=()=>{get('probe').checked=false;showControl()};get('probe').onchange=showControl;
+get('loss').onclick=()=>{
+ const delta=k=>data[k].corr[4]-data[k].corr[2];
+ pick.value=String(keys.indexOf([...keys].sort((a,b)=>delta(a)-delta(b))[0]));
+ method=4;draw();pick.focus();get('meta').scrollIntoView({block:'start'})
+};
+draw()
+</script>
+</html>

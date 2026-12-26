@@ -1,12 +1,43 @@
 # Reuse traced papyrus surfaces on the December CT scans
 
-Moving a trace to a new reconstruction by voxel index can put it on the wrong sheet. This project transfers the coordinates while keeping the original row and column addresses. It includes **94 registered surfaces on five scrolls** and transforms for **13 scan pairs**.
+Copying the old XYZ coordinates into a new reconstruction can put a trace on a different sheet. This project moves the controls while keeping their row and column addresses. You can inspect the actual CT, edit a small field in VC3D and carry the edit back to the parent grid.
 
-[Save the interactive CT review · 5.00 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.21.0/results/aim/review.html) · [Get the grids](USAGE.md#download-a-scroll) · [Open a VC3D project](PROJECTS.md) · [Explore the studies](STUDIES.md)
+[Save the 224-site viewer · 3.31 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.22.0/results/shift/review.html) · [Try VC3D offline](LOCAL_DEMO.md) · [Get the grids](LOCAL_GRIDS.md) · [Browse 94 earlier starters](STARTERS.md)
+
+## Follow the same piece of papyrus
+
+Save the [surface viewer · 2.33 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.22.0/results/slices/surfaces.html) and open it locally. Select a point on the upper row to inspect the nearest control. Compare its location with the XY section below. The turquoise line shows where each proposed surface crosses that section. The December views share one fixed slice. **Same XYZ** copies the original positions. **Z shift** moves every point by one fitted offset. **Affine** allows tilt and stretch. **Profile** adds a smooth local correction.
+
+**PHerc0343, scroll.** At row 53, column 149, copying the old grid puts the crossing on a different part of the CT. The profile gives the highest surface correlation here. [Try this field in VC3D · 11.88 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.22.0/results/region/PHerc0343-offline.zip)
+
+![Historical surface, four placements and the matching XY sections on PHerc0343. The profile has correlation 0.9822.](results/slices/scroll.png)
+
+**PHerc0343P, separate fragment.** At row 85, column 75 on segment `20250902170441`, the simple Z shift wins. This is the largest profile loss to Z shift among the nine larger examples. Both images show fitting regions. [Try the fragment · 9.19 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.22.0/results/region/PHerc0343P-offline.zip)
+
+![The matching surface and XY comparison on the fragment. The Z shift scores 0.9595, ahead of the profile at 0.9472.](results/slices/fragment.png)
+
+## How often does the correction help?
+
+We fixed the profile and [test addresses](results/shift/protocol.md) before reading 224 different CT blocks on the same acquisitions. Of 128 interior sites, 127 gave a usable automatic match. The profile was closer than affine at **110 of 127**. Median error dropped by about **66% on the scroll** and **54% on the fragment**. Surface texture correlation also improved in both interior medians. Seven of the full 224 had no reliable match.
+
+![Paired differences at all 127 measured interior sites, with the largest gain and loss and results for 96 edge sites](results/shift/preview.png)
+
+In the [offline results viewer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.22.0/results/shift/review.html), select **Largest loss** or inspect a missing result. [Read the methods and failures](SHIFT.md), [replay the original registration](LOCAL_METHOD.md) or [inspect those 128 earlier test sites](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.22.0/results/slices/compare.html). These measurements check local alignment. They cannot certify sheet identity or demonstrate better reading.
+
+## Use a grid or return a real edit
+
+| Goal | Files and instructions |
+|---|---|
+| Open a small field with CT included | [Two offline kits](LOCAL_DEMO.md) with four editable VC3D projects and their recorded desktop edits |
+| Compare local transfers on nine historical meshes | [Scroll · 2.50 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.22.0/results/region/PHerc0343-local.zip) · [Fragment · 12.46 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.22.0/results/region/PHerc0343P-local.zip) · [Choose a mask](LOCAL_GRIDS.md). Full projects stream CT. |
+| Carry an edit back to both scans | [Reproduce all four returns](SHIFT_RETURN.md). Keeping a complete border around each 7 × 7 field allowed the same checks that refused the 9 × 9 pilots. |
+| Work on five other scrolls | [94 editable surfaces](STARTERS.md) · [Choose a control](LOCATOR.md) · [Open a project](PROJECTS.md) · [Earlier work across 13 scan pairs](STUDIES.md) |
+
+The nine local meshes are additional to those 94 starters. Each mesh has three placements in two masks. Variants of the same mesh count once. Keep original traces and inspect the surrounding layers before adopting any change.
 
 ## Try two edits on a real scroll
 
-Open the saved HTML file locally. It starts on **PHerc0211**, with two small edits on the same surface. Switch between **Original** and **Saved**, then turn on **Movement**. The cyan line shows where the surface intersects the adjacent XY section. Tap a control for its displacement. The page works offline.
+[Save the edit review · 5 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.21.0/results/aim/review.html) and open it locally. It starts on **PHerc0211**, with two small edits on the same surface. Switch between **Original** and **Saved**, then turn on **Movement**. The cyan line shows where the surface intersects the adjacent XY section. Tap a control for its displacement. The page works offline.
 
 ![Two saved PHerc0211 edits with matched surface and XY views. The new full grid retains all 136 changes and checks 172 cells.](results/aim/preview.png)
 

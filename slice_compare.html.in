@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Where does the surface land? · Two December CT comparisons</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f0;color:#1e3330;font:15px/1.45 system-ui,sans-serif;--line:#c6d0c9;--teal:#13685b;--rust:#9a421e}
+main{max-width:1190px;margin:auto;padding:25px 35px 40px}h1,h2,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:400}h1{font-size:clamp(34px,4.3vw,54px);line-height:1.06;letter-spacing:-.045em}h2{font-size:28px;line-height:1.16;letter-spacing:-.035em}
+.ribbon,.between,.controls,.tabs,.cases,.scan,.btns,.stat{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.between,.ribbon,.stat{justify-content:space-between}
+.ribbon{font-size:11px;font-weight:750;color:var(--teal);letter-spacing:.13em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:17px}
+.ribbon svg{width:30px;height:18px;vertical-align:middle;margin-right:8px}
+.tabs{gap:2px;padding:3px;background:#e4e9e3;border-radius:10px}.tabs button{background:none;border:0;padding:8px 13px}.tabs button[aria-pressed=true]{box-shadow:0 1px 2px #193d331a;background:#124a42;color:#fff}
+button,select{border:1px solid #adbfb4;border-radius:7px;padding:8px 11px;background:#fffefa;font:600 14px/1.3 system-ui;color:inherit;cursor:pointer;min-height:36px;max-width:100%}button:hover,select:hover{border-color:#13685b;background:#e1f2eb}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #c06425;outline-offset:3px}
+.subtitle{font-size:16px;color:#48605a;margin:8px 0 19px}.controls{background:#e8ece4;padding:11px 14px;justify-content:space-between;border-radius:10px}.controls .tabs{background:#fcfcf7}.cases{gap:6px}.cases button{min-width:37px}.btns{gap:12px}.btns label{font-size:14px;font-weight:600;display:flex;align-items:center;gap:4px}input{accent-color:#116457;min-width:16px;min-height:16px}.site{min-width:153px}
+#meta{font-size:13px;line-height:1.55;font-variant-numeric:tabular-nums;margin:10px 0;color:#4d6059;overflow-wrap:anywhere}.plates{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+article{min-width:0;border-radius:9px;overflow:hidden;background:white;border:1px solid #d5dbd1}
+.cap{background:#253d3b;color:white;font:600 15px/1.3 system-ui;padding:11px 13px;display:flex;align-items:center;gap:9px}
+.cap small{color:#bdd2cc;font-weight:500}article:first-child .cap{background:#504438}article:first-child .cap small{color:#f3ceb6}
+.view{width:100%;aspect-ratio:1;position:relative;background:#151916}canvas{image-rendering:pixelated;width:100%;height:100%;display:block}
+.outline .view:after{position:absolute;inset:24.242424%;border:1px solid #fdcd6e;box-shadow:0 0 0 1px #1519167d;pointer-events:none;content:""}
+.leg{padding:9px 12px;min-height:63px;color:#52635e;font-size:13px;font-variant-numeric:tabular-nums}.stat strong{color:#142d2c;font-size:15px}.baseline{color:#504438;font-weight:650}
+.note{margin:13px 0 6px;padding-left:11px;border-left:3px solid var(--teal);font-size:16px} .note.alert{border-color:var(--rust)}
+.sub{font-size:13px;color:#53665f}.examples{margin:13px 0 22px;display:flex;align-items:center;flex-wrap:wrap;gap:7px}.examples button{border-radius:25px;font-size:13px;min-height:33px}.examples span{margin-right:3px;font-size:13px;font-weight:650}
+.review{padding-top:19px;border-top:1px solid var(--line)}.summary{margin-top:7px;color:#39564f}.summary strong{color:#183d36}
+table{width:100%;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums;font-size:14px;margin-top:13px}
+td,th{border-bottom:1px solid var(--line);padding:7px 10px}th{font-size:13px;font-weight:600;color:#405851}
+td:first-child,th:first-child{text-align:left;padding-left:0}td:last-child,th:last-child{padding-right:0}
+td button{border:none;background:transparent;text-decoration:underline;text-underline-offset:3px;min-height:30px;padding:0;color:var(--teal)}
+tr.chosen{background:#e2eee7}tbody tr:first-child{font-weight:700}td.low{color:var(--rust);font-weight:650}td.good{color:#0e6858;font-weight:650}
+.slim{display:none}details{border-top:1px solid var(--line);margin-top:18px;padding:14px 0}summary{font-weight:650;cursor:pointer}
+details p{margin-top:9px;max-width:91ch}footer{font-size:12px;color:#53665f;overflow-wrap:anywhere;margin-top:10px}.under{font-size:13px;margin-top:10px;color:#53665f}
+@media(max-width:850px){.plates{grid-template-columns:1fr 1fr}.between{align-items:flex-start}.ribbon{margin-bottom:14px}main{padding:20px}.cap{padding:9px}.tabs button{padding:8px 10px}.leg{padding:8px 10px}h1{font-size:38px}.wide{display:none}.slim{display:inline}}
+@media(max-width:600px){main{padding:15px 12px 25px}.plates{gap:8px}.leg{font-size:12px;padding:7px}.stat strong{font-size:13px}.cap{font-size:13px;gap:5px;padding:8px}.ribbon{font-size:10px}.ribbon svg{margin-right:4px;width:22px}.subtitle{font-size:14px;margin:7px 0 12px}.controls{padding:8px}.tabs button{padding:8px 10px}.controls,.cases,.btns{width:100%}.cases select{flex:1}.btns{justify-content:space-between;gap:5px}.btns label{font-size:12px}.note{font-size:14px}td,th{padding:5px 3px;font-size:12px}td button{font-size:12px}h2{font-size:27px}h1{font-size:34px}.stat{gap:1px}.examples button{padding:7px 9px}.examples span{width:100%}.examples{margin-bottom:15px}#meta{font-size:12px}}
+@media(max-width:400px){.ribbon{letter-spacing:.055em}.ribbon span:last-child{display:none}td,th,td button{font-size:11px;padding:5px 1px}.cap small{display:none}.stat{font-size:11px}.stat strong{font-size:12px}.tabs button{padding:8px}.btns label{font-size:11px}.btns{flex-wrap:wrap}.desktop{display:none}.leg{min-height:58px}.ribbon{padding-bottom:9px}.controls{gap:6px}}
+a{color:#0f6458;text-underline-offset:.18em}.sister,.read{display:flex;align-items:center;justify-content:space-between;gap:5px 12px;flex-wrap:wrap}.sister{background:#e4ebe4;border-radius:9px;padding:13px 15px;margin:2px 0 17px}.read{font-size:13px;color:#465b55;margin-top:9px;min-height:23px;font-variant-numeric:tabular-nums}.read button{padding:2px 8px;min-height:23px;font-size:12px}
+canvas{cursor:crosshair}canvas:focus-visible{outline:3px solid #fcbe61;outline-offset:-3px}.view .mark{position:absolute;width:3.030303%;aspect-ratio:1;pointer-events:none;outline:1.5px solid #58f9e3;box-shadow:0 0 0 3px #092c2ca8}
+button:disabled{opacity:.57;cursor:default}.examples button:disabled:hover{background:#fffefa}.sister{font-size:14px}
+@media(max-width:540px){.read{font-size:12px}.sister{font-size:13px}.review select{width:100%}.note{margin-top:9px}}
+</style>
+<main>
+<div class="ribbon"><span><svg viewBox="0 0 36 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 7 Q11 -2 19 5 T35 4 M1 12 Q11 3 19 10 T35 9 M1 17 Q11 8 19 15 T35 14"/></svg> Papyrus surface transfer</span><span>128 held-out sites · 2 pairs</span></div>
+<div class="between"><h1>Where does the surface land?</h1><div class="tabs" id="samples"><button>PHerc0343</button><button>PHerc0343P</button></div></div>
+<p class="subtitle">Which placement best matches the old CT? Compare three transfers to December at the same site. The leading method changes by region.</p>
+<div class="controls">
+<div class="cases"><button id="prev" aria-label="Previous site">←</button><select id="site" class="site" aria-label="Held-out site"></select><button id="next" aria-label="Next site">→</button></div>
+<div class="btns"><div class="tabs" id="planes"><button>XY</button><button>XZ</button><button>YZ</button></div><label><input id="box" type="checkbox" checked>Patch</label><label><input id="raw" type="checkbox">Raw range</label></div>
+</div>
+<div id="meta"></div>
+<div class="plates outline" id="plates"></div>
+<div class="read"><span id="probe" aria-live="polite">Select a pixel to compare the four CT values.</span><button id="clear" hidden>Clear marker</button></div>
+<p class="note" role="status" id="note"></p>
+<p class="sub" id="caption"></p>
+<div class="examples"><span>Jump to an example</span><button id="gain">Largest affine gain</button><button id="loss">Largest affine loss</button><button id="missing">Missing source</button><button id="reset">All 64 sites</button></div>
+<section class="review"><div class="between"><h2>What changes by region?</h2><select id="metric" aria-label="Regional measurement"><option value="error">Distance in voxels · lower is better</option><option value="corr">CT correlation · higher is better</option></select></div>
+<p class="summary" id="summary"></p>
+<table><thead><tr><th scope="col">Region</th><th scope="col">Sites</th><th scope="col"><span class="wide">Unchanged</span><span class="slim">Same XYZ</span></th><th scope="col">Z shift</th><th scope="col">Affine</th><th scope="col">Z vs affine</th></tr></thead><tbody id="regions"></tbody></table>
+<p class="under">Select a region to browse its sites. Regions are 1,024³ storage blocks in Z/Y/X order. Each row gives a median. Nearby sites share physical structure.</p></section>
+<details><summary>How to read the measurements</summary>
+<p id="volumes"></p><p>Each panel spans 33 × 33 voxels, about 285 µm on a side. The images follow the original axes. The first letter is horizontal and the second vertical. The gold square marks the central section through the 17³ texture patch. All three transfers use the same destination CT. Each patch voxel is mapped from the original frame and sampled by trilinear interpolation.</p>
+<p><b>CT correlation</b> compares intensities across the 17³ patch around the rounded historical control. Higher means more similar texture. <b>Distance</b> measures the error at the center of its 64³ source block against a separate automatic match inside a 192 × 64 × 64 search. That center can be up to 14 voxels away along each axis. Both measures use the same underlying CT. Neither establishes sheet identity or legibility.</p>
+<p>The examples use the largest rise or fall in correlation from Z shift to affine, across the selected scan. The order uses unrounded measurements. The pixel probe reads rounded CT bytes before display contrast. Use arrow keys on a panel to move it. Panels share the 1st and 99th percentiles of the 12 rounded views of one site, unless you choose the full 0–255 range. The original intensity scale remains unchanged for scoring. Unlisted source blocks use zero fill and are excluded from comparisons.</p>
+<p>We fit a Z translation and a 3D affine separately for each scan, using other storage blocks. A held-out site never shares a native data object with a fitting site. Pooled results are local to the sampled surfaces. On PHerc0343 the affine has a lower overall median distance but does worse than the Z shift in the largest test region.</p>
+<p>The sister page uses two-dimensional samples on traced surfaces in fitting regions. It also shows an exploratory profile correction. Its figures answer a different question and do not extend this test.</p></details>
+<div class="sister"><b>On a wider surface</b><span>Open <a href="surfaces.html">surfaces.html →</a> from this folder to inspect nine fitting regions.</span></div>
+<footer>CT and surface data from <a href="https://scrollprize.org/data">Vesuvius Challenge contributors</a>. Registered CT sections and measurements under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. Original code and explanations under MIT. OpenAI Codex agents prepared and checked the results. No independent human validation or new reading is claimed.</footer>
+</main>
+<script id="data" type="application/json">@@VIEWS@@</script>
+<script>
+"use strict";
+const by=id=>document.getElementById(id), sets=JSON.parse(by("data").textContent), keys=Object.keys(sets), fmt=n=>n==null?"—":n.toFixed(3).replace(/^-/,"−");
+const labels=["Original scan","Same XYZ","Z shift","Affine"];
+let sample=keys[0], plane=0, region="all", selected=1, marker=null;
+function cells(){
+ by("plates").replaceChildren();
+ labels.forEach((text,k)=>{const el=document.createElement("article");el.innerHTML='<div class="cap"><small>0'+(k+1)+'</small> '+text+'</div><div class="view"><canvas tabindex="0" width="33" height="33" aria-label="'+text+' CT section"></canvas><span class="mark" hidden></span></div><div class="leg"></div>';by("plates").append(el);
+  const cv=el.querySelector('canvas');
+  cv.onclick=e=>{
+    const r=cv.getBoundingClientRect();
+    probe(Math.floor((e.clientX-r.left)/r.width*33),Math.floor((e.clientY-r.top)/r.height*33))
+  };
+  cv.onkeydown=e=>{
+    const d={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0]}[e.key];
+    if(e.key==='Escape')probe();
+    if(!d)return;
+    e.preventDefault(); const [x,y]=marker||[16,16];probe(x+d[0],y+d[1])
+  }
+ })
+}
+function probe(x,y){
+ const active=x!==undefined;
+ marker=active?[x,y].map(q=>Math.max(0,Math.min(32,q))):null;
+ by('clear').hidden=!active;
+ for(const dot of document.querySelectorAll('.mark')){
+  dot.hidden=!active;
+  if(active){dot.style.left=marker[0]*100/33+'%';dot.style.top=marker[1]*100/33+'%'}
+ }
+ if(!active){by('probe').textContent='Select a pixel to compare the four CT values.';return}
+ const row=sets[sample].rows[selected-1], bytes=atob(row.bb), i=marker[1]*33+marker[0];
+ const xyz=row.position.slice(), axes=[[0,1],[0,2],[1,2]][plane];
+ axes.forEach((axis,j)=>xyz[axis]+=marker[j]-16);
+ by('probe').textContent='Source XYZ '+xyz.join(', ')+' · CT bytes  '+labels.map((label,k)=>label+' '+(k===0&&row.state==='absent_source_object'?'0 (fill)':bytes.charCodeAt((k*3+plane)*1089+i))).join('  ·  ')
+
+}
+function press(id,pos){[...by(id).children].forEach((b,k)=>b.setAttribute("aria-pressed",String(pos===k)))}
+function roster(){return sets[sample].rows.filter(r=>region==="all"||r.shard===region)}
+function optionList(){
+ const rows=roster();if(!rows.find(r=>r.id===selected))selected=rows[0].id;
+ by("site").replaceChildren(...rows.map(r=>new Option('Site '+String(r.id).padStart(2,"0")+' · '+r.shard,r.id)));
+ by("site").value=selected;by("reset").disabled=region==="all";
+}
+by('clear').onclick=()=>probe();
+function draw(){
+ probe();
+ const d=sets[sample],r=d.rows[selected-1],m=by("metric").value,data=atob(r.bb);
+ const [lo,hi]=by("raw").checked?[0,255]:r.width;
+ press("samples",keys.indexOf(sample));press("planes",plane);
+ by("site").value=selected;by("missing").hidden=!d.rows.some(i=>i.corr[2]==null);
+ by("meta").textContent='Surface '+r.segment+' · Row '+r.rc[0]+', column '+r.rc[1]+' · Rounded XYZ '+r.position.join(', ')+' · Region '+r.shard;
+ by("plates").classList.toggle("outline",by("box").checked);
+ [...by("plates").children].forEach((el,k)=>{
+   const ctx=el.querySelector('canvas').getContext('2d'),im=ctx.createImageData(33,33),start=(k*3+plane)*1089;
+   for(let p=0;p<1089;p++){const value=Math.round(255*(data.charCodeAt(start+p)-lo)/(hi-lo));im.data[4*p]=im.data[4*p+1]=im.data[4*p+2]=value;im.data[4*p+3]=255}
+   ctx.putImageData(im,0,0);
+   el.querySelector('.leg').innerHTML=k===0?'<span class="baseline">Reference</span><br>8.64 µm / voxel':'<div class="stat">Correlation <strong>'+fmt(r.corr[k-1])+'</strong></div><div class="stat">Distance <strong>'+fmt(r.error[k-1])+'</strong></div>'
+ });
+ const missing=r.corr[2]===null;
+ const good=r.corr[2]>r.corr[1];
+ by("note").classList.toggle("alert",missing||!good);
+ by("note").textContent=missing?'The source block is absent. Its zero fill carries no texture, so this site has no score.':(good?'The affine has higher CT correlation here.':'The Z shift has higher CT correlation here.')+' Correlation changes from '+fmt(r.corr[1])+' to '+fmt(r.corr[2])+'.';
+ by("caption").textContent='One display range for all panels ('+lo+'–'+hi+'). Correlation uses the full 17³ patch. Distance is in voxels at the nearby block center.';
+ const best=metric=>m==="corr"?metric[2]>metric[1]:metric[2]<metric[1];
+ const largest=Object.entries(d.shards).sort((a,b)=>b[1].n-a[1].n)[0],values=largest[1][m];
+ by("summary").textContent='Region '+largest[0]+' contains '+largest[1].n+' of 64 sites. '+(best(values)?'The affine':'The Z shift')+' does better there ('+fmt(values[best(values)?2:1])+' versus '+fmt(values[best(values)?1:2])+').';
+ by("regions").replaceChildren();
+ for(const [key,q] of [['all',d.all],...Object.entries(d.shards).sort((a,b)=>b[1].n-a[1].n)]){
+   const tr=document.createElement("tr"),t=q[m],a=best(t),name=key==='all'?'All regions':key;
+   tr.className=key===region?'chosen':'';
+   tr.innerHTML='<td><button>'+name+'</button></td><td>'+q.count+'/'+q.n+'</td>'+t.map(v=>'<td>'+fmt(v)+'</td>').join("")+'<td class="'+(q.count?a?'good':'low':'')+'">'+(!q.count?'No data':a?'Affine':'Z shift')+'</td>';
+   tr.querySelector("button").onclick=()=>{region=key;optionList();draw();by('site').focus();by("site").scrollIntoView({block:"center"})};by("regions").append(tr)
+ }
+ by("volumes").textContent=sample+' · '+d.source+' to '+d.target+'. Site numbers follow the frozen test roster. Each reconstruction pair shares one acquisition. The scroll and fragment were scanned separately.';
+}
+function step(delta){const rows=roster();selected=rows[(rows.findIndex(r=>r.id===selected)+delta+rows.length)%rows.length].id;draw()}
+by("prev").onclick=()=>step(-1);by("next").onclick=()=>step(1);
+by("site").onchange=()=>{selected=Number(by("site").value);draw()};
+[...by("samples").children].forEach((b,k)=>b.onclick=()=>{sample=keys[k];region="all";selected=1;optionList();draw()});
+[...by("planes").children].forEach((b,k)=>b.onclick=()=>{plane=k;draw()});
+for(const id of ['raw','box','metric'])by(id).onchange=draw;
+for(const id of ['gain','loss','missing','reset'])by(id).onclick=()=>{
+ region="all";const q=sets[sample].rows;
+ if(id==="missing")selected=q.find(x=>x.corr[2]==null).id;
+ if(id==="gain"||id==="loss"){const gain=r=>r.corr[2]-r.corr[1];selected=q.filter(r=>r.corr[2]!=null).sort((a,b)=>(id==='gain'?1:-1)*(gain(b)-gain(a)))[0].id}
+ optionList();draw()
+};
+cells();optionList();draw()
+</script>
+</html>

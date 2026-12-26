@@ -1,0 +1,262 @@
+{
+  "PHerc0343": {
+    "acquisition": "20250509220833",
+    "energy_kev": 116.0,
+    "pitch_um": 8.64,
+    "license": {
+      "name": "CC BY-NC 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "old": {
+      "id": "20250521140437",
+      "path": "PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "header": {
+        "shape": [
+          17998,
+          8595,
+          8595
+        ],
+        "data_type": "uint8",
+        "chunk_grid": {
+          "name": "regular",
+          "configuration": {
+            "chunk_shape": [
+              1024,
+              1024,
+              1024
+            ]
+          }
+        },
+        "chunk_key_encoding": {
+          "name": "default",
+          "configuration": {
+            "separator": "/"
+          }
+        },
+        "fill_value": 0,
+        "codecs": [
+          {
+            "name": "sharding_indexed",
+            "configuration": {
+              "chunk_shape": [
+                64,
+                64,
+                64
+              ],
+              "codecs": [
+                {
+                  "name": "bytes"
+                },
+                {
+                  "name": "vc-delta3d",
+                  "configuration": {
+                    "predictor": "fast",
+                    "quant": 1
+                  }
+                }
+              ],
+              "index_codecs": [
+                {
+                  "name": "bytes",
+                  "configuration": {
+                    "endian": "little"
+                  }
+                },
+                {
+                  "name": "crc32c"
+                }
+              ],
+              "index_location": "end"
+            }
+          }
+        ],
+        "attributes": {},
+        "zarr_format": 3,
+        "node_type": "array",
+        "storage_transformers": []
+      },
+      "sha256": "e0192e0330409f9f52db18a26dfc488c6058f6ee2f6864807386dfdfd4db31db",
+      "final_newline": false
+    },
+    "new": {
+      "id": "20261223155043",
+      "path": "PHerc0343/volumes/20261223155043-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "header": {
+        "attributes": {},
+        "chunk_grid": {
+          "configuration": {
+            "chunk_shape": [
+              1024,
+              1024,
+              1024
+            ]
+          },
+          "name": "regular"
+        },
+        "chunk_key_encoding": {
+          "configuration": {
+            "separator": "/"
+          },
+          "name": "default"
+        },
+        "codecs": [
+          {
+            "configuration": {
+              "chunk_shape": [
+                64,
+                64,
+                64
+              ],
+              "codecs": [
+                {
+                  "configuration": {
+                    "endian": "little"
+                  },
+                  "name": "bytes"
+                },
+                {
+                  "configuration": {
+                    "predictor": "fast",
+                    "quant": 1
+                  },
+                  "name": "vc-delta3d"
+                }
+              ],
+              "index_codecs": [
+                {
+                  "configuration": {
+                    "endian": "little"
+                  },
+                  "name": "bytes"
+                },
+                {
+                  "name": "crc32c"
+                }
+              ],
+              "index_location": "end"
+            },
+            "name": "sharding_indexed"
+          }
+        ],
+        "data_type": "uint8",
+        "fill_value": 0,
+        "node_type": "array",
+        "shape": [
+          17999,
+          8595,
+          8595
+        ],
+        "zarr_format": 3
+      },
+      "sha256": "e6bb7a035a5cb6187c369c5eda5cbe2b47d6f618196e2ad06530e8f3e3d50570",
+      "final_newline": true
+    }
+  },
+  "PHerc0343P": {
+    "acquisition": "20250510090703",
+    "energy_kev": 116.0,
+    "pitch_um": 8.64,
+    "license": {
+      "name": "CC BY-NC 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "old": {
+      "id": "20250521134555",
+      "path": "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/",
+      "header": {
+        "shape": [
+          5398,
+          5057,
+          5057
+        ],
+        "chunks": [
+          128,
+          128,
+          128
+        ],
+        "fill_value": 0,
+        "order": "C",
+        "filters": null,
+        "dimension_separator": "/",
+        "compressor": null,
+        "zarr_format": 2,
+        "dtype": "|u1"
+      },
+      "sha256": "8b4ef9c53385287f9412318519362d0af381a97bcecc4d15122b8eb888bc842c",
+      "final_newline": false
+    },
+    "new": {
+      "id": "20261223151716",
+      "path": "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/",
+      "header": {
+        "attributes": {},
+        "chunk_grid": {
+          "configuration": {
+            "chunk_shape": [
+              1024,
+              1024,
+              1024
+            ]
+          },
+          "name": "regular"
+        },
+        "chunk_key_encoding": {
+          "configuration": {
+            "separator": "/"
+          },
+          "name": "default"
+        },
+        "codecs": [
+          {
+            "configuration": {
+              "chunk_shape": [
+                64,
+                64,
+                64
+              ],
+              "codecs": [
+                {
+                  "configuration": {
+                    "endian": "little"
+                  },
+                  "name": "bytes"
+                },
+                {
+                  "configuration": {
+                    "predictor": "fast",
+                    "quant": 1
+                  },
+                  "name": "vc-delta3d"
+                }
+              ],
+              "index_codecs": [
+                {
+                  "configuration": {
+                    "endian": "little"
+                  },
+                  "name": "bytes"
+                },
+                {
+                  "name": "crc32c"
+                }
+              ],
+              "index_location": "end"
+            },
+            "name": "sharding_indexed"
+          }
+        ],
+        "data_type": "uint8",
+        "fill_value": 0,
+        "node_type": "array",
+        "shape": [
+          5398,
+          5057,
+          5057
+        ],
+        "zarr_format": 3
+      },
+      "sha256": "2d0d78b4b9324d942427ea0f14f574e049399486c9edfa6d8cf8b0eaad3cac00",
+      "final_newline": true
+    }
+  }
+}

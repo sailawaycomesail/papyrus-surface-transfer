@@ -1,0 +1,20 @@
+# New blocks on two scans · validation plan
+
+Fixed locally before reading the second draw's CT. This is an internal design record. The two scans, earlier results and surfaces are known. The aim is to ask whether a smooth residual correction helps on different payloads near the same surfaces. It cannot test generalization to a new acquisition or certify a layer label.
+
+## Freeze the alternatives
+
+For each scan separately use exactly the original training matches, retaining the original affine inliers. Use unchanged XYZ, the fitted median Z offset, the fitted affine and an affine plus a three-output Gaussian kernel ridge fit to its residuals (the **profile**). Choose among affine alone and 54 residual fits using training data only. Use a common inlier subset fixed in advance of the internal comparisons. Leave out each distinct landmark Z, each 1024³ spatial block, then each 256-voxel Z band in turn. Within each type assemble all out-of-fold errors and take median, 95th percentile and mean Euclidean error. Minimize the arithmetic mean of the nine numbers. Keep both predetermined winners, even on a failed test. Do not use the first study's held-out sites or the nine larger panels to tune the parameters.
+
+## Draw
+
+1. Exclude all 128³ source blocks and logical destination 64³ payloads touched by the earlier 384 sites (including Z search margins) or nine larger paired boxes. Use 128³ exclusion even on the source with smaller native payloads. For each new draw apply the same exclusions across sites. A 1024³ storage shard, its index, neighboring tissue and the acquisition can be shared. Compare byte ledgers after download.
+2. Require a full valid 3 × 3 neighborhood on a native historical grid. Its central control must be within 12 voxels on each axis of the center of its enclosing 64³ source cube. Require the whole source cube and a same-XY three-cube destination window centered at its address to be in bounds. Refuse oversized legacy objects. Keep unlisted objects as fill and do not replace them.
+3. Call a site interior if all nine controls fall in the convex hull of that scan's retained historical landmarks and none lies on an unlisted legacy object. Call everything else edge, including mixed neighborhoods. This is a geometric proxy, distinct from the clipped grid's full-quad rule.
+4. Per scan take 64 interior followed by 48 edge sites, cycling in segment ID order and taking the first still-available site per turn. Rank within each list by SHA-256 of ASCII `profile-v1|sample|segment|row|column` with zero-based decimal indices. Keep every selected address in the report. No substitutions, signal screening, residual trimming, refitting or adjustment after inspection.
+
+## Measurements
+
+The primary endpoint is median 3D error in level-zero voxels at measurable **interior** cube centers per scan, profile versus affine, lower is better. Show the Z and unchanged controls too. Use the earlier fixed search, high-pass 40³ template over a 192 × 64 × 64 ZYX window, parabolic refinement at an interior peak with normalized correlation ≥0.60. Discard no reliable match. Record constant windows, boundary maxima and low peaks as missing. The automatic reference is itself uncertain. Report the edge stratum separately, also pooled within scan, tail errors, counts of paired wins and spatial breakdowns.
+
+Two checks use raw CT independently of peak acceptance. Sample a 17³ cube of integer voxels around the nearest (ties-to-even) historical control center, mapping all points continuously. Separately transform the 3 × 3 control grid, round to float32 as stored, triangulate at 20 samples per interval along the NW–SE diagonal and take its central 17 × 17 square. Interpolate CT trilinearly on voxel centers. Use unwindowed Pearson correlation versus source for each patch, higher is better. Reject unsupported or constant patches (range ≤32 float64 spacings at 255), report failures and compare on common support per metric. No imputation. These checks reuse local anatomy, with spatial dependence and possible interpolation bias. None of the three endpoints measures ink or readable text.

@@ -1,0 +1,42 @@
+{
+  "source": "Vesuvius Challenge and segmentation contributors, CC BY-NC 4.0. See DATA.md in the project root for full attribution and source information.",
+  "catalog": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/metadata.min.json",
+  "catalog_utc": "2026-12-26T09:05:31Z",
+  "catalog_gzip_sha256": "9c45f9c34e7c00feaad86e5820cf97785de29fac83bada440476b3a51f8f216f",
+  "method": "Experiment by OpenAI Codex agents. Times are from local records. No external timestamp authority. Reconstructed manifest hashes include original audit logs and code as digests only.",
+  "protocol_utc": "2026-12-26T09:37:45Z",
+  "pretest_utc": "2026-12-26T09:44:04.147837+00:00",
+  "pretest_sha256": "2df4f28b0e191bb6e582aca65a040c8ae35e13308d4f7fa717d36a02c7c0f57c",
+  "training_manifest_sha256": "429e8eeb7b3614e2570e1e6905a5856753991e2de834b25877584769c45764c3",
+  "other_training_entries": {
+    "before-training.sha256": "47b84afed22381031b2dc853bf2b1ede3b95dc1867ad25b13a72fdff5af37d2e",
+    "metric-train.json": "7bfc0ab0e8bf710b265af0f3e52665c76fa80c599daf35909a47cb8aaa567caf",
+    "train-access.json": "0cbd0c5f633f904c89ff8c77b1957c2f8e35c188c6849d3d25f8a7f6250d735b",
+    "train.log": "9dd095b837d61f2905949c0f1f0b7034d8ea82a33084a0eba5edd46c2e41fac8",
+    "train.sh": "67f50ced49aa0e2c1b978fc81e365bf7d8f490bf99eaaaad02f427306771eb32",
+    "training.py": "1030ba1a8885744fc382ebc0aee13188d0eb8cf8742a51198b762071da94e29e",
+    "witness/bytes.json": "873fcd832f015d68b18b5e048bba3366677447b60b9bbb196b98c066b9120455",
+    "witness/reader.log": "48f64fe5acf52d083e8f20de8ad9e2200c9a5503ff428ffad4152c79ad44568b",
+    "zarr-verified.sha256": "84afe0dc1be34897ae28098408bbe8f54186e2a0597ca92af6b55ef22544a736"
+  },
+  "other_pretest_entries": {
+    "boundary-test-first.log": "01072125d403d1d9a41b9dcaed67c08a5384f0c7a73eb21243a44fac6a68c0a0",
+    "checker/audit.json": "b5fd5e05544118a173ed99b0428ca32bc53950bec09dd8119e398b1589c87e32",
+    "checker/proof.sha256": "dac3065e9915ed73aac355be3c13d2f3548f63e6eb1bcf3654f4891cdd0bc49a",
+    "cross-train.log": "276fe63fa2ea6d62783494f79486365fd15c48ce30a3207696bd61fdd2f32c02",
+    "cross.py": "c9ddeff4bd7eaa8eea66545de67e8b889df053c0dca90b0f88ce53bcc174011b",
+    "draw.py": "e7a03648a2769b3e7f538b717cfa4f0a45907c10b62e44883dfe99f3eacb10a4",
+    "drawn.sha256": "e32b8814c5de651e6840cb2d30d9506bad19e464ac3ac721e13625c2da07e2cf",
+    "evaluate.py": "35183481153464bf89da33c1b0cc648150cfca3f35bf346c7ecfbdfca375be85",
+    "freeze.sha256": "ecf02c26143801f76c134391ea27cc321e0de63bb62cd6cbd37f1e6a73af7d21",
+    "lock.py": "46220a1e71ffbe4120495f80c3f8b2501358ff7887ccc0013cb37fea53e36dc2",
+    "metric-oracle/oracle.py": "a834a07ab1d66f882e3f38d2ed26545ca1c504e7b1b7e4127afd0fe23cd92090",
+    "metric-oracle/test_oracle.py": "1cbda6b973b1a8304990d3e1536f0a1ab5adae77d6c16a56e24f36792961bea4",
+    "metric-oracle/tests.log": "3116ab79dbf6a9c728dd98322c112124ec0a9a13a850a5680591aff282e8740f",
+    "qa.sh": "ea4ee3d755d4e5aef9d138d940171a0f810e207c5fa86be4158ca8aab3a64917",
+    "score_tests.py": "8269a430d165f7c1879d3187de64429434b8dfd81d2de4ae2b59da7ff6efec55",
+    "scoring.py": "41d7fcec391fb67cbf2b9353886eb4e83616055d4e20af66edf275030c944455",
+    "test.sh": "1376d4017b7911219c9587495c7474c99ebd352a25e1d8fc53e152b611ea4b06",
+    "unit.log": "7e393dcac86956f15fb377a5c1cf90f0f2dc356989e4643800a56a8b901dc515"
+  }
+}

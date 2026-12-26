@@ -1,5 +1,11 @@
 # Release history
 
+## [2.22.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.22.0) · 26 December 2026
+
+- Added [local registrations](LOCAL_METHOD.md) for PHerc0343 and PHerc0343P with nine meshes, three placements, two masks and [native projects](LOCAL_GRIDS.md).
+- Tested a [smooth residual correction](SHIFT.md) on 224 separate blocks. The profile beat affine at 110 of 127 measurable interior centers and 81 of 90 measurable edge centers. [Inspect individual wins, losses and missing matches](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.22.0/results/shift/review.html).
+- Added [linked surface and XY views](LOCAL_VIEW.md) and [offline CT projects](LOCAL_DEMO.md). All four 7 × 7 desktop edits [returned to both reconstructions](SHIFT_RETURN.md) after checking their neighbors. The initial 9 × 9 attempts lacked an intact exterior ring.
+
 ## [2.21.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.21.0) · 26 December 2026
 
 - [Combine independent saves](JOIN.md) against a verified common parent. Check every affected cell and refuse conflicting proposals without writing a partial grid. Ten pairs retained all 1,325 changes. Keeping only each second grid would have omitted 678.
