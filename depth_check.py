@@ -79,8 +79,27 @@ def plane(path, mask=False):
         return page.asarray(maxworkers=1)
 
 
-def read_grid(folder):
-    """Read raw positions in XYZ voxels. Spacing metadata never rescales XYZ."""
+def component_ranges(ranges, width):
+    """Validate Villa's half-open ranges of disconnected control columns."""
+    need(isinstance(ranges, list), "Expected components as a list of column pairs")
+    for pair in ranges:
+        need(
+            isinstance(pair, list)
+            and len(pair) == 2
+            and all(type(c) is int for c in pair)
+            and 0 <= pair[0] < pair[1] <= width,
+            "Each component must be [start, stop] within the grid, with stop excluded",
+        )
+    ordered = sorted(ranges)
+    need(
+        all(a[1] <= b[0] for a, b in itertools.pairwise(ordered)),
+        "Overlapping component columns",
+    )
+    return [] if ordered == [[0, width]] else ordered
+
+
+def read_grid(folder, *, with_components=False):
+    """Read XYZ, optionally paired with the column ranges required by sample_grid."""
     folder = Path(folder)
     need(
         folder.is_dir() and not folder.is_symlink(),
@@ -101,6 +120,11 @@ def read_grid(folder):
         min(h, w) >= 2 and all(v.shape == (h, w) for v in planes),
         "Mismatched or too small XYZ arrays",
     )
+    ranges = component_ranges(meta.get("components", []), w)
+    need(
+        with_components or not ranges,
+        "Use read_grid(..., with_components=True), then pass components=ranges to sample_grid",
+    )
     xyz = np.stack(planes, axis=-1)
     del planes
     ok = (np.isfinite(xyz) & (xyz >= 0)).all(axis=2)
@@ -115,7 +139,7 @@ def read_grid(folder):
         ok &= (mask != 0).reshape(h, mh // h, w, mw // w).all(axis=(1, 3))
     need(not np.any(xyz[ok] > 1e8), "Unreasonable voxel coordinate")
     xyz[~ok] = np.nan
-    return xyz
+    return (xyz, ranges) if with_components else xyz
 
 
 def unit(v):
@@ -123,12 +147,16 @@ def unit(v):
     return np.divide(v, length, out=np.full_like(v, np.nan), where=length > 1e-12)
 
 
-def tangent(g, axis):
+def tangent(g, axis, cuts=None):
     p = np.swapaxes(g, axis, 0)
     before = np.full_like(p, np.nan)
     after = np.full_like(p, np.nan)
     before[1:] = p[:-1]
     after[:-1] = p[1:]
+    if cuts is not None:
+        # A cut has no right neighbor on its left side, and vice versa.
+        before[1:][cuts] = np.nan
+        after[:-1][cuts] = np.nan
     # A missing neighbor contributes the center for a one-sided difference.
     v = np.where(np.isfinite(after), after, p) - np.where(
         np.isfinite(before), before, p
@@ -136,7 +164,7 @@ def tangent(g, axis):
     return np.swapaxes(v, axis, 0)
 
 
-def interpolate(grid, step):
+def interpolate(grid, step, cuts=None):
     if step == 1:
         return grid
     # Separate the two axes. At knots, a zero-weight neighbor is irrelevant.
@@ -146,11 +174,14 @@ def interpolate(grid, step):
         res[::step] = a
         for i in range(1, step):
             res[i::step] = ((step - i) * a[:-1] + i * a[1:]) / step
+            if axis == 1 and cuts is not None:
+                # Preserve both exact knots. Only the open interval is absent.
+                res[i::step][cuts] = np.nan
         grid = res.swapaxes(0, axis)
     return grid
 
 
-def sample_grid(xyz, subdivide=1, window=None):
+def sample_grid(xyz, subdivide=1, window=None, *, components=None):
     """Return position and unit normal at each selected grid location."""
     h, w = xyz.shape[:2]
     y, x, rows, cols = (0, 0, h, w) if window is None else window
@@ -172,10 +203,24 @@ def sample_grid(xyz, subdivide=1, window=None):
     # Keep a one-control halo. Cutting out the window first changes edge normals.
     y0, x0 = max(0, y - 1), max(0, x - 1)
     g = xyz[y0 : y + rows + 1, x0 : x + cols + 1].astype(np.float64)
-    n = unit(np.cross(tangent(g, 1), tangent(g, 0)))
+    cuts = None
+    if components is not None:
+        ranges = component_ranges(components, w)
+        if ranges:
+            # Use absolute control columns, including those in the tangent halo.
+            owner = np.full(g.shape[1], -1, dtype=np.int32)
+            for label, (start, stop) in enumerate(ranges):
+                if stop > x0 and start < x0 + len(owner):
+                    owner[max(0, start - x0) : stop - x0] = label
+            g[:, owner < 0] = np.nan
+            cuts = owner[1:] != owner[:-1]
+    n = unit(np.cross(tangent(g, 1, cuts), tangent(g, 0)))
     n[~np.isfinite(g).all(-1)] = np.nan
     key = np.s_[y - y0 : y - y0 + rows, x - x0 : x - x0 + cols]
-    return interpolate(g[key], subdivide), unit(interpolate(n[key], subdivide))
+    inner = None if cuts is None else cuts[x - x0 : x - x0 + cols - 1]
+    return interpolate(g[key], subdivide, inner), unit(
+        interpolate(n[key], subdivide, inner)
+    )
 
 
 def triple(v, low):
@@ -862,7 +907,7 @@ def run(
     if zarray is not None:
         shape_zyx = plan_shape(Path(zarray))
     shape = np.array(triple(shape_zyx, 2)[::-1])
-    xyz = read_grid(surface)
+    xyz, components = read_grid(surface, with_components=True)
     grid_shape = list(xyz.shape[:2])
     if window is None:
         window = [0, 0, *grid_shape]
@@ -870,7 +915,7 @@ def run(
         len(window) == 4 and all(type(v) is int for v in window),
         "Window needs four integers",
     )
-    p, n = sample_grid(xyz, subdivide, window)
+    p, n = sample_grid(xyz, subdivide, window, components=components)
     del xyz
     h, w = p.shape[:2]
     need(
@@ -953,6 +998,8 @@ def run(
         "rendered": render,
         "status_codes": {"missing": 0, "no_normal": 1, "inside": 2, "outside": 3},
     }
+    if components:
+        report["components"] = components
     if chunks is not None:
         report["status_codes"]["unavailable"] = 4
         report["store"] = {
@@ -1148,6 +1195,8 @@ def html_report(report: dict, grid_png: bytes, preview_png: bytes | None = None)
     mode += " " + ("Positions include the outer endpoints. " if steps > 1 else "")
     if skipped:
         mode += f"{count(skipped)} {'position' if skipped == 1 else 'positions'} could not be checked."
+    if report.get("components"):
+        mode += " Component boundaries stop interpolation and normal estimation across pieces. Missing positions include gaps between pieces and unlisted columns."
     kind = "control" if steps == 1 else "grid"
     noun = "position" if n == 1 else "positions"
     if outside:

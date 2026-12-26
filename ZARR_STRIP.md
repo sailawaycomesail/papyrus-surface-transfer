@@ -1,12 +1,12 @@
 # Which CT blocks does a surface strip need?
 
-**[Try a real strip · 3.76 MB ZIP](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.32.0/results/zarr/PHerc0343P-chunks.zip)** · **[Explore all three layers offline](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.32.0/results/zarr/compare.html)** · **[Use your own Zarr array](#use-your-own-zarr-array)**
+**[Try a real strip · 3.76 MB ZIP](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.33.0/results/zarr/PHerc0343P-chunks.zip)** · **[Explore all three layers offline](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.32.0/results/zarr/compare.html)** · **[Use your own Zarr array](#use-your-own-zarr-array)**
 
 A surface can fit inside a scan and still cross a block you don't have. This tool reads the blocks needed for your chosen surface grid and marks affected samples if a block is absent. It works from local files, including a partial copy of a much larger array.
 
 ![The same surface sample with zero fill at 78.20 and both original blocks at 115.05](results/zarr/comparison.png)
 
-We deliberately withheld one of two PHerc0343P blocks. Substituting zeros before interpolation changed **6,202 of 30,603** samples. Of those, **435 still looked gray** because the interpolation included a neighbor from the other block. At row 52, column 19 of the center plane, the CT value fell from 115.05 to 78.20. Looking for black pixels alone misses this case.
+We deliberately withheld one of two PHerc0343P blocks. Substituting zeros before interpolation changed **6,202 of 30,603** samples. Of those, **435 stayed above zero** because interpolation included a neighbor from the other block. With the viewer's shared contrast limits, 272 of those values display above black. At row 52, column 19 of the center plane, the CT value fell from 115.05 to 78.20. Looking for black pixels alone misses this case.
 
 Save the HTML file above and open it in a browser. Select a layer and move the marker to compare the full strip, a mask and the zero-fill simulation. The simulation uses an altered copy. It does not indicate damage to the source scan.
 
@@ -20,11 +20,13 @@ uv run --python 3.14 depth_check.py source.tifxyz --store scan.zarr --window 81 
 
 Open **strip/report.html**. Expect two required blocks, neither absent. The grid is 101 × 101 at each of three offsets. `strip/depth.tif` holds interpolated CT in source units. `strip/valid.tif` is the matching mask. The command reads exactly 4,194,304 bytes of CT payload from keys `18/14/22` and `18/15/22`. Both are unmodified 128³ level-zero blocks. The 30,603 float32 values match the [contiguous crop workflow](DEPTH_CHECK.md) exactly.
 
-The first uv run may download Python and packages. No scan download, VC3D installation, GPU or full repository checkout is needed. The ZIP includes the script, license, credits, input hashes and all CT for this window. Other windows may need blocks the example does not contain. ZIP SHA-256 `dba0b2f6db1aa603fdac2cfdb1baa0b5b9b0dab7cbfce2bdf3e96df7c88f7a08`.
+The first uv run may download Python and packages. No scan download, VC3D installation, GPU or full repository checkout is needed. The ZIP includes the script, license, credits, input hashes and all CT for this window. Other windows may need blocks the example does not contain. ZIP SHA-256 `89fea0fc17ec6b51523df921ddbd973a14112676d1b63131e9c918415e37941f`.
 
 ## Use your own Zarr array
 
-Save [depth_check.py](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.32.0/depth_check.py) or use the copy in the example. Point `--store` at the **local array directory** that contains `.zarray` or `zarr.json`. Use a [TIFXYZ export in the same voxel frame](DEPTH_CHECK.md#use-your-own-export). Verify level zero, isotropic voxel size, orientation and ZYX storage order yourself. The script cannot establish a match between the scan and mesh. Only use trusted input files.
+The current reader respects [declared TIFXYZ component boundaries](DEPTH_CHECK.md#disconnected-pieces). If the stack is for a 9 µm ink detector, the [21-layer scoring workflow](INK_RESUME.md) checks the whole context used for each prediction.
+
+Save [depth_check.py](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.33.0/depth_check.py) or use the copy in the example. Point `--store` at the **local array directory** that contains `.zarray` or `zarr.json`. Use a [TIFXYZ export in the same voxel frame](DEPTH_CHECK.md#use-your-own-export). Verify level zero, isotropic voxel size, orientation and ZYX storage order yourself. The script cannot establish a match between the scan and mesh. Only use trusted input files.
 
 **List the blocks before copying data.** Change the surface path, array path, window and offsets to fit your case. Only the header needs to be present for this step.
 

@@ -1,5 +1,11 @@
 # Release history
 
+## [2.33.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.33.0) · 26 December 2026
+
+- [Resume ink scoring](INK_RESUME.md) after more CT arrives. The scorer preserves complete window predictions, withholds positions missing any contributing window and checks reuse against current input bytes. A five-field demonstration, comparison viewer and lightweight starter accompany the code.
+- [TIFXYZ sampling](DEPTH_CHECK.md#disconnected-pieces) now respects explicit component boundaries. A simulated split exposed 5,757 unsupported seam samples and a second error in adjacent normal estimates. All 24,846 retained samples match separate renders of each piece.
+- Clarified the [two-block example](ZARR_STRIP.md). Of 435 affected values above zero, 272 are above black with the viewer's display settings. The starter now contains the component-aware script.
+
 ## [2.32.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.32.0) · 26 December 2026
 
 - [Read only the local CT blocks that a strip needs](ZARR_STRIP.md). Plan using an array header, render a local subset and check later reads against a trusted receipt. Missing blocks stop the render unless you request explicit masks.

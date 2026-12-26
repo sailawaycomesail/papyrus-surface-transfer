@@ -1,6 +1,6 @@
 # Unwrap a strip from your own TIFXYZ
 
-**Already have a surface?** [Save the single Python file](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.32.0/depth_check.py) as `depth_check.py` and [use your own export](#use-your-own-export). No repository checkout, VC3D install or GPU is needed. The script runs locally. It never fetches CT or uploads your work.
+**Already have a surface?** [Save the single Python file](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.33.0/depth_check.py) as `depth_check.py` and [use your own export](#use-your-own-export). No repository checkout, VC3D install or GPU is needed. The script runs locally. It never fetches CT or uploads your work.
 
 **Want to see what it does first?** Look at the orange wedge at the upper right. This is a curved strip of PHerc0343P, sampled 23.4 voxels from an edited surface. Orange marks a gap in the crop. Extending the CT by three rows along Y reveals what was there.
 
@@ -14,7 +14,7 @@ Both images use the same gray range, 67–148. In the three-layer stack, all **2
 
 ## Try the real example
 
-Save the [script](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.32.0/depth_check.py) and [16 MB sample ZIP](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.29.0/results/support/PHerc0343P-rescue.zip) in the same folder. Leave the ZIP closed. With [uv](https://docs.astral.sh/uv/) installed, run this from that folder.
+Save the [script](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.33.0/depth_check.py) and [16 MB sample ZIP](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.29.0/results/support/PHerc0343P-rescue.zip) in the same folder. Leave the ZIP closed. With [uv](https://docs.astral.sh/uv/) installed, run this from that folder.
 
 ```sh
 uv run --python 3.14 depth_check.py --example-zip PHerc0343P-rescue.zip --output demo
@@ -50,6 +50,14 @@ For a closer plan before obtaining CT, pass the same origin, window, subdivision
 
 **Did it help on a real field?** [Report the step that worked or blocked you](https://github.com/sailawaycomesail/papyrus-surface-transfer/issues/new?template=field-report.md). A short description of what you tried and whether it changed the crop you used is enough. Reports are public. Omit files, names, paths and logs.
 
+## Disconnected pieces
+
+For surfaces with [Villa component ranges](https://github.com/ScrollPrize/villa/blob/54e1f07ad8097953035351f4b1db834ee1d59c99/volume-cartographer/core/include/vc/core/util/QuadSurface.hpp#L570-L572), `meta.json` can list column spans such as `"components": [[0,75],[75,126]]`. Column 75 belongs to the second piece. Each piece uses its own neighbors to estimate normals. The gap between them has no surface. Unlisted columns and interpolated positions across pieces get status 0. Malformed or overlapping ranges stop the run. This requires the source declaration. The tool cannot infer an undeclared cut from appearance.
+
+In a **simulation** we added those ranges to a copy of the otherwise continuous PHerc0343P starter. The previous reader interpolated across the artificial cut, returning 5,757 values there. Excluding those samples was only part of the repair. Separating the edge normals also changed 8,080 retained offset samples. All 24,846 retained values now agree with separate renders of each piece. In the full checkout run `python component_replay.py` with SciPy to repeat the [comparison](component_replay.py). No defect in the original surface is implied.
+
+For direct Python calls use `xyz, ranges = read_grid(folder, with_components=True)` and pass `components=ranges` to `sample_grid`. The original one-value loader refuses a nontrivial split. For 21 layers with suitable spacing and direction, [carry their validity into ink scoring](INK_RESUME.md#use-your-own-stack).
+
 ## What the grid measures
 
 The tool uses nonnegative finite float32 XYZ positions and an optional integer `mask.tif`. Zero anywhere in a control's mask block excludes it. Mask dimensions must be integer multiples of the control dimensions. We estimate the column and row tangents with adjacent points, using one side when necessary, then normalize their cross product in that order. Positive offsets follow this normal. Reversing grid order can reverse its sign. For micrometers, divide the desired distance by the isotropic voxel size in micrometers.
@@ -72,4 +80,4 @@ Use an ordinary `tifxyz` export with single-channel, top-left TIFFs. No affine, 
 
 Keep CT to 256 MiB or less, including padded raw chunks. Use at most 16,777,216 controls, 2,097,152 sampled positions and 16,777,216 depth samples per run. Use 1–128 subdivisions and 1–129 distinct offsets up to 10,000 voxels in magnitude. An output directory must be new and outside source folders.
 
-Script SHA-256 `629589df96948bee8987cc02bfd441d2f84a20060fe9d1058393144975198faa`. The pinned starter hash and data sources are in [the repair instructions](TRY.md). PHerc0343 and PHerc0343P scan and surface data from the Vesuvius Challenge and contributors, including PHerc0343P scan `20260304131111`. The maps, edited surface and resampled layers are derivatives under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). [Data credits](DATA.md) · [MIT software](LICENSE). OpenAI Codex agents developed the code, automated the examples and performed the tests.
+Script SHA-256 `7d0de81056e2993c47f6dfbce619599f5b5d620382572722f8a86daad64ee906`. The pinned starter hash and data sources are in [the repair instructions](TRY.md). PHerc0343 and PHerc0343P scan and surface data from the Vesuvius Challenge and contributors, including PHerc0343P scan `20260304131111`. The maps, edited surface and resampled layers are derivatives under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). [Data credits](DATA.md) · [MIT software](LICENSE). OpenAI Codex agents developed the code, automated the examples and performed the tests.

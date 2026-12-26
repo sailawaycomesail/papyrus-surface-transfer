@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>When one CT block is absent · Five scroll fields</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6ef;color:#183838;font:16px/1.45 system-ui,sans-serif}main{max-width:1170px;padding:clamp(12px,3vw,34px);margin:auto}h1{font:500 clamp(29px,4.9vw,54px)/1.05 Georgia,serif;letter-spacing:-.025em;margin:9px 0 12px}p{margin:6px 0 12px;max-width:79ch}.eyebrow{font:700 12px/1.45 system-ui;letter-spacing:.13em;color:#086557}.controls,.picks,.key{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.controls{justify-content:space-between;margin:22px 0 16px}select,button{border:1px solid #9ab2a9;border-radius:6px;background:#fdfdfa;color:#164c46;padding:9px 12px;font:600 14px system-ui;min-height:42px;cursor:pointer}select{background:#e3eee9;color:#113e36;-webkit-text-fill-color:#113e36;font-variant-numeric:tabular-nums;min-width:146px}button:hover{border-color:#15473e}button:focus-visible,select:focus-visible,canvas:focus-visible{outline:3px solid #ca661e;outline-offset:2px}.fields{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:8px 0 12px}figure{margin:0;min-width:0}figcaption{display:flex;align-items:baseline;justify-content:space-between;gap:3px;flex-wrap:wrap;font-weight:650;margin-bottom:6px;line-height:1.18}output{font:600 17px ui-monospace,monospace;color:#026455}canvas{width:100%;display:block;aspect-ratio:1;cursor:crosshair;touch-action:manipulation;image-rendering:pixelated;background:#e2e6df}.key{gap:9px 14px;font-size:14px}.key span:before{display:inline-block;width:.85em;height:.85em;content:"";background:var(--k);margin-right:5px;border:1px solid #2544403b;border-radius:2px}#readout{margin:16px 0 8px;padding:12px 14px;background:#e2ede5;border-left:4px solid #167462}#position{font-weight:650}#hint{margin:2px 0 0}#counts{font-size:15px}summary{cursor:pointer;font-weight:600}details{border-top:1px solid #bccdc5;margin:22px 0 10px;padding-top:12px}footer,small{color:#46615e;font-size:13px}footer{margin:16px 0}label{font-weight:650}#layer{margin-left:auto}strong{font-weight:650} @media(max-width:910px){.fields{grid-template-columns:repeat(2,minmax(0,1fr))}main{max-width:720px}}@media(max-width:520px){body{font-size:15px}.fields{gap:12px 8px}figcaption{display:grid;gap:3px;font-size:14px}output{font-size:15px}button,select{font-size:13px;padding:8px 9px}.picks,.key{gap:6px}.controls{margin:15px 0 9px}#layer{margin-left:0}.key{font-size:13px}#readout{padding:9px 10px}}
+</style>
+</head>
+<body><main>
+<div class="eyebrow">Vesuvius Challenge · CT sampling</div>
+<h1>When one CT block is absent</h1>
+<p>An ink detector’s score can change even where the CT ray is intact. Explore five real fields with one block deliberately withheld from each.</p>
+<div class="controls"><label for="sample">Field &nbsp; <select id="sample"></select></label>
+<div class="picks"><button id="peak">Largest shift</button><button id="hole">Missing ray</button><button id="safe">Ready ray</button></div>
+<button id="layer" aria-pressed="false">Show CT layer</button></div>
+<small>Select any pixel or use the arrow keys on a map. The ring follows the same location in all four views.</small>
+<div class="fields" id="fields"></div>
+<div class="key"><span style="--k:#0c7468">Ready</span><span style="--k:#cfd9d4">Waiting for context</span><span style="--k:#9a52a3">Missing CT</span><span id="gold" style="--k:#f9c149">Change ≥ 0.10</span></div>
+<div id="readout" role="status"><div id="position"></div><p id="hint"></p></div>
+<p id="counts"></p>
+<details><summary>How to read the comparison</summary>
+<p>We replaced unavailable depth samples with zero in a copy and ran the same single-view ScrollPrize 9 µm detector on that copy and on the full input. Both score images share a 0–1 range. Black can be zero or a location with no score. The number displays a dash when no score exists. The change map shows absolute score differences, with gold from 0.10 onward. The CT view shows page 10 of the complete input at 0–255.</p>
+<p>A ray is the column of CT samples at one surface pixel. The detector consumes pages 2–18 of each 21-page stack. The input map marks a ray as ready only when every contributing 128 × 128 window has all its required CT. Magenta marks missing rays. Pale gray marks intact rays waiting for neighboring data. The largest shift is measured among intact rays only. The score comparisons use float32 values. Display counts use truncation after multiplying by 255.</p>
+<p>For these five selected fields, restoring each block and recalculating two windows while reusing the other two reproduced all 129,605 reference scores exactly. This checks response stability on existing data. There are no ink labels in the comparison. Neither the score nor its change identifies ink.</p></details>
+<footer>CT and surfaces by the Vesuvius Challenge and contributors · CC BY-NC 4.0 · Derived crops, simulated omissions, model comparisons and viewer by OpenAI Codex agents. Offline file, no remote requests.</footer>
+</main>
+<script>
+"use strict";
+const raw=@@DATA@@;
+const by=id=>document.getElementById(id),size=161,panes=[],titles=["Zero fill","Full CT","Abs. change","Input status"],stateNames=["Ready","Waiting","Missing"],colors=[[12,116,104],[207,217,212],[154,82,163]];
+let row,idx,showCT=false,rgba=[];
+const pretty=n=>n.toLocaleString("en-US");
+function bytes(s){return Uint8Array.from(atob(s),c=>c.charCodeAt(0))}
+function floats(s){const view=new DataView(bytes(s).buffer);return Float32Array.from({length:size*size},(_,i)=>view.getFloat32(4*i,true))}
+raw.forEach((r,i)=>by("sample").add(new Option(r.name,String(i))));
+function selectField(i){
+ const r=raw[i];row={...r,gap:floats(r.gap),full:floats(r.full),ct:bytes(r.ct),state:bytes(r.state)};
+ idx=r.peak;
+ by("counts").textContent=r.name+" · Block "+r.key+" (Z, Y, X) affects "+pretty(r.absent)+" input rays. Of the "+pretty(r.possible)+" intact rays, "+pretty(r.changed)+" have different 8-bit scores after zero filling.";
+ refresh();
+}
+function refresh(){
+ const banks=panes.map(()=>new ImageData(size,size));
+ for(let i=0;i<size*size;i++){
+  const a=Math.trunc(Math.fround(row.gap[i]*255))||0,b=Math.trunc(Math.fround(row.full[i]*255)),c=row.ct[i],t=Math.min(1,Math.abs(row.gap[i]-row.full[i])/.10);
+  const heat=row.state[i]===2?colors[2]:[18+231*t,40+153*t,46+27*t].map(Math.trunc);
+  [[a,a,a],[b,b,b],showCT?[c,c,c]:heat,colors[row.state[i]]].forEach((rgb,k)=>banks[k].data.set([...rgb,255],4*i));
+ }
+ rgba=banks;
+ by("layer").textContent=showCT?"Show change":"Show CT layer";by("layer").setAttribute("aria-pressed",String(showCT));by("gold").hidden=showCT;
+ panes[2].heading.textContent=showCT?"CT layer 10":titles[2];panes[2].canvas.setAttribute("aria-label",panes[2].heading.textContent);
+ draw();
+}
+function draw(){
+ const x=idx%size,y=Math.floor(idx/size),a=row.gap[idx],b=row.full[idx],s=row.state[idx],fmt=v=>Number.isFinite(v)?v.toFixed(5):"—";
+ const values=[fmt(a),fmt(b),showCT?String(row.ct[idx]):fmt(Math.abs(a-b)),stateNames[s]];
+ panes.forEach(({canvas,number},k)=>{
+  number.value=values[k];
+  const ctx=canvas.getContext("2d");ctx.putImageData(rgba[k],0,0);
+  for(const [radius,stroke] of [[5.5,"#163233"],[4.5,"#ffffff"]]){
+   ctx.beginPath();ctx.arc(x+.5,y+.5,radius,0,2*Math.PI);ctx.lineWidth=1.25;ctx.strokeStyle=stroke;ctx.stroke();
+  }
+ });
+ by("position").textContent="Row "+y+" · Column "+x+" · "+stateNames[s];
+ by("hint").textContent=["All contributing windows are complete. The partial run can report this score.","All 17 samples here are present. A neighboring gap affects a contributing window, so the partial run withholds this score.","At least one of the 17 required CT samples here is absent. The partial run withholds this score."][s];
+}
+for(const label of titles){
+ const fig=document.createElement("figure"),caption=document.createElement("figcaption"),heading=document.createElement("span"),number=document.createElement("output"),canvas=document.createElement("canvas");
+ heading.textContent=label;caption.append(heading,number);canvas.width=canvas.height=size;canvas.tabIndex=0;canvas.setAttribute("aria-label",label);
+ canvas.addEventListener("click",e=>{const r=canvas.getBoundingClientRect();const px=v=>Math.min(size-1,Math.max(0,Math.floor(v*size)));idx=px((e.clientY-r.top)/r.height)*size+px((e.clientX-r.left)/r.width);draw()});
+ canvas.addEventListener("keydown",e=>{if(!["ArrowUp","ArrowDown","ArrowLeft","ArrowRight"].includes(e.key))return;e.preventDefault();const x=idx%size,y=Math.floor(idx/size),lim=v=>Math.min(size-1,Math.max(0,v));idx=lim(y+(e.key==="ArrowDown")-(e.key==="ArrowUp"))*size+lim(x+(e.key==="ArrowRight")-(e.key==="ArrowLeft"));draw()});
+ fig.append(caption,canvas);by("fields").append(fig);panes.push({canvas,number,heading});
+}
+by("sample").onchange=e=>selectField(Number(e.target.value));
+by("layer").onclick=()=>{showCT=!showCT;refresh()};
+for(const id of ["safe","hole","peak"])by(id).onclick=()=>{idx=row[id];draw()};
+selectField(0);
+</script></body></html>

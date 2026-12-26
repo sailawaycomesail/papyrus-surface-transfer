@@ -26,7 +26,7 @@ Extract the whole ZIP. Open a terminal in the folder containing this README and 
 uv run --python 3.14 depth_check.py source.tifxyz --store scan.zarr --window 81 72 6 6 --subdivide 20 --offsets -6 0 6 --output strip
 ```
 
-Open **strip/report.html**. The three 101 × 101 planes in **strip/depth.tif** should contain 30,603 supported samples. The stack follows the surface at −51.84, 0 and +51.84 µm. Each layer crosses the same boundary between two source chunks. To repeat the example without overwriting the first result, run the same command with `--output strip2` at the end in place of `--output strip`. See the [Zarr guide](https://github.com/sailawaycomesail/papyrus-surface-transfer/blob/v2.32.0/ZARR_STRIP.md) for details.
+Open **strip/report.html**. The three 101 × 101 planes in **strip/depth.tif** should contain 30,603 supported samples. The stack follows the surface at −51.84, 0 and +51.84 µm. Each layer crosses the same boundary between two source chunks. To repeat the example without overwriting the first result, run the same command with `--output strip2` at the end in place of `--output strip`. See the [Zarr guide](https://github.com/sailawaycomesail/papyrus-surface-transfer/blob/v2.33.0/ZARR_STRIP.md) for details.
 
 **This is a partial array.** Its header describes the full PHerc0343P scan. Only level-zero chunks `18/14/22` and `18/15/22` are present. Keep the hidden `.zarray` file and the original hierarchy. A generic Zarr reader may silently supply zeros for omitted chunks. Those zeros would not represent measurements. Do not change the origin to the corner of the supplied chunks.
 
