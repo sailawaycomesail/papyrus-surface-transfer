@@ -1,10 +1,36 @@
-# Reuse traced papyrus surfaces on the December CT scans
+# Reuse a surface tracing on another CT reconstruction
 
-Copying the old XYZ coordinates into a new reconstruction can put a trace on a different sheet. This project moves the controls while keeping their row and column addresses. You can inspect the actual CT, edit a small field in VC3D and carry the edit back to the parent grid.
+A point on a flattened image can land on a different sheet if you copy its coordinates into another grid. This project helps you **find the original patch, inspect its placement in CT and return a VC3D edit to both reconstructions**.
 
-[Save the 224-site viewer · 3.31 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.22.0/results/shift/review.html) · [Try VC3D offline](LOCAL_DEMO.md) · [Get the grids](LOCAL_GRIDS.md) · [Browse 94 earlier starters](STARTERS.md)
+[Save the location viewer · 3.91 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.23.0/results/atlas/locations.html) · [Browse two larger surfaces](ATLAS.md) · [Try VC3D offline](LOCAL_DEMO.md) · [Get the grids](LOCAL_GRIDS.md) · [Browse 94 earlier starters](STARTERS.md)
 
-## Follow the same piece of papyrus
+## Find a documented location on PHerc. 343
+
+Open the saved HTML file locally. Select **box 1** and tap a colored line in the lower image. The viewer marks the corresponding point on the surface above and gives its XYZ. Try **box 6** to see an interior check fail, then **box 16** to see where the clipped grid ends.
+
+![Historical CT surface with mapped locations, sampled failures and representative section centers](results/atlas/locations.png)
+
+[Erwin Nieuwlaar](https://github.com/Nieuwlaar/pherc343-first-letters/tree/e8370f1f88a211166056df62ea6fcfffe4a1063e) documented 18 locations on another version of this mesh. We found supported cells in 15 boxes. Checking the four corners and center left 1,332 distinct cells. Testing 400 positions on each of two triangulations reduced that to **1,097**. The boxes give locations only. We claim no new reading.
+
+[Look up raw coordinates](LANDMARKS.md) · [Check the geometry and failures](LANDMARK_MAP.md) · [See the address test](results/landmark/probes.md)
+
+## Compare the surface with its CT section
+
+The [scroll atlas · 36.73 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.23.0/results/atlas/scroll.html) and [fragment atlas · 37.64 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.23.0/results/atlas/fragment.html) contain 24,582 cells with 77 paired XY views. Explore the complete clipped scroll grid and the largest connected region of a separate fragment. The upper panels below show the same addresses. Each colored trace marks where a surface intersects the section beneath it.
+
+![A broad comparison on PHerc0343. Historical CT, a Z shift, affine and profile with linked XY sections](results/atlas/scroll.png)
+
+At the surface, the smooth local correction matched historical texture more closely than affine in 9,194 of 11,689 scroll cells and 9,998 of 12,850 comparable fragment cells. The fragment had 43 more cells with a constant view. These areas include familiar tissue and neighboring cells share structure. [Inspect the fragment, adverse cases and replay instructions](ATLAS.md). A separate test on reserved CT blocks follows.
+
+## How often does the correction help?
+
+We fixed the profile and [test addresses](results/shift/protocol.md) before reading 224 different CT blocks on the same acquisitions. Of 128 interior sites, 127 gave a usable automatic match. The profile was closer than affine at **110 of 127**. Median error dropped by about **66% on the scroll** and **54% on the fragment**. Surface texture correlation also improved in both interior medians. Seven of the full 224 had no reliable match.
+
+![Paired differences at all 127 measured interior sites, with the largest gain and loss and results for 96 edge sites](results/shift/preview.png)
+
+In the [offline results viewer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.22.0/results/shift/review.html), select **Largest loss** or inspect a missing result. [Read the methods and failures](SHIFT.md), [replay the original registration](LOCAL_METHOD.md) or [inspect those 128 earlier test sites](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.22.0/results/slices/compare.html). These measurements check local alignment. They cannot certify sheet identity or demonstrate better reading.
+
+## Open a small example for editing
 
 Save the [surface viewer · 2.33 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.22.0/results/slices/surfaces.html) and open it locally. Select a point on the upper row to inspect the nearest control. Compare its location with the XY section below. The turquoise line shows where each proposed surface crosses that section. The December views share one fixed slice. **Same XYZ** copies the original positions. **Z shift** moves every point by one fitted offset. **Affine** allows tilt and stretch. **Profile** adds a smooth local correction.
 
@@ -15,14 +41,6 @@ Save the [surface viewer · 2.33 MB](https://raw.githubusercontent.com/sailawayc
 **PHerc0343P, separate fragment.** At row 85, column 75 on segment `20250902170441`, the simple Z shift wins. This is the largest profile loss to Z shift among the nine larger examples. Both images show fitting regions. [Try the fragment · 9.19 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.22.0/results/region/PHerc0343P-offline.zip)
 
 ![The matching surface and XY comparison on the fragment. The Z shift scores 0.9595, ahead of the profile at 0.9472.](results/slices/fragment.png)
-
-## How often does the correction help?
-
-We fixed the profile and [test addresses](results/shift/protocol.md) before reading 224 different CT blocks on the same acquisitions. Of 128 interior sites, 127 gave a usable automatic match. The profile was closer than affine at **110 of 127**. Median error dropped by about **66% on the scroll** and **54% on the fragment**. Surface texture correlation also improved in both interior medians. Seven of the full 224 had no reliable match.
-
-![Paired differences at all 127 measured interior sites, with the largest gain and loss and results for 96 edge sites](results/shift/preview.png)
-
-In the [offline results viewer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.22.0/results/shift/review.html), select **Largest loss** or inspect a missing result. [Read the methods and failures](SHIFT.md), [replay the original registration](LOCAL_METHOD.md) or [inspect those 128 earlier test sites](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.22.0/results/slices/compare.html). These measurements check local alignment. They cannot certify sheet identity or demonstrate better reading.
 
 ## Use a grid or return a real edit
 

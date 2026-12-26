@@ -1,0 +1,687 @@
+{
+  "accepted_site_errors": {
+    "centers": {
+      "diagonal_rc": {
+        "max": 0.043642,
+        "median": 0.0013721,
+        "p95": 0.0076065
+      },
+      "distance_vox": {
+        "max": 0.9930042,
+        "median": 0.2770694,
+        "p95": 0.7675995
+      },
+      "inverse_distance_vox": {
+        "max": 2.1296975,
+        "median": 0.4257532,
+        "p95": 1.1297193
+      },
+      "inverse_near_branch": 0,
+      "n": 1332,
+      "near_branch": 0,
+      "roundtrip_rc": {
+        "max": 0.0305438,
+        "median": 0.0025406,
+        "p95": 0.0089726
+      }
+    },
+    "controls": {
+      "diagonal_rc": {
+        "max": 0.0487812,
+        "median": 0.0011203,
+        "p95": 0.0067953
+      },
+      "distance_vox": {
+        "max": 0.9308383,
+        "median": 0.0859445,
+        "p95": 0.5267991
+      },
+      "inverse_distance_vox": {
+        "max": 0.9181993,
+        "median": 0.0857623,
+        "p95": 0.5198099
+      },
+      "inverse_near_branch": 0,
+      "n": 1745,
+      "near_branch": 0,
+      "roundtrip_rc": {
+        "max": 0.0193785,
+        "median": 0.0002562,
+        "p95": 0.0040862
+      }
+    }
+  },
+  "boxes": [
+    {
+      "accepted": 291,
+      "accepted_on_largest_panel": 0,
+      "clipped_inset": 351,
+      "components": 1,
+      "controls": 355,
+      "historical_inset": 355,
+      "id": 1,
+      "largest": 291,
+      "rejected_after_clipping": 60,
+      "rejection_counts_overlapping": {
+        "diagonal": 0,
+        "distance": 14,
+        "fold": 0,
+        "forward_branch": 45,
+        "inverse_branch": 41,
+        "physical": 0,
+        "roundtrip": 17,
+        "stretch": 0
+      }
+    },
+    {
+      "accepted": 2,
+      "accepted_on_largest_panel": 0,
+      "clipped_inset": 5,
+      "components": 2,
+      "controls": 8,
+      "historical_inset": 81,
+      "id": 2,
+      "largest": 1,
+      "rejected_after_clipping": 3,
+      "rejection_counts_overlapping": {
+        "diagonal": 0,
+        "distance": 3,
+        "fold": 0,
+        "forward_branch": 0,
+        "inverse_branch": 0,
+        "physical": 0,
+        "roundtrip": 0,
+        "stretch": 0
+      }
+    },
+    {
+      "accepted": 6,
+      "accepted_on_largest_panel": 0,
+      "clipped_inset": 6,
+      "components": 1,
+      "controls": 13,
+      "historical_inset": 184,
+      "id": 3,
+      "largest": 6,
+      "rejected_after_clipping": 0,
+      "rejection_counts_overlapping": {
+        "diagonal": 0,
+        "distance": 0,
+        "fold": 0,
+        "forward_branch": 0,
+        "inverse_branch": 0,
+        "physical": 0,
+        "roundtrip": 0,
+        "stretch": 0
+      }
+    },
+    {
+      "accepted": 293,
+      "accepted_on_largest_panel": 0,
+      "clipped_inset": 304,
+      "components": 1,
+      "controls": 344,
+      "historical_inset": 453,
+      "id": 4,
+      "largest": 293,
+      "rejected_after_clipping": 11,
+      "rejection_counts_overlapping": {
+        "diagonal": 0,
+        "distance": 11,
+        "fold": 0,
+        "forward_branch": 0,
+        "inverse_branch": 0,
+        "physical": 0,
+        "roundtrip": 0,
+        "stretch": 0
+      }
+    },
+    {
+      "accepted": 121,
+      "accepted_on_largest_panel": 0,
+      "clipped_inset": 127,
+      "components": 1,
+      "controls": 154,
+      "historical_inset": 532,
+      "id": 5,
+      "largest": 121,
+      "rejected_after_clipping": 6,
+      "rejection_counts_overlapping": {
+        "diagonal": 0,
+        "distance": 6,
+        "fold": 0,
+        "forward_branch": 0,
+        "inverse_branch": 0,
+        "physical": 0,
+        "roundtrip": 0,
+        "stretch": 0
+      }
+    },
+    {
+      "accepted": 3,
+      "accepted_on_largest_panel": 0,
+      "clipped_inset": 3,
+      "components": 2,
+      "controls": 10,
+      "historical_inset": 273,
+      "id": 6,
+      "largest": 2,
+      "rejected_after_clipping": 0,
+      "rejection_counts_overlapping": {
+        "diagonal": 0,
+        "distance": 0,
+        "fold": 0,
+        "forward_branch": 0,
+        "inverse_branch": 0,
+        "physical": 0,
+        "roundtrip": 0,
+        "stretch": 0
+      }
+    },
+    {
+      "accepted": 6,
+      "accepted_on_largest_panel": 0,
+      "clipped_inset": 8,
+      "components": 2,
+      "controls": 16,
+      "historical_inset": 254,
+      "id": 7,
+      "largest": 5,
+      "rejected_after_clipping": 2,
+      "rejection_counts_overlapping": {
+        "diagonal": 0,
+        "distance": 2,
+        "fold": 0,
+        "forward_branch": 0,
+        "inverse_branch": 0,
+        "physical": 0,
+        "roundtrip": 0,
+        "stretch": 0
+      }
+    },
+    {
+      "accepted": 37,
+      "accepted_on_largest_panel": 0,
+      "clipped_inset": 67,
+      "components": 3,
+      "controls": 66,
+      "historical_inset": 227,
+      "id": 8,
+      "largest": 22,
+      "rejected_after_clipping": 30,
+      "rejection_counts_overlapping": {
+        "diagonal": 2,
+        "distance": 30,
+        "fold": 0,
+        "forward_branch": 0,
+        "inverse_branch": 0,
+        "physical": 0,
+        "roundtrip": 4,
+        "stretch": 0
+      }
+    },
+    {
+      "accepted": 3,
+      "accepted_on_largest_panel": 3,
+      "clipped_inset": 7,
+      "components": 2,
+      "controls": 10,
+      "historical_inset": 219,
+      "id": 9,
+      "largest": 2,
+      "rejected_after_clipping": 4,
+      "rejection_counts_overlapping": {
+        "diagonal": 0,
+        "distance": 4,
+        "fold": 0,
+        "forward_branch": 0,
+        "inverse_branch": 0,
+        "physical": 0,
+        "roundtrip": 0,
+        "stretch": 0
+      }
+    },
+    {
+      "accepted": 130,
+      "accepted_on_largest_panel": 130,
+      "clipped_inset": 133,
+      "components": 1,
+      "controls": 160,
+      "historical_inset": 150,
+      "id": 10,
+      "largest": 130,
+      "rejected_after_clipping": 3,
+      "rejection_counts_overlapping": {
+        "diagonal": 0,
+        "distance": 3,
+        "fold": 0,
+        "forward_branch": 0,
+        "inverse_branch": 0,
+        "physical": 0,
+        "roundtrip": 0,
+        "stretch": 0
+      }
+    },
+    {
+      "accepted": 104,
+      "accepted_on_largest_panel": 104,
+      "clipped_inset": 109,
+      "components": 1,
+      "controls": 131,
+      "historical_inset": 109,
+      "id": 11,
+      "largest": 104,
+      "rejected_after_clipping": 5,
+      "rejection_counts_overlapping": {
+        "diagonal": 0,
+        "distance": 5,
+        "fold": 0,
+        "forward_branch": 0,
+        "inverse_branch": 0,
+        "physical": 0,
+        "roundtrip": 0,
+        "stretch": 0
+      }
+    },
+    {
+      "accepted": 271,
+      "accepted_on_largest_panel": 271,
+      "clipped_inset": 344,
+      "components": 1,
+      "controls": 361,
+      "historical_inset": 344,
+      "id": 12,
+      "largest": 271,
+      "rejected_after_clipping": 73,
+      "rejection_counts_overlapping": {
+        "diagonal": 0,
+        "distance": 73,
+        "fold": 0,
+        "forward_branch": 0,
+        "inverse_branch": 1,
+        "physical": 0,
+        "roundtrip": 1,
+        "stretch": 0
+      }
+    },
+    {
+      "accepted": 66,
+      "accepted_on_largest_panel": 66,
+      "clipped_inset": 78,
+      "components": 1,
+      "controls": 101,
+      "historical_inset": 114,
+      "id": 13,
+      "largest": 66,
+      "rejected_after_clipping": 12,
+      "rejection_counts_overlapping": {
+        "diagonal": 0,
+        "distance": 12,
+        "fold": 0,
+        "forward_branch": 0,
+        "inverse_branch": 0,
+        "physical": 0,
+        "roundtrip": 0,
+        "stretch": 0
+      }
+    },
+    {
+      "accepted": 8,
+      "accepted_on_largest_panel": 0,
+      "clipped_inset": 8,
+      "components": 2,
+      "controls": 19,
+      "historical_inset": 137,
+      "id": 14,
+      "largest": 5,
+      "rejected_after_clipping": 0,
+      "rejection_counts_overlapping": {
+        "diagonal": 0,
+        "distance": 0,
+        "fold": 0,
+        "forward_branch": 0,
+        "inverse_branch": 0,
+        "physical": 0,
+        "roundtrip": 0,
+        "stretch": 0
+      }
+    },
+    {
+      "accepted": 15,
+      "accepted_on_largest_panel": 0,
+      "clipped_inset": 48,
+      "components": 6,
+      "controls": 38,
+      "historical_inset": 192,
+      "id": 15,
+      "largest": 7,
+      "rejected_after_clipping": 33,
+      "rejection_counts_overlapping": {
+        "diagonal": 3,
+        "distance": 33,
+        "fold": 0,
+        "forward_branch": 0,
+        "inverse_branch": 0,
+        "physical": 0,
+        "roundtrip": 4,
+        "stretch": 0
+      }
+    },
+    {
+      "accepted": 0,
+      "accepted_on_largest_panel": 0,
+      "clipped_inset": 0,
+      "components": 0,
+      "controls": 0,
+      "historical_inset": 167,
+      "id": 16,
+      "largest": 0,
+      "rejected_after_clipping": 0,
+      "rejection_counts_overlapping": {
+        "diagonal": 0,
+        "distance": 0,
+        "fold": 0,
+        "forward_branch": 0,
+        "inverse_branch": 0,
+        "physical": 0,
+        "roundtrip": 0,
+        "stretch": 0
+      }
+    },
+    {
+      "accepted": 0,
+      "accepted_on_largest_panel": 0,
+      "clipped_inset": 0,
+      "components": 0,
+      "controls": 0,
+      "historical_inset": 115,
+      "id": 17,
+      "largest": 0,
+      "rejected_after_clipping": 0,
+      "rejection_counts_overlapping": {
+        "diagonal": 0,
+        "distance": 0,
+        "fold": 0,
+        "forward_branch": 0,
+        "inverse_branch": 0,
+        "physical": 0,
+        "roundtrip": 0,
+        "stretch": 0
+      }
+    },
+    {
+      "accepted": 0,
+      "accepted_on_largest_panel": 0,
+      "clipped_inset": 0,
+      "components": 0,
+      "controls": 0,
+      "historical_inset": 252,
+      "id": 18,
+      "largest": 0,
+      "rejected_after_clipping": 0,
+      "rejection_counts_overlapping": {
+        "diagonal": 0,
+        "distance": 0,
+        "fold": 0,
+        "forward_branch": 0,
+        "inverse_branch": 0,
+        "physical": 0,
+        "roundtrip": 0,
+        "stretch": 0
+      }
+    }
+  ],
+  "catalog_sha256": {
+    "meta.json": "46e404e08e91f83cd80042177ea58f4932153ca7ae26c354c323cb80eda0c9f5",
+    "x.tif": "7e61be9eaf18a4c77493051130ae0a37084e589de56a27f8f18382fb891f566b",
+    "y.tif": "46724e4b18353ab5203a1fa363e1bcdb3ebe02b3a27d95393e932859a5b7e522",
+    "z.tif": "3e2c49b79a1053918ac04e0d4d11888f94085ebeccfe3b93c8c044dba2f0250d"
+  },
+  "clipped_archive_sha256": "190056e34c23ce7476448052e9522ce4c4d4f985e68ff792408f00073068baee",
+  "clipped_site_errors": {
+    "centers": {
+      "diagonal_rc": {
+        "max": 255.8609991,
+        "median": 0.0034795,
+        "p95": 0.039405
+      },
+      "distance_vox": {
+        "max": 7.2627621,
+        "median": 0.4778448,
+        "p95": 2.1585385
+      },
+      "inverse_distance_vox": {
+        "max": 8.5530197,
+        "median": 0.7447794,
+        "p95": 2.8202342
+      },
+      "inverse_near_branch": 425,
+      "n": 11689,
+      "near_branch": 340,
+      "roundtrip_rc": {
+        "max": 255.8908826,
+        "median": 0.0069025,
+        "p95": 0.0689438
+      }
+    },
+    "controls": {
+      "diagonal_rc": {
+        "max": 255.8740915,
+        "median": 0.0025305,
+        "p95": 0.0328745
+      },
+      "distance_vox": {
+        "max": 8.1570573,
+        "median": 0.1401723,
+        "p95": 1.1118021
+      },
+      "inverse_distance_vox": {
+        "max": 7.3576132,
+        "median": 0.1367668,
+        "p95": 1.0597731
+      },
+      "inverse_near_branch": 316,
+      "n": 12794,
+      "near_branch": 331,
+      "roundtrip_rc": {
+        "max": 255.4296048,
+        "median": 0.0006474,
+        "p95": 0.0188384
+      }
+    }
+  },
+  "demo": {
+    "accepted": 36,
+    "box": 5,
+    "cells": 36,
+    "errors": {
+      "centers": {
+        "diagonal_rc": {
+          "max": 0.0073435,
+          "median": 0.0018426,
+          "p95": 0.0057575
+        },
+        "distance_vox": {
+          "max": 0.8807323,
+          "median": 0.2975619,
+          "p95": 0.6695861
+        },
+        "inverse_distance_vox": {
+          "max": 1.4991899,
+          "median": 0.4938247,
+          "p95": 1.0730813
+        },
+        "inverse_near_branch": 0,
+        "n": 36,
+        "near_branch": 0,
+        "roundtrip_rc": {
+          "max": 0.0088258,
+          "median": 0.0026893,
+          "p95": 0.0077879
+        }
+      },
+      "controls": {
+        "diagonal_rc": {
+          "max": 0.0085288,
+          "median": 0.0009299,
+          "p95": 0.0065434
+        },
+        "distance_vox": {
+          "max": 0.7978633,
+          "median": 0.1133783,
+          "p95": 0.4643293
+        },
+        "inverse_distance_vox": {
+          "max": 0.7860092,
+          "median": 0.1131479,
+          "p95": 0.4632777
+        },
+        "inverse_near_branch": 0,
+        "n": 49,
+        "near_branch": 0,
+        "roundtrip_rc": {
+          "max": 0.0094855,
+          "median": 0.0003191,
+          "p95": 0.0031307
+        }
+      }
+    },
+    "origin": [
+      50,
+      146
+    ]
+  },
+  "format": "landmark-summary-1",
+  "grids": {
+    "clipped": {
+      "complete_cells": 11689,
+      "components": 20,
+      "incomplete_cells": 32927,
+      "largest": 5738,
+      "missing_controls": 32293,
+      "shape": [
+        133,
+        339
+      ],
+      "valid_controls": 12794
+    },
+    "historical": {
+      "complete_cells": 26354,
+      "components": 1,
+      "incomplete_cells": 18262,
+      "largest": 26354,
+      "missing_controls": 18197,
+      "shape": [
+        133,
+        339
+      ],
+      "valid_controls": 26890
+    },
+    "submission": {
+      "complete_cells": 27089,
+      "components": 1,
+      "incomplete_cells": 15456,
+      "largest": 27089,
+      "missing_controls": 15410,
+      "shape": [
+        128,
+        336
+      ],
+      "valid_controls": 27598
+    }
+  },
+  "inset_site_errors": {
+    "centers": {
+      "diagonal_rc": {
+        "max": 0.1294863,
+        "median": 0.0015285,
+        "p95": 0.0110459
+      },
+      "distance_vox": {
+        "max": 4.1480951,
+        "median": 0.2972221,
+        "p95": 1.2379639
+      },
+      "inverse_distance_vox": {
+        "max": 5.7424945,
+        "median": 0.4653775,
+        "p95": 1.7290207
+      },
+      "inverse_near_branch": 31,
+      "n": 1569,
+      "near_branch": 31,
+      "roundtrip_rc": {
+        "max": 255.1592648,
+        "median": 0.0028649,
+        "p95": 0.0183242
+      }
+    },
+    "controls": {
+      "diagonal_rc": {
+        "max": 0.1212291,
+        "median": 0.0012278,
+        "p95": 0.0087296
+      },
+      "distance_vox": {
+        "max": 4.0291716,
+        "median": 0.0921555,
+        "p95": 0.6501104
+      },
+      "inverse_distance_vox": {
+        "max": 3.2376195,
+        "median": 0.0911941,
+        "p95": 0.6346749
+      },
+      "inverse_near_branch": 40,
+      "n": 1911,
+      "near_branch": 44,
+      "roundtrip_rc": {
+        "max": 252.700539,
+        "median": 0.0002824,
+        "p95": 0.0063437
+      }
+    }
+  },
+  "largest_panel": {
+    "cells": 5738,
+    "controls": 6094,
+    "sha256": "c8e3674aae21d7eb41c7654aad71031cdb97ce20d8d5d444852b07e84b99c724"
+  },
+  "memberships": 1356,
+  "overlap_cells": 24,
+  "placements": [
+    "axial",
+    "affine",
+    "profile"
+  ],
+  "sample": "PHerc0343",
+  "segment": "20261007213123",
+  "submission_revision": "e8370f1f88a211166056df62ea6fcfffe4a1063e",
+  "submission_sha256": {
+    "inputs/concat_w047-w048_R5B2_z9500-11000_letter_boxes.json": "d431a5db05dccc811d2fbf5205c1c068c9121a46d7a676ef1967f4c192d3aad1",
+    "outputs/concat_w047-w048_R5B2_z9500-11000.tifxyz/meta.json": "76dce1781a09108632d15711bc75f43ad963aeddf22b1426954b160638f87e7e",
+    "outputs/concat_w047-w048_R5B2_z9500-11000.tifxyz/x.tif": "8f31c8d7bc79ef79a39677274f0f80cbcc4066b5c92b8aa47e8b938b1f9d1fc4",
+    "outputs/concat_w047-w048_R5B2_z9500-11000.tifxyz/y.tif": "7d4161972cb7e90a0d6d8203040c2e515ce6fb29c172091b21facace315545fc",
+    "outputs/concat_w047-w048_R5B2_z9500-11000.tifxyz/z.tif": "04feacf27806f6653d85bb10b53068f0c37cecea209dc739a3b8b3b5c4363c65"
+  },
+  "union": {
+    "accepted": 1332,
+    "accepted_on_largest_panel": 550,
+    "clipped_inset": 1569,
+    "components": 26,
+    "controls": 1745,
+    "historical_inset": 4129,
+    "largest": 351,
+    "rejected_after_clipping": 237,
+    "rejection_counts_overlapping": {
+      "diagonal": 5,
+      "distance": 191,
+      "fold": 0,
+      "forward_branch": 45,
+      "inverse_branch": 42,
+      "physical": 0,
+      "roundtrip": 26,
+      "stretch": 0
+    }
+  }
+}

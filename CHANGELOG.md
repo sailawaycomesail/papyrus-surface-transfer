@@ -1,5 +1,11 @@
 # Release history
 
+## [2.23.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.23.0) · 26 December 2026
+
+- [Follow 18 documented locations](LANDMARKS.md) across mesh versions with a raw-coordinate lookup and explicit refusal reasons. Of 1,332 cells passing the five-site check, 1,097 passed every sampled interior check on both diagonals. Three boxes have no clipped support.
+- [Inspect two larger areas offline](ATLAS.md) with 77 paired sections, native CT, surface samples and selectable intersections. Reproduce [the comparisons and five depths](ATLAS_RENDER.md) from pinned inputs. The descriptive areas overlap familiar tissue.
+- Credit for the PHerc. 343 reference locations and original reading belongs to [Erwin Nieuwlaar](https://github.com/Nieuwlaar/pherc343-first-letters/tree/e8370f1f88a211166056df62ea6fcfffe4a1063e). This contribution concerns placement, verification and practical use of existing tracings.
+
 ## [2.22.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.22.0) · 26 December 2026
 
 - Added [local registrations](LOCAL_METHOD.md) for PHerc0343 and PHerc0343P with nine meshes, three placements, two masks and [native projects](LOCAL_GRIDS.md).

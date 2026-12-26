@@ -1,0 +1,100 @@
+{
+  "ranges": 8253,
+  "bytes": 2360136448,
+  "samples": {
+    "PHerc0343": {
+      "cells": 11689,
+      "sections": {
+        "stations": 38,
+        "xy_pixels": 1664704,
+        "segments": 3739,
+        "max_endpoint_voxel_error": 0.001387109374263673
+      },
+      "image_values_sha256": {
+        "valid.png": "d35a25730c47eabd52dfcf0295b4691ea9051b632f5a5a17ad7368ebef1beec1",
+        "source-2.png": "86c3c560040d7d1ee8c74b89fa30f82eb6a1a82b6cac6180b53b783bdc4bef00",
+        "identity-2.png": "48a6e60d01e6d70d19acca2261df58aa917202dbd5bf435b207222dd5f49cb19",
+        "axial-2.png": "50e093590bb5e0ec9a0d764bdf21ff93697f8ab567ff6618c6522de0a78eea54",
+        "affine-2.png": "d5564705b1f7a921f96605692b8773fad40737afdf7c738660c35a7be97305ec",
+        "profile-2.png": "25544bc029d481376cf9a72b340e6a28367b78f1f3e2583186390782b6c87389"
+      },
+      "trilinear": {
+        "source": {
+          "n": 116890,
+          "max_abs": 7.629267173570042e-06,
+          "over_1e_5": 0
+        },
+        "identity": {
+          "n": 116890,
+          "max_abs": 7.629368667494418e-06,
+          "over_1e_5": 0
+        },
+        "axial": {
+          "n": 116890,
+          "max_abs": 7.6288094987830846e-06,
+          "over_1e_5": 0
+        },
+        "affine": {
+          "n": 116890,
+          "max_abs": 7.6291321420285385e-06,
+          "over_1e_5": 0
+        },
+        "profile": {
+          "n": 116890,
+          "max_abs": 7.628605487752793e-06,
+          "over_1e_5": 0
+        }
+      }
+    },
+    "PHerc0343P": {
+      "cells": 12893,
+      "sections": {
+        "stations": 24,
+        "xy_pixels": 1051392,
+        "segments": 2078,
+        "max_endpoint_voxel_error": 0.0013446777343233407
+      },
+      "image_values_sha256": {
+        "valid.png": "21437b30ecedae1aaed15ead02cebd9c49a708314531efab9adb331cca8115f7",
+        "source-2.png": "66f54e1b47112a9a6d946227927c4eaa183d16e65eec37394d555baf09f3fdad",
+        "identity-2.png": "fedcfef3094f077c939564e2cfaaf641aca8012a7a4c86d7ac5cc9734aa58f02",
+        "axial-2.png": "f3d4e85f9dc994324b9073c8bbe54ed152a5fce63b613cd034c526976d13fad2",
+        "affine-2.png": "cb2691954cf683156a98010798b5a3cfeacd8db43dc45f1263e821efcde450bd",
+        "profile-2.png": "a069ffb3b70327ce7d06d69716eb70ef8147081795e1d64c414882e512053f2a"
+      },
+      "trilinear": {
+        "source": {
+          "n": 128930,
+          "max_abs": 7.62896391393042e-06,
+          "over_1e_5": 0
+        },
+        "identity": {
+          "n": 128930,
+          "max_abs": 7.629092408478755e-06,
+          "over_1e_5": 0
+        },
+        "axial": {
+          "n": 128930,
+          "max_abs": 7.628497030509607e-06,
+          "over_1e_5": 0
+        },
+        "affine": {
+          "n": 128930,
+          "max_abs": 7.627994136782945e-06,
+          "over_1e_5": 0
+        },
+        "profile": {
+          "n": 128930,
+          "max_abs": 7.6293812867334054e-06,
+          "over_1e_5": 0
+        }
+      }
+    }
+  },
+  "sha256": {
+    "inputs.json": "8fd467327f507854fd5e31fa45f81047bafd9c6b3ab1aefc85e6ea856d9c00be",
+    "index.json": "b0096aec750d86648176962d7597dcdf43b8b5d21bee9d5c55fcae6db68758dd",
+    "scores.json": "d9071d7ac26005ea293a57f3c76737234aca986cad9b1dad9788e599ffbc9201",
+    "cells.npz": "b26d512486f384f636c72fd6ab06df8f1b10621d0c4be5ecfa6e5f9287593f28"
+  }
+}

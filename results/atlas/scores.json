@@ -1,0 +1,1682 @@
+{
+  "PHerc0343": {
+    "sample": "PHerc0343",
+    "segment": "20261007213123",
+    "origin_rc": [
+      13,
+      1
+    ],
+    "shape_rc": [
+      107,
+      336
+    ],
+    "n_cells": 11689,
+    "per_plane": 4675600,
+    "depths": [
+      -6.0,
+      -3.0,
+      0.0,
+      3.0,
+      6.0
+    ],
+    "areas_mm2": {
+      "source": 336.6920539874141,
+      "identity": 336.6920539874141,
+      "axial": 336.6920539874141,
+      "affine": 337.3204949475205,
+      "profile": 337.2073203873216
+    },
+    "scores": [
+      {
+        "depth": -6.0,
+        "raw_r": {
+          "source": 1.0,
+          "identity": 0.09036949377055808,
+          "axial": 0.8902341018387118,
+          "affine": 0.9563128675623392,
+          "profile": 0.967338749169511
+        },
+        "zeros": {
+          "source": 6,
+          "identity": 0,
+          "axial": 0,
+          "affine": 0,
+          "profile": 0
+        },
+        "constant": {
+          "source": 0,
+          "identity": 0,
+          "axial": 0,
+          "affine": 0,
+          "profile": 0
+        },
+        "comparison": {
+          "variable": {
+            "n": 11689,
+            "failed": 0,
+            "medians": {
+              "source": 1.0,
+              "identity": 0.0005029543121910007,
+              "axial": 0.8467798640778819,
+              "affine": 0.936684274496248,
+              "profile": 0.9538434303334866
+            },
+            "profile_against": {
+              "identity": {
+                "wins": 11686,
+                "ties": 0,
+                "losses": 3,
+                "median_delta": 0.9107412757355758,
+                "worst_cell": [
+                  76,
+                  239
+                ],
+                "worst_change": -0.289464214104434,
+                "best_cell": [
+                  63,
+                  121
+                ],
+                "best_change": 1.8759642472484042
+              },
+              "axial": {
+                "wins": 10390,
+                "ties": 0,
+                "losses": 1299,
+                "median_delta": 0.08009747876058004,
+                "worst_cell": [
+                  37,
+                  292
+                ],
+                "worst_change": -0.4501555817783234,
+                "best_cell": [
+                  90,
+                  194
+                ],
+                "best_change": 1.4032676190952595
+              },
+              "affine": {
+                "wins": 9193,
+                "ties": 0,
+                "losses": 2496,
+                "median_delta": 0.008769566891853375,
+                "worst_cell": [
+                  88,
+                  321
+                ],
+                "worst_change": -0.23402729933635472,
+                "best_cell": [
+                  38,
+                  121
+                ],
+                "best_change": 0.4289146186164032
+              }
+            },
+            "global_r": {
+              "source": 1.0,
+              "identity": 0.09036949377055808,
+              "axial": 0.8902341018387118,
+              "affine": 0.9563128675623392,
+              "profile": 0.967338749169511
+            }
+          },
+          "strict_nonzero": {
+            "n": 11684,
+            "failed": 5,
+            "medians": {
+              "source": 1.0,
+              "identity": 0.0002558356405710913,
+              "axial": 0.846829856443494,
+              "affine": 0.9367286770883047,
+              "profile": 0.9538552567611773
+            },
+            "profile_against": {
+              "identity": {
+                "wins": 11681,
+                "ties": 0,
+                "losses": 3,
+                "median_delta": 0.9107699223259633,
+                "worst_cell": [
+                  76,
+                  239
+                ],
+                "worst_change": -0.289464214104434,
+                "best_cell": [
+                  63,
+                  121
+                ],
+                "best_change": 1.8759642472484042
+              },
+              "axial": {
+                "wins": 10385,
+                "ties": 0,
+                "losses": 1299,
+                "median_delta": 0.08007933818723229,
+                "worst_cell": [
+                  37,
+                  292
+                ],
+                "worst_change": -0.4501555817783234,
+                "best_cell": [
+                  90,
+                  194
+                ],
+                "best_change": 1.4032676190952595
+              },
+              "affine": {
+                "wins": 9189,
+                "ties": 0,
+                "losses": 2495,
+                "median_delta": 0.008767996961302815,
+                "worst_cell": [
+                  88,
+                  321
+                ],
+                "worst_change": -0.23402729933635472,
+                "best_cell": [
+                  38,
+                  121
+                ],
+                "best_change": 0.4289146186164032
+              }
+            },
+            "global_r": {
+              "source": 0.9999999999999999,
+              "identity": 0.09037475481968077,
+              "axial": 0.8903135692162889,
+              "affine": 0.956393894387767,
+              "profile": 0.9674087012749029
+            }
+          }
+        }
+      },
+      {
+        "depth": -3.0,
+        "raw_r": {
+          "source": 1.0000000000000002,
+          "identity": 0.08901599868188709,
+          "axial": 0.8882007030577886,
+          "affine": 0.9554680365784027,
+          "profile": 0.9670629340043223
+        },
+        "zeros": {
+          "source": 3,
+          "identity": 0,
+          "axial": 0,
+          "affine": 0,
+          "profile": 0
+        },
+        "constant": {
+          "source": 0,
+          "identity": 0,
+          "axial": 0,
+          "affine": 0,
+          "profile": 0
+        },
+        "comparison": {
+          "variable": {
+            "n": 11689,
+            "failed": 0,
+            "medians": {
+              "source": 1.0,
+              "identity": 0.004722686910031099,
+              "axial": 0.8445697236091307,
+              "affine": 0.9378213332996668,
+              "profile": 0.9541713587678873
+            },
+            "profile_against": {
+              "identity": {
+                "wins": 11681,
+                "ties": 0,
+                "losses": 8,
+                "median_delta": 0.9111156486512377,
+                "worst_cell": [
+                  34,
+                  43
+                ],
+                "worst_change": -0.19455484900863618,
+                "best_cell": [
+                  100,
+                  318
+                ],
+                "best_change": 1.876392704675753
+              },
+              "axial": {
+                "wins": 10404,
+                "ties": 0,
+                "losses": 1285,
+                "median_delta": 0.08421931219189638,
+                "worst_cell": [
+                  85,
+                  112
+                ],
+                "worst_change": -0.5453908225830109,
+                "best_cell": [
+                  79,
+                  210
+                ],
+                "best_change": 1.348700605101134
+              },
+              "affine": {
+                "wins": 9199,
+                "ties": 0,
+                "losses": 2490,
+                "median_delta": 0.00887439168937565,
+                "worst_cell": [
+                  38,
+                  27
+                ],
+                "worst_change": -0.3332438144903583,
+                "best_cell": [
+                  52,
+                  60
+                ],
+                "best_change": 0.5548530171574926
+              }
+            },
+            "global_r": {
+              "source": 1.0000000000000002,
+              "identity": 0.08901599868188709,
+              "axial": 0.8882007030577886,
+              "affine": 0.9554680365784027,
+              "profile": 0.9670629340043223
+            }
+          },
+          "strict_nonzero": {
+            "n": 11687,
+            "failed": 2,
+            "medians": {
+              "source": 1.0,
+              "identity": 0.004748145937816264,
+              "axial": 0.8445697236091307,
+              "affine": 0.9378382510756986,
+              "profile": 0.9541757940709735
+            },
+            "profile_against": {
+              "identity": {
+                "wins": 11679,
+                "ties": 0,
+                "losses": 8,
+                "median_delta": 0.911076475799217,
+                "worst_cell": [
+                  34,
+                  43
+                ],
+                "worst_change": -0.19455484900863618,
+                "best_cell": [
+                  100,
+                  318
+                ],
+                "best_change": 1.876392704675753
+              },
+              "axial": {
+                "wins": 10402,
+                "ties": 0,
+                "losses": 1285,
+                "median_delta": 0.08421931219189638,
+                "worst_cell": [
+                  85,
+                  112
+                ],
+                "worst_change": -0.5453908225830109,
+                "best_cell": [
+                  79,
+                  210
+                ],
+                "best_change": 1.348700605101134
+              },
+              "affine": {
+                "wins": 9198,
+                "ties": 0,
+                "losses": 2489,
+                "median_delta": 0.00887439168937565,
+                "worst_cell": [
+                  38,
+                  27
+                ],
+                "worst_change": -0.3332438144903583,
+                "best_cell": [
+                  52,
+                  60
+                ],
+                "best_change": 0.5548530171574926
+              }
+            },
+            "global_r": {
+              "source": 0.9999999999999999,
+              "identity": 0.08905790575141107,
+              "axial": 0.8882407281759263,
+              "affine": 0.9554863860547996,
+              "profile": 0.9670830154182193
+            }
+          }
+        }
+      },
+      {
+        "depth": 0.0,
+        "raw_r": {
+          "source": 1.0,
+          "identity": 0.09507111220902288,
+          "axial": 0.8837548313172227,
+          "affine": 0.95400530491502,
+          "profile": 0.9660112315632213
+        },
+        "zeros": {
+          "source": 6,
+          "identity": 0,
+          "axial": 0,
+          "affine": 0,
+          "profile": 0
+        },
+        "constant": {
+          "source": 0,
+          "identity": 0,
+          "axial": 0,
+          "affine": 0,
+          "profile": 0
+        },
+        "comparison": {
+          "variable": {
+            "n": 11689,
+            "failed": 0,
+            "medians": {
+              "source": 1.0,
+              "identity": -0.000678816084678098,
+              "axial": 0.8471442577999636,
+              "affine": 0.9370036746747399,
+              "profile": 0.9541331614219549
+            },
+            "profile_against": {
+              "identity": {
+                "wins": 11686,
+                "ties": 0,
+                "losses": 3,
+                "median_delta": 0.9150690320953467,
+                "worst_cell": [
+                  83,
+                  112
+                ],
+                "worst_change": -0.2626071977667354,
+                "best_cell": [
+                  68,
+                  316
+                ],
+                "best_change": 1.8836045011103333
+              },
+              "axial": {
+                "wins": 10363,
+                "ties": 0,
+                "losses": 1326,
+                "median_delta": 0.083777646938068,
+                "worst_cell": [
+                  83,
+                  112
+                ],
+                "worst_change": -0.3816985660767594,
+                "best_cell": [
+                  92,
+                  237
+                ],
+                "best_change": 1.4159518238278355
+              },
+              "affine": {
+                "wins": 9194,
+                "ties": 0,
+                "losses": 2495,
+                "median_delta": 0.009194370063421498,
+                "worst_cell": [
+                  104,
+                  323
+                ],
+                "worst_change": -0.1713855522895127,
+                "best_cell": [
+                  37,
+                  115
+                ],
+                "best_change": 0.6568244112964504
+              }
+            },
+            "global_r": {
+              "source": 1.0,
+              "identity": 0.09507111220902288,
+              "axial": 0.8837548313172227,
+              "affine": 0.95400530491502,
+              "profile": 0.9660112315632213
+            }
+          },
+          "strict_nonzero": {
+            "n": 11687,
+            "failed": 2,
+            "medians": {
+              "source": 1.0,
+              "identity": -0.000678816084678098,
+              "axial": 0.8471505770452916,
+              "affine": 0.9370036746747399,
+              "profile": 0.9541331614219549
+            },
+            "profile_against": {
+              "identity": {
+                "wins": 11684,
+                "ties": 0,
+                "losses": 3,
+                "median_delta": 0.9150690320953467,
+                "worst_cell": [
+                  83,
+                  112
+                ],
+                "worst_change": -0.2626071977667354,
+                "best_cell": [
+                  68,
+                  316
+                ],
+                "best_change": 1.8836045011103333
+              },
+              "axial": {
+                "wins": 10361,
+                "ties": 0,
+                "losses": 1326,
+                "median_delta": 0.08377044517868482,
+                "worst_cell": [
+                  83,
+                  112
+                ],
+                "worst_change": -0.3816985660767594,
+                "best_cell": [
+                  92,
+                  237
+                ],
+                "best_change": 1.4159518238278355
+              },
+              "affine": {
+                "wins": 9193,
+                "ties": 0,
+                "losses": 2494,
+                "median_delta": 0.009195554265095107,
+                "worst_cell": [
+                  104,
+                  323
+                ],
+                "worst_change": -0.1713855522895127,
+                "best_cell": [
+                  37,
+                  115
+                ],
+                "best_change": 0.6568244112964504
+              }
+            },
+            "global_r": {
+              "source": 1.0,
+              "identity": 0.09511314748758304,
+              "axial": 0.8838025416778764,
+              "affine": 0.9540120976099149,
+              "profile": 0.9660230111308692
+            }
+          }
+        }
+      },
+      {
+        "depth": 3.0,
+        "raw_r": {
+          "source": 1.0,
+          "identity": 0.07825498329436771,
+          "axial": 0.8809622008414547,
+          "affine": 0.9526034948579377,
+          "profile": 0.9650688402970955
+        },
+        "zeros": {
+          "source": 2,
+          "identity": 0,
+          "axial": 0,
+          "affine": 0,
+          "profile": 0
+        },
+        "constant": {
+          "source": 0,
+          "identity": 0,
+          "axial": 0,
+          "affine": 0,
+          "profile": 0
+        },
+        "comparison": {
+          "variable": {
+            "n": 11689,
+            "failed": 0,
+            "medians": {
+              "source": 1.0,
+              "identity": -0.003330766198173981,
+              "axial": 0.8486414070402385,
+              "affine": 0.9376380465457439,
+              "profile": 0.9538643060395227
+            },
+            "profile_against": {
+              "identity": {
+                "wins": 11682,
+                "ties": 0,
+                "losses": 7,
+                "median_delta": 0.9246327670472728,
+                "worst_cell": [
+                  77,
+                  67
+                ],
+                "worst_change": -0.3088357203510924,
+                "best_cell": [
+                  54,
+                  32
+                ],
+                "best_change": 1.869374436904498
+              },
+              "axial": {
+                "wins": 10422,
+                "ties": 0,
+                "losses": 1267,
+                "median_delta": 0.08418154922761134,
+                "worst_cell": [
+                  30,
+                  34
+                ],
+                "worst_change": -0.3842464527793265,
+                "best_cell": [
+                  92,
+                  235
+                ],
+                "best_change": 1.5171021962265656
+              },
+              "affine": {
+                "wins": 9142,
+                "ties": 0,
+                "losses": 2547,
+                "median_delta": 0.008931556355112336,
+                "worst_cell": [
+                  87,
+                  324
+                ],
+                "worst_change": -0.21318246150760167,
+                "best_cell": [
+                  79,
+                  53
+                ],
+                "best_change": 0.4053908945454896
+              }
+            },
+            "global_r": {
+              "source": 1.0,
+              "identity": 0.07825498329436771,
+              "axial": 0.8809622008414547,
+              "affine": 0.9526034948579377,
+              "profile": 0.9650688402970955
+            }
+          },
+          "strict_nonzero": {
+            "n": 11688,
+            "failed": 1,
+            "medians": {
+              "source": 1.0,
+              "identity": -0.003307226908919175,
+              "axial": 0.8486397312935469,
+              "affine": 0.9376361489421425,
+              "profile": 0.9538557955488463
+            },
+            "profile_against": {
+              "identity": {
+                "wins": 11681,
+                "ties": 0,
+                "losses": 7,
+                "median_delta": 0.9246122647979143,
+                "worst_cell": [
+                  77,
+                  67
+                ],
+                "worst_change": -0.3088357203510924,
+                "best_cell": [
+                  54,
+                  32
+                ],
+                "best_change": 1.869374436904498
+              },
+              "axial": {
+                "wins": 10421,
+                "ties": 0,
+                "losses": 1267,
+                "median_delta": 0.08418170516832046,
+                "worst_cell": [
+                  30,
+                  34
+                ],
+                "worst_change": -0.3842464527793265,
+                "best_cell": [
+                  92,
+                  235
+                ],
+                "best_change": 1.5171021962265656
+              },
+              "affine": {
+                "wins": 9141,
+                "ties": 0,
+                "losses": 2547,
+                "median_delta": 0.008934813883082371,
+                "worst_cell": [
+                  87,
+                  324
+                ],
+                "worst_change": -0.21318246150760167,
+                "best_cell": [
+                  79,
+                  53
+                ],
+                "best_change": 0.4053908945454896
+              }
+            },
+            "global_r": {
+              "source": 0.9999999999999998,
+              "identity": 0.078324918766451,
+              "axial": 0.8809261783227786,
+              "affine": 0.9525913364573794,
+              "profile": 0.9650604784743514
+            }
+          }
+        }
+      },
+      {
+        "depth": 6.0,
+        "raw_r": {
+          "source": 0.9999999999999999,
+          "identity": 0.08231476036657882,
+          "axial": 0.8833967678873546,
+          "affine": 0.9532017380317588,
+          "profile": 0.9657264159954678
+        },
+        "zeros": {
+          "source": 1,
+          "identity": 0,
+          "axial": 0,
+          "affine": 0,
+          "profile": 0
+        },
+        "constant": {
+          "source": 0,
+          "identity": 0,
+          "axial": 0,
+          "affine": 0,
+          "profile": 0
+        },
+        "comparison": {
+          "variable": {
+            "n": 11689,
+            "failed": 0,
+            "medians": {
+              "source": 1.0,
+              "identity": 0.0015003549243470624,
+              "axial": 0.8479581422225885,
+              "affine": 0.9375300129636571,
+              "profile": 0.9543344548433198
+            },
+            "profile_against": {
+              "identity": {
+                "wins": 11685,
+                "ties": 0,
+                "losses": 4,
+                "median_delta": 0.9171768568069945,
+                "worst_cell": [
+                  68,
+                  84
+                ],
+                "worst_change": -0.31687956033473824,
+                "best_cell": [
+                  52,
+                  20
+                ],
+                "best_change": 1.8374123399144326
+              },
+              "axial": {
+                "wins": 10445,
+                "ties": 0,
+                "losses": 1244,
+                "median_delta": 0.0833649886230532,
+                "worst_cell": [
+                  41,
+                  175
+                ],
+                "worst_change": -0.40807409286832963,
+                "best_cell": [
+                  82,
+                  206
+                ],
+                "best_change": 1.4228333877058705
+              },
+              "affine": {
+                "wins": 9186,
+                "ties": 0,
+                "losses": 2503,
+                "median_delta": 0.008949301750332705,
+                "worst_cell": [
+                  61,
+                  274
+                ],
+                "worst_change": -0.26238177034454924,
+                "best_cell": [
+                  37,
+                  111
+                ],
+                "best_change": 0.433021935908031
+              }
+            },
+            "global_r": {
+              "source": 0.9999999999999999,
+              "identity": 0.08231476036657882,
+              "axial": 0.8833967678873546,
+              "affine": 0.9532017380317588,
+              "profile": 0.9657264159954678
+            }
+          },
+          "strict_nonzero": {
+            "n": 11688,
+            "failed": 1,
+            "medians": {
+              "source": 1.0,
+              "identity": 0.0015429526346991845,
+              "axial": 0.8479546920933324,
+              "affine": 0.9375265445572345,
+              "profile": 0.9543457516355653
+            },
+            "profile_against": {
+              "identity": {
+                "wins": 11684,
+                "ties": 0,
+                "losses": 4,
+                "median_delta": 0.9171683645841733,
+                "worst_cell": [
+                  68,
+                  84
+                ],
+                "worst_change": -0.31687956033473824,
+                "best_cell": [
+                  52,
+                  20
+                ],
+                "best_change": 1.8374123399144326
+              },
+              "axial": {
+                "wins": 10444,
+                "ties": 0,
+                "losses": 1244,
+                "median_delta": 0.08336876047068137,
+                "worst_cell": [
+                  41,
+                  175
+                ],
+                "worst_change": -0.40807409286832963,
+                "best_cell": [
+                  82,
+                  206
+                ],
+                "best_change": 1.4228333877058705
+              },
+              "affine": {
+                "wins": 9186,
+                "ties": 0,
+                "losses": 2502,
+                "median_delta": 0.00895000346668473,
+                "worst_cell": [
+                  61,
+                  274
+                ],
+                "worst_change": -0.26238177034454924,
+                "best_cell": [
+                  37,
+                  111
+                ],
+                "best_change": 0.433021935908031
+              }
+            },
+            "global_r": {
+              "source": 1.0000000000000002,
+              "identity": 0.08232790295874563,
+              "axial": 0.883400262991691,
+              "affine": 0.9532008784772279,
+              "profile": 0.9657348130308037
+            }
+          }
+        }
+      }
+    ]
+  },
+  "PHerc0343P": {
+    "sample": "PHerc0343P",
+    "segment": "20250904233748",
+    "origin_rc": [
+      9,
+      4
+    ],
+    "shape_rc": [
+      158,
+      114
+    ],
+    "n_cells": 12893,
+    "per_plane": 5157200,
+    "depths": [
+      -6.0,
+      -3.0,
+      0.0,
+      3.0,
+      6.0
+    ],
+    "areas_mm2": {
+      "source": 386.0357095822721,
+      "identity": 386.0357095822721,
+      "axial": 386.03569192299767,
+      "affine": 387.16193112828654,
+      "profile": 387.15965421315997
+    },
+    "scores": [
+      {
+        "depth": -6.0,
+        "raw_r": {
+          "source": 1.0000000000000002,
+          "identity": 0.43903089919812716,
+          "axial": 0.8015542668150395,
+          "affine": 0.9542602783706552,
+          "profile": 0.9603420778219497
+        },
+        "zeros": {
+          "source": 23798,
+          "identity": 17707,
+          "axial": 14410,
+          "affine": 16106,
+          "profile": 15948
+        },
+        "constant": {
+          "source": 34,
+          "identity": 22,
+          "axial": 18,
+          "affine": 20,
+          "profile": 20
+        },
+        "comparison": {
+          "variable": {
+            "n": 12851,
+            "failed": 42,
+            "medians": {
+              "source": 1.0,
+              "identity": 0.20650494839953212,
+              "axial": 0.7443565425654501,
+              "affine": 0.9390539571512913,
+              "profile": 0.9491106991449487
+            },
+            "profile_against": {
+              "identity": {
+                "wins": 12811,
+                "ties": 0,
+                "losses": 40,
+                "median_delta": 0.7092130971083572,
+                "worst_cell": [
+                  144,
+                  71
+                ],
+                "worst_change": -0.46945790759793316,
+                "best_cell": [
+                  16,
+                  73
+                ],
+                "best_change": 1.8491602597781651
+              },
+              "axial": {
+                "wins": 12005,
+                "ties": 0,
+                "losses": 846,
+                "median_delta": 0.1831831555416069,
+                "worst_cell": [
+                  144,
+                  71
+                ],
+                "worst_change": -0.35926796753087814,
+                "best_cell": [
+                  17,
+                  66
+                ],
+                "best_change": 1.6195961740296836
+              },
+              "affine": {
+                "wins": 10023,
+                "ties": 0,
+                "losses": 2828,
+                "median_delta": 0.005688863424542556,
+                "worst_cell": [
+                  35,
+                  94
+                ],
+                "worst_change": -0.1442197144789199,
+                "best_cell": [
+                  138,
+                  64
+                ],
+                "best_change": 0.24994537164651043
+              }
+            },
+            "global_r": {
+              "source": 0.9999999999999999,
+              "identity": 0.42947281709871765,
+              "axial": 0.7997385223040195,
+              "affine": 0.9552951223123837,
+              "profile": 0.9615252212619201
+            }
+          },
+          "strict_nonzero": {
+            "n": 12784,
+            "failed": 109,
+            "medians": {
+              "source": 1.0,
+              "identity": 0.2074723101595839,
+              "axial": 0.7462010324852593,
+              "affine": 0.9393049184765216,
+              "profile": 0.9493964145626301
+            },
+            "profile_against": {
+              "identity": {
+                "wins": 12771,
+                "ties": 0,
+                "losses": 13,
+                "median_delta": 0.7108856737509542,
+                "worst_cell": [
+                  157,
+                  106
+                ],
+                "worst_change": -0.09194641263449743,
+                "best_cell": [
+                  16,
+                  73
+                ],
+                "best_change": 1.8491602597781651
+              },
+              "axial": {
+                "wins": 11964,
+                "ties": 0,
+                "losses": 820,
+                "median_delta": 0.18392854469360764,
+                "worst_cell": [
+                  103,
+                  63
+                ],
+                "worst_change": -0.22289560320173052,
+                "best_cell": [
+                  17,
+                  66
+                ],
+                "best_change": 1.6195961740296836
+              },
+              "affine": {
+                "wins": 9989,
+                "ties": 0,
+                "losses": 2795,
+                "median_delta": 0.005714796320692939,
+                "worst_cell": [
+                  35,
+                  94
+                ],
+                "worst_change": -0.1442197144789199,
+                "best_cell": [
+                  138,
+                  64
+                ],
+                "best_change": 0.24994537164651043
+              }
+            },
+            "global_r": {
+              "source": 1.0,
+              "identity": 0.4221389671869839,
+              "axial": 0.7992965309364815,
+              "affine": 0.9574080383873623,
+              "profile": 0.9637605826859521
+            }
+          }
+        }
+      },
+      {
+        "depth": -3.0,
+        "raw_r": {
+          "source": 1.0,
+          "identity": 0.4188774326476012,
+          "axial": 0.7984104307528613,
+          "affine": 0.9533076849322557,
+          "profile": 0.9602124219689592
+        },
+        "zeros": {
+          "source": 24117,
+          "identity": 16987,
+          "axial": 13622,
+          "affine": 15331,
+          "profile": 15139
+        },
+        "constant": {
+          "source": 35,
+          "identity": 21,
+          "axial": 17,
+          "affine": 20,
+          "profile": 20
+        },
+        "comparison": {
+          "variable": {
+            "n": 12850,
+            "failed": 43,
+            "medians": {
+              "source": 1.0,
+              "identity": 0.17657520408405386,
+              "axial": 0.7370479975044553,
+              "affine": 0.9389115948306602,
+              "profile": 0.9502230050352503
+            },
+            "profile_against": {
+              "identity": {
+                "wins": 12818,
+                "ties": 0,
+                "losses": 32,
+                "median_delta": 0.7450360378406459,
+                "worst_cell": [
+                  11,
+                  65
+                ],
+                "worst_change": -0.7114361996019181,
+                "best_cell": [
+                  53,
+                  11
+                ],
+                "best_change": 1.8991143330583764
+              },
+              "axial": {
+                "wins": 12111,
+                "ties": 0,
+                "losses": 739,
+                "median_delta": 0.19206106943643236,
+                "worst_cell": [
+                  11,
+                  59
+                ],
+                "worst_change": -0.24934649677768206,
+                "best_cell": [
+                  18,
+                  68
+                ],
+                "best_change": 1.614629496562299
+              },
+              "affine": {
+                "wins": 10045,
+                "ties": 0,
+                "losses": 2805,
+                "median_delta": 0.0060235670486954995,
+                "worst_cell": [
+                  87,
+                  100
+                ],
+                "worst_change": -0.11994051806948447,
+                "best_cell": [
+                  110,
+                  111
+                ],
+                "best_change": 0.29496711864308167
+              }
+            },
+            "global_r": {
+              "source": 1.0,
+              "identity": 0.40963864236970454,
+              "axial": 0.796965525681621,
+              "affine": 0.9545767416524286,
+              "profile": 0.9616436449158009
+            }
+          },
+          "strict_nonzero": {
+            "n": 12787,
+            "failed": 106,
+            "medians": {
+              "source": 1.0,
+              "identity": 0.17808262158696023,
+              "axial": 0.7388489615217951,
+              "affine": 0.9391985428674416,
+              "profile": 0.9504691708115024
+            },
+            "profile_against": {
+              "identity": {
+                "wins": 12776,
+                "ties": 0,
+                "losses": 11,
+                "median_delta": 0.7470908068174311,
+                "worst_cell": [
+                  159,
+                  108
+                ],
+                "worst_change": -0.24935495163820898,
+                "best_cell": [
+                  53,
+                  11
+                ],
+                "best_change": 1.8991143330583764
+              },
+              "axial": {
+                "wins": 12069,
+                "ties": 0,
+                "losses": 718,
+                "median_delta": 0.19319847163687298,
+                "worst_cell": [
+                  63,
+                  40
+                ],
+                "worst_change": -0.17190216846409456,
+                "best_cell": [
+                  18,
+                  68
+                ],
+                "best_change": 1.614629496562299
+              },
+              "affine": {
+                "wins": 10013,
+                "ties": 0,
+                "losses": 2774,
+                "median_delta": 0.006060927848653419,
+                "worst_cell": [
+                  87,
+                  100
+                ],
+                "worst_change": -0.11994051806948447,
+                "best_cell": [
+                  110,
+                  111
+                ],
+                "best_change": 0.29496711864308167
+              }
+            },
+            "global_r": {
+              "source": 1.0,
+              "identity": 0.40298599738346197,
+              "axial": 0.7965986125030556,
+              "affine": 0.9566060861455367,
+              "profile": 0.9638035330379712
+            }
+          }
+        }
+      },
+      {
+        "depth": 0.0,
+        "raw_r": {
+          "source": 1.0,
+          "identity": 0.3918550679553246,
+          "axial": 0.7833200577572342,
+          "affine": 0.9496737100822363,
+          "profile": 0.9573169936172071
+        },
+        "zeros": {
+          "source": 24361,
+          "identity": 16144,
+          "axial": 12726,
+          "affine": 14462,
+          "profile": 14267
+        },
+        "constant": {
+          "source": 37,
+          "identity": 20,
+          "axial": 14,
+          "affine": 16,
+          "profile": 15
+        },
+        "comparison": {
+          "variable": {
+            "n": 12850,
+            "failed": 43,
+            "medians": {
+              "source": 1.0,
+              "identity": 0.14058079348074526,
+              "axial": 0.7122916241404538,
+              "affine": 0.9356134019911564,
+              "profile": 0.9480740916064394
+            },
+            "profile_against": {
+              "identity": {
+                "wins": 12823,
+                "ties": 1,
+                "losses": 26,
+                "median_delta": 0.7792599945220289,
+                "worst_cell": [
+                  139,
+                  48
+                ],
+                "worst_change": -0.38280469010377216,
+                "best_cell": [
+                  25,
+                  81
+                ],
+                "best_change": 1.7658175326627643
+              },
+              "axial": {
+                "wins": 12137,
+                "ties": 0,
+                "losses": 713,
+                "median_delta": 0.21240140620474968,
+                "worst_cell": [
+                  10,
+                  66
+                ],
+                "worst_change": -0.2486493184261735,
+                "best_cell": [
+                  15,
+                  72
+                ],
+                "best_change": 1.5914594936374744
+              },
+              "affine": {
+                "wins": 9998,
+                "ties": 0,
+                "losses": 2852,
+                "median_delta": 0.006543896195895127,
+                "worst_cell": [
+                  72,
+                  42
+                ],
+                "worst_change": -0.10432060834699342,
+                "best_cell": [
+                  111,
+                  109
+                ],
+                "best_change": 0.3368633068292526
+              }
+            },
+            "global_r": {
+              "source": 1.0,
+              "identity": 0.38146357433069217,
+              "axial": 0.7816267498854443,
+              "affine": 0.9511733849466074,
+              "profile": 0.9590018894459357
+            }
+          },
+          "strict_nonzero": {
+            "n": 12783,
+            "failed": 110,
+            "medians": {
+              "source": 1.0,
+              "identity": 0.1410246370604524,
+              "axial": 0.7139086050850268,
+              "affine": 0.935887683016796,
+              "profile": 0.9483212386080938
+            },
+            "profile_against": {
+              "identity": {
+                "wins": 12779,
+                "ties": 0,
+                "losses": 4,
+                "median_delta": 0.781409609482345,
+                "worst_cell": [
+                  163,
+                  107
+                ],
+                "worst_change": -0.02422192281653901,
+                "best_cell": [
+                  25,
+                  81
+                ],
+                "best_change": 1.7658175326627643
+              },
+              "axial": {
+                "wins": 12089,
+                "ties": 0,
+                "losses": 694,
+                "median_delta": 0.21341875288158507,
+                "worst_cell": [
+                  72,
+                  42
+                ],
+                "worst_change": -0.2009915799533012,
+                "best_cell": [
+                  15,
+                  72
+                ],
+                "best_change": 1.5914594936374744
+              },
+              "affine": {
+                "wins": 9963,
+                "ties": 0,
+                "losses": 2820,
+                "median_delta": 0.006565860772913101,
+                "worst_cell": [
+                  72,
+                  42
+                ],
+                "worst_change": -0.10432060834699342,
+                "best_cell": [
+                  111,
+                  109
+                ],
+                "best_change": 0.3368633068292526
+              }
+            },
+            "global_r": {
+              "source": 1.0,
+              "identity": 0.3729999880776859,
+              "axial": 0.7807041291411693,
+              "affine": 0.95309277394015,
+              "profile": 0.9610726257700397
+            }
+          }
+        }
+      },
+      {
+        "depth": 3.0,
+        "raw_r": {
+          "source": 0.9999999999999999,
+          "identity": 0.3808590716288552,
+          "axial": 0.7741094478194154,
+          "affine": 0.9467690777623804,
+          "profile": 0.9547074927737061
+        },
+        "zeros": {
+          "source": 24574,
+          "identity": 15409,
+          "axial": 12347,
+          "affine": 13869,
+          "profile": 13706
+        },
+        "constant": {
+          "source": 37,
+          "identity": 19,
+          "axial": 14,
+          "affine": 16,
+          "profile": 15
+        },
+        "comparison": {
+          "variable": {
+            "n": 12850,
+            "failed": 43,
+            "medians": {
+              "source": 1.0,
+              "identity": 0.15134839486130167,
+              "axial": 0.7057245599734829,
+              "affine": 0.9311585451179569,
+              "profile": 0.9443263690812769
+            },
+            "profile_against": {
+              "identity": {
+                "wins": 12822,
+                "ties": 0,
+                "losses": 28,
+                "median_delta": 0.7680416806633117,
+                "worst_cell": [
+                  11,
+                  56
+                ],
+                "worst_change": -0.4512246785273491,
+                "best_cell": [
+                  58,
+                  46
+                ],
+                "best_change": 1.8383154879154744
+              },
+              "axial": {
+                "wins": 12109,
+                "ties": 0,
+                "losses": 741,
+                "median_delta": 0.21384666609046615,
+                "worst_cell": [
+                  11,
+                  61
+                ],
+                "worst_change": -0.25687501525297596,
+                "best_cell": [
+                  12,
+                  61
+                ],
+                "best_change": 1.4913182504376943
+              },
+              "affine": {
+                "wins": 10047,
+                "ties": 0,
+                "losses": 2803,
+                "median_delta": 0.006981457673005287,
+                "worst_cell": [
+                  68,
+                  34
+                ],
+                "worst_change": -0.1109178886574489,
+                "best_cell": [
+                  90,
+                  68
+                ],
+                "best_change": 0.3352768531160223
+              }
+            },
+            "global_r": {
+              "source": 1.0,
+              "identity": 0.3693177188406326,
+              "axial": 0.7721330610771241,
+              "affine": 0.9484753357356696,
+              "profile": 0.956626617660246
+            }
+          },
+          "strict_nonzero": {
+            "n": 12783,
+            "failed": 110,
+            "medians": {
+              "source": 1.0,
+              "identity": 0.15227392630012157,
+              "axial": 0.7074269366015616,
+              "affine": 0.9314669268523207,
+              "profile": 0.9445591987068005
+            },
+            "profile_against": {
+              "identity": {
+                "wins": 12777,
+                "ties": 0,
+                "losses": 6,
+                "median_delta": 0.769703828550535,
+                "worst_cell": [
+                  158,
+                  108
+                ],
+                "worst_change": -0.06196885959861487,
+                "best_cell": [
+                  58,
+                  46
+                ],
+                "best_change": 1.8383154879154744
+              },
+              "axial": {
+                "wins": 12064,
+                "ties": 0,
+                "losses": 719,
+                "median_delta": 0.21511682032330814,
+                "worst_cell": [
+                  89,
+                  7
+                ],
+                "worst_change": -0.21955602873893582,
+                "best_cell": [
+                  12,
+                  61
+                ],
+                "best_change": 1.4913182504376943
+              },
+              "affine": {
+                "wins": 10010,
+                "ties": 0,
+                "losses": 2773,
+                "median_delta": 0.00700863626559034,
+                "worst_cell": [
+                  68,
+                  34
+                ],
+                "worst_change": -0.1109178886574489,
+                "best_cell": [
+                  90,
+                  68
+                ],
+                "best_change": 0.3352768531160223
+              }
+            },
+            "global_r": {
+              "source": 1.0,
+              "identity": 0.3601364963089681,
+              "axial": 0.7707677197153746,
+              "affine": 0.9505928001651548,
+              "profile": 0.9589121200370722
+            }
+          }
+        }
+      },
+      {
+        "depth": 6.0,
+        "raw_r": {
+          "source": 1.0000000000000002,
+          "identity": 0.4148090629107257,
+          "axial": 0.7839215664998963,
+          "affine": 0.9471730796073382,
+          "profile": 0.9543995487428399
+        },
+        "zeros": {
+          "source": 24950,
+          "identity": 14884,
+          "axial": 11756,
+          "affine": 13290,
+          "profile": 13120
+        },
+        "constant": {
+          "source": 40,
+          "identity": 18,
+          "axial": 12,
+          "affine": 15,
+          "profile": 14
+        },
+        "comparison": {
+          "variable": {
+            "n": 12849,
+            "failed": 44,
+            "medians": {
+              "source": 1.0,
+              "identity": 0.18340122504341144,
+              "axial": 0.7185336411209728,
+              "affine": 0.9304724136260527,
+              "profile": 0.9424425785893611
+            },
+            "profile_against": {
+              "identity": {
+                "wins": 12820,
+                "ties": 0,
+                "losses": 29,
+                "median_delta": 0.7311877669939116,
+                "worst_cell": [
+                  11,
+                  57
+                ],
+                "worst_change": -0.6187359930592972,
+                "best_cell": [
+                  71,
+                  48
+                ],
+                "best_change": 1.8263627731950258
+              },
+              "axial": {
+                "wins": 12078,
+                "ties": 0,
+                "losses": 771,
+                "median_delta": 0.20302977925683907,
+                "worst_cell": [
+                  141,
+                  64
+                ],
+                "worst_change": -0.2638271599308043,
+                "best_cell": [
+                  24,
+                  88
+                ],
+                "best_change": 1.5489911949709714
+              },
+              "affine": {
+                "wins": 10079,
+                "ties": 0,
+                "losses": 2770,
+                "median_delta": 0.00663658494689412,
+                "worst_cell": [
+                  52,
+                  54
+                ],
+                "worst_change": -0.10869085485971464,
+                "best_cell": [
+                  36,
+                  90
+                ],
+                "best_change": 0.404657688553548
+              }
+            },
+            "global_r": {
+              "source": 1.0000000000000002,
+              "identity": 0.404021828548586,
+              "axial": 0.7824219551594335,
+              "affine": 0.9492969950022561,
+              "profile": 0.9567274392047452
+            }
+          },
+          "strict_nonzero": {
+            "n": 12788,
+            "failed": 105,
+            "medians": {
+              "source": 1.0,
+              "identity": 0.18409258381080124,
+              "axial": 0.7200752600735583,
+              "affine": 0.9308020525016647,
+              "profile": 0.9426593754666093
+            },
+            "profile_against": {
+              "identity": {
+                "wins": 12781,
+                "ties": 0,
+                "losses": 7,
+                "median_delta": 0.733173478961834,
+                "worst_cell": [
+                  155,
+                  110
+                ],
+                "worst_change": -0.08205219379341344,
+                "best_cell": [
+                  71,
+                  48
+                ],
+                "best_change": 1.8263627731950258
+              },
+              "axial": {
+                "wins": 12036,
+                "ties": 0,
+                "losses": 752,
+                "median_delta": 0.20429431880791182,
+                "worst_cell": [
+                  99,
+                  33
+                ],
+                "worst_change": -0.21313023709572454,
+                "best_cell": [
+                  24,
+                  88
+                ],
+                "best_change": 1.5489911949709714
+              },
+              "affine": {
+                "wins": 10041,
+                "ties": 0,
+                "losses": 2747,
+                "median_delta": 0.006663635684467872,
+                "worst_cell": [
+                  52,
+                  54
+                ],
+                "worst_change": -0.10869085485971464,
+                "best_cell": [
+                  36,
+                  90
+                ],
+                "best_change": 0.404657688553548
+              }
+            },
+            "global_r": {
+              "source": 1.0000000000000002,
+              "identity": 0.3960532898873153,
+              "axial": 0.7813669005946794,
+              "affine": 0.9514351248119912,
+              "profile": 0.9590121539067228
+            }
+          }
+        }
+      }
+    ]
+  }
+}

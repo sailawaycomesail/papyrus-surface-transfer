@@ -1,5 +1,9 @@
 # Transfer and inspect a surface
 
+## Follow an address across mesh versions
+
+Use the [small standalone viewer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.23.0/results/atlas/locations.html) to start from a documented location. The [lookup guide](LANDMARKS.md) gives command examples including refusals. [Open a larger scroll or fragment](ATLAS.md) to explore other cells and paired native sections. All three pages can be opened locally without installing this package.
+
 ## Try a local transfer
 
 1. [Save the follow-up viewer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.22.0/results/shift/review.html) and open the file in a browser. Switch between the scroll and fragment. Select **Largest loss** to see a case where affine is closer. [Follow the surface and the XY slice](LOCAL_VIEW.md) for the nine larger examples.

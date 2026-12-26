@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>Surface atlas · PHerc. 343</title>
+<style>
+:root{--ink:#132f31;--sea:#00675d;--faint:#506564;--accent:#c65c31;--line:#cdd6ce;--paper:#f8f8f3;--panel:#fffefa;--dark:#162326;--dim:#849490}
+*{box-sizing:border-box}body{background:var(--paper);color:var(--ink);font:15px/1.45 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums;margin:0}
+main{max-width:1440px;margin:auto;padding:0 32px 18px}
+p,h1,h2,h3,figure{margin:0}h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.027em;line-height:1.12}h1{font-size:clamp(28px,3.4vw,47px)}h2{font-size:27px}h3{font-size:16px}
+.top,.row,.line,figcaption,.checks,.tools,.readout,.rail,.mark,.step,.pad,.nav,.tabs,.numbers{display:flex;align-items:center;flex-wrap:wrap}
+.top,.row,.line,figcaption,.numbers{justify-content:space-between;gap:10px}
+.top{padding:17px 0 14px;border-bottom:1px solid var(--line)}.mark{gap:10px;font-weight:650;letter-spacing:-.01em}.label,.key{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:720;color:var(--sea)}
+.mark svg{width:29px;height:24px}.subtle,small,figcaption,.blurb,.dim{color:var(--faint);font-size:13px}
+.lead{margin:18px 0 16px;display:flex;align-items:flex-end;gap:18px;justify-content:space-between}.lead p{font-size:14px;margin-top:6px;color:var(--faint)}
+.nav{gap:12px;justify-content:space-between;padding:11px 0;border-top:1px solid var(--line)}
+.rail,.tabs,.checks,.tools{gap:8px}.step{gap:4px}.rail{gap:5px;justify-content:flex-start}
+button,select,input{font:inherit;color:inherit;accent-color:var(--sea)}
+button,select{border:1px solid #b7c4bd;background:var(--panel);padding:7px 11px;min-height:36px;font-weight:560;font-size:13px;border-radius:6px;cursor:pointer;max-width:100%}
+button:hover,select:hover{background:#e3ede7;border-color:#76948a}
+:focus-visible{outline:3px solid #bf5723;outline-offset:2px}
+button[aria-pressed=true],button.active{background:#006158;color:white;border-color:#006158}
+button:disabled{opacity:.47;cursor:auto}button.num{font-size:13px;min-width:34px;padding:6px 5px;position:relative}
+button.gap{border-style:dashed;color:#80563c;background:#f4ede4}button.gap[aria-pressed=true]{background:#754522;color:white}
+.sep{width:1px;background:#c3cdc5;height:20px;margin:0 4px}.rail .key{margin-right:6px}
+#site{max-width:min(490px,100%);min-width:0}.tools{gap:13px}.tools label{display:inline-flex;gap:5px;align-items:center;font-size:13px}.tools input{width:16px;height:16px;margin:0}
+#spot{padding:11px 0 10px;gap:12px}.tag{font-size:13px;color:var(--faint)}.tag strong{color:var(--ink)}#where{font-size:15px;font-weight:620}.bar{width:1px;height:14px;background:var(--line)}
+#warning{font-size:13px;background:#f7e9d6;color:#743414;border-left:3px solid #ae4d1f;padding:10px 13px;margin-bottom:12px}
+.stage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.panel{border:1px solid #cad4cd;border-radius:9px;overflow:hidden;background:var(--panel)}
+figcaption{padding:9px 12px;font-weight:540}figcaption strong{font-size:14px;font-weight:680;color:var(--ink)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:7px;vertical-align:1px}
+canvas{display:block;max-width:100%;image-rendering:pixelated}
+.surface,.cross,#map{width:100%;background:var(--dark)}
+.surface,#map{cursor:crosshair;touch-action:pan-y}
+.cross{width:100%;object-fit:contain;aspect-ratio:1.36;background:#111b1e}
+.smallcap{font-size:12px;padding:6px 12px;border-top:1px solid var(--line)}
+.xyz{font-size:12px;padding:9px 11px;overflow-wrap:anywhere;min-height:34px;color:var(--faint)}.xyz b{color:var(--ink)}
+#note{font-size:13px;color:var(--faint);margin:10px 0 4px}.note b{color:var(--ink)}
+#empty{padding:22px;min-height:170px;border:1px dashed #b99879;border-radius:6px;background:#faf1e6;margin-top:10px}
+#empty p{font-size:15px;max-width:680px;margin:8px 0 14px}
+.block{margin-top:16px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:14px}
+article,details{border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:18px}
+article p,details p{margin-top:8px;color:var(--faint);font-size:14px}
+article h2{margin-bottom:6px}#map{height:186px;border-radius:6px;margin:12px 0 7px}
+.numbers{justify-content:flex-start;gap:24px;margin-top:12px}.numbers div{min-width:75px}
+.numbers span{display:block;color:var(--faint);font-size:12px}.numbers b{font-weight:560;letter-spacing:-.025em;font-size:20px}
+.probes{display:grid;grid-template-columns:minmax(154px,1fr) minmax(0,1fr);gap:16px;align-items:start;margin:15px 0 0}
+#matrix{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:3px;width:100%;max-width:275px}
+#matrix button{padding:0;width:100%;aspect-ratio:1;min-height:0;border:none;border-radius:3px;background:#e3e4dd}#matrix button.found{background:#087c6c}#matrix button[aria-pressed=true]{outline:2px solid #bb5220;outline-offset:0}
+#report{overflow-wrap:anywhere;font-size:13px;color:var(--ink);margin-top:0}#cmd{margin-top:9px;white-space:pre-wrap;overflow-wrap:anywhere;user-select:all;color:var(--faint);font:12px/1.45 ui-monospace,monospace}
+#method{max-width:145px}#jumpForm{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#jumpForm input{width:65px;background:white;padding:6px;border-radius:4px;border:1px solid var(--line);font-size:14px}
+#status{min-height:18px;margin-top:5px;font-size:13px;color:#894326}
+details{margin:14px 0}summary{font-weight:650;cursor:pointer}footer{font-size:12px;color:var(--faint);padding:4px 0 10px}
+[hidden]{display:none!important}
+@media(min-width:1100px){.compact .nav{gap:9px}.compact .top{padding:12px 0}.compact .lead{margin:12px 0}}
+@media(max-width:1000px){main{padding:0 16px 16px}.block{grid-template-columns:1fr}.lead{flex-direction:column;align-items:flex-start;gap:8px}#site{max-width:92vw}.tools{gap:8px}.panel{border-radius:6px}.top{padding:12px 0}.probes{grid-template-columns:minmax(140px,256px) 1fr}}
+@media(max-width:740px){main{padding:0 10px 12px}.stage{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.panel.middle{display:none}.top{gap:6px}.lead{margin:12px 0}.lead p{font-size:13px}.mark{font-size:14px}.key,.label{font-size:10px}.rail{gap:4px}button.num{min-width:30px;min-height:34px}.nav{gap:7px}#units{display:none}.sep{display:none}.rail .key{width:100%}#spot{align-items:flex-start;gap:5px;flex-direction:column}.xyz{font-size:11px;padding:6px;min-height:45px}.xyz b{display:block}figcaption{font-size:11px;gap:2px;padding:7px}.smallcap{font-size:11px;padding:6px}.panel strong{font-size:12px}.tools label,button,select{font-size:12px}.tools select{padding:6px}#method{max-width:110px}.tag{font-size:12px}.dot{width:8px;height:8px;margin-right:4px}.subtle{font-size:11px}.probes{grid-template-columns:minmax(120px,240px) minmax(105px,1fr);gap:9px}article,details{padding:12px}#matrix{gap:2px}.numbers{gap:12px}.numbers b{font-size:18px}.block{margin-top:12px;gap:12px}.cross{aspect-ratio:1}.tools{gap:8px}#name{max-width:100%}.stage figcaption:first-child{min-height:53px;align-content:center;flex-direction:column;align-items:flex-start;justify-content:center}}
+@media(max-width:400px){.probes{grid-template-columns:1fr}.top .label{display:none}.tools{gap:6px}.smallcap{min-height:45px}.stage figcaption:first-child{min-height:53px}.rail{display:grid;grid-template-columns:repeat(9,1fr);width:100%}.rail .key{grid-column:1/-1}button.num{min-width:0}.rail button:nth-of-type(n+14){border-bottom:3px solid #a39978}.numbers div{min-width:68px}#site{max-width:100%}.numbers{gap:8px}}
+@media(max-width:740px){
+ .compact .nav>.step{display:none}.compact .rail{width:100%;display:grid;grid-template-columns:repeat(9,1fr)}.compact .rail .key{grid-column:1/-1}.compact .nav{gap:9px}
+ .compact .settings{width:100%}.compact .tools{gap:10px}.compact .tools>.step{gap:3px}.compact .tools>.step button{padding:6px 9px}
+ .compact .rail button{min-width:0}.compact .lead{margin-bottom:10px}
+}
+@media(max-width:500px){.compact .tools{display:grid;width:100%;grid-template-columns:1fr 1fr}.compact .tools>.step{justify-self:end;grid-row:1;grid-column:2}.compact .tools>label:nth-child(3){justify-self:end}.compact #method{max-width:94px}.compact #spot{padding:7px 0}.compact .tools{gap:6px}.compact .nav{padding-bottom:4px}}
+@media(min-width:1000px){.compact .nav{display:grid;grid-template-columns:1fr auto}.compact .tools{grid-column:1/3;justify-content:flex-end}.compact #spot{padding-top:3px}.compact .top{padding:10px 0}.compact .nav{gap:7px;padding:9px 0 7px}}
+@media(min-width:1370px){.compact .nav{display:flex}.compact .tools{gap:10px}}
+#linked{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:36px;background:#e8efea;padding:8px 12px;border-radius:6px;font-size:13px;color:#14493f}
+#linked.problem{background:#fae6d6;color:#783616}#clearPoint{padding:4px 7px;min-height:30px;flex-shrink:0}.cross{cursor:crosshair}#linkInfo{overflow-wrap:anywhere}
+</style>
+</head>
+<body><main id="main">
+<header class="top"><div class="mark"><svg viewBox="0 0 32 24" fill="none" aria-hidden="true"><path d="M1 11C5 11 7 2 14 3S24 12 31 6M1 16C6 16 7 7 14 8S24 17 31 11M1 21C6 21 7 12 14 13S24 22 31 16" stroke="#00675d" stroke-width="2.4"/></svg>Surface atlas <span class="bar"></span> <span id="name"></span></div><div class="label">Independent research · December 2026</div></header>
+<section class="lead"><div><h1 id="title">Follow a tracing across scans</h1><p id="intro"></p></div><div class="subtle" id="units">8.64 µm per voxel · Native CT · Offline</div></section>
+<nav class="nav"><div class="rail" id="boxes"><span class="key">Location</span></div><label id="siteLabel">Section <select id="site" aria-label="Select section"></select></label><div class="step"><button id="prev" aria-label="Previous location">←</button><button id="next" aria-label="Next location">→</button></div>
+<div class="tools" id="settings"><label>View <select id="method" aria-label="Comparison placement"></select></label><label><input type="checkbox" id="trace" checked>Traces</label><label><input type="checkbox" id="contrast" checked>Contrast</label><div class="step"><button id="in" aria-label="Zoom in">＋</button><button id="out" aria-label="Zoom out">−</button><button id="reset">Reset</button></div></div></nav>
+<div id="spot" class="row"><span id="where"></span><span class="tag" id="coverage"></span></div>
+<div id="warning" role="status" hidden></div>
+<section id="empty" hidden><h2>No supported section</h2><p id="why"></p><button id="back">Return to box 5</button></section>
+<section id="show">
+<div class="stage" id="stage"></div><p id="note" class="note"></p><div id="linked"><div id="linkInfo" role="status">Select a colored trace on an XY slice to find the corresponding point on the surface.</div><button id="clearPoint" hidden>Clear point</button></div>
+</section>
+<div class="block" id="analysis">
+<article id="spatial"><div class="line"><h2 id="spatialTitle">Surface coverage</h2><button id="nearest">Nearest XY section</button></div>
+<p id="mapHint"></p><canvas id="map" tabindex="0" aria-label="Surface coverage and selected cell"></canvas>
+<div id="legend" class="blurb"></div>
+<form id="jumpForm"><label>Row <input id="row" type="number" min="0" step="1" required></label><label>Column <input id="col" type="number" min="0" step="1" required></label><button>Go to cell</button></form><div role="status" id="status"></div>
+</article>
+<article id="probe"><h2>Check a raw location</h2><p id="probeIntro"></p><div class="probes"><div id="matrix" role="group" aria-label="Predefined raw addresses"></div><div><p id="report" role="status"></p><div id="cmd"></div></div></div></article>
+<article id="context"><h2>Texture across the surface</h2><p id="basis"></p><div class="numbers" id="numbers"></div><p id="sensitivity"></p><p id="limitation">A higher correlation means a closer match to historical CT texture. It cannot verify the correct sheet, a reading or the presence of ink.</p></article>
+</div>
+<details><summary>How to read the images and coordinates</summary>
+<p>Each top panel shows the same grid addresses at zero depth. One complete cell contains 20 × 20 trilinear samples on two triangles. Samples are 8-bit intensities rounded to the nearest integer. Dark blue outside the footprint means no displayed data. The small white frame marks the active cell. Select a cell on a surface or on the map. With traces enabled, a gold dot shows the fractional position of a resolved query. The arrow keys move one cell at a time.</p>
+<p>Each lower panel shows all 148 × 148 voxels in a native XY slice. The historical plane is nearest the section’s historical center in Z. All December views share the plane nearest its profile center. Each colored line marks the same intersection on the surface above and the XY section below. Some surfaces miss the plane or frame entirely. Select a colored line on an XY section for a linked yellow marker above. The nearest visible segment within five native pixels is used. If another segment is within half a pixel of the best distance and maps more than one cell away, the tool declines the selection. The coordinate is on the drawn, rounded contour. It is not a prediction of which sheet is correct. The sections stay fixed as you explore. The initial view in each full atlas has the most complete cells in a 25 × 25 window among the regular grid samples, with first listed breaking ties. Reset returns to the section center. XYZ values are absolute zero-based coordinates at the cell center. CT intensities are unchanged when contrast is off. The optional display gain multiplies all images by 1.55 and clips at 255.</p>
+<p id="boxGuide">The 18 rectangles come from Erwin Nieuwlaar’s PHerc. 343 First Letters project. They specify locations only. The two meshes have different orientations and sampling. For each rectangle the initial location is the accepted cell whose estimated raw center is closest to the center of the rectangle. It can be far off center. The initial screen tests four corners and a bilinear center. A covered location passes this initial screen. The denser follow-up tests 400 raster positions on each of two triangulations. A passing cell can still contain an error between samples.</p>
+<p id="scope"></p><p id="sources"></p>
+</details>
+<footer>CT and segmentation by the Vesuvius Challenge and contributors · Derived data under CC BY-NC 4.0 · Independent research and automated checks by OpenAI Codex agents · No independent human verification.</footer>
+</main>
+<script id="data" type="application/json">__PAYLOAD__</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id), payload=el('data'), D=JSON.parse(payload.textContent);
+payload.remove();
+const compact=D.kind==='locations',hasBoxes=D.boxes.length>0,stats=D.base,
+  names={source:'Historical',identity:'Same XYZ',axial:'Z shift',affine:'Affine',profile:'Profile'},
+  methods=Object.keys(names),methodsHere=methods.filter(k=>k in D.images),
+  colors={source:'#41d8c4',affine:'#f4bf68',profile:'#ff8967',identity:'#b8c7ff',axial:'#cfadff'},
+  oldId=hasBoxes?'20250521140437':'20250521134555',newId=hasBoxes?'20261223155043':'20261223151716',
+  count=x=>x.toLocaleString('en-US'),format=x=>Number.isFinite(x)&&x>=-1?x.toFixed(3):'—',
+  n=D.included, [r0,c0]=stats.origin_rc,[height,width]=stats.shape_rc,
+  cellTag=rc=>rc.join(', '),index=(r,c)=>r>=r0&&r<r0+height&&c>=c0&&c<c0+width?loc[(r-r0)*width+c-c0]:-1;
+function unpack(s,type=Uint8Array){
+  const raw=atob(s),u=new Uint8Array(raw.length);
+  for(let i=0;i<u.length;i++)u[i]=raw.charCodeAt(i);
+  return new type(u.buffer);
+}
+const rc=unpack(D.rc,Uint16Array), cells=Array.from({length:n},(_,i)=>[rc[2*i],rc[2*i+1]]),
+  loc=new Int32Array(width*height).fill(-1), score=unpack(D.corr,Float32Array), zero=unpack(D.zero,Uint16Array), signs=unpack(D.outcome,Int8Array),
+  pos={}, tiles={}, memberships=new Map();
+cells.forEach(([r,c],i)=>loc[(r-r0)*width+c-c0]=i);
+for(const k of methodsHere){pos[k]=unpack(D.centers[k],Float32Array);tiles[k]=unpack(D.images[k]);if(tiles[k].length!==400*n)throw Error('Bad image shape')}
+D.images=null;D.centers=null;
+for(const b of D.boxes)for(const v of b.cells){
+  const i=index(v[0],v[1]);if(i<0)throw Error('Missing cell');
+  if(!memberships.has(i))memberships.set(i,[]);
+  memberships.get(i).push([b.id,...v.slice(2)]);
+}
+let station=0,focus=-1,box=null,step=9,selectedTest=null,mapInfo,viewInfo,hit=null;
+function clearHit(text='Select a colored trace on an XY slice to find the corresponding point on the surface.',problem=false){
+  hit=null;asText('linkInfo',text);el('linked').classList.toggle('problem',problem);el('clearPoint').hidden=!problem;
+}
+function drawMarker(g,x,y,rad){
+  g.beginPath();g.arc(x,y,rad,0,Math.PI*2);g.strokeStyle='#122a31';g.lineWidth=4;g.stroke();g.fillStyle='#ffe468';g.fill();
+  g.beginPath();g.arc(x,y,rad*.38,0,Math.PI*2);g.fillStyle='#122a31';g.fill();
+}
+function hitTest(segments,x,y){
+  const options=[];
+  for(const [a,b] of segments){
+    const dx=b[2]-a[2],dy=b[3]-a[3],ss=dx*dx+dy*dy;
+    if(ss<1e-12)continue;
+    let lo=0,hi=1;
+    for(let q=2;q<4;q++){
+      const d=b[q]-a[q];
+      if(!d){if(a[q]<-.5||a[q]>=147.5)hi=-1;continue}
+      const i=(-.5-a[q])/d,j=(147.5-a[q])/d;
+      lo=Math.max(lo,Math.min(i,j));hi=Math.min(hi,Math.max(i,j));
+    }
+    if(lo>hi)continue;
+    const f=Math.max(lo,Math.min(hi,((x-a[2])*dx+(y-a[3])*dy)/ss));
+    const point=a.map((u,j)=>u+f*(b[j]-u));
+    const dist=Math.hypot(point[2]-x,point[3]-y);
+    if(dist<=5.5)options.push({point,dist});
+  }
+  options.sort((a,b)=>a.dist-b.dist);
+  if(!options.length||options[0].dist>5)return {error:'No intersection within five pixels. Try the center of a colored line.'};
+  const first=options[0],a=first.point;
+  if(options.slice(1).some(({point:p,dist:d})=>d<=first.dist+.5 && Math.hypot(p[0]-a[0],p[1]-a[1])>1))
+    return {error:'Two different surface locations are too close in this slice. Select a clearer part of the line.'};
+  return first;
+}
+function paths(){const m=el('method').value;return ['source',m==='affine'?'profile':'affine',m]}
+function pickXY(id,x,y){
+  if(station<0)return;
+  if(!el('trace').checked){clearHit('Turn on Traces before selecting a crossing.',true);render();return}
+  const key=paths()[id],t=st(),plane=id?t.new:t.old;
+  const pick=hitTest(t.lines[key],x,y);
+  if(pick.error){clearHit(pick.error,true);render();return}
+  const [u,v,a,b]=pick.point,r=v+r0,c=u+c0;
+  const candidates=[];
+  for(const i of [Math.floor(r),Math.ceil(r)-1])for(const j of [Math.floor(c),Math.ceil(c)-1]){
+    const k=index(i,j);if(k>=0)candidates.push(k)
+  }
+  if(!candidates.length){clearHit('The crossing is outside the displayed surface coverage. Use the full scroll atlas for more context.',true);render();return}
+  focus=candidates[0];selectedTest=null;clearProbe();hit={id,r,c,a,b};
+  el('clearPoint').hidden=false;el('linked').classList.remove('problem');
+  asText('linkInfo',names[key]+' intersection · grid row '+r.toFixed(3)+', column '+c.toFixed(3)+' · XYZ '+(a+plane.origin[0]).toFixed(2)+', '+(b+plane.origin[1]).toFixed(2)+', '+plane.z+' · '+pick.dist.toFixed(2)+' px from selection');
+  asText('status','');render();
+}
+function clearProbe(){
+  selectedTest=null;for(const t of el('matrix').children)t.setAttribute('aria-pressed','false');if(box){asText('report','Choose a square to inspect a raw coordinate.');asText('cmd','')}
+}
+const st=()=>D.stations[station],value=(m,i)=>score[methods.indexOf(m)*n+i],same=(a,b)=>a[0]===b[0]&&a[1]===b[1],
+  option=(label,key)=>new Option(label,String(key)), asText=(id,text)=>{el(id).textContent=text};
+function init(){
+  el('main').classList.toggle('compact',compact);
+  asText('name',hasBoxes?'PHerc. 343 · Scroll':'PHerc. 343P · Fragment');
+  asText('title',compact?'Where the old grid lands':hasBoxes?'Across the clipped scroll':'Across a fragment');
+  asText('intro',compact?'Inspect 18 locations marked by Erwin Nieuwlaar. The boxes identify areas of papyrus. They carry no ink labels.':
+    count(n)+' cells · '+stats.areas_mm2.source.toFixed(1)+' mm² of traced surface · '+D.stations.length+' paired XY sections · '+(hasBoxes?'All clipped components':'Largest complete component'));
+  asText('scope','Segment '+stats.segment+' · Historic volume '+oldId+' · December volume '+newId+' · Both use 8.64 µm voxels. '+(compact?'This small file includes mapped cells and nearby context around each representative. Unshown context is blank.':hasBoxes?'The atlas includes every complete clipped cell on this mesh.':'This is the largest four-connected region among the eight clipped fragment grids.')+' This is exploratory work on familiar material, including fitting regions.');
+  asText('sources','Source and replay instructions are in sailawaycomesail/papyrus-surface-transfer v2.23.0, ATLAS.md and DATA.md.'+(hasBoxes?' The box positions refer to Nieuwlaar/pherc343-first-letters at e8370f1. Use raw coordinates before the display flip and crop.':''));
+  el('boxGuide').hidden=!hasBoxes;el('boxes').hidden=!compact;el('siteLabel').hidden=compact;
+  el('context').hidden=compact;el('nearest').hidden=compact;
+  for(let i=0;i<3;i++){
+    const f=document.createElement('figure');
+    f.className='panel'+(i===1?' middle':'');
+    f.innerHTML='<figcaption><strong><span class="dot" id="dot'+i+'"></span><span id="label'+i+'"></span></strong><span id="metric'+i+'"></span></figcaption><canvas id="surface'+i+'" class="surface" tabindex="0"></canvas><figcaption class="smallcap"><span id="z'+i+'"></span><span>148 × 148</span></figcaption><canvas id="xy'+i+'" class="cross" width="444" height="444"></canvas><div class="xyz" id="xyz'+i+'"></div>';
+    el('stage').append(f);
+    const xy=el('xy'+i);
+    xy.onclick=e=>{
+      const rect=xy.getBoundingClientRect(),side=Math.min(rect.width,rect.height);
+      const x=(e.clientX-rect.left-(rect.width-side)/2)*148/side-.5,y=(e.clientY-rect.top-(rect.height-side)/2)*148/side-.5;
+      if(x>=-.5&&x<147.5&&y>=-.5&&y<147.5)pickXY(i,x,y);
+    };
+  }
+  for(const b of D.boxes){
+    if(b.id===14){const divider=document.createElement('span');divider.className='sep';el('boxes').append(divider)}
+    const bt=document.createElement('button');bt.className='num'+(b.cells.length?'':' gap');bt.dataset.box=b.id;bt.textContent=b.id;
+    bt.title='Row '+b.row+' · Box '+b.id+' · '+b.cells.length+' cells';bt.setAttribute('aria-label',bt.title);
+    bt.onclick=()=>choose(b.id-1);el('boxes').append(bt);
+  }
+  D.stations.forEach((t,i)=>el('site').add(option(t.title+' · '+cellTag(t.rc),i)));
+  for(const m of ['profile','affine','axial','identity'])if(m in tiles)el('method').add(option(names[m],m));
+  const common=D.comparison.variable,strict=D.comparison.strict_nonzero;
+  asText('basis','Median correlation with historical CT across '+count(common.n)+' of '+count(stats.n_cells)+' cells with variable texture in all five views.');
+  for(const [key,val] of [['Affine',format(common.medians.affine)],['Profile',format(common.medians.profile)],['Profile wins',count(common.profile_against.affine.wins)]]){
+    const block=document.createElement('div');block.innerHTML='<span>'+key+'</span><b>'+val+'</b>';el('numbers').append(block);
+  }
+  asText('sensitivity','Excluding cells with a zero sample in any view leaves '+count(strict.n)+' cells. Profile wins in '+count(strict.profile_against.affine.wins)+' of them. Adjacent cells are related. Colors use unrounded comparisons, including tiny differences.');
+  let starting=0,best=-1;
+  if(!compact)D.stations.forEach((t,i)=>{
+    if(t.title!=='Grid sample')return;
+    let covered=0;
+    for(let r=-12;r<=12;r++)for(let c=-12;c<=12;c++)if(index(t.rc[0]+r,t.rc[1]+c)>=0)covered++;
+    if(covered>best){starting=i;best=covered}
+  });
+  choose(Math.max(0,starting));
+}
+function choose(id){
+  const length=compact?18:D.stations.length;
+  id=(id+length)%length;
+  box=compact?D.boxes[id]:D.boxes.find(t=>D.stations[id].title==='Box '+t.id)||null;
+  for(const b of el('boxes').querySelectorAll('button'))b.setAttribute('aria-pressed',String(+b.dataset.box===box?.id));
+  selectedTest=null;clearHit();asText('status','');
+  const missing=box&&!box.cells.length;
+  for(const k of ['settings','show','spatial','warning'])el(k).hidden=!!missing;
+  el('empty').hidden=!missing;
+  el('probe').hidden=!box;
+  el('context').hidden=compact||!!box;
+  el('analysis').style.gridTemplateColumns=missing?'1fr':'';
+  if(box)probeGrid();
+  if(missing){
+    station=-1;focus=-1;
+    asText('where','Row '+box.row+' · Box '+box.id);
+    asText('coverage',box.history+' historical cells · 0 after clipping');
+    asText('why','The historical grid has '+box.history+' complete cells inside this rectangle. None survives the December support mask. No substitute image or nearby coordinate is shown.');
+    for(const item of el('stage').querySelectorAll('canvas'))item.getContext('2d').clearRect(0,0,item.width,item.height);
+    return;
+  }
+  station=compact?D.stations.findIndex(t=>t.title==='Box '+box.id):id;
+  el('site').value=String(station);
+  focus=index(...st().rc);if(focus<0)throw Error('Station outside support');
+  step=compact?9:15;
+  render();
+}
+function probeGrid(){
+  const ok=box.tests.filter(t=>t.status==='ok').length;
+  asText('probeIntro','Box '+box.id+' · '+ok+' of 81 evenly spaced raw queries resolved. Green squares have a location. Select any square to see the result.');
+  const grid=el('matrix');grid.replaceChildren();
+  asText('report','Top left is the lowest raw X and Y. The source illustration and the catalog grid have different orientations.');asText('cmd','');
+  for(const [j,p] of box.tests.entries()){
+    const bt=document.createElement('button');
+    bt.className=p.status==='ok'?'found':'';
+    bt.title=p.raw_xy.map(v=>v.toFixed(1)).join(', ')+' · '+p.status.replaceAll('_',' ');
+    bt.setAttribute('aria-label',bt.title);bt.setAttribute('aria-pressed','false');
+    bt.onclick=()=>{
+      clearHit();selectedTest=j;
+      for(const t of grid.children)t.setAttribute('aria-pressed',String(t===bt));
+      const header='Raw X, Y '+p.raw_xy.map(v=>v.toFixed(2)).join(', ')+'. ';
+      const reason={no_supported_cells:'No support on the clipped grid.',no_shared_accepted_cell:'The two projections do not share a passing cell.',unmapped:'No complete inverse triangle in at least one projection.',ambiguous:'Multiple possible addresses.',diagonals_disagree:'The two projections disagree.'};
+      asText('cmd','python landmark_query.py '+box.id+' '+p.raw_xy.join(' '));
+      if(p.status!=='ok'){
+        asText('report',header+reason[p.status]+' The surface selection has not moved.');
+        if(station>=0)render();return;
+      }
+      asText('report',header+'Grid row, column '+p.rc.map(v=>v.toFixed(3)).join(', ')+'. The returned cell is centered above. Geometric discrepancy '+p.lookup.toFixed(3)+' voxel. Run the command for fractional XYZ.');
+      move(p.cell[0],p.cell[1],true);
+    };
+    grid.append(bt);
+  }
+}
+function paint(g,segments,toPoint,color,scale=1){
+  g.lineCap='round';g.lineJoin='round';g.beginPath();
+  for(const segment of segments){g.moveTo(...toPoint(segment[0]));g.lineTo(...toPoint(segment[1]))}
+  g.strokeStyle='rgba(7,18,21,.7)';g.lineWidth=4*scale;g.stroke();g.strokeStyle=color;g.lineWidth=2.25*scale;g.stroke();
+}
+function buffer(side){
+  const temp=document.createElement('canvas');temp.width=side;temp.height=side;
+  const g=temp.getContext('2d');return [temp,g,g.createImageData(side,side)];
+}
+function showXY(id,plane,links,color){
+  const canvas=el('xy'+id),g=canvas.getContext('2d');
+  const [tmp,m,img]=buffer(148),v=unpack(plane.valid),p=unpack(plane.pixels);
+  const gain=el('contrast').checked?1.55:1;
+  for(let i=0;i<p.length;i++){
+    const k=p[i]*gain;
+    if(v[i>>3]&(128>>(i%8))){img.data[4*i]=img.data[4*i+1]=img.data[4*i+2]=k;img.data[4*i+3]=255}
+  }
+  m.putImageData(img,0,0);g.imageSmoothingEnabled=false;g.clearRect(0,0,444,444);g.drawImage(tmp,0,0,444,444);
+  if(el('trace').checked)paint(g,links,pt=>[(pt[2]+.5)*3,(pt[3]+.5)*3],color,1.28);
+  if(hit?.id===id)drawMarker(g,(hit.a+.5)*3,(hit.b+.5)*3,7);
+}
+function surface(id,key,links,color){
+  const canvas=el('surface'+id),g=canvas.getContext('2d'),side=step*20,half=(step-1)/2;
+  const [r,c]=cells[focus],rr=r-half,cc=c-half,src=tiles[key],gain=el('contrast').checked?1.55:1;
+  const [temp,t,img]=buffer(side);
+  for(let i=0;i<step;i++)for(let j=0;j<step;j++){
+    const a=index(rr+i,cc+j);if(a<0)continue;
+    for(let y=0;y<20;y++){
+      const start=4*((20*i+y)*side+20*j),base=a*400+y*20;
+      for(let x=0;x<20;x++){
+        const z=start+x*4;img.data[z]=img.data[z+1]=img.data[z+2]=src[base+x]*gain;img.data[z+3]=255;
+      }
+    }
+  }
+  t.putImageData(img,0,0);
+  const w=canvas.width=720,h=canvas.height=innerWidth<741?720:450,k=w/step,d=(h-w)/2;
+  g.imageSmoothingEnabled=false;g.drawImage(temp,0,d,w,w);viewInfo={rr,cc,k,d};
+  if(el('trace').checked){
+    paint(g,links,p=>[(p[0]+c0-cc)*k,(p[1]+r0-rr)*k+d],color,1.85);
+    g.globalCompositeOperation='destination-in';g.drawImage(temp,0,d,w,w);g.globalCompositeOperation='source-over';
+    g.strokeStyle='#ffffffed';g.lineWidth=1.8;g.strokeRect(w/2-k/2,h/2-k/2,k,k);
+    if(hit?.id===id)drawMarker(g,(hit.c-cc)*k,(hit.r-rr)*k+d,10);
+    const u=box?.tests[selectedTest];
+    if(u?.status==='ok'&&same(u.cell,[r,c])){
+      g.beginPath();g.arc((u.rc[1]-cc)*k,(u.rc[0]-rr)*k+d,7,0,Math.PI*2);
+      g.fillStyle='#ffe586';g.fill();g.strokeStyle='#163831';g.lineWidth=2;g.stroke();
+    }
+  }
+}
+function showMap(){
+  const local=compact?box:null;
+  const a=el('map'),g=a.getContext('2d');
+  const list=local?local.cells:cells;
+  const rows=list.map(c=>c[0]),cols=list.map(c=>c[1]);
+  const y=Math.min(...rows)-1,x=Math.min(...cols)-1;
+  const w=Math.max(...cols)-x+2,h=Math.max(...rows)-y+2;
+  a.width=Math.max(320,2*a.clientWidth);a.height=2*a.clientHeight;
+  const k=Math.min(a.width/w,a.height/h),left=(a.width-k*w)/2,top=(a.height-k*h)/2;
+  mapInfo={x,y,k,left,top};
+  for(const [r,c,u,v] of list){
+    const i=index(r,c);
+    g.fillStyle=local?(u+v?'#f09b59':'#41baa9'):(signs[i]===-2?'#909696':signs[i]===0?'#f3e8cf':signs[i]>0?'#43bcaf':'#ef9857');
+    g.fillRect(left+(c-x)*k,top+(r-y)*k,k+.3,k+.3);
+  }
+  for(const [i,t] of D.stations.entries()){
+    if(local&&i!==station)continue;
+    const [r,c]=t.rc;
+    g.beginPath();g.arc(left+(c-x+.5)*k,top+(r-y+.5)*k,Math.max(3,Math.min(7,k*.3)),0,Math.PI*2);
+    g.fillStyle='#203336';g.fill();g.lineWidth=1.6;g.strokeStyle='white';g.stroke();
+  }
+  const [r,c]=cells[focus],xx=left+(c-x+.5)*k,yy=top+(r-y+.5)*k;
+  const q=Math.max(k,10);g.lineWidth=5;g.strokeStyle='#132526';g.strokeRect(xx-q/2,yy-q/2,q,q);
+  g.lineWidth=2.8;g.strokeStyle='white';g.strokeRect(xx-q/2,yy-q/2,q,q);
+}
+function render(){
+  if(station<0)return;
+  if(hit?.id===1&&innerWidth<741)clearHit();
+  const t=st(), [r,c]=cells[focus],on=same(t.rc,[r,c]);
+  const member=memberships.get(focus)?.find(m=>m[0]===box?.id);
+  const warning=[];
+  el('row').value=r;el('col').value=c;
+  asText('where',(box?'Box '+box.id+' · Row '+box.row:'Section '+(station+1))+'   /   Cell '+r+', '+c);
+  asText('coverage',box?box.cells.filter(p=>p[2]+p[3]===0).length+' of '+box.cells.length+' mapped cells pass both dense checks':count(n)+' cells · '+count(n-D.comparison.variable.n)+' without a common score');
+  if(box&&!member)warning.push('Context only. This cell did not pass the five checks for this box.');
+  if(member){
+    const [,a,b]=member;
+    if(a+b)warning.push('Inspect with care. Of 400 samples, '+a+' fail on the displayed diagonal and '+b+' on the other diagonal.');
+  }
+  if(zero[focus])warning.push('At least one zero intensity in the five placements. Check for fill.');
+  if(signs[focus]===-2)warning.push('A constant cell prevents a common correlation.');
+  if(!on)warning.push('The XY sections remain at cell '+cellTag(t.rc)+'. Reset recenters the selected section.');
+  el('warning').hidden=warning.length===0;asText('warning',warning.join(' '));
+  const order=paths();
+  order.forEach((key,id)=>{
+    const plane=id?t.new:t.old,lines=t.lines[key];
+    asText('label'+id,names[key]);el('dot'+id).style.background=colors[key];
+    asText('metric'+id,id?'r = '+format(value(key,focus)):'Reference');
+    asText('z'+id,(id?'December':'Historical')+' · Z '+plane.z);
+    const xyz=Array.from(pos[key].slice(3*focus,3*focus+3),v=>v.toFixed(2)).join('  ');
+    el('xyz'+id).innerHTML='<b>XYZ</b> '+xyz;
+    el('surface'+id).setAttribute('aria-label',names[key]+' CT surface at cell '+r+', '+c);
+    el('xy'+id).setAttribute('aria-label',names[key]+' XY slice at Z '+plane.z);
+    surface(id,key,lines,colors[key]);showXY(id,plane,lines,colors[key]);
+  });
+  asText('note','Top · '+step*20+' samples across, centered at cell '+r+', '+c+'.   Bottom · XY at '+cellTag(t.rc)+'. '+(el('trace').checked?'Each color marks the same intersection above and below. ':'Traces hidden. ')+(member?'Estimated raw center X, Y '+member[3].toFixed(2)+', '+member[4].toFixed(2)+'.':''));
+  asText('spatialTitle',compact?'Box '+box.id+' footprint':'Texture comparison');
+  asText('mapHint',compact?box.history+' historical cells inside the inset, '+box.clip+' retained after clipping, '+box.cells.length+' passing the five-site check. Select a colored cell.':'Select any colored cell. The circles show saved XY positions. Use Nearest XY section to jump to a paired view.');
+  asText('legend',compact?'Teal passes both 400-point checks. Orange has a failing sample. White marks the selection.':'Teal favors profile, orange favors affine, gray lacks a common score. White marks the selection.');
+  showMap();
+}
+function move(r,c,probe=false){
+  const ix=index(r,c);
+  if(ix<0){asText('status','No displayed cell at '+r+', '+c+'. The selection is unchanged.');return}
+  clearHit();if(!probe)clearProbe();
+  asText('status','');focus=ix;render();
+}
+el('jumpForm').onsubmit=e=>{e.preventDefault();move(+el('row').value,+el('col').value)};
+el('nearest').onclick=()=>{
+  const [r,c]=cells[focus];let best=Infinity,id=station;
+  D.stations.forEach((t,i)=>{const dist=(t.rc[0]-r)**2+(t.rc[1]-c)**2;if(dist<best){best=dist;id=i}});
+  choose(id);
+};
+el('site').onchange=()=>choose(+el('site').value);
+el('prev').onclick=()=>choose((compact?box.id-1:station)-1);el('next').onclick=()=>choose((compact?box.id-1:station)+1);
+el('back').onclick=()=>choose(4);el('reset').onclick=()=>choose(station);
+el('in').onclick=()=>{step=Math.max(3,step-2);render()};el('out').onclick=()=>{step=Math.min(compact?21:41,step+2);render()};
+for(const key of ['trace','contrast','method'])el(key).onchange=()=>{if(key!=='contrast')clearHit();render()};
+el('clearPoint').onclick=()=>{clearHit();render()};
+init();
+for(const canvas of document.querySelectorAll('.surface,#map')){
+  canvas.onclick=e=>{
+    if(station<0)return;
+    const b=canvas.getBoundingClientRect(),x=(e.clientX-b.left)*canvas.width/b.width,y=(e.clientY-b.top)*canvas.height/b.height;
+    if(canvas.id==='map'){const a=mapInfo;move(a.y+Math.floor((y-a.top)/a.k),a.x+Math.floor((x-a.left)/a.k))}
+    else{const a=viewInfo;move(a.rr+Math.floor((y-a.d)/a.k),a.cc+Math.floor(x/a.k))}
+  };
+  canvas.onkeydown=e=>{
+    const k={ArrowLeft:[0,-1],ArrowRight:[0,1],ArrowUp:[-1,0],ArrowDown:[1,0]}[e.key];
+    if(k&&station>=0){e.preventDefault();move(cells[focus][0]+k[0],cells[focus][1]+k[1])}
+  };
+}
+window.addEventListener('resize',render);
+</script>
+</body></html>
