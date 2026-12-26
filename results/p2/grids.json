@@ -1,0 +1,129 @@
+{
+  "archive_bytes": 10914608,
+  "archive_sha256": "1e687951ab3efbf9508052e59df57a249f67ce73e3e30e4c0bccdc3d4a8e3796",
+  "geometry": {
+    "fine_volume": "20250526151718",
+    "holes": 287102,
+    "native_coarse_round_trip_in_coarse_voxels": {
+      "count": 32361,
+      "max": 0.00177453,
+      "median": 0.00038738,
+      "p95": 0.00093852
+    },
+    "native_mid_round_trip_in_mid_voxels": {
+      "count": 150796,
+      "max": 0.00698684,
+      "median": 0.00043234,
+      "p95": 0.0014323
+    },
+    "pooled_shape_rc": [
+      6190,
+      3470
+    ],
+    "sample": "PHerc0500P2",
+    "scale_xy": [
+      0.2,
+      0.2
+    ],
+    "segment": "20250825181859--1",
+    "shape_rc": [
+      1238,
+      694
+    ],
+    "source_grid_sha256": "3a5ec93950e53505aff4ef9ca7862872fc81efa2c11172e0f58b27d6a62b38a7",
+    "source_mesh": "PHerc0500P2/segments/20250825181859--1/mesh/20250825181859-on-20250526151718-2.215um.tifxyz",
+    "t2_fine_to_coarse_in_coarse_voxels": {
+      "count": 38233,
+      "max": 0.00049168,
+      "median": 0.00015084,
+      "p95": 0.00034594
+    },
+    "targets": {
+      "coarse": {
+        "affine_transported_cell_centers": {
+          "cells": 570020,
+          "minimum_cosine": 0.999997958,
+          "nonpositive": 0
+        },
+        "bbox_xyz": [
+          [
+            287.68572998046875,
+            1070.7835693359375,
+            1170.029052734375
+          ],
+          [
+            3409.64501953125,
+            2150.190673828125,
+            6731.68212890625
+          ]
+        ],
+        "direction": "forward fine-to-coarse r2",
+        "mesh": "PHerc0500P2-20250825181859--1-fine-on-20250820143440.tifxyz",
+        "pitch_rc_p025_p50_p975_um": [
+          [
+            8.7319115,
+            8.8987874,
+            9.0215266
+          ],
+          [
+            8.7471313,
+            8.8886083,
+            9.0208736
+          ]
+        ],
+        "round_trip_in_fine_voxels": {
+          "count": 572070,
+          "max": 0.00761538,
+          "median": 0.00161805,
+          "p95": 0.00395074
+        },
+        "volume": "20250820143440",
+        "voxel_um": 9.362,
+        "xyz_sha256": "71d97e17e3e8cdf352d21dfc9af3a875b1b4a7ad29e7b0ec6a3607dc32206369"
+      },
+      "mid": {
+        "affine_transported_cell_centers": {
+          "cells": 570020,
+          "minimum_cosine": 0.999999618,
+          "nonpositive": 0
+        },
+        "bbox_xyz": [
+          [
+            1416.521484375,
+            3879.909912109375,
+            1736.508544921875
+          ],
+          [
+            8157.888671875,
+            6350.52001953125,
+            13622.580078125
+          ]
+        ],
+        "direction": "inverse of mid-to-fine r2",
+        "mesh": "PHerc0500P2-20250825181859--1-fine-on-20250528085330.tifxyz",
+        "pitch_rc_p025_p50_p975_um": [
+          [
+            8.7126087,
+            8.877651,
+            9.0005652
+          ],
+          [
+            8.7280605,
+            8.8703949,
+            9.0001739
+          ]
+        ],
+        "round_trip_in_fine_voxels": {
+          "count": 572070,
+          "max": 0.01357587,
+          "median": 0.00084084,
+          "p95": 0.00280031
+        },
+        "volume": "20250528085330",
+        "voxel_um": 4.317,
+        "xyz_sha256": "0b78bb96e386b856e7535943b876da375311413164939dbe3fd246ee2333c088"
+      }
+    },
+    "valid": 572070
+  }
+}

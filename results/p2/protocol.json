@@ -1,0 +1,21 @@
+{
+  "date_utc": "2026-12-26",
+  "sample": "PHerc0500P2",
+  "segment": "20250825181859--1",
+  "unit": "One fragment, four supervised regions on one surface. Three acquisition conditions on the same sites. No claim of independent model training history or newly read text.",
+  "stage": "Local design after the mask-only census and tests on other papyri. Fix before retrieving evaluation CT. Save all predictions before reading any mark values. No holdout files.",
+  "selection": "All 248 complete disjoint 128 by 128 level-2 fields intersecting released validation AND supervision. All 2,830,770 centers retained in the starting denominator. No tile screening by fraction annotated or CT quality. Report losses and single class fields.",
+  "canvas": "6190 by 3470 on the ordinary fine mesh. Sample center (row+0.5, column+0.5) divided by five. No translation. 21 pages, nominal micrometers (page-10)*8.86, positive along row tangent crossed with column tangent. Confirm sign on separate nonvalidation sites first.",
+  "inputs": [
+    "fine. Published 118-layer stack on 2.215 micrometer scan, XY level 2, consecutive means of four over [17,101), nearest even rounding.",
+    "mid. Original control vertices transferred to the 4.317 micrometer scan by the published r2 inverse. Average eight quarter-pixel offsets per bin, at both signs in row, column and depth. Bilinear interpolation between depth rays. Trilinear CT samples at native resolution.",
+    "coarse. Published r2 forward applied to the same fine surface, single trilinear sample in the 9.362 micrometer reconstruction at each nominal location.",
+    "point. Same mid geometry and support as mid, one trilinear center sample per bin. Secondary control for local averaging."
+  ],
+  "geometry": "All transferred stacks use one-pixel central difference directions. Require complete position and normal support at all four incident quads and the same continuous orientation bound used in ray_guard. Mid guard extends through the outer quadrature samples. Verify volume bounds, mask invalid locations and record empty CT. Do not move a surface based on intensity or detector scores.",
+  "detector": "Unmodified public ink_9um hybrid seed 42 step 75000, project CPU implementation, PyTorch single-threaded per worker. Use only 128 by 128 windows entirely covered by the 248 original fields, aligned at multiples of 64 on both axes, 842 contexts. Base is sigmoid applied to one model pass with normalized Hann blend. Turn is a separate half-turn of the image only, unrotate each output before blending. Pair is the equal arithmetic mean of base and turn probability maps. Also compare the ordinary isolated map. For blank stacks retain no supported scores in affected contexts. No fitting, thresholds or augmentation selection on this fragment.",
+  "primary": "Paired minus base average precision on all supervised validation centers with a valid coarse prediction in both views. Same centers and windows. Report absolute performance of both inputs, AUROC and per-region and mixed-field behavior. Cost is doubled relative to base. This is not a comparison with the eight-view model.",
+  "secondary": "Report across all four views on intersected support, by region and pooled, also the isolated to overlap difference. Mid versus point compares resampling. Quantify how many mixed fields gain and lose, and AP omitting each connected area. Treat as descriptive, preserve negative differences. No model selection or significance from pixel counts.",
+  "examples": "Select one field per four-connected component by maximum number of supervised validation positions in the shared geometric mask before accessing classes, with row then column as tie break. Use all four in order. Show failures separately as post hoc.",
+  "scope": "Real CT and released annotation agreement only. Contrast and training history vary with scan. Inputs and patches are correlated."
+}

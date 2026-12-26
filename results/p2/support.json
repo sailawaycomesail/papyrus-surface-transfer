@@ -1,0 +1,3260 @@
+{
+  "classes_read": false,
+  "level2_masks_sha256": {
+    "supervision": "ab004bae8d2d81dd7026f8273492363f1bf0c396d2432105c8aa550718fd2fd5",
+    "validation": "1f6496414381a15ca5ee01aabf1134d3bffb332eb3d56d65cf54d5eec4fc0dfe"
+  },
+  "level2_tiling": {
+    "complete_tiles": 1296,
+    "counts": {
+      "intersection": {
+        "bounds_inclusive_rc": [
+          [
+            1994,
+            36
+          ],
+          [
+            5515,
+            2692
+          ]
+        ],
+        "full_tiles": 97,
+        "nonempty_tiles": 248,
+        "pixels_in_incomplete_border": 0
+      },
+      "supervision": {
+        "bounds_inclusive_rc": [
+          [
+            1994,
+            36
+          ],
+          [
+            5515,
+            2692
+          ]
+        ],
+        "full_tiles": 97,
+        "nonempty_tiles": 248,
+        "pixels_in_incomplete_border": 0
+      },
+      "validation": {
+        "bounds_inclusive_rc": [
+          [
+            30,
+            30
+          ],
+          [
+            6154,
+            3434
+          ]
+        ],
+        "full_tiles": 795,
+        "nonempty_tiles": 949,
+        "pixels_in_incomplete_border": 2530
+      }
+    },
+    "evaluation_4connected_sizes": [
+      1191448,
+      269183,
+      1208313,
+      161826
+    ],
+    "incomplete_tail_rc": [
+      46,
+      14
+    ],
+    "occupancy": {
+      "at_least_half": 172,
+      "below_ten_percent": 31,
+      "centers": 2830770,
+      "max": 16384,
+      "median": 15122.0,
+      "min": 1
+    },
+    "regions": [
+      {
+        "bounds_rc_half_open": [
+          [
+            1994,
+            651
+          ],
+          [
+            3847,
+            2005
+          ]
+        ],
+        "centers": 1191448,
+        "id": 1,
+        "tiles": 100
+      },
+      {
+        "bounds_rc_half_open": [
+          [
+            3038,
+            2093
+          ],
+          [
+            3846,
+            2693
+          ]
+        ],
+        "centers": 269183,
+        "id": 2,
+        "tiles": 30
+      },
+      {
+        "bounds_rc_half_open": [
+          [
+            3463,
+            789
+          ],
+          [
+            5516,
+            2339
+          ]
+        ],
+        "centers": 1208313,
+        "id": 3,
+        "tiles": 102
+      },
+      {
+        "bounds_rc_half_open": [
+          [
+            4544,
+            36
+          ],
+          [
+            5113,
+            505
+          ]
+        ],
+        "centers": 161826,
+        "id": 4,
+        "tiles": 16
+      }
+    ],
+    "side": 128,
+    "sites": [
+      {
+        "evaluation": 536,
+        "origin_rc": [
+          1920,
+          1152
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 536,
+        "validation": 16384
+      },
+      {
+        "evaluation": 5328,
+        "origin_rc": [
+          1920,
+          1280
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 5328,
+        "validation": 16384
+      },
+      {
+        "evaluation": 532,
+        "origin_rc": [
+          1920,
+          1408
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 532,
+        "validation": 16384
+      },
+      {
+        "evaluation": 13608,
+        "origin_rc": [
+          2048,
+          1152
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 13608,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2048,
+          1280
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 8513,
+        "origin_rc": [
+          2048,
+          1408
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 8513,
+        "validation": 16384
+      },
+      {
+        "evaluation": 14841,
+        "origin_rc": [
+          2176,
+          1152
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 14841,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2176,
+          1280
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 15817,
+        "origin_rc": [
+          2176,
+          1408
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 15817,
+        "validation": 16384
+      },
+      {
+        "evaluation": 2761,
+        "origin_rc": [
+          2176,
+          1536
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 2761,
+        "validation": 16384
+      },
+      {
+        "evaluation": 11348,
+        "origin_rc": [
+          2304,
+          1152
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 11348,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2304,
+          1280
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2304,
+          1408
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 5873,
+        "origin_rc": [
+          2304,
+          1536
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 5873,
+        "validation": 16384
+      },
+      {
+        "evaluation": 3690,
+        "origin_rc": [
+          2432,
+          1152
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 3690,
+        "validation": 16384
+      },
+      {
+        "evaluation": 15728,
+        "origin_rc": [
+          2432,
+          1280
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 15728,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2432,
+          1408
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 13625,
+        "origin_rc": [
+          2432,
+          1536
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 13625,
+        "validation": 16384
+      },
+      {
+        "evaluation": 340,
+        "origin_rc": [
+          2432,
+          1664
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 340,
+        "validation": 16384
+      },
+      {
+        "evaluation": 66,
+        "origin_rc": [
+          2560,
+          1152
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 66,
+        "validation": 16384
+      },
+      {
+        "evaluation": 10592,
+        "origin_rc": [
+          2560,
+          1280
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 10592,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2560,
+          1408
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2560,
+          1536
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 5149,
+        "origin_rc": [
+          2560,
+          1664
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 5149,
+        "validation": 16384
+      },
+      {
+        "evaluation": 3383,
+        "origin_rc": [
+          2688,
+          1024
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 3383,
+        "validation": 16384
+      },
+      {
+        "evaluation": 12267,
+        "origin_rc": [
+          2688,
+          1152
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 12267,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2688,
+          1280
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2688,
+          1408
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2688,
+          1536
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 14338,
+        "origin_rc": [
+          2688,
+          1664
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 14338,
+        "validation": 16384
+      },
+      {
+        "evaluation": 738,
+        "origin_rc": [
+          2688,
+          1792
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 738,
+        "validation": 16384
+      },
+      {
+        "evaluation": 2,
+        "origin_rc": [
+          2816,
+          640
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 2,
+        "validation": 16384
+      },
+      {
+        "evaluation": 4086,
+        "origin_rc": [
+          2816,
+          768
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 4086,
+        "validation": 16384
+      },
+      {
+        "evaluation": 12424,
+        "origin_rc": [
+          2816,
+          896
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 12424,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16370,
+        "origin_rc": [
+          2816,
+          1024
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16370,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2816,
+          1152
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2816,
+          1280
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2816,
+          1408
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2816,
+          1536
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2816,
+          1664
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 4927,
+        "origin_rc": [
+          2816,
+          1792
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 4927,
+        "validation": 16384
+      },
+      {
+        "evaluation": 10039,
+        "origin_rc": [
+          2944,
+          640
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 10039,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2944,
+          768
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2944,
+          896
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2944,
+          1024
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2944,
+          1152
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2944,
+          1280
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2944,
+          1408
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2944,
+          1536
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          2944,
+          1664
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 11362,
+        "origin_rc": [
+          2944,
+          1792
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 11362,
+        "validation": 16384
+      },
+      {
+        "evaluation": 516,
+        "origin_rc": [
+          2944,
+          2176
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 516,
+        "validation": 16384
+      },
+      {
+        "evaluation": 3483,
+        "origin_rc": [
+          2944,
+          2304
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 3483,
+        "validation": 16384
+      },
+      {
+        "evaluation": 529,
+        "origin_rc": [
+          2944,
+          2432
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 529,
+        "validation": 16384
+      },
+      {
+        "evaluation": 14458,
+        "origin_rc": [
+          3072,
+          640
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 14458,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3072,
+          768
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3072,
+          896
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3072,
+          1024
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3072,
+          1152
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3072,
+          1280
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3072,
+          1408
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3072,
+          1536
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16250,
+        "origin_rc": [
+          3072,
+          1664
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16250,
+        "validation": 16384
+      },
+      {
+        "evaluation": 7362,
+        "origin_rc": [
+          3072,
+          1792
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 7362,
+        "validation": 16384
+      },
+      {
+        "evaluation": 5954,
+        "origin_rc": [
+          3072,
+          2048
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 5954,
+        "validation": 16384
+      },
+      {
+        "evaluation": 15270,
+        "origin_rc": [
+          3072,
+          2176
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 15270,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3072,
+          2304
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 6871,
+        "origin_rc": [
+          3072,
+          2432
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 6871,
+        "validation": 16384
+      },
+      {
+        "evaluation": 12315,
+        "origin_rc": [
+          3200,
+          640
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 12315,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3200,
+          768
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3200,
+          896
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3200,
+          1024
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3200,
+          1152
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3200,
+          1280
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3200,
+          1408
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3200,
+          1536
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16382,
+        "origin_rc": [
+          3200,
+          1664
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16382,
+        "validation": 16384
+      },
+      {
+        "evaluation": 2885,
+        "origin_rc": [
+          3200,
+          1792
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 2885,
+        "validation": 16384
+      },
+      {
+        "evaluation": 7087,
+        "origin_rc": [
+          3200,
+          2048
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 7087,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3200,
+          2176
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3200,
+          2304
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16025,
+        "origin_rc": [
+          3200,
+          2432
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 16025,
+        "validation": 16384
+      },
+      {
+        "evaluation": 6876,
+        "origin_rc": [
+          3200,
+          2560
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 6876,
+        "validation": 16384
+      },
+      {
+        "evaluation": 9805,
+        "origin_rc": [
+          3328,
+          640
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 9805,
+        "validation": 16384
+      },
+      {
+        "evaluation": 11270,
+        "origin_rc": [
+          3328,
+          768
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 11270,
+        "validation": 16384
+      },
+      {
+        "evaluation": 7760,
+        "origin_rc": [
+          3328,
+          896
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 7760,
+        "validation": 16384
+      },
+      {
+        "evaluation": 4647,
+        "origin_rc": [
+          3328,
+          1024
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 4647,
+        "validation": 16384
+      },
+      {
+        "evaluation": 1756,
+        "origin_rc": [
+          3328,
+          1152
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 1756,
+        "validation": 16384
+      },
+      {
+        "evaluation": 11547,
+        "origin_rc": [
+          3328,
+          1280
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 11547,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3328,
+          1408
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3328,
+          1536
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3328,
+          1664
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 13003,
+        "origin_rc": [
+          3328,
+          1792
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 13003,
+        "validation": 16384
+      },
+      {
+        "evaluation": 770,
+        "origin_rc": [
+          3328,
+          1920
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 770,
+        "validation": 16384
+      },
+      {
+        "evaluation": 11100,
+        "origin_rc": [
+          3328,
+          2176
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 11100,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3328,
+          2304
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3328,
+          2432
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 5933,
+        "origin_rc": [
+          3328,
+          2560
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 5933,
+        "validation": 16384
+      },
+      {
+        "evaluation": 8309,
+        "origin_rc": [
+          3456,
+          768
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 8309,
+        "validation": 16384
+      },
+      {
+        "evaluation": 14534,
+        "origin_rc": [
+          3456,
+          896
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 14534,
+        "validation": 16384
+      },
+      {
+        "evaluation": 10608,
+        "origin_rc": [
+          3456,
+          1024
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 10608,
+        "validation": 16384
+      },
+      {
+        "evaluation": 4899,
+        "origin_rc": [
+          3456,
+          1280
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 4899,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3456,
+          1408
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3456,
+          1536
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3456,
+          1664
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3456,
+          1792
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 7597,
+        "origin_rc": [
+          3456,
+          1920
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 7597,
+        "validation": 16384
+      },
+      {
+        "evaluation": 1385,
+        "origin_rc": [
+          3456,
+          2176
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 1385,
+        "validation": 16384
+      },
+      {
+        "evaluation": 15307,
+        "origin_rc": [
+          3456,
+          2304
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 15307,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3456,
+          2432
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 9982,
+        "origin_rc": [
+          3456,
+          2560
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 9982,
+        "validation": 16384
+      },
+      {
+        "evaluation": 12617,
+        "origin_rc": [
+          3584,
+          768
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 12617,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3584,
+          896
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16258,
+        "origin_rc": [
+          3584,
+          1024
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16258,
+        "validation": 16384
+      },
+      {
+        "evaluation": 3659,
+        "origin_rc": [
+          3584,
+          1152
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 3659,
+        "validation": 16384
+      },
+      {
+        "evaluation": 602,
+        "origin_rc": [
+          3584,
+          1280
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 602,
+        "validation": 16384
+      },
+      {
+        "evaluation": 15190,
+        "origin_rc": [
+          3584,
+          1408
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 15190,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3584,
+          1536
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3584,
+          1664
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3584,
+          1792
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 8329,
+        "origin_rc": [
+          3584,
+          1920
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 8329,
+        "validation": 16384
+      },
+      {
+        "evaluation": 6760,
+        "origin_rc": [
+          3584,
+          2304
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 6760,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3584,
+          2432
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 15896,
+        "origin_rc": [
+          3584,
+          2560
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 15896,
+        "validation": 16384
+      },
+      {
+        "evaluation": 18,
+        "origin_rc": [
+          3584,
+          2688
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 18,
+        "validation": 16384
+      },
+      {
+        "evaluation": 8677,
+        "origin_rc": [
+          3712,
+          768
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 8677,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3712,
+          896
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3712,
+          1024
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 11225,
+        "origin_rc": [
+          3712,
+          1152
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 11225,
+        "validation": 16384
+      },
+      {
+        "evaluation": 3957,
+        "origin_rc": [
+          3712,
+          1408
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 3957,
+        "validation": 16384
+      },
+      {
+        "evaluation": 15895,
+        "origin_rc": [
+          3712,
+          1536
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 15895,
+        "validation": 16384
+      },
+      {
+        "evaluation": 11333,
+        "origin_rc": [
+          3712,
+          1664
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 11333,
+        "validation": 16384
+      },
+      {
+        "evaluation": 4744,
+        "origin_rc": [
+          3712,
+          1792
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 4744,
+        "validation": 16384
+      },
+      {
+        "evaluation": 33,
+        "origin_rc": [
+          3712,
+          1920
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 33,
+        "validation": 16384
+      },
+      {
+        "evaluation": 83,
+        "origin_rc": [
+          3712,
+          2304
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 83,
+        "validation": 16384
+      },
+      {
+        "evaluation": 12120,
+        "origin_rc": [
+          3712,
+          2432
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 12120,
+        "validation": 16384
+      },
+      {
+        "evaluation": 12906,
+        "origin_rc": [
+          3712,
+          2560
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 12906,
+        "validation": 16384
+      },
+      {
+        "evaluation": 195,
+        "origin_rc": [
+          3712,
+          2688
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 195,
+        "validation": 16384
+      },
+      {
+        "evaluation": 2747,
+        "origin_rc": [
+          3840,
+          768
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 2747,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16065,
+        "origin_rc": [
+          3840,
+          896
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16065,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3840,
+          1024
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 11795,
+        "origin_rc": [
+          3840,
+          1152
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 11795,
+        "validation": 16384
+      },
+      {
+        "evaluation": 328,
+        "origin_rc": [
+          3840,
+          1536
+        ],
+        "regions": [
+          1
+        ],
+        "supervision": 328,
+        "validation": 16384
+      },
+      {
+        "evaluation": 198,
+        "origin_rc": [
+          3840,
+          2432
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 198,
+        "validation": 16384
+      },
+      {
+        "evaluation": 1,
+        "origin_rc": [
+          3840,
+          2560
+        ],
+        "regions": [
+          2
+        ],
+        "supervision": 1,
+        "validation": 16384
+      },
+      {
+        "evaluation": 13209,
+        "origin_rc": [
+          3968,
+          896
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 13209,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          3968,
+          1024
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16327,
+        "origin_rc": [
+          3968,
+          1152
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16327,
+        "validation": 16384
+      },
+      {
+        "evaluation": 5586,
+        "origin_rc": [
+          3968,
+          1280
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 5586,
+        "validation": 16384
+      },
+      {
+        "evaluation": 10812,
+        "origin_rc": [
+          4096,
+          896
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 10812,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4096,
+          1024
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4096,
+          1152
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 13988,
+        "origin_rc": [
+          4096,
+          1280
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 13988,
+        "validation": 16384
+      },
+      {
+        "evaluation": 18,
+        "origin_rc": [
+          4096,
+          1408
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 18,
+        "validation": 16384
+      },
+      {
+        "evaluation": 8664,
+        "origin_rc": [
+          4224,
+          896
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 8664,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4224,
+          1024
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4224,
+          1152
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4224,
+          1280
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 5116,
+        "origin_rc": [
+          4224,
+          1408
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 5116,
+        "validation": 16384
+      },
+      {
+        "evaluation": 5360,
+        "origin_rc": [
+          4352,
+          896
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 5360,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4352,
+          1024
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4352,
+          1152
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4352,
+          1280
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 6342,
+        "origin_rc": [
+          4352,
+          1408
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 6342,
+        "validation": 16384
+      },
+      {
+        "evaluation": 2402,
+        "origin_rc": [
+          4480,
+          128
+        ],
+        "regions": [
+          4
+        ],
+        "supervision": 2402,
+        "validation": 16384
+      },
+      {
+        "evaluation": 6395,
+        "origin_rc": [
+          4480,
+          256
+        ],
+        "regions": [
+          4
+        ],
+        "supervision": 6395,
+        "validation": 16384
+      },
+      {
+        "evaluation": 134,
+        "origin_rc": [
+          4480,
+          896
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 134,
+        "validation": 16384
+      },
+      {
+        "evaluation": 14679,
+        "origin_rc": [
+          4480,
+          1024
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 14679,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4480,
+          1152
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4480,
+          1280
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 9627,
+        "origin_rc": [
+          4480,
+          1408
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 9627,
+        "validation": 16384
+      },
+      {
+        "evaluation": 8534,
+        "origin_rc": [
+          4608,
+          0
+        ],
+        "regions": [
+          4
+        ],
+        "supervision": 8534,
+        "validation": 12544
+      },
+      {
+        "evaluation": 16276,
+        "origin_rc": [
+          4608,
+          128
+        ],
+        "regions": [
+          4
+        ],
+        "supervision": 16276,
+        "validation": 16384
+      },
+      {
+        "evaluation": 15607,
+        "origin_rc": [
+          4608,
+          256
+        ],
+        "regions": [
+          4
+        ],
+        "supervision": 15607,
+        "validation": 16384
+      },
+      {
+        "evaluation": 253,
+        "origin_rc": [
+          4608,
+          384
+        ],
+        "regions": [
+          4
+        ],
+        "supervision": 253,
+        "validation": 16384
+      },
+      {
+        "evaluation": 5070,
+        "origin_rc": [
+          4608,
+          1024
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 5070,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16311,
+        "origin_rc": [
+          4608,
+          1152
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16311,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4608,
+          1280
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 14822,
+        "origin_rc": [
+          4608,
+          1408
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 14822,
+        "validation": 16384
+      },
+      {
+        "evaluation": 381,
+        "origin_rc": [
+          4608,
+          1536
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 381,
+        "validation": 16384
+      },
+      {
+        "evaluation": 1587,
+        "origin_rc": [
+          4608,
+          1664
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 1587,
+        "validation": 16384
+      },
+      {
+        "evaluation": 175,
+        "origin_rc": [
+          4608,
+          1792
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 175,
+        "validation": 16384
+      },
+      {
+        "evaluation": 3819,
+        "origin_rc": [
+          4608,
+          1920
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 3819,
+        "validation": 16384
+      },
+      {
+        "evaluation": 5392,
+        "origin_rc": [
+          4608,
+          2048
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 5392,
+        "validation": 16384
+      },
+      {
+        "evaluation": 5258,
+        "origin_rc": [
+          4736,
+          0
+        ],
+        "regions": [
+          4
+        ],
+        "supervision": 5258,
+        "validation": 12544
+      },
+      {
+        "evaluation": 16383,
+        "origin_rc": [
+          4736,
+          128
+        ],
+        "regions": [
+          4
+        ],
+        "supervision": 16383,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4736,
+          256
+        ],
+        "regions": [
+          4
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 4882,
+        "origin_rc": [
+          4736,
+          384
+        ],
+        "regions": [
+          4
+        ],
+        "supervision": 4882,
+        "validation": 16384
+      },
+      {
+        "evaluation": 1656,
+        "origin_rc": [
+          4736,
+          1024
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 1656,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16273,
+        "origin_rc": [
+          4736,
+          1152
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16273,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4736,
+          1280
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4736,
+          1408
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 12059,
+        "origin_rc": [
+          4736,
+          1536
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 12059,
+        "validation": 16384
+      },
+      {
+        "evaluation": 15885,
+        "origin_rc": [
+          4736,
+          1664
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 15885,
+        "validation": 16384
+      },
+      {
+        "evaluation": 15780,
+        "origin_rc": [
+          4736,
+          1792
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 15780,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4736,
+          1920
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16301,
+        "origin_rc": [
+          4736,
+          2048
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16301,
+        "validation": 16384
+      },
+      {
+        "evaluation": 5238,
+        "origin_rc": [
+          4736,
+          2176
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 5238,
+        "validation": 16384
+      },
+      {
+        "evaluation": 13430,
+        "origin_rc": [
+          4864,
+          128
+        ],
+        "regions": [
+          4
+        ],
+        "supervision": 13430,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4864,
+          256
+        ],
+        "regions": [
+          4
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 12027,
+        "origin_rc": [
+          4864,
+          384
+        ],
+        "regions": [
+          4
+        ],
+        "supervision": 12027,
+        "validation": 16384
+      },
+      {
+        "evaluation": 463,
+        "origin_rc": [
+          4864,
+          1024
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 463,
+        "validation": 16384
+      },
+      {
+        "evaluation": 15859,
+        "origin_rc": [
+          4864,
+          1152
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 15859,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4864,
+          1280
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4864,
+          1408
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4864,
+          1536
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4864,
+          1664
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4864,
+          1792
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4864,
+          1920
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4864,
+          2048
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 15139,
+        "origin_rc": [
+          4864,
+          2176
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 15139,
+        "validation": 16384
+      },
+      {
+        "evaluation": 633,
+        "origin_rc": [
+          4864,
+          2304
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 633,
+        "validation": 16384
+      },
+      {
+        "evaluation": 7238,
+        "origin_rc": [
+          4992,
+          128
+        ],
+        "regions": [
+          4
+        ],
+        "supervision": 7238,
+        "validation": 16384
+      },
+      {
+        "evaluation": 13109,
+        "origin_rc": [
+          4992,
+          256
+        ],
+        "regions": [
+          4
+        ],
+        "supervision": 13109,
+        "validation": 16384
+      },
+      {
+        "evaluation": 7264,
+        "origin_rc": [
+          4992,
+          384
+        ],
+        "regions": [
+          4
+        ],
+        "supervision": 7264,
+        "validation": 16384
+      },
+      {
+        "evaluation": 15105,
+        "origin_rc": [
+          4992,
+          1152
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 15105,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4992,
+          1280
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4992,
+          1408
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4992,
+          1536
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4992,
+          1664
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4992,
+          1792
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4992,
+          1920
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          4992,
+          2048
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16236,
+        "origin_rc": [
+          4992,
+          2176
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16236,
+        "validation": 16384
+      },
+      {
+        "evaluation": 2786,
+        "origin_rc": [
+          4992,
+          2304
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 2786,
+        "validation": 16384
+      },
+      {
+        "evaluation": 15920,
+        "origin_rc": [
+          5120,
+          1152
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 15920,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          5120,
+          1280
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          5120,
+          1408
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          5120,
+          1536
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          5120,
+          1664
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          5120,
+          1792
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16369,
+        "origin_rc": [
+          5120,
+          1920
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16369,
+        "validation": 16384
+      },
+      {
+        "evaluation": 11485,
+        "origin_rc": [
+          5120,
+          2048
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 11485,
+        "validation": 16384
+      },
+      {
+        "evaluation": 3317,
+        "origin_rc": [
+          5120,
+          2176
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 3317,
+        "validation": 16384
+      },
+      {
+        "evaluation": 11199,
+        "origin_rc": [
+          5248,
+          1152
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 11199,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          5248,
+          1280
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          5248,
+          1408
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 16384,
+        "origin_rc": [
+          5248,
+          1536
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 16384,
+        "validation": 16384
+      },
+      {
+        "evaluation": 13101,
+        "origin_rc": [
+          5248,
+          1664
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 13101,
+        "validation": 16384
+      },
+      {
+        "evaluation": 5402,
+        "origin_rc": [
+          5248,
+          1792
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 5402,
+        "validation": 16384
+      },
+      {
+        "evaluation": 1341,
+        "origin_rc": [
+          5248,
+          1920
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 1341,
+        "validation": 16384
+      },
+      {
+        "evaluation": 770,
+        "origin_rc": [
+          5376,
+          1152
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 770,
+        "validation": 16384
+      },
+      {
+        "evaluation": 14483,
+        "origin_rc": [
+          5376,
+          1280
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 14483,
+        "validation": 16384
+      },
+      {
+        "evaluation": 13866,
+        "origin_rc": [
+          5376,
+          1408
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 13866,
+        "validation": 16384
+      },
+      {
+        "evaluation": 5261,
+        "origin_rc": [
+          5376,
+          1536
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 5261,
+        "validation": 16384
+      },
+      {
+        "evaluation": 27,
+        "origin_rc": [
+          5376,
+          1664
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 27,
+        "validation": 16384
+      },
+      {
+        "evaluation": 658,
+        "origin_rc": [
+          5504,
+          1280
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 658,
+        "validation": 16384
+      },
+      {
+        "evaluation": 44,
+        "origin_rc": [
+          5504,
+          1408
+        ],
+        "regions": [
+          3
+        ],
+        "supervision": 44,
+        "validation": 16384
+      }
+    ]
+  },
+  "levels": [
+    {
+      "intersection": 45291573,
+      "level": 0,
+      "pitch_um": 2.215,
+      "shape_rc": [
+        24760,
+        13880
+      ],
+      "stride_to_level2": 4,
+      "supervision": {
+        "mismatches_vs_level2_by_phase_rc": [
+          [
+            0,
+            2753,
+            5541,
+            8387
+          ],
+          [
+            2293,
+            3333,
+            5871,
+            8649
+          ],
+          [
+            4562,
+            4594,
+            6537,
+            9142
+          ],
+          [
+            6849,
+            6446,
+            7638,
+            9782
+          ]
+        ],
+        "pixels": 45291573
+      },
+      "supervision_only": 0,
+      "validation": {
+        "mismatches_vs_level2_by_phase_rc": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "pixels": 228008000
+      },
+      "validation_only": 182716427
+    },
+    {
+      "intersection": 11322928,
+      "level": 1,
+      "pitch_um": 4.43,
+      "shape_rc": [
+        12380,
+        6940
+      ],
+      "stride_to_level2": 2,
+      "supervision": {
+        "mismatches_vs_level2_by_phase_rc": [
+          [
+            0,
+            5541
+          ],
+          [
+            4562,
+            6537
+          ]
+        ],
+        "pixels": 11322928
+      },
+      "supervision_only": 0,
+      "validation": {
+        "mismatches_vs_level2_by_phase_rc": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "pixels": 57002000
+      },
+      "validation_only": 45679072
+    },
+    {
+      "intersection": 2830770,
+      "level": 2,
+      "pitch_um": 8.86,
+      "shape_rc": [
+        6190,
+        3470
+      ],
+      "stride_to_level2": 1,
+      "supervision": {
+        "mismatches_vs_level2_by_phase_rc": [
+          [
+            0
+          ]
+        ],
+        "pixels": 2830770
+      },
+      "supervision_only": 0,
+      "validation": {
+        "mismatches_vs_level2_by_phase_rc": [
+          [
+            0
+          ]
+        ],
+        "pixels": 14250500
+      },
+      "validation_only": 11419730
+    }
+  ],
+  "republished_canvas_offset_yx": [
+    32.4,
+    34.0
+  ],
+  "source_hashes_sha256": "19f79a944dcb88b8aa11a2121a52febec2067a4f0ef38f9b56e524325d0994d7",
+  "source_prefix": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0500P2/segments/20250825181859--1/ink-labels/2.215um-volume-20250526151718/20260918/"
+}
