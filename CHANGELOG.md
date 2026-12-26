@@ -1,5 +1,11 @@
 # Release history
 
+## [2.36.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.36.0) · 26 December 2026
+
+- [Find the original render](CANVAS.md#find-your-segment) for any of the 16 indexed label sets in the browser. [A small verified download](CANVAS_QUICK.md) also works when GitHub's raw links are unavailable.
+- [Compare two render versions](PAIRED_RENDERS.md) on seven segments across three scrolls. Villa's existing local map beat an affine fit in 47 of 48 scored windows on detail correlation. Inspect the loss and four unavailable windows alongside the successes.
+- [Check how depth matches change within the difficult window](PAIRED_LAG.md) and [rebuild all 15 geometry maps](CROSSCANVAS_VILLA.md). This study measures render texture without testing ink placement.
+
 ## [2.35.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.35.0) · 26 December 2026
 
 - [Identify the historical render for 16 ink-label sets](CANVAS_GUARD.md). A local browser lookup or offline Python check uses pinned public descriptors. A five-header example needs 10,384 bytes of public data.

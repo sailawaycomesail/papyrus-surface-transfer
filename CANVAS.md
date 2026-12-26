@@ -1,5 +1,7 @@
 # Which render matches these ink labels?
 
+**[Find your segment on this page](#find-your-segment)** · [Direct download failed? Get just the checker](CANVAS_QUICK.md) · [Compare three more scrolls](PAIRED_RENDERS.md)
+
 **[Download the offline checker](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.35.0/results/canvas/check.html)** · **[Get the 8.64 MB starter kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.35.0/results/canvas/canvas-kit.zip)** · [Check an existing mirror](CANVAS_GUARD.md#check-your-copy)
 
 If you have a `20260918` label set, open the saved HTML file in a browser and select its segment. Or choose **Identify a local label file** and open `inklabels.zarr/zarr.json`. The page checks the file on your device. It uses no upload or tracking. If your browser shows source text, save the linked file as `check.html` first. If local hashing is unavailable, use the command below.
@@ -7,6 +9,65 @@ If you have a `20260918` label set, open the saved HTML file in a browser and se
 For PHerc0009B segment `20250919125754`, the label names the historical render ending in `20250820154339.zarr`. The same scan also has a render ending in `20250820154339-t2.zarr`. **Use the historical target for these labels.** The replacement has a different origin and grid. Even resizing the original to the new dimensions leaves visible errors.
 
 [Villa issue #3159](https://github.com/ScrollPrize/villa/issues/3159) reported the problem. [PR #3145](https://github.com/ScrollPrize/villa/pull/3145) addresses mesh discovery. We made a local check for cached render files and tested Villa's existing transfer map against pairs of actual render images. The lookup covers 16 sets across PHerc0009B, PHerc0139, PHerc0500P2, PHerc0841 and PHerc1667. **The texture experiment below covers only PHerc0009B.**
+
+## Find your segment
+
+Use your browser’s **Find on page** with the 14-digit segment ID. In that segment’s `surface-volumes` directory, look for the filename below its scroll name. The dimensions are level 0 rows × columns. These are the historical targets for the **20260918** labels. The `-t2.zarr` files are replacements.
+
+The table identifies the published target. [Verify the local headers](CANVAS_GUARD.md#check-your-copy) before training. Keep any recorded label offset. A matching shape alone cannot verify alignment. The [index](canvas_pairs.json) includes the full paths, offsets and descriptor hashes.
+
+### PHerc0009B
+
+`2.401um-0.35m-77keV-volume-20250820154339.zarr`
+
+| Segment | Rows × columns |
+| --- | ---: |
+| `20250919125754` | 25,360 × 20,520 |
+
+### PHerc0139
+
+`9.362um-1.2m-113keV-volume-20250728140407.zarr`
+
+| Segment | Rows × columns |
+| --- | ---: |
+| `20250831000000` | 6,400 × 7,980 |
+| `20260108000000` | 6,200 × 8,020 |
+| `20260115000000` | 6,040 × 8,160 |
+| `20260302000000` | 8,560 × 7,720 |
+| `20260317000000` | 5,820 × 5,240 |
+
+### PHerc0500P2
+
+`2.215um-0.4m-111keV-volume-20250526151718.zarr`
+
+| Segment | Rows × columns |
+| --- | ---: |
+| `20250825181859` | 24,760 × 13,880 |
+
+### PHerc0841
+
+`2.403um-0.22m-77keV-volume-20260319124803.zarr`
+
+| Segment | Rows × columns |
+| --- | ---: |
+| `20260220213127` | 16,460 × 18,560 |
+| `20260220214732` | 18,080 × 18,400 |
+| `20260221022814` | 14,660 × 19,100 |
+
+### PHerc1667
+
+`2.399um-0.22m-78keV-volume-20251217075048.zarr`
+
+| Segment | Rows × columns |
+| --- | ---: |
+| `20240304141531` | 41,600 × 79,600 |
+| `20240304144031` | 42,380 × 98,100 |
+| `20240304161941` | 41,860 × 102,360 |
+| `20251208130119` | 37,420 × 30,340 |
+| `20251212185248` | 38,000 × 31,320 |
+| `20251223230000` | 37,480 × 32,180 |
+
+**Did this change which file you picked?** [Report the segment ID and what happened](https://github.com/sailawaycomesail/papyrus-surface-transfer/issues/new?template=field-report.md). If the lookup failed, the first step that failed is useful too. Please omit personal details, local paths and files.
 
 ## Try one real pair
 

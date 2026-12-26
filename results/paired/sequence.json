@@ -1,0 +1,36 @@
+{
+  "scope": "Local timing evidence, without independent timestamp or new-tissue claims. Selection used public geometry and earlier history only.",
+  "plan_written_utc": "Sat Dec 26 23:28:42 UTC 2026",
+  "predictions_saved_utc": "Sat Dec 26 23:32:09 UTC 2026",
+  "files": {
+    "paired_map.py": "d206ababf8df8063cf04921dc6d9c730067e111b4f3859f0855e38f737a69702",
+    "paired_coords.py": "bad46d4f4a1ffebed375dd56562c1117311d0770e8465af27bc5b419bcf8adb7",
+    "paired_layers.py": "7de87abb5bead06dd8946b28ea14a9353d40005aabe8b7cdb0a41fff167c90e2",
+    "results/paired/plan.json": "0ec8c7af539d8fd019fe22f103e66fbfabaaa1efd4f23b1cc95de38b044053b1",
+    "results/paired/protocol.md": "8278b008a273267b855ef1fc3e8c7e01429d09b1d8a1cd7ac013f37024a74719",
+    "results/paired/geometry.json": "2ea1b19ea0404a34358be576bfcd2aacbf12adab15816274b9373d214d78a398"
+  },
+  "measurements": [
+    {
+      "group": "development",
+      "started_utc": "2026-12-26T23:32:10.141813+00:00",
+      "finished_utc": "2026-12-26T23:32:14.474851+00:00",
+      "planned": 8,
+      "scored": 8
+    },
+    {
+      "group": "survey",
+      "started_utc": "2026-12-26T23:32:14.780066+00:00",
+      "finished_utc": "2026-12-26T23:32:29.420017+00:00",
+      "planned": 28,
+      "scored": 25
+    },
+    {
+      "group": "check",
+      "started_utc": "2026-12-26T23:32:29.712924+00:00",
+      "finished_utc": "2026-12-26T23:32:43.291419+00:00",
+      "planned": 16,
+      "scored": 15
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Paired renders · Where does a local map help?</title>
+<style>
+:root{--dark:#102e32;--paper:#f6f5ee;--green:#116251;--rule:#b9c9c0;--rust:#923e1e;--faint:#e3ebe6;color-scheme:light}
+*{box-sizing:border-box}body{background:var(--paper);color:var(--dark);max-width:1060px;margin:auto;padding:clamp(14px,3vw,36px);font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+h1,h2{font-family:Georgia,serif;letter-spacing:-.03em;line-height:1.12;font-weight:400;margin:.45em 0;text-wrap:balance}h1{font-size:clamp(2rem,4.8vw,3.35rem)}h2{font-size:1.75rem}
+a{color:var(--green);text-underline-offset:3px}header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding-bottom:13px;font-size:.9rem}footer{display:block;border-top:1px solid var(--rule);border-bottom:0;margin-top:25px;padding:16px 0}
+p{max-width:78ch;margin:8px 0 14px}.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-size:.75rem;font-weight:700;color:var(--green)}
+code{font: .9rem/1.4 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.row{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:10px 0}
+button,select{font:inherit;border-radius:7px;min-height:44px;min-width:0;max-width:100%;background:white;border:1px solid #839c92;color:var(--dark);padding:8px 11px;cursor:pointer}
+button:hover,select:hover{background:#e5f0eb}button:disabled{background:#efeee8;color:#63736c;cursor:default}
+:focus-visible{outline:3px solid #a94816;outline-offset:3px}
+select{flex:1 1 170px}#which{flex-basis:220px}#comparison{max-width:230px}
+#next,#prev{min-width:44px}.primary{background:var(--green);color:white;border-color:var(--green);font-weight:600}.primary:hover{background:#074b3e}
+#summary{padding:12px 15px;background:var(--faint);border-left:4px solid var(--green);margin:14px 0}
+figure{margin:0;min-width:0}figcaption{font-weight:650;line-height:1.25;margin:6px 0}
+canvas{width:100%;aspect-ratio:1;display:block;image-rendering:pixelated;border-radius:5px}
+#panes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#identity{font-weight:600;overflow-wrap:anywhere}#winner{color:var(--green);font-weight:650}#winner.loss{color:var(--rust)}
+#failed{background:#fff1df;border-left:4px solid var(--rust);color:#703317;padding:12px 16px;margin:16px 0}
+.fig{font-weight:600;display:block;margin-top:5px}
+details{margin-top:18px;border-top:1px solid var(--rule);padding-top:10px}
+summary{font-weight:650;cursor:pointer;min-height:35px}
+small,.minor{font-size:.9rem}table{border-collapse:collapse;width:100%;max-width:620px;font-size:.95rem}
+th,td{text-align:right;border-bottom:1px solid var(--rule);padding:6px 3px}th:first-child{text-align:left}
+input[type=range]{display:block;margin:0;accent-color:var(--green);width:100%;height:34px;cursor:ew-resize}
+[hidden]{display:none!important}
+@media(max-width:660px){#panes{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#panes figure:first-child{grid-column:1/-1;width:calc(50% - 5px);justify-self:center}figcaption,.fig{font-size:.88rem}#which{flex-basis:150px;font-size:.9rem}.row{gap:7px}button,select{padding:8px}#comparison{max-width:100%;flex-basis:140px}}
+</style></head>
+<body>
+<header><span class="eyebrow">Papyrus surface transfer</span><a href="#method">How to read this</a></header>
+<h1>Where does a local map help?</h1>
+<noscript>Enable JavaScript to compare windows or read the PAIRED_RENDERS.md guide.</noscript>
+<p>Follow a feature across the three views. The replacement stays fixed. Choose a method for sampling the historical image and compare it with Villa’s local map.</p>
+<div id="summary" role="status"></div>
+<div class="row"><select aria-label="Filter windows" id="filter"></select><button id="weak">Smallest local gain</button><button id="miss">Show unavailable</button></div>
+<div class="row">
+<button id="prev" aria-label="Previous window">←</button>
+<select id="which" aria-label="Window and stratum"></select>
+<button id="next" aria-label="Next window">→</button></div>
+<div id="identity"></div>
+<div id="failed" role="status" hidden></div>
+<div id="live">
+<div class="row"><label for="comparison">Compare with</label><select id="comparison"></select><button id="toggle" class="primary">Split images</button></div>
+<div id="panes">
+<figure><figcaption>Replacement</figcaption><canvas id="target" width="64" height="64" aria-label="Actual replacement detail"></canvas><span class="fig">Reference</span></figure>
+<figure><figcaption id="alt"></figcaption><canvas id="base" width="64" height="64" aria-label="Baseline texture"></canvas><span id="rb" class="fig"></span></figure>
+<figure><figcaption>Villa local</figcaption><canvas id="local" width="64" height="64" aria-label="Local map texture"></canvas><span id="rl" class="fig"></span></figure>
+</div>
+<div id="split" hidden><input type="range" min="0" max="64" value="32" id="cut" aria-label="Width of the reference part of each split"><div id="extent" class="minor"></div></div>
+<p id="winner" aria-live="polite"></p>
+<table><thead><tr><th>Method</th><th>Detail r</th><th>Depth mean r</th></tr></thead><tbody id="numbers"></tbody></table>
+</div>
+<details><summary>Location and reproduction</summary><p id="where"></p><p id="geom"></p><code id="command"></code>
+<p class="minor">Run from the extracted starter. Add <code>--cache DIR</code> for a mirror of the original layer stores. The default uses included depth sums. A missing object at acquisition stays marked as missing.</p></details>
+<details id="method"><summary>How to read this comparison</summary>
+<p>Each tile is a 128 × 128 chunk at level 2. Each view uses the central 64 × 64 pixels of a replacement tile. The historical coordinates can lie in several other tiles. All methods share the same support. A higher Pearson correlation indicates closer texture. The depth mean averages every plane. Detail subtracts a Gaussian blur after sampling. Display values are clipped at three replacement standard deviations. The scores use all supported values before clipping.</p>
+<p>The first two PHerc1667 segments were scored last as a separate check. Other windows include a survey and an already studied development pair. They share scan data and can share anatomy. Neither a high score nor similar surface normals establish that the same sheet or ink was recovered.</p>
+<p>Missing files and insufficient support are shown without a score. An empty stratum in the location plan did not enter this viewer. No annotation arrays are included.</p></details>
+<footer>Vesuvius Challenge and contributors · CC BY-NC 4.0 · Derived layer images and coordinates. Code under MIT. Prepared with OpenAI Codex. This page works offline. <a href="https://github.com/sailawaycomesail/papyrus-surface-transfer/blob/v2.36.0/PAIRED_RENDERS.md">Methods and credits</a> · <a href="https://github.com/sailawaycomesail/papyrus-surface-transfer/issues/new?template=field-report.md">Report a result or problem</a>. Links open online.</footer>
+<script>
+"use strict";
+const data=%%DATA%%;
+const rows=data.rows, el=id=>document.getElementById(id), put=(id,s)=>el(id).textContent=s;
+const add=(id,k,label)=>el(id).add(new Option(label,k));
+const names={copy:"Same pixel",resize:"Resize",shift:"Global shift",affine:"Affine",villa:"Villa local"};
+let list=[],split=false;
+const difference=r=>r.detail.villa-r.detail.affine;
+const filters=[["all","All windows",()=>true],["check","Two-pair check",r=>r.group==="check"],["survey","Survey",r=>r.group==="survey"],["development","Development",r=>r.group==="development"]];
+for(const sample of new Set(rows.map(r=>r.sample)))filters.push([sample,sample,r=>r.sample===sample]);
+for(const [name,label,fn] of filters)if(rows.some(fn))add("filter",name,label);
+for(const m of ["affine","resize","shift","copy"])add("comparison",m,names[m]);
+function select(){
+ const fn=filters.find(f=>f[0]===el("filter").value)[2];
+ list=rows.filter(fn);const scored=list.filter(r=>!r.failure),wins=scored.filter(r=>difference(r)>0).length;
+ const failed=list.length-scored.length;
+ put("summary",list.length+" selected · "+scored.length+" scored · "+failed+" unavailable. Villa local beat affine in "+wins+" of "+scored.length+" scored windows.");
+ el("weak").disabled=!scored.length;el("miss").disabled=!failed;
+ el("which").replaceChildren();
+ list.forEach((r,i)=>add("which",i,(i+1)+" / "+list.length+" · "+r.sample+" · "+r.stratum+(r.failure?" · unavailable":"")));
+ draw();
+}
+function paint(id,b,j,cut){
+ const ctx=el(id).getContext("2d"),im=ctx.createImageData(64,64);
+ for(let i=0;i<4096;i++){
+  const v=b.charCodeAt(i+((i%64<cut)?0:j*4096));
+  im.data[i*4]=im.data[i*4+1]=im.data[i*4+2]=v;im.data[i*4+3]=255;
+ }
+ ctx.putImageData(im,0,0);
+}
+function draw(){
+ const i=el("which").selectedIndex,r=list[i],key=el("comparison").value;
+ el("next").disabled=i===list.length-1;el("prev").disabled=i===0;
+ put("identity",r.sample+" · "+r.segment+" · stratum "+r.stratum+" · "+r.group);
+ put("where","Level 2, row and column. Replacement tile "+r.tile.join(", ")+". Historical tiles "+r.chunks.map(q=>"("+q.join(", ")+")").join(" ")+".");
+ put("geom","Center distance "+r.geometry.center_voxels.toFixed(2)+" voxels. Center normal cosine "+r.geometry.normal_cosine.toFixed(5)+".");
+ put("command","python paired_window.py --segment "+r.segment+" --stratum "+r.stratum);
+ el("live").hidden=!!r.failure;el("failed").hidden=!r.failure;
+ if(r.failure){
+  put("failed",r.failure==="missing input object"?"Unavailable. A required image object was absent at acquisition. No zero-filled replacement was used.":"Unavailable. Only "+r.pixels+" of 4,096 positions had common support. The minimum was 3,072.");
+  return;
+ }
+ const b=atob(r.img),cut=split?+el("cut").value:0;
+ paint("target",b,0,0);paint("base",b,data.views.indexOf(key),cut);paint("local",b,5,cut);
+ put("alt",names[key]);put("rb","r = "+r.detail[key].toFixed(4));put("rl","r = "+r.detail.villa.toFixed(4));
+ const delta=r.detail.villa-r.detail[key];el("winner").classList.toggle("loss",delta<0);
+ put("winner","Local minus "+names[key].toLowerCase()+" on detail  "+(delta>0?"+":"")+delta.toFixed(4)+"  ·  "+r.pixels.toLocaleString("en-US")+" shared pixels");
+ put("extent","The left "+cut+" columns in each comparison show the replacement. The remaining "+(64-cut)+" use the named method.");
+ el("split").hidden=!split;put("toggle",split?"Show full images":"Split images");
+ el("numbers").replaceChildren();
+ for(const m of data.views.slice(1)){
+  const tr=document.createElement("tr");
+  for(const [j,t] of [names[m],r.detail[m].toFixed(4),r.mean[m].toFixed(4)].entries()){
+   const cell=document.createElement(j?"td":"th");cell.textContent=t;tr.append(cell);
+  }el("numbers").append(tr);
+ }
+}
+el("which").onchange=el("comparison").onchange=el("cut").oninput=draw;
+el("filter").onchange=select;
+el("weak").onclick=()=>{el("comparison").value="affine";el("which").selectedIndex=list.reduce((j,r,i)=>!r.failure&&(j<0||difference(r)<difference(list[j]))?i:j,-1);draw()};
+el("miss").onclick=()=>{el("which").selectedIndex=list.findIndex(r=>r.failure);draw()};
+el("next").onclick=()=>{el("which").selectedIndex++;draw()};
+el("prev").onclick=()=>{el("which").selectedIndex--;draw()};
+el("toggle").onclick=()=>{split=!split;draw()};
+select();
+</script></body></html>

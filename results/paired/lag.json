@@ -1,0 +1,830 @@
+{
+  "scope": "Exploratory only. Original coordinates unchanged. A positive lag samples higher numbered planes in the historical render.",
+  "case": {
+    "sample": "PHerc0841",
+    "group": "survey",
+    "segment": "20260221022814",
+    "stratum": 8,
+    "tile": [
+      23,
+      27
+    ],
+    "detail_r": {
+      "affine": 0.33373546,
+      "villa": 0.32816785
+    },
+    "replacement_detail_sd": 8.72575724,
+    "replacement_counts": {
+      "samples": 446464,
+      "zeros": 10,
+      "saturated": 46
+    },
+    "villa": {
+      "lag_sd": 5.48542102,
+      "mean_peak_r": 0.64325719,
+      "lag": [
+        [
+          -5,
+          -5,
+          -5,
+          -5
+        ],
+        [
+          6,
+          -10,
+          -6,
+          1
+        ],
+        [
+          5,
+          5,
+          2,
+          4
+        ],
+        [
+          6,
+          7,
+          6,
+          5
+        ]
+      ],
+      "peak_r": [
+        [
+          0.94550177,
+          0.96851431,
+          0.93801393,
+          0.96991861
+        ],
+        [
+          0.11658252,
+          0.42696616,
+          0.68232987,
+          0.32743207
+        ],
+        [
+          0.63978926,
+          0.24288136,
+          0.16996522,
+          0.44574114
+        ],
+        [
+          0.90360664,
+          0.87720182,
+          0.74540182,
+          0.89226846
+        ]
+      ],
+      "zero_r": [
+        [
+          0.50192348,
+          0.53546328,
+          0.48810242,
+          0.62307078
+        ],
+        [
+          0.08812263,
+          0.22039585,
+          0.58656455,
+          0.32635182
+        ],
+        [
+          0.34748309,
+          0.02335347,
+          0.15198353,
+          0.28327486
+        ],
+        [
+          0.1691157,
+          -0.07064993,
+          -0.05756245,
+          0.09097021
+        ]
+      ],
+      "stripes": [
+        {
+          "first_plane": 24,
+          "last_plane": 84,
+          "max_abs_lag": 24,
+          "lag": [
+            -5,
+            -7,
+            5,
+            6
+          ],
+          "peak_r": [
+            0.95779836,
+            0.35578039,
+            0.38696412,
+            0.84334746
+          ]
+        },
+        {
+          "first_plane": 40,
+          "last_plane": 68,
+          "max_abs_lag": 16,
+          "lag": [
+            -5,
+            -5,
+            4,
+            6
+          ],
+          "peak_r": [
+            0.97267459,
+            0.50617597,
+            0.4838285,
+            0.8505401
+          ]
+        },
+        {
+          "first_plane": 16,
+          "last_plane": 92,
+          "max_abs_lag": 16,
+          "lag": [
+            -5,
+            -6,
+            5,
+            6
+          ],
+          "peak_r": [
+            0.94744461,
+            0.32208645,
+            0.35226219,
+            0.82769287
+          ]
+        }
+      ]
+    },
+    "affine": {
+      "lag_sd": 5.10973336,
+      "mean_peak_r": 0.62181442,
+      "lag": [
+        [
+          -4,
+          -5,
+          -4,
+          -4
+        ],
+        [
+          -7,
+          -6,
+          -3,
+          3
+        ],
+        [
+          5,
+          5,
+          3,
+          5
+        ],
+        [
+          7,
+          7,
+          6,
+          6
+        ]
+      ],
+      "peak_r": [
+        [
+          0.81561169,
+          0.81107593,
+          0.84452468,
+          0.86521299
+        ],
+        [
+          0.20959959,
+          0.52281472,
+          0.68809347,
+          0.43261988
+        ],
+        [
+          0.62167606,
+          0.32091467,
+          0.1804378,
+          0.40711901
+        ],
+        [
+          0.82219602,
+          0.86436705,
+          0.72921217,
+          0.81355503
+        ]
+      ],
+      "zero_r": [
+        [
+          0.57790335,
+          0.57681395,
+          0.6083997,
+          0.69642406
+        ],
+        [
+          0.18894182,
+          0.42176762,
+          0.67140413,
+          0.4210033
+        ],
+        [
+          0.33993619,
+          0.03094264,
+          0.13598878,
+          0.19363419
+        ],
+        [
+          0.12982028,
+          -0.04785103,
+          -0.20307322,
+          -0.04639462
+        ]
+      ],
+      "stripes": [
+        {
+          "first_plane": 24,
+          "last_plane": 84,
+          "max_abs_lag": 24,
+          "lag": [
+            -4,
+            -4,
+            5,
+            6
+          ],
+          "peak_r": [
+            0.837226,
+            0.44424246,
+            0.39841145,
+            0.81160319
+          ]
+        },
+        {
+          "first_plane": 40,
+          "last_plane": 68,
+          "max_abs_lag": 16,
+          "lag": [
+            -4,
+            -2,
+            4,
+            6
+          ],
+          "peak_r": [
+            0.84569904,
+            0.56664876,
+            0.47782251,
+            0.79079117
+          ]
+        },
+        {
+          "first_plane": 16,
+          "last_plane": 92,
+          "max_abs_lag": 16,
+          "lag": [
+            -4,
+            -5,
+            5,
+            6
+          ],
+          "peak_r": [
+            0.83457145,
+            0.40621163,
+            0.36520287,
+            0.79567532
+          ]
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "count_including_case": 24,
+    "median_villa_lag_sd": 0.58071891,
+    "median_villa_mean_peak_r": 0.97183234,
+    "median_replacement_detail_sd": 5.33072927,
+    "other_windows": [
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260220213127",
+        "stratum": 1,
+        "tile": [
+          7,
+          8
+        ],
+        "detail_r": {
+          "affine": 0.92429447,
+          "villa": 0.96749112
+        },
+        "replacement_detail_sd": 4.15068358,
+        "villa": {
+          "lag_sd": 0.48412292,
+          "mean_peak_r": 0.98520213
+        },
+        "affine": {
+          "lag_sd": 0.24206146,
+          "mean_peak_r": 0.97406654
+        }
+      },
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260220213127",
+        "stratum": 2,
+        "tile": [
+          3,
+          19
+        ],
+        "detail_r": {
+          "affine": 0.85919781,
+          "villa": 0.88834096
+        },
+        "replacement_detail_sd": 4.52111228,
+        "villa": {
+          "lag_sd": 0.5,
+          "mean_peak_r": 0.98437403
+        },
+        "affine": {
+          "lag_sd": 0.49607837,
+          "mean_peak_r": 0.97172219
+        }
+      },
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260220213127",
+        "stratum": 3,
+        "tile": [
+          11,
+          5
+        ],
+        "detail_r": {
+          "affine": 0.50110541,
+          "villa": 0.51945809
+        },
+        "replacement_detail_sd": 7.47781165,
+        "villa": {
+          "lag_sd": 1.92028644,
+          "mean_peak_r": 0.79102128
+        },
+        "affine": {
+          "lag_sd": 2.07665597,
+          "mean_peak_r": 0.79003471
+        }
+      },
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260220213127",
+        "stratum": 4,
+        "tile": [
+          9,
+          29
+        ],
+        "detail_r": {
+          "affine": 0.87993702,
+          "villa": 0.88603143
+        },
+        "replacement_detail_sd": 5.25641926,
+        "villa": {
+          "lag_sd": 0.66143783,
+          "mean_peak_r": 0.9639371
+        },
+        "affine": {
+          "lag_sd": 0.59947894,
+          "mean_peak_r": 0.96047198
+        }
+      },
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260220213127",
+        "stratum": 5,
+        "tile": [
+          19,
+          8
+        ],
+        "detail_r": {
+          "affine": 0.82833193,
+          "villa": 0.92401233
+        },
+        "replacement_detail_sd": 4.97536793,
+        "villa": {
+          "lag_sd": 0.48412292,
+          "mean_peak_r": 0.98448574
+        },
+        "affine": {
+          "lag_sd": 0.9822646,
+          "mean_peak_r": 0.95950248
+        }
+      },
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260220213127",
+        "stratum": 6,
+        "tile": [
+          16,
+          33
+        ],
+        "detail_r": {
+          "affine": 0.44096785,
+          "villa": 0.61395182
+        },
+        "replacement_detail_sd": 8.17830532,
+        "villa": {
+          "lag_sd": 0.75,
+          "mean_peak_r": 0.83679002
+        },
+        "affine": {
+          "lag_sd": 1.32139841,
+          "mean_peak_r": 0.69471186
+        }
+      },
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260220213127",
+        "stratum": 7,
+        "tile": [
+          27,
+          6
+        ],
+        "detail_r": {
+          "affine": 0.53359034,
+          "villa": 0.60383871
+        },
+        "replacement_detail_sd": 5.44386344,
+        "villa": {
+          "lag_sd": 2.36428504,
+          "mean_peak_r": 0.86706013
+        },
+        "affine": {
+          "lag_sd": 2.44869225,
+          "mean_peak_r": 0.82452858
+        }
+      },
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260220213127",
+        "stratum": 8,
+        "tile": [
+          24,
+          28
+        ],
+        "detail_r": {
+          "affine": 0.86454386,
+          "villa": 0.95745254
+        },
+        "replacement_detail_sd": 5.86422941,
+        "villa": {
+          "lag_sd": 0.0,
+          "mean_peak_r": 0.98449425
+        },
+        "affine": {
+          "lag_sd": 0.0,
+          "mean_peak_r": 0.94127928
+        }
+      },
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260220214732",
+        "stratum": 1,
+        "tile": [
+          8,
+          11
+        ],
+        "detail_r": {
+          "affine": 0.80823844,
+          "villa": 0.86829875
+        },
+        "replacement_detail_sd": 4.63363019,
+        "villa": {
+          "lag_sd": 0.48412292,
+          "mean_peak_r": 0.95821114
+        },
+        "affine": {
+          "lag_sd": 0.5,
+          "mean_peak_r": 0.93015919
+        }
+      },
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260220214732",
+        "stratum": 2,
+        "tile": [
+          5,
+          28
+        ],
+        "detail_r": {
+          "affine": 0.66390318,
+          "villa": 0.68902642
+        },
+        "replacement_detail_sd": 5.32212171,
+        "villa": {
+          "lag_sd": 1.30952043,
+          "mean_peak_r": 0.94315488
+        },
+        "affine": {
+          "lag_sd": 1.2732218,
+          "mean_peak_r": 0.92090674
+        }
+      },
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260220214732",
+        "stratum": 3,
+        "tile": [
+          14,
+          15
+        ],
+        "detail_r": {
+          "affine": 0.75120386,
+          "villa": 0.91658033
+        },
+        "replacement_detail_sd": 5.33933684,
+        "villa": {
+          "lag_sd": 0.46351241,
+          "mean_peak_r": 0.9870488
+        },
+        "affine": {
+          "lag_sd": 0.59947894,
+          "mean_peak_r": 0.94472236
+        }
+      },
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260220214732",
+        "stratum": 4,
+        "tile": [
+          9,
+          28
+        ],
+        "detail_r": {
+          "affine": 0.90400654,
+          "villa": 0.9443757
+        },
+        "replacement_detail_sd": 5.6901025,
+        "villa": {
+          "lag_sd": 0.48412292,
+          "mean_peak_r": 0.98636667
+        },
+        "affine": {
+          "lag_sd": 0.49607837,
+          "mean_peak_r": 0.96989272
+        }
+      },
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260220214732",
+        "stratum": 5,
+        "tile": [
+          24,
+          1
+        ],
+        "detail_r": {
+          "affine": 0.7981936,
+          "villa": 0.88579
+        },
+        "replacement_detail_sd": 4.22902269,
+        "villa": {
+          "lag_sd": 0.0,
+          "mean_peak_r": 0.98533591
+        },
+        "affine": {
+          "lag_sd": 0.0,
+          "mean_peak_r": 0.95621523
+        }
+      },
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260220214732",
+        "stratum": 6,
+        "tile": [
+          26,
+          27
+        ],
+        "detail_r": {
+          "affine": 0.75104502,
+          "villa": 0.88054132
+        },
+        "replacement_detail_sd": 6.14369894,
+        "villa": {
+          "lag_sd": 0.4330127,
+          "mean_peak_r": 0.96630666
+        },
+        "affine": {
+          "lag_sd": 0.46351241,
+          "mean_peak_r": 0.90297055
+        }
+      },
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260220214732",
+        "stratum": 7,
+        "tile": [
+          29,
+          6
+        ],
+        "detail_r": {
+          "affine": 0.87721282,
+          "villa": 0.94732
+        },
+        "replacement_detail_sd": 4.94350409,
+        "villa": {
+          "lag_sd": 0.33071891,
+          "mean_peak_r": 0.98379109
+        },
+        "affine": {
+          "lag_sd": 0.48412292,
+          "mean_peak_r": 0.95201377
+        }
+      },
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260220214732",
+        "stratum": 8,
+        "tile": [
+          28,
+          26
+        ],
+        "detail_r": {
+          "affine": 0.77779063,
+          "villa": 0.87056883
+        },
+        "replacement_detail_sd": 5.41017032,
+        "villa": {
+          "lag_sd": 0.78062475,
+          "mean_peak_r": 0.96862333
+        },
+        "affine": {
+          "lag_sd": 0.93541435,
+          "mean_peak_r": 0.93783335
+        }
+      },
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260221022814",
+        "stratum": 1,
+        "tile": [
+          2,
+          13
+        ],
+        "detail_r": {
+          "affine": 0.90522249,
+          "villa": 0.97634042
+        },
+        "replacement_detail_sd": 4.64378533,
+        "villa": {
+          "lag_sd": 0.0,
+          "mean_peak_r": 0.99159834
+        },
+        "affine": {
+          "lag_sd": 0.0,
+          "mean_peak_r": 0.96528095
+        }
+      },
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260221022814",
+        "stratum": 2,
+        "tile": [
+          6,
+          31
+        ],
+        "detail_r": {
+          "affine": 0.88165429,
+          "villa": 0.90808683
+        },
+        "replacement_detail_sd": 4.81876521,
+        "villa": {
+          "lag_sd": 0.881671,
+          "mean_peak_r": 0.98205649
+        },
+        "affine": {
+          "lag_sd": 0.72618438,
+          "mean_peak_r": 0.97297259
+        }
+      },
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260221022814",
+        "stratum": 3,
+        "tile": [
+          8,
+          9
+        ],
+        "detail_r": {
+          "affine": 0.93766335,
+          "villa": 0.95925436
+        },
+        "replacement_detail_sd": 2.44559569,
+        "villa": {
+          "lag_sd": 0.39031237,
+          "mean_peak_r": 0.97363097
+        },
+        "affine": {
+          "lag_sd": 0.33071891,
+          "mean_peak_r": 0.96265788
+        }
+      },
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260221022814",
+        "stratum": 4,
+        "tile": [
+          11,
+          32
+        ],
+        "detail_r": {
+          "affine": 0.80150059,
+          "villa": 0.87824532
+        },
+        "replacement_detail_sd": 6.29841591,
+        "villa": {
+          "lag_sd": 0.92702481,
+          "mean_peak_r": 0.96168796
+        },
+        "affine": {
+          "lag_sd": 0.84548433,
+          "mean_peak_r": 0.89802561
+        }
+      },
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260221022814",
+        "stratum": 5,
+        "tile": [
+          14,
+          4
+        ],
+        "detail_r": {
+          "affine": 0.68789129,
+          "villa": 0.88049546
+        },
+        "replacement_detail_sd": 5.66504157,
+        "villa": {
+          "lag_sd": 1.0,
+          "mean_peak_r": 0.95010534
+        },
+        "affine": {
+          "lag_sd": 1.98431348,
+          "mean_peak_r": 0.87086733
+        }
+      },
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260221022814",
+        "stratum": 6,
+        "tile": [
+          20,
+          31
+        ],
+        "detail_r": {
+          "affine": 0.74403473,
+          "villa": 0.90271808
+        },
+        "replacement_detail_sd": 5.90470929,
+        "villa": {
+          "lag_sd": 0.82679728,
+          "mean_peak_r": 0.97538363
+        },
+        "affine": {
+          "lag_sd": 0.65847836,
+          "mean_peak_r": 0.89990749
+        }
+      },
+      {
+        "sample": "PHerc0841",
+        "group": "survey",
+        "segment": "20260221022814",
+        "stratum": 7,
+        "tile": [
+          22,
+          14
+        ],
+        "detail_r": {
+          "affine": 0.7711087,
+          "villa": 0.87011557
+        },
+        "replacement_detail_sd": 5.23361148,
+        "villa": {
+          "lag_sd": 0.91642989,
+          "mean_peak_r": 0.97003371
+        },
+        "affine": {
+          "lag_sd": 1.05881715,
+          "mean_peak_r": 0.92397907
+        }
+      }
+    ]
+  }
+}

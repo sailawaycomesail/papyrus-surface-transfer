@@ -6,9 +6,13 @@ A point on a flattened image can fall on another sheet if you copy it to a diffe
 
 A gray edge pixel read **102** where two checks found **133**. [Run the 16 MB example](TRY.md#try-the-repair-on-your-computer), [check your own edit](TRY.md#use-your-own-edit) or [report a result or a problem](https://github.com/sailawaycomesail/papyrus-surface-transfer/issues/new?template=field-report.md).
 
-**[Which render matches these ink labels?](CANVAS.md)** · [Download the offline checker](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.35.0/results/canvas/check.html) · [Try the 8.64 MB kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.35.0/results/canvas/canvas-kit.zip)
+**[Find the render for your segment · No download](CANVAS.md#find-your-segment)** · [Download the offline checker](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.35.0/results/canvas/check.html) · [Try the 8.64 MB kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.35.0/results/canvas/canvas-kit.zip)
 
-Choose the historical render for 16 label sets across five scrolls. Test a local copy using just the headers. On one PHerc0009B segment, Villa’s local map matched the replacement texture better than resizing in 78 of 78 windows. Inspect the closest comparison with an affine fit.
+Search for your 14-digit segment ID. The table gives the original render filename and canvas size for 16 label sets across five scrolls. [Test a local copy](CANVAS_GUARD.md#check-your-copy) using only the headers. [If the download fails, get the small checker here](CANVAS_QUICK.md).
+
+**[Can I use the replacement render?](PAIRED_RENDERS.md)** · [View all 52 cases offline](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.36.0/results/paired/compare.html) · [Get the 6.19 MB replay](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.36.0/results/paired/paired-kit.zip)
+
+On seven segments from three scrolls, Villa’s local map matched the replacement texture better than an affine fit in 47 of 48 scored windows. [Inspect the loss](PAIRED_LAG.md) or see why four other windows could not be scored. Use the historical render for existing labels. Texture agreement alone cannot validate their placement.
 
 **[Find a depth warning in VC3D](REVIEW_POINTS.md)** · [Compare two repairs offline](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.34.0/results/markers/compare.html) · [Try the 2.57 MB project](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.34.0/results/markers/PHerc1447-review.zip)
 
