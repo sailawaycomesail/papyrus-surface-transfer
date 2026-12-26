@@ -6,6 +6,10 @@ A point on a flattened image can fall on another sheet if you copy it to a diffe
 
 A gray edge pixel read **102** where two checks found **133**. [Run the 16 MB example](TRY.md#try-the-repair-on-your-computer), [check your own edit](TRY.md#use-your-own-edit) or [report a result or a problem](https://github.com/sailawaycomesail/papyrus-surface-transfer/issues/new?template=field-report.md).
 
+**[Find a depth warning in VC3D](REVIEW_POINTS.md)** · [Compare two repairs offline](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.34.0/results/markers/compare.html) · [Try the 2.57 MB project](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.34.0/results/markers/PHerc1447-review.zip)
+
+On PHerc1447, restoring a deliberately omitted block recovered 53 samples. Another 14 needed a larger crop. See both repairs at the same depth, copy a location into VC3D and check whether a saved point still matches your surface.
+
 **[Resume ink detection when missing CT arrives](INK_RESUME.md)** · [Explore five score maps offline](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.33.0/results/resume/inspect.html) · [Try the 1.06 MB ZIP](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.33.0/results/resume/ink-resume.zip)
 
 One missing block changed scores even where a pixel's own CT was intact. On five real fields with simulated gaps, the scorer held back incomplete windows. After restoring the data, **10 of 20 windows needed recomputation**. All 129,605 scores matched a fresh run. The comparison tests repeatability without judging whether any mark is ink.

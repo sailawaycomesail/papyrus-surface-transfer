@@ -12,6 +12,8 @@ Both images use the same gray range, 67–148. In the three-layer stack, all **2
 
 **Using a Zarr volume?** [Read just the required local blocks](ZARR_STRIP.md) directly with the same script, including some compressed and sharded arrays. The [two-block example](ZARR_STRIP.md#run-the-two-block-example) includes all inputs and code in one ZIP.
 
+**Want to locate the affected point in VC3D?** [Follow a ray into the volume](REVIEW_POINTS.md) from a native scale-one export. The review distinguishes absent blocks from a crop that ends too soon.
+
 ## Try the real example
 
 Save the [script](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.33.0/depth_check.py) and [16 MB sample ZIP](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.29.0/results/support/PHerc0343P-rescue.zip) in the same folder. Leave the ZIP closed. With [uv](https://docs.astral.sh/uv/) installed, run this from that folder.

@@ -1,5 +1,10 @@
 # Release history
 
+## [2.34.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.34.0) · 26 December 2026
+
+- [Trace a depth warning to a surface point in VC3D](REVIEW_POINTS.md). The offline comparison, copyable Focus coordinates and optional point collections connect a missing sample to the relevant block or crop face. Verify a saved review against the exported geometry and sampled CT before reuse.
+- In a selected PHerc1447 case, restoring a block and adding one real CT plane recovered 53 and 14 samples respectively at the requested depth. The comparison includes a half-voxel edit that changes intensities while preserving both marker locations.
+
 ## [2.33.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.33.0) · 26 December 2026
 
 - [Resume ink scoring](INK_RESUME.md) after more CT arrives. The scorer preserves complete window predictions, withholds positions missing any contributing window and checks reuse against current input bytes. A five-field demonstration, comparison viewer and lightweight starter accompany the code.

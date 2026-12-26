@@ -1,0 +1,577 @@
+{
+  "format": "PHerc1447-marker-supplement-1",
+  "source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/volumes/20261223155235-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/",
+  "credit": "Vesuvius Challenge and contributors, CC BY-NC 4.0. Extracted one Y row without rescaling. Prepared using OpenAI Codex.",
+  "origin_xyz": [
+    4602,
+    2769,
+    22225
+  ],
+  "shape_zyx": [
+    144,
+    113,
+    144
+  ],
+  "original_y_halfopen": [
+    2770,
+    2882
+  ],
+  "original_sha256": "38b3b8e4de86ce0bf2ffd003ab0dcf77f31807367bb4d9a8e5ad0cf352f3892f",
+  "original_native_chunks": 36,
+  "new_native_chunks": 0,
+  "extension_uses_native_chunks": 12,
+  "supplement_y": 2769,
+  "supplement_zx": [
+    144,
+    144
+  ],
+  "supplement_dtype": "uint8",
+  "supplement_sha256": "57491363ff644014c8f05bc7e335d8c5e924b85f02789ab2d7ddb578906cd2c7",
+  "expanded_zyx_sha256": "9c93352e0d8025506e3361cf77a367a1c8cb42256da88ad308a7dea959f19140",
+  "already_decoded_chunks": [
+    {
+      "chunk_zyx": [
+        347,
+        43,
+        71
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        336726098,
+        336887258
+      ],
+      "encoded_sha256": "f849617508661fd4a1c8dfcac62b69433f609e319244b9fc12da2c669dcde6c3",
+      "decoded_sha256": "e62952eea587606ec4d8a75d1549f9b75e0314b5decd428f8798cdbdb53a02dc",
+      "supports_added_row": true
+    },
+    {
+      "chunk_zyx": [
+        347,
+        43,
+        72
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        336887259,
+        337047343
+      ],
+      "encoded_sha256": "464365e4922964eeac3bfd3ab8048018553ec2f8709f49b91412108be256db92",
+      "decoded_sha256": "06b1b7b7740c2a93f21dddae06f76640179e9c7a5a62301a289c8477874f2459",
+      "supports_added_row": true
+    },
+    {
+      "chunk_zyx": [
+        347,
+        43,
+        73
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        337047344,
+        337207739
+      ],
+      "encoded_sha256": "638527ee4faef00920bdca86a9aca6a1a4f57d69eae5d4c6e2fce3698d3bacee",
+      "decoded_sha256": "882cad6df704cf0e8481a83bd791820caa14b7c1822ddfe7b7ef95658cdd9ce5",
+      "supports_added_row": true
+    },
+    {
+      "chunk_zyx": [
+        347,
+        43,
+        74
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        337207740,
+        337368214
+      ],
+      "encoded_sha256": "fd02689578aed512d9fa606f85bce9e16080ab6d5d43d4479beef78f79208d99",
+      "decoded_sha256": "a0fe8c32362e0db0de0209d4786c4ccc997dc525a570d532c7cf8118d23ceec7",
+      "supports_added_row": true
+    },
+    {
+      "chunk_zyx": [
+        347,
+        44,
+        71
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        339296248,
+        339456001
+      ],
+      "encoded_sha256": "8ae615f662093c52e90e9b9453531a683c58ea5cb74636b1c32d26c2af2b3632",
+      "decoded_sha256": "008bc103597b6104a08f971fbb7f4377830ae51b2b2c6afeb92c516ccc81e36d",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        347,
+        44,
+        72
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        339456002,
+        339615098
+      ],
+      "encoded_sha256": "fba5bc6ae038511636be7b62d64d8cc4b7edb9cfedc64865e15acef1af04856c",
+      "decoded_sha256": "f74ea606152aba85163cba87b31796d47fde6dcf4283112920d9573a94de3bbf",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        347,
+        44,
+        73
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        339615099,
+        339775244
+      ],
+      "encoded_sha256": "70e79418c8785846e9480ea87f806172db97df6482a8987cf72b897aaaca2488",
+      "decoded_sha256": "723e3a10760ba1d33de00295459a30a5a9e1b953bbed5d93bc703e284da9e0f5",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        347,
+        44,
+        74
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        339775245,
+        339934255
+      ],
+      "encoded_sha256": "56122195a17e1798c8d286c1bdd2bde0cc2c22a06e6b3a9860d4422a6f1aa086",
+      "decoded_sha256": "723e5c4abe9122f8702f6e447457e65a97a1ea518c95904e4b32dde8b6afea9c",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        347,
+        45,
+        71
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        341862273,
+        342022106
+      ],
+      "encoded_sha256": "d848f553fca4844007ad0c5c6100076785adb640b221a39b7c9137238286582f",
+      "decoded_sha256": "21ef61503db6b5b81d0fc061e73ab29e406dce0c3fadc65e2f1ac9efb7fce3b4",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        347,
+        45,
+        72
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        342022107,
+        342180811
+      ],
+      "encoded_sha256": "94213559bb9bd01f4160d931b1388a2d678e24c0a4419a59b7255c814481ed40",
+      "decoded_sha256": "d3bc5ee1bd573c0cb16677efbff48fdec866665b6822cd925b789f456d076218",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        347,
+        45,
+        73
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        342180812,
+        342340596
+      ],
+      "encoded_sha256": "53e33d31638214ded0e9026b677113f09be2b86f0523a130045ad3c49758dad3",
+      "decoded_sha256": "100fa49a3995fc4514b342aa37dba2b3ed867ee37447803e4678ec9794a97580",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        347,
+        45,
+        74
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        342340597,
+        342499125
+      ],
+      "encoded_sha256": "9310961c9aee14aeacf9b1a748f7eeb0ddc1d51d01cd6049e894d0789f5ff3cd",
+      "decoded_sha256": "76f26f147e786d67d3e957857f9ab00fb4bf223fd305fb8e77e014c38c0954f3",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        348,
+        43,
+        71
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        358678871,
+        358842990
+      ],
+      "encoded_sha256": "2e2dd9eefe6f06293a2fc71082ed745c7fd8eb2b17277da6954c1979546c5136",
+      "decoded_sha256": "65d566032fe7f6c3b182ed7706cdcc780074112d31858070936c262a3774df72",
+      "supports_added_row": true
+    },
+    {
+      "chunk_zyx": [
+        348,
+        43,
+        72
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        358842991,
+        359005552
+      ],
+      "encoded_sha256": "c0998f848141b91184f39c1eae7fd23bce82650d482bb37635f7fdfc2f7a5254",
+      "decoded_sha256": "bf67e933c1ac36292e67321968c641d7f32b93d5e000dec80b015b8238a20382",
+      "supports_added_row": true
+    },
+    {
+      "chunk_zyx": [
+        348,
+        43,
+        73
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        359005553,
+        359169701
+      ],
+      "encoded_sha256": "ef7f717248f639459d8b9eb8df1ed4a233af4316bf268455dadfdb929300e274",
+      "decoded_sha256": "eac3652464871f0d0354d7f019452684d263d4d4d7a8543d31fc8d5b3e642089",
+      "supports_added_row": true
+    },
+    {
+      "chunk_zyx": [
+        348,
+        43,
+        74
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        359169702,
+        359332806
+      ],
+      "encoded_sha256": "d229c29d050c4d48fc0b6ef424bc57e58e28db02fa105aac57f8ebb894f40178",
+      "decoded_sha256": "eb6e225c0ec230ed146b74fa91d3c8d20d5a25dc733e01ac76ef70abe35d58a5",
+      "supports_added_row": true
+    },
+    {
+      "chunk_zyx": [
+        348,
+        44,
+        71
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        361286294,
+        361448750
+      ],
+      "encoded_sha256": "3bbe1199cf246999704cd72920db3e8fc8344e3d15254b14d103530a2256af74",
+      "decoded_sha256": "1b6b5b0ba7eb20e2f68b374aba2cf5f7198cb7f46d0f53178c877f915a97362a",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        348,
+        44,
+        72
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        361448751,
+        361612006
+      ],
+      "encoded_sha256": "baca8b28321a1f36e76075df8a3efb65d1817395950f2ac462bc67e45e9a2a08",
+      "decoded_sha256": "50d907f4d9df1bd40e0d48ca7d069ee02ca8581c88730e327d9cea1290c9e421",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        348,
+        44,
+        73
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        361612007,
+        361775151
+      ],
+      "encoded_sha256": "494b10059667e9381bb955d562ffd9b5015e9c2c63a79b6a671170fd1b73dd7b",
+      "decoded_sha256": "64da69fcd132e3a5c26a63d5ccc86ef43c187f3a74f4c87626af33dffc508c3c",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        348,
+        44,
+        74
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        361775152,
+        361937749
+      ],
+      "encoded_sha256": "65b5f63940726944948e0914a649feed6f709776734b7d05afce2d7b9568c5f8",
+      "decoded_sha256": "7dd2d7cf009c537336e44667d4b2644d7514916ca6d6e2ee9db4b8cd2c41105d",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        348,
+        45,
+        71
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        363891646,
+        364054081
+      ],
+      "encoded_sha256": "59588573666222b9c2a5572b9966a72ef76b3040c65fa3a1b236ae147a863296",
+      "decoded_sha256": "19bd4f2c427d93ecea645382c68797a2a7e713fb7fcfc29bb2448b748b9a9fbc",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        348,
+        45,
+        72
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        364054082,
+        364217035
+      ],
+      "encoded_sha256": "ed44d327e3a757dcb832d5e5f2868974a03294f887612681edd1faf48998d7a8",
+      "decoded_sha256": "32e16941f21aae340af0d78df158fb5485bce7ffe856c4ef63422f740ffc2788",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        348,
+        45,
+        73
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        364217036,
+        364381015
+      ],
+      "encoded_sha256": "25befc477c51b5058d49c30df3506ea2bfec9384917aa09707e4979397a1def6",
+      "decoded_sha256": "6fec721026d05095a438402b51c23db146e71f22027510fc1f27c6060f21cf1f",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        348,
+        45,
+        74
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        364381016,
+        364544145
+      ],
+      "encoded_sha256": "fc6c492e0e52efbee032adbe641be6e1e839b0d24c933205c2b8ba206ec4cf80",
+      "decoded_sha256": "e4240e1fac47af7c066c9b54db0ac2d43a5bfaf37f49611cd3cb49a73518dcba",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        349,
+        43,
+        71
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        376427351,
+        376586736
+      ],
+      "encoded_sha256": "ebd976d82881bc8b06a97f295bf1aa56a05669367ca0bb75a918db47309dcb70",
+      "decoded_sha256": "0a82015d2409ceb117e5dad9ecfe77848bb931d2ac0f9687000af34d8a87877e",
+      "supports_added_row": true
+    },
+    {
+      "chunk_zyx": [
+        349,
+        43,
+        72
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        376586737,
+        376746964
+      ],
+      "encoded_sha256": "16404c301ac047494a85ebe1b4fc95f022f45b7a556f160e3d1863067d0dc6f3",
+      "decoded_sha256": "1689de9bfee3857f6bcb84f48b53944044d10fa20e5bd9810e57b06d61715566",
+      "supports_added_row": true
+    },
+    {
+      "chunk_zyx": [
+        349,
+        43,
+        73
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        376746965,
+        376905008
+      ],
+      "encoded_sha256": "2cd8d48b3ea17bf18aeb7686f8e7f4c0d25e633f62926f40d2910d575b79ff29",
+      "decoded_sha256": "6b0d8547d8c2fdc057bc171ccfa33866491146a60ff763366e1adbb7a66626a5",
+      "supports_added_row": true
+    },
+    {
+      "chunk_zyx": [
+        349,
+        43,
+        74
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        376905009,
+        377059908
+      ],
+      "encoded_sha256": "48f523b307ae33367e17aa647f2b7f275fb95fb555df1617eb08b873fad5ad39",
+      "decoded_sha256": "11ae6c84ec5068b3a50f1e739da2f33df97c0c55071dfdcdbfcc17537f5eb962",
+      "supports_added_row": true
+    },
+    {
+      "chunk_zyx": [
+        349,
+        44,
+        71
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        378964545,
+        379128479
+      ],
+      "encoded_sha256": "65f4580e2a6365f458e421aa1793328b3cb3a6446b9cdefeb2128365266a5e3b",
+      "decoded_sha256": "c6cd6f22bc9de31efd2e97700a798bd0378b5293757deb5520dcbf9862785b7d",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        349,
+        44,
+        72
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        379128480,
+        379290797
+      ],
+      "encoded_sha256": "6b35f650c850e6e00705d4b98315c5fd116e7e504474fed6e550348495d2dcd7",
+      "decoded_sha256": "1fe44d567e2d6923753b3046cbe6e763ebcf9cefca31cf2ba42193b4d92b1893",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        349,
+        44,
+        73
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        379290798,
+        379454912
+      ],
+      "encoded_sha256": "4306ce910dc6243f64ac7f55c25ba2395d0392c975be879fe7d0b8dd8dc3fedf",
+      "decoded_sha256": "801747bf75a14b47d9adbb1a8e80e7e2b9b83a0ab0d109d984275aeedfcab164",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        349,
+        44,
+        74
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        379454913,
+        379618828
+      ],
+      "encoded_sha256": "11034fc12dd6d959e790ddae3c79d59166e2f1da9e61757c152b05279afa76d9",
+      "decoded_sha256": "eea6dae810410c8b3818e16420b7f1dcfbeed2a74012b1c6dd63ab8c2551343d",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        349,
+        45,
+        71
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        381554497,
+        381717097
+      ],
+      "encoded_sha256": "afe27da61769efe125def9812e7caf75ac46dcc5091072696709def317816c69",
+      "decoded_sha256": "96ead2cb3080e790d637a2f8277bdf9557b5dd7372d80ee4af41d4252dfb442d",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        349,
+        45,
+        72
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        381717098,
+        381878818
+      ],
+      "encoded_sha256": "fc766b66762c1a6c32df64f52841b5f7055f663bdbe4d0ef3e1b58ff81934a06",
+      "decoded_sha256": "07efc6988d2017ce27f8d3741be0f4c2c66aee125ca652721ddc3f6ab898a738",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        349,
+        45,
+        73
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        381878819,
+        382040540
+      ],
+      "encoded_sha256": "bada11b4c1ec04cfbb0d5da04fe4cf0a0f356419458df443d7546216daba93d4",
+      "decoded_sha256": "14b5e9ce5fecf0bdcc505baf8f6f7196b4cd67b3d888b26be9a2f4eda4f992a5",
+      "supports_added_row": false
+    },
+    {
+      "chunk_zyx": [
+        349,
+        45,
+        74
+      ],
+      "object": "c/21/2/4",
+      "inclusive_byte_range": [
+        382040541,
+        382201288
+      ],
+      "encoded_sha256": "b031d712516688cb9e1e212aa581af01637dfc8f73767d551efaa3853fd62497",
+      "decoded_sha256": "262bf15a1cf97a38dc5985e162d01021b6b9be7e5fa2c0ee0c0a5b3430613bbc",
+      "supports_added_row": false
+    }
+  ],
+  "metadata_sha256": "300d40144502c6f59ad9986032c0dd22e47866eb975143b8f00ba3840be394dd",
+  "index_tail_sha256": {
+    "c/21/2/4": "fbdc6b5f38d63d7763a4a56ca347153750fb1818864ec2bae867b475cd86ea6b"
+  }
+}
