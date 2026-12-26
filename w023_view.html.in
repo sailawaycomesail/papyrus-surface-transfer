@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'">
+<title>Field comparison · PHerc1667 w023</title>
+<style>
+:root{color-scheme:dark;--bg:#0f1a26;--fg:#f0f0e7;--muted:#aec1cf;--line:#344b5e;--mint:#73e0ca;--warm:#ffab88;--panel:#18293a}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums;margin:0}
+main{max-width:1250px;margin:auto;padding:28px 28px 36px}
+h1{font:normal clamp(1.8rem,4vw,3rem)/1.09 Georgia,serif;margin:6px 0 10px}
+h2{font-size:1rem;margin:0}
+p{margin:5px 0}
+.kicker,.plus{color:var(--mint)}
+.minus{color:var(--warm)}
+.kicker{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:650}
+header{margin-bottom:20px}
+small,.hint,footer{color:var(--muted);font-size:.88rem}
+
+.row,.right,.nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.row{justify-content:space-between}
+.nav{margin:12px 0}
+.nav label,.right label{font-size:.84rem;color:var(--muted);display:grid;gap:4px;min-width:0}
+.nav{align-items:end}
+select,button{border:1px solid #4b6276;border-radius:6px;background:#1c3043;color:var(--fg);padding:8px 10px;font:inherit;font-size:.95rem;min-height:42px;max-width:100%;cursor:pointer}
+button:hover,select:hover{background:#293f51}
+button:focus-visible,select:focus-visible,canvas:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+
+#totals{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:15px 0 10px}
+.summary{background:var(--panel);padding:12px 15px;border-radius:7px}
+.summary strong{display:block;font-size:1.17rem;font-weight:550}
+.summary small{display:block}
+.summary span{white-space:nowrap}
+.nav .field-label{flex:1 1 220px}
+.compare{border-top:1px solid var(--line);padding-top:16px;margin-top:17px}
+.plots{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:12px 0}
+figure{min-width:0;margin:0}
+figcaption{font-size:.94rem;display:flex;justify-content:space-between;flex-wrap:wrap;margin-bottom:6px;gap:0 6px}
+.frame{position:relative;overflow:hidden;background:#17222e}
+.map{display:block;width:100%;height:auto;image-rendering:pixelated;cursor:crosshair}
+.pin{position:absolute;width:11px;height:11px;border-radius:50%;border:1.5px solid #fff;box-shadow:0 0 0 1px #000, inset 0 0 0 1px #000;pointer-events:none;transform:translate(-50%,-50%);top:var(--y);left:var(--x)}
+
+.bar{display:flex;align-items:center;gap:6px;margin:5px 0;color:var(--muted);font-size:.8rem}
+.bar i{height:8px;flex:1;background:linear-gradient(90deg,#172b41,#255570 15%,#208690 36%,#42b29b 58%,#abd185 82%,#ffeea4)}
+.bar .diff{background:linear-gradient(90deg,#ffab88,#1d2835,#64e2d0)}
+.bar .grey{background:linear-gradient(90deg,#000,#fff)}
+
+#read{background:#192e3d;border-left:3px solid var(--mint);padding:8px 12px;min-height:40px;margin:8px 0}
+#read span{display:inline-block;margin-right:13px}
+.detail{display:grid;grid-template-columns:minmax(0,1fr) 212px;align-items:start;gap:22px;border-top:1px solid var(--line);margin-top:16px;padding-top:14px}
+.loc{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.badge{color:var(--mint);border:1px solid var(--line);font-size:.82rem;border-radius:99px;padding:2px 10px}
+#locator{display:grid;grid-template-columns:repeat(9,1fr);gap:2px;margin:5px 0}
+#locator button,#locator div{border:0;border-radius:2px;min-height:0;width:100%;aspect-ratio:1;padding:0;background:#53677b}
+#locator div{background:#17222e}
+#locator .screen{background:#4baf9f}
+#locator .chosen{outline:2px solid white;outline-offset:-2px}
+#locator button:hover{background:#e6b995}
+
+table{border-collapse:collapse;width:100%;font-size:.97rem}
+td,th{text-align:right;padding:7px;border-bottom:1px solid var(--line);font-weight:400}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+th{color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:16px;padding-top:13px}
+footer p{max-width:100ch}
+a{color:var(--mint)}
+#notice{color:var(--warm)}
+[hidden]{display:none!important}
+
+@media(max-width:830px){main{padding:20px 16px}
+.plots{grid-template-columns:repeat(3,1fr)}
+.detail{grid-template-columns:1fr}
+.detail aside{max-width:300px}
+.summary{padding:10px}
+.summary strong{font-size:1.02rem}
+.nav .field-label{order:3}
+.nav .steps{order:4}
+}
+
+@media(max-width:610px){main{padding:16px 12px}
+.plots{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 11px}
+#totals{display:block}
+.summary{display:grid;grid-template-columns:1fr auto;align-items:center;margin-bottom:3px}
+.summary small{grid-column:1/-1}
+.summary strong{font-size:.92rem}
+.nav{gap:6px}
+.nav .field-label{flex-basis:100%}
+.nav label{flex:1}
+.steps{display:flex;gap:5px;flex-wrap:wrap}
+.steps button{font-size:.85rem;padding:6px 8px}
+.nav select{width:100%;font-size:1rem}
+.detail{gap:15px}
+td,th{font-size:.8rem;padding:7px 2px}
+th:first-child,td:first-child{max-width:6rem}
+figcaption{font-size:.85rem;min-height:2.96em;align-content:flex-start}
+.bar{font-size:.75rem}
+.hint,small,footer{font-size:.82rem}
+.kicker{font-size:.7rem}
+}
+
+</style></head>
+<body><main>
+<header><div class="kicker">PHerc1667 &nbsp; / &nbsp; w023 &nbsp; • &nbsp; Field atlas</div>
+<h1>How do the view choices compare?</h1>
+<p>Compare Mirror with another way to combine views of the same CT. The marks are published annotations.</p></header>
+<p id="notice" role="status">Opening the local data… JavaScript and a browser with DecompressionStream are required.</p>
+<div id="app" hidden>
+<div class="row"><div class="right"><label>Compare Mirror with<select id="mode"><option value="diagonal">Diagonal</option><option value="weave">Weave</option><option value="full">Full</option><option value="single">Single</option></select></label><label>Pooled results<select id="pool"><option value="all">All 52 fields</option><option value="clearance">18 passed screen</option><option value="remaining">34 other fields</option></select></label></div><div id="cost" class="hint"></div></div>
+<div id="totals"></div><p id="counts" class="hint"></p>
+<div class="compare"><div class="nav">
+<label>Browse fields<select id="filter"><option value="all">All 52</option><option value="clearance">Passed screen</option><option value="remaining">Other fields</option><option value="gain">Higher AP</option><option value="loss">Lower AP</option><option value="one">Single class</option></select></label>
+<label class="field-label">Field origin · row, column<select id="field"></select></label>
+<div class="steps"><button id="prev" aria-label="Previous field">←</button> <button id="next" aria-label="Next field">→</button> <button id="best">Largest gain</button> <button id="worst">Largest loss</button></div>
+</div>
+<div class="loc"><h2 id="address"></h2><span class="badge" id="screen"></span><span id="mark-count" class="hint"></span></div>
+<div class="plots" id="plots"></div>
+<div id="read" role="status"></div>
+<p class="hint">Tap any image or focus it and use the arrow keys. Every panel shows the same 128 × 128 field. Dark slate hides ungraded positions. Difference colors saturate at ±32 bytes. Positive means a higher score, regardless of the mark.</p>
+<div class="detail"><section><h2>Selected field</h2><table><thead><tr><th>Measure</th><th>Mirror</th><th id="other"></th><th>Change</th></tr></thead><tbody id="metrics"></tbody></table>
+<p class="hint">AP means average precision. The top tenth is the marked fraction among the highest scores, sharing cutoff ties proportionally. A dash denotes a single class. The two extreme fields are selected after grading from all 52. The browse filter and the pooled summary can be changed separately.</p></section>
+<aside><h2>Find a field</h2><div id="locator" aria-label="Seven rows of nine fields"></div><p class="hint">Teal passed the spatial screen. Blue indicates the other fields. Blank cells lack graded positions.</p></aside></div>
+</div></div>
+<footer><p>These byte scores are uncalibrated. Validation and supervision must both be present to grade a position. The physical screen adds a distance requirement for the whole field and its context. Training exposure remains uncertain on this scroll. See W023.md and CLEARANCE.md for the methods.</p>
+<p><a href="https://scrollprize.org/data#how-to-cite">Vesuvius Challenge CT, surface and annotation contributors</a> · <a href="https://huggingface.co/scrollprize/ink_9um/tree/7109667e2607db1b90c37c8b09cb876ea7fe7bb1">ScrollPrize 9 µm detector</a> · pooled CT, masked annotations and score derivatives <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> · original code MIT. OpenAI Codex agents prepared this comparison. No independent human reading is claimed. See DATA.md for full credit. The three reference links require a connection.</p></footer></main>
+<script type="application/json" id="metadata">@@METADATA@@</script>
+<script type="application/octet-stream" id="payload">@@PAYLOAD@@</script>
+<script>@@SCRIPT@@</script>
+</body></html>

@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>PHerc1667 · Wrap proximity explorer</title>
+<style>
+:root{--ink:#132f35;--muted:#52666b;--paper:#f5f6f2;--edge:#d4dedb;--teal:#00685f;--bright:#6be1cc;--amber:#f6bd6b;--dark:#102e36;--mono:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.46 system-ui,-apple-system,'Segoe UI',sans-serif;font-variant-numeric:tabular-nums}
+main,header,footer{width:min(1230px,94%);margin:auto}
+button,select,input,a.action{font:inherit;line-height:1.25;color:inherit;border:1px solid #adbfba;border-radius:7px;background:#fff;min-height:40px;padding:8px 12px;max-width:100%;min-width:0}
+button,select,summary,a.action{cursor:pointer}
+button,a.action{font-weight:600}
+button:hover,select:hover,a.action:hover{border-color:var(--teal);background:#eef6f2}
+button[disabled]{opacity:.45;cursor:default}
+.switch button[aria-pressed=true],button.strong{background:var(--teal);color:white;border-color:var(--teal)}
+button.strong:hover{background:#005149}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #2a90ff;outline-offset:3px;z-index:2}
+h1,h2,h3,p{margin:0}
+a{color:var(--teal);text-underline-offset:3px}
+h1{letter-spacing:-1px;font-size:clamp(21px,2.3vw,30px);font-weight:720;line-height:1.14}
+h2{font-size:clamp(21px,2vw,26px);line-height:1.18;letter-spacing:-.65px}
+h3{font-size:17px;line-height:1.25;letter-spacing:-.28px}
+small,.help{font-size:13px;line-height:1.48;color:var(--muted)}
+code,.num{font-family:var(--mono);font-size:.96em}
+.label{display:block;font-size:11px;line-height:1.4;color:var(--muted);font-weight:750;letter-spacing:1.1px;text-transform:uppercase}
+.row,.between,.tools,.head,.switch{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.between{justify-content:space-between;gap:10px}
+.head{margin-bottom:14px;justify-content:space-between}
+header{display:flex;align-items:center;justify-content:space-between;padding:20px 0;gap:18px}
+.brand{display:flex;align-items:center;gap:13px}
+.brand>svg{width:45px;height:45px;flex:none}
+.brand .label{margin-bottom:2px;color:var(--teal)}
+header .help{display:flex;align-items:center;gap:7px}
+header .help::before{content:'';width:7px;height:7px;border:2px solid var(--teal);border-radius:50%}
+.hero{border-radius:16px;background:var(--dark);color:#f1fffc;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,55px);padding:clamp(20px,3vw,36px);align-items:center}
+.hero>*{min-width:0}
+.hero .label{color:#a5c6c7}
+.hero .help,.hero small{color:#c0d6d6}
+.hero select,.hero button{color:#f0f9f9;border-color:#547075;background:#183e46}
+.hero select{font-size:14px;font-weight:620}
+.hero button:hover,.hero select:hover{background:#20515b}
+.hero select,.hero select:hover,.hero option{background:#f1fffc;color:#112f36;border-color:#b5d6d3}
+.hero button[aria-pressed=true]{background:#d2f8ee;color:var(--ink);border-color:#d2f8ee}
+.hero h2{font-size:clamp(42px,5vw,64px);line-height:1;letter-spacing:-2.5px;margin:12px 0 6px}
+.hero h2 span{font-size:.56em;letter-spacing:-1px;font-weight:500}
+.hero .action{display:inline-flex;text-decoration:none;align-items:center;gap:14px;border:0;min-height:41px;font-size:14px;background:var(--bright);color:#092f31}
+.hero .action:hover{background:#a8eedf}
+.pairlist{display:grid;gap:7px;margin:17px 0}
+.pairline{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;font-size:14px}
+.pairline b{font-family:var(--mono);font-size:16px;letter-spacing:-.3px}
+.dot{display:inline-grid;place-items:center;width:22px;height:22px;flex:none;border-radius:50%;font:700 13px/1 var(--mono);background:var(--bright);color:#0d3335}
+.dot.other{background:var(--amber);border-radius:5px}
+.plothead{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.switch{gap:5px}
+.switch button{font-size:13px;min-height:35px;padding:7px 10px}
+.plot{display:block;width:100%;margin:8px 0;border-radius:9px;background:#0c252c;border:1px solid #31535a}
+.delta{color:#b6ece1;display:flex;gap:8px 16px;flex-wrap:wrap;font-family:var(--mono);font-size:13px}
+.snapshot{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.snapshot .help{max-width:250px;flex:1 1 180px}
+.hero details{margin-top:10px;color:#d7eded}
+.hero summary{font-size:13px;color:#bfe9e0}
+.hero details .num{font-size:12px;overflow-wrap:anywhere;line-height:1.6}
+.narrative{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:17px 3px 20px;color:#40575d;font-size:14px}
+.narrative strong{color:var(--ink)}
+#atlas{scroll-margin:12px;padding-top:18px;border-top:1px solid #c7d5d0}
+.bar{display:grid;grid-template-columns:1fr 1.5fr 1.5fr 1.25fr auto;gap:10px;margin:14px 0;align-items:end}
+.bar>label,.picker{display:grid;gap:5px;min-width:0}
+.bar select,.bar input{width:100%;font-size:14px}
+.bar>button{font-size:14px}
+#mapbox .cell.selected{box-shadow:inset 0 0 0 1.5px #fff}
+#mapbox .cell{font-variant-numeric:tabular-nums}
+.smallaction{font-size:13px;padding:5px 8px;min-height:32px}
+#pairlink{font-size:13px;color:#88ead5}
+#pairlink:visited{color:#88ead5}
+.panel{background:#fff;border:1px solid var(--edge);border-radius:13px;min-width:0;padding:20px}
+.grid{display:grid;grid-template-columns:minmax(0, .96fr) minmax(0,1.04fr);gap:14px;align-items:start}
+#stats{margin-top:6px}
+#maptitle{font-size:18px}
+#mapnote{margin-top:6px}
+#mapbox{margin:10px 0 12px;display:grid;justify-content:safe center;overflow:auto;background:#f5f7f5;border:1px solid #dde5e1;padding:13px 5px;border-radius:9px}
+.atlas{display:grid;gap:3px;align-items:center;position:relative;width:max-content}
+.axis{font:11px/1 var(--mono);color:#60736e;justify-self:center}
+.axis.first{justify-self:end;letter-spacing:-.5px;padding-right:3px}
+.gap{white-space:nowrap;text-align:center;border-bottom:1px dashed #a5b7b6;border-top:1px dashed #a5b7b6;margin:3px 0;font-size:11px;color:#52666b;letter-spacing:.1px}
+.cell{display:grid;place-items:center;height:var(--cell);width:var(--cell);min-height:0;border-radius:4px;line-height:1;font-size:12px;padding:0;border:1px solid transparent;text-align:center;touch-action:manipulation}
+.cell:hover{filter:brightness(.92);border-color:#17333d;z-index:1}
+.cell.selected{outline:2px solid #102d37;outline-offset:1px;box-shadow:inset 0 0 0 1.5px #fff;z-index:1}
+.cell:focus-visible{outline:3px solid #2785ff;outline-offset:1px}
+.cell.off{background:#e0e6e4;opacity:.9;border-color:#d4deda}
+.closest,.closest:hover{background:#702341;color:#fff}
+.near,.near:hover{background:#ae4932;color:white}
+.hot,.hot:hover{background:#ed905e;color:#451c07}
+.warm,.warm:hover{background:#f4c47e;color:#57351d}
+.cool,.cool:hover{background:#a6d8cc;color:#10423b}
+.cold,.cold:hover{background:#006e65;color:#fff}
+.hole,.hole:hover{background:repeating-linear-gradient(135deg,#6a637b,#6a637b 4px,#948ba9 4px,#948ba9 7px);color:white}
+.legend{display:flex;gap:8px 17px;flex-wrap:wrap;color:#455d5e;font-size:12px}
+.legend>span{display:flex;align-items:center;gap:6px}
+.legend i{border-radius:3px;display:inline-block;height:13px;width:13px}
+.legend .off{background:#e0e6e4}
+#hovertext{padding:7px 0;font-size:13px;font-weight:570;min-height:34px}
+.jumper{border-top:1px solid var(--edge);padding-top:14px;margin-top:12px}
+.jumper .row{gap:7px;margin-top:7px;align-items:end}
+.jumper .picker{flex:1}
+.jumper button{font-size:14px}
+.jumper input{width:100%;font-size:15px}
+#jumpmsg{padding-top:6px;display:block;color:#285f5b}
+#jumpmsg.error{color:#974022}
+#fieldTitle{font-size:clamp(17px,1.6vw,22px);letter-spacing:-.6px}
+#permalink{font-size:13px}
+#detail .support{margin:7px 0 14px}
+.measurements{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.metric{background:#f1f6f5;border-radius:9px;padding:12px 14px;min-width:0;border:1px solid #d9e5e2}
+.metric b{font-size:clamp(20px,2.05vw,28px);line-height:1.25;letter-spacing:-.8px;display:block;margin:4px 0;font-weight:700}
+.metric b span{font-size:14px;letter-spacing:0;font-weight:550}
+.metric .help{display:block;font-size:13px}
+.decision{padding:11px 13px;margin:12px 0;border:1px solid #e7d9b8;background:#fcf6e9;border-radius:9px;font-size:14px;line-height:1.5}
+.decision.pass{background:#e8f7ee;border-color:#bedfca}
+.decision b{display:block;margin-bottom:2px}
+summary{font-weight:600}
+details[open] summary{margin-bottom:8px}
+table{width:100%;border-spacing:0;font-size:13px;text-align:right}
+th,td{padding:8px 7px;border-bottom:1px solid #e0e6e4}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:650;line-height:1.3;color:#496467}
+td button,.linkbtn{font:600 13px var(--mono);min-height:30px;padding:3px 6px;color:var(--teal);background:none;border:0;text-decoration:underline;text-underline-offset:3px}
+tr.active td{background:#e4f2ee}
+tr:hover td{background:#f4f7f5}
+#detail details{margin-top:15px}
+#paircoords{font-size:13px;line-height:1.5}
+.subplot{background:var(--dark);border-radius:8px;padding:11px;margin-bottom:10px}
+.subplot .switch button{font-size:13px;min-height:35px;padding:6px 8px}
+.subplot .switch button[aria-pressed=true]{color:var(--ink);background:#9ae7d1}
+#controlkind{font-size:14px;padding:6px 7px;min-height:35px}
+#controlname{margin-top:8px;color:white;font-size:13px}
+@media(max-width:374px){
+ .tableview td:first-child button{white-space:normal;max-width:83px;text-align:left}
+ .tableview th:first-child{max-width:83px}
+ .tableview td:first-child button .labelwrap{display:block}
+ #controlkind{min-width:72px}
+}
+#paircoords p{margin-top:6px;overflow-wrap:anywhere}
+#paircoords code{font-size:12px}
+.list{margin:14px 0}
+.list .head{margin-bottom:9px}
+.list .tools{font-size:13px}
+.tableview{max-height:352px;overflow:auto;border:1px solid var(--edge);border-radius:8px;scrollbar-gutter:stable}
+.tableview th{position:sticky;top:0;background:#eff4f2;z-index:1}
+.tableview tr:last-child td{border:0}
+.tableview td{padding:5px 8px;white-space:nowrap}
+.tableview td button{font-size:13px}
+#empty{margin-bottom:12px}
+.action{display:inline-flex;align-items:center;text-decoration:none}
+.method{margin-top:17px;line-height:1.55;font-size:14px}
+.method details{padding:10px 0;border-top:1px solid var(--edge)}
+.method p+p{margin-top:9px}
+footer{padding:24px 0 35px;color:var(--muted);font-size:12px;line-height:1.6;overflow-wrap:anywhere}
+footer p+p{margin-top:6px}
+[hidden]{display:none!important}
+@media(max-width:940px){
+ main,header,footer{width:95%}
+ .bar{grid-template-columns:1fr 1.4fr 1.4fr}
+ .bar label:nth-child(4){grid-column:span 2}
+ .panel{padding:15px}
+ .grid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+ .hero{gap:22px;padding:22px}
+ .hero .snapshot .help{max-width:none}
+ .metric{padding:10px}
+ .cardhead{gap:6px}
+ .head .strong{font-size:14px}
+}
+@media(max-width:780px){
+ .hero,.grid,.narrative{grid-template-columns:minmax(0,1fr)}
+ .hero{padding:20px;gap:20px}
+ .narrative{gap:8px}
+ .brand>svg{width:36px;height:36px}
+ header{padding:15px 0}
+ header .help{display:none}
+ main,header,footer{width:min(95%,640px)}
+ .bar{grid-template-columns:1fr 1fr}
+ .bar label:nth-child(4){grid-column:auto}
+ .bar>button{min-height:37px;grid-column:span 2}
+ .grid{gap:11px}
+ .switch button{min-height:39px}
+ .head .tools{width:100%}
+ .head .tools>*{flex-grow:1}
+ .metric b{font-size:23px}
+ .jumper input,select{font-size:16px}
+ .jumper .picker{min-width:66px}
+ #jumpWrap{min-width:78px}
+ #jump .picker:first-child{flex:1.32}
+ #pagenav button{width:42px}
+ .list .tools{width:auto}
+ #listdetails{display:block}
+ .tableview td:nth-child(5),.tableview th:nth-child(5),.tableview td:nth-child(6),.tableview th:nth-child(6){display:none}
+}
+@media(max-width:460px){
+ body{font-size:14px}
+ .panel{padding:13px}
+ .hero{padding:16px}
+ .pairline{gap:5px 8px}
+ .pairline b{font-size:14px}
+ .hero select{width:100%}
+ .plothead{flex-wrap:wrap}
+ .metric b{font-size:20px}
+ .metric b span{font-size:12px}
+ .metrics,.measurements{gap:7px}
+ .metric .label,.bar .label{letter-spacing:.55px}
+ .metric .help{font-size:12px}
+ .tableview td,.tableview th{padding:5px 3px}
+ .tableview th,.tableview td,.tableview td button{font-size:12px}
+ #references th,#references td{padding:5px 3px;font-size:12px}
+ #references button{padding:3px 2px}
+ .tableview td:nth-child(4),.tableview th:nth-child(4){display:none}
+ .tableview td button{padding:3px 0;min-height:36px}
+ .axis{font-size:10px}
+ .atlas{gap:2px}
+ .cell{font-size:10px;border-radius:3px}
+ .jumpbtn{width:100%}
+ .delta{gap:6px 10px}
+ .delta,.hero .help{font-size:12px}
+ .hero .action{width:100%;justify-content:space-between}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="44" height="44" rx="11" fill="#10353a"/>
+    <g stroke="#78dec7" stroke-width="2"><path d="M8 17 Q17 5 35 12"/><path d="M8 23 Q19 11 36 18"/><path d="M8 29 Q18 17 36 24"/><path d="M9 35 Q18 23 35 30"/></g>
+    <circle cx="23" cy="16" r="3.8" fill="#ffbd67" stroke="#10353a" stroke-width="1.5"/>
+  </svg>
+  <div><span class="label">PHerc1667 · Spatial audit</span><h1>Wrap proximity explorer</h1></div>
+ </div>
+ <span class="help">Offline &nbsp; / &nbsp; Scan 20251217075048</span>
+</header>
+<main>
+<noscript>Turn on JavaScript to inspect the embedded geometry. No network access is required.</noscript>
+<section class="hero" aria-label="Documented supervision pairs">
+ <div>
+  <div class="between">
+   <label class="label" for="witness">Documented pair</label>
+   <select id="witness" aria-label="Documented pair"></select>
+  </div>
+  <h2><b id="distance"></b> <span>µm</span></h2>
+  <p>Between two nominal surface centers in the same scan</p>
+  <div class="pairlist">
+   <div class="pairline"><span class="dot">A</span><b id="pointA"></b><small>September candidate</small></div>
+   <div class="pairline"><span class="dot other">B</span><b id="pointB"></b><small>August supervision</small></div>
+  </div>
+  <div class="snapshot"><a class="action" id="locate" href="#atlas">Locate candidate field <span aria-hidden="true">↓</span></a><span id="nearby" class="help"></span></div>
+ </div>
+ <div>
+  <div class="plothead"><span class="label">Scan projection</span><div class="switch" id="planes" aria-label="Projection plane" role="group">
+   <button aria-pressed="true">XY</button><button aria-pressed="false">XZ</button><button aria-pressed="false">YZ</button>
+  </div></div>
+  <svg id="plot" class="plot" viewBox="0 0 450 185" role="img" aria-label="Selected pair projected in scan coordinates"></svg>
+  <p class="delta" id="delta"></p>
+  <details id="witnessdetails"><summary>XYZ coordinates and phase sensitivity</summary><div id="positions"></div><a id="pairlink">Pair link</a></details>
+ </div>
+</section>
+<section class="narrative" aria-label="Scope of evidence">
+ <p><strong>Why compare wraps?</strong> Nearby locations can have very different row and column addresses on different surfaces. These four examples come from a targeted check of 29 August supervision blocks.</p>
+ <p><strong>What the distance means.</strong> The points may sit on adjacent layers. Geometry alone cannot establish shared marks, overlapping CT samples or model training exposure. Unchecked locations remain unknown.</p>
+</section>
+<section id="atlas" aria-labelledby="atlasTitle">
+ <div class="head">
+  <div><h2 id="atlasTitle">Field explorer</h2><p class="help" id="stats" aria-live="polite"></p></div>
+  <div class="tools"><button id="toTable">View list ↓</button><button id="csv" class="strong">Export fields CSV</button></div>
+ </div>
+ <div class="bar">
+  <label><span class="label">Candidate</span><select id="region"><option value="all">All wraps</option><option>w023</option><option>w028</option><option>w031</option></select></label>
+  <label><span class="label">August references</span><select id="source"><option value="all">All six wraps</option><option value="other">Other wraps only</option></select></label>
+  <label><span class="label">Field filter</span><select id="filter">
+   <option value="all">All fields</option><option value="near">Halo controls ≤250 µm</option><option value="tile">Tile controls ≤250 µm</option>
+   <option value="same">Coincident halo controls</option><option value="pass">Meets screen</option><option value="fail">Outside screen</option><option value="missing">Missing halo controls</option>
+  </select></label>
+  <label><span class="label">Map colors</span><select id="metric"><option value="context">Halo controls</option><option value="tile">Tile controls</option><option value="strict">250 µm screen</option></select></label>
+  <button id="reset">Reset</button>
+ </div>
+ <p class="help" style="margin-bottom:13px">Distances below compare nearest <strong>grid controls</strong> around whole tiles. They differ from the individual supervised centers above. All distances are in µm.</p>
+ <div id="empty" class="panel" hidden><h3>No fields meet these filters</h3><p>Choose a different wrap or reference, or reset the filters.</p></div>
+ <div class="grid" id="workspace">
+  <section class="panel" aria-labelledby="maptitle">
+   <div class="between"><h3 id="maptitle">Candidate map</h3><div class="switch" id="maps" role="group" aria-label="View candidate map"></div></div>
+   <div class="between" style="margin-top:8px"><p id="mapnote" class="help"></p><button id="zoom" class="smallaction" aria-pressed="false">Enlarge map</button></div>
+   <div id="mapbox"><div id="map" class="atlas" role="group" aria-label="Candidate UV fields"></div></div>
+   <div class="legend" id="legend"></div>
+   <div id="hovertext" aria-live="polite"></div>
+   <p class="help">Each square is a 128 × 128 field. Rows increase downwards and columns to the right. Blank space has no audited field. Select a square or use the arrow keys. Gaps in the w031 row axis are marked.</p>
+   <form id="jump" class="jumper">
+    <strong>Find a pooled address</strong>
+    <div class="row">
+     <label class="picker"><small>Wrap</small><select id="jumpWrap"><option>w023</option><option>w028</option><option>w031</option></select></label>
+     <label class="picker"><small>Row</small><input id="yr" inputmode="numeric" pattern="[0-9]+" maxlength="6" required></label>
+     <label class="picker"><small>Column</small><input id="xc" inputmode="numeric" pattern="[0-9]+" maxlength="6" required></label>
+     <button class="jumpbtn" type="submit">Find</button>
+    </div>
+    <small id="jumpmsg" role="status"></small>
+   </form>
+  </section>
+  <section id="detail" class="panel" aria-label="Selected field">
+   <div class="between cardhead"><h3 id="fieldTitle"></h3><div class="row" id="pagenav"><button id="prev" aria-label="Previous field">←</button><button id="next" aria-label="Next field">→</button></div></div>
+   <p class="support help"><span id="support"></span> · <a id="permalink">Field link</a></p>
+   <div class="measurements">
+    <div class="metric"><span class="label">Tile controls</span><b id="tile"></b><span class="help" id="tilenote"></span></div>
+    <div class="metric"><span class="label">Halo controls</span><b id="context"></b><span class="help" id="contextnote"></span></div>
+   </div>
+   <div id="decision" class="decision"></div>
+   <p class="help">The screen always checks all six references, regardless of the reference filter. It requires complete candidate halo controls and a lower bound strictly above 250 µm after both depth allowances.</p>
+   <details id="geometry"><summary>Inspect the nearest control pairs</summary><div class="subplot">
+    <div class="between">
+     <select id="controlkind" aria-label="Control footprint"><option value="context">Halo</option><option value="tile">Tile</option></select>
+     <div class="switch" id="controlplanes" role="group" aria-label="Control projection plane">
+      <button aria-pressed="true">XY</button><button aria-pressed="false">XZ</button><button aria-pressed="false">YZ</button>
+     </div>
+    </div>
+    <p id="controlname"></p>
+    <svg id="controlplot" class="plot" viewBox="0 0 450 185" role="img" aria-label="Nearest control projection"></svg>
+    <div id="controldelta" class="delta"></div>
+   </div><div id="paircoords"></div></details>
+   <details id="refsOpen" open><summary>Compare all six references</summary>
+    <table id="references"><thead><tr><th>Wrap</th><th>Tile</th><th>Halo</th><th>Surface<br>bound¹</th><th>Depth<br>bound¹</th></tr></thead><tbody></tbody></table>
+    <p class="help" style="margin-top:9px">¹ Lower bounds for the halo. A zero bound is inconclusive. Select a wrap to use just that reference for both nearest distances. An incompatible field filter will reset.</p>
+   </details>
+  </section>
+ </div>
+</section>
+<section id="list" class="panel list" aria-labelledby="tableTitle">
+ <div class="head">
+  <h3 id="tableTitle">Field list</h3>
+  <div class="tools"><label for="sort">Sort by</label><select id="sort"><option value="address">Wrap and address</option><option value="context">Nearest halo</option><option value="tile">Nearest tile</option><option value="joint">Most support</option><option value="lower">Largest depth bound</option></select></div>
+ </div>
+ <div class="tableview" tabindex="0" role="region" aria-label="Filtered fields">
+  <table id="results"><thead><tr><th>Wrap · row · column</th><th>Support</th><th>Halo µm</th><th>Nearest</th><th>Tile µm</th><th>Depth bound¹</th><th>Screen</th></tr></thead><tbody></tbody></table>
+ </div>
+ <p class="help" style="margin-top:9px">¹ Smallest halo depth bound across all six references. Support counts September positions in both the validation and supervision masks. Select a row address for field details.</p>
+</section>
+<section class="method">
+ <details><summary>How to read the field screen</summary>
+  <p>All 167 fields cover 1,585,774 candidate positions. The exploratory screen retains 34 fields with 419,310 positions. It was chosen after the geometry audit. This subset has no guarantee of independent training data.</p>
+  <p>Each reference includes every potentially supervised August 128-square block. The tile comparison uses grid controls surrounding each entire block. The halo comparison expands <em>both</em> sides by 127 pooled pixels in every direction before choosing controls. Both include two extra control nodes on each side. This overstates the context for many nearby points. A coincident control need not be a shared supervised position.</p>
+  <p>On complete bilinear quads, the surface bound subtracts one maximum bounding-box diagonal per side from the nearest control distance and floors at zero. The depth bound removes another 60 voxels per side (287.88 µm total) and floors again. Missing reference controls are skipped. Missing candidate halo controls prevent a field from meeting the screen. These rules cannot certify independence under other interpolations, augmentations or training histories.</p>
+ </details>
+ <details><summary>Coordinates, evidence and data export</summary>
+  <p>All addresses are zero-based row, column. The documented pair uses pooled 9.596 µm indices mapped to grid coordinates by (index + 0.5) / 5 on each axis, with bilinear interpolation at nominal zero depth. Control indices in the field inspector are integer grid addresses. XYZ values are voxels of scan 20251217075048 at 2.399 µm per voxel. Projections use equal physical scales and positive vertical coordinates upwards.</p>
+  <p>Field CSV follows the filtered list and sort order, including full-precision control distances, endpoints in scan voxels and the fixed all-reference clearance decision. Pair CSV includes all four targeted examples. Each field is identified by its top-left address. Being inside that square does not imply that a particular pixel has support.</p>
+  <p><button id="paircsv">Export documented pairs CSV</button></p>
+ </details>
+</section>
+</main>
+<footer>
+ <p><strong>PHerc1667 · Vesuvius Challenge.</strong> Derived from the August and September supervision records and six mapped surfaces. Only geometry and support summaries are shown. No CT imagery, class values or model output are included. OpenAI Codex agents built this independent research tool. The source providers have not endorsed it.</p>
+ <p>Derived geometry and support summaries · CC BY-NC 4.0 · scrollprize.org/data · creativecommons.org/licenses/by-nc/4.0/ · Software MIT · Attribution and methods in DATA.md and CLEARANCE_VIEW.md.</p>
+ <details><summary>Source credits and software license</summary>
+  <p>Giorgio Angelotti, Stephen Parsons, Sean Johnson, Elian Rafael Dal Prà, Johannes Rudolph, Paul Tafforeau, Alessandro Mirone, Paul Henderson, Hendrik Schilling, Forrest McDonald, David Josey, Youssef Nader, C. Seth Parker, W. Brent Seales. <i>Vesuvius Challenge – CT Scans of Herculaneum Papyri.</i> Vesuvius Challenge. Surface geometry and supervision by the Vesuvius Challenge contributors.</p>
+  <p>Copyright © 2026 the contributors to this registration project. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions.</p>
+  <p>The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.</p>
+  <p>THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</p>
+ </details>
+</footer>
+<script id="data" type="application/json">@@DATA@@</script>
+<script>@@SCRIPT@@</script>
+</body>
+</html>

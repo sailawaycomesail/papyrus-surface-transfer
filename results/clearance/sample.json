@@ -1,0 +1,269 @@
+{
+  "center": {
+    "report": {
+      "both": 0,
+      "closest_hit": {
+        "reserve_input_rc": [
+          6359,
+          2639
+        ],
+        "train_input_rc": [
+          7320,
+          2939
+        ],
+        "um": 56.948966563679946
+      },
+      "excluded": 16243,
+      "format": "surface-distance-1",
+      "halo": 0,
+      "near_only": 16243,
+      "radius_um": 100.0,
+      "reserve": {
+        "canvas": [
+          9355,
+          7585
+        ],
+        "control_origin": [
+          1090,
+          302
+        ],
+        "grid_sha256": "1563a94fef7aaa35a6241e768cfb0024be81b11bc71913407d00096fb910a47e",
+        "grid_shape": [
+          308,
+          281,
+          3
+        ],
+        "grid_step": 20,
+        "mask_sha256": "1efb9419bc50f1c0602ce95927bc357b6edce6fcedf4e64ba3acbfd0f4c0892a",
+        "mask_shape": [
+          1266,
+          1130
+        ],
+        "name": "w028",
+        "origin": [
+          5586,
+          1646
+        ],
+        "points": 401932,
+        "stride": 4,
+        "volume": "PHerc1667/20251217075048",
+        "voxel_um": 2.399
+      },
+      "reserved_inputs": 401932,
+      "retained": 151917,
+      "step": 1,
+      "train": {
+        "canvas": [
+          10465,
+          25590
+        ],
+        "control_origin": [
+          1381,
+          511
+        ],
+        "grid_sha256": "782745d438a8b138eaa8f9be7a263150a4392106da0d807d5d2cebf39785f43e",
+        "grid_shape": [
+          157,
+          157,
+          3
+        ],
+        "grid_step": 20,
+        "mask_sha256": "84a87b0650f045f4e5e0bbb0299a37eca9834bba77db91b13f46b0871445785b",
+        "mask_shape": [
+          512,
+          512
+        ],
+        "name": "w023",
+        "origin": [
+          7040,
+          2688
+        ],
+        "points": 168160,
+        "stride": 4,
+        "volume": "PHerc1667/20251217075048",
+        "voxel_um": 2.399
+      },
+      "unknown_only": 0,
+      "window": 1
+    },
+    "status_sha256": "e6bd39c9676f3c7fb7c5fa1117c78efc74631828df21cd8a2265069e80269428"
+  },
+  "context": {
+    "report": {
+      "both": 0,
+      "closest_hit": {
+        "reserve_input_rc": [
+          6136,
+          2370
+        ],
+        "train_input_rc": [
+          7094,
+          2669
+        ],
+        "um": 46.46668461364502
+      },
+      "excluded": 168160,
+      "format": "surface-distance-1",
+      "halo": 127,
+      "near_only": 168160,
+      "radius_um": 100.0,
+      "reserve": {
+        "canvas": [
+          9355,
+          7585
+        ],
+        "control_origin": [
+          1090,
+          302
+        ],
+        "grid_sha256": "1563a94fef7aaa35a6241e768cfb0024be81b11bc71913407d00096fb910a47e",
+        "grid_shape": [
+          308,
+          281,
+          3
+        ],
+        "grid_step": 20,
+        "mask_sha256": "1efb9419bc50f1c0602ce95927bc357b6edce6fcedf4e64ba3acbfd0f4c0892a",
+        "mask_shape": [
+          1266,
+          1130
+        ],
+        "name": "w028",
+        "origin": [
+          5586,
+          1646
+        ],
+        "points": 401932,
+        "stride": 4,
+        "volume": "PHerc1667/20251217075048",
+        "voxel_um": 2.399
+      },
+      "reserved_inputs": 966536,
+      "retained": 0,
+      "step": 1,
+      "train": {
+        "canvas": [
+          10465,
+          25590
+        ],
+        "control_origin": [
+          1381,
+          511
+        ],
+        "grid_sha256": "782745d438a8b138eaa8f9be7a263150a4392106da0d807d5d2cebf39785f43e",
+        "grid_shape": [
+          157,
+          157,
+          3
+        ],
+        "grid_step": 20,
+        "mask_sha256": "84a87b0650f045f4e5e0bbb0299a37eca9834bba77db91b13f46b0871445785b",
+        "mask_shape": [
+          512,
+          512
+        ],
+        "name": "w023",
+        "origin": [
+          7040,
+          2688
+        ],
+        "points": 168160,
+        "stride": 4,
+        "volume": "PHerc1667/20251217075048",
+        "voxel_um": 2.399
+      },
+      "unknown_only": 0,
+      "window": 128
+    },
+    "status_sha256": "14be7a9862d298efc0d33c2ba58a24b740fb1701f073b785edb116a4d57b3620"
+  },
+  "lattice": {
+    "report": {
+      "both": 0,
+      "closest_hit": {
+        "reserve_input_rc": [
+          6359,
+          2639
+        ],
+        "train_input_rc": [
+          7320,
+          2939
+        ],
+        "um": 56.948966563679946
+      },
+      "excluded": 168160,
+      "format": "surface-distance-1",
+      "halo": 127,
+      "near_only": 168160,
+      "radius_um": 100.0,
+      "reserve": {
+        "canvas": [
+          9355,
+          7585
+        ],
+        "control_origin": [
+          1090,
+          302
+        ],
+        "grid_sha256": "1563a94fef7aaa35a6241e768cfb0024be81b11bc71913407d00096fb910a47e",
+        "grid_shape": [
+          308,
+          281,
+          3
+        ],
+        "grid_step": 20,
+        "mask_sha256": "1efb9419bc50f1c0602ce95927bc357b6edce6fcedf4e64ba3acbfd0f4c0892a",
+        "mask_shape": [
+          1266,
+          1130
+        ],
+        "name": "w028",
+        "origin": [
+          5586,
+          1646
+        ],
+        "points": 401932,
+        "stride": 4,
+        "volume": "PHerc1667/20251217075048",
+        "voxel_um": 2.399
+      },
+      "reserved_inputs": 782336,
+      "retained": 0,
+      "step": 64,
+      "train": {
+        "canvas": [
+          10465,
+          25590
+        ],
+        "control_origin": [
+          1381,
+          511
+        ],
+        "grid_sha256": "782745d438a8b138eaa8f9be7a263150a4392106da0d807d5d2cebf39785f43e",
+        "grid_shape": [
+          157,
+          157,
+          3
+        ],
+        "grid_step": 20,
+        "mask_sha256": "84a87b0650f045f4e5e0bbb0299a37eca9834bba77db91b13f46b0871445785b",
+        "mask_shape": [
+          512,
+          512
+        ],
+        "name": "w023",
+        "origin": [
+          7040,
+          2688
+        ],
+        "points": 168160,
+        "stride": 4,
+        "volume": "PHerc1667/20251217075048",
+        "voxel_um": 2.399
+      },
+      "unknown_only": 0,
+      "window": 128
+    },
+    "status_sha256": "14be7a9862d298efc0d33c2ba58a24b740fb1701f073b785edb116a4d57b3620"
+  }
+}

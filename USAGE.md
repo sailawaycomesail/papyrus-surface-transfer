@@ -1,5 +1,12 @@
 # Transfer and inspect a surface
 
+## Compare two masks in a common CT volume
+
+1. [Save the spatial inspector](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.17.0/results/clearance/explore.html) and open it locally. Use **XY**, **XZ** and **YZ** to check the 56.95 µm pair. [Follow the coordinates](CLEARANCE_VIEW.md) or [reconstruct the historical comparison](GEO_REPLAY.md).
+2. [Download the CPU example](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.17.0/results/clearance/mask-kit.zip) and follow [the two-command mask comparison](DISTANCE_EXAMPLE.md). The deliberately selected crop can lose all training support when patch context is included.
+3. [Compare all four full masks](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.17.0/results/clearance/w023-mask.zip) and [run the tool on your own data](DISTANCE.md). Keep the original support and the validation set intact.
+4. For the separate detector comparison, [save the w023 field atlas](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.17.0/results/clearance/w023/review.html) or [regrade the results](W023_REPLAY.md).
+
 ## Inspect a position on PHerc0500P2
 
 1. Save the [fragment explorer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.16.0/results/fragment/explore.html), open it locally and select **C**. At row 4416 and column 1088, Mirror reads 86 and Full reads 91. Select **Ungraded** to see how the viewer marks locations without a reference class.

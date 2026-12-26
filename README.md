@@ -4,6 +4,16 @@ A surface traced in one reconstruction can miss its sheet by tens of voxels in a
 
 [Try PHerc0814](REPLICA.md) · [Match w016](CROSS.md) · [Get the grids](USAGE.md#download-a-scroll) · [Find a complete patch](INSPECTION.md) · [Render a TIFF](RENDER.md) · [Inspect 2,873 CT sites](PROSPECTIVE.md) · [Test an ink detector](INK_TRANSFER.md)
 
+## Check whether training patches approach a validation surface
+
+[Try the CPU example · 1.08 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.17.0/results/clearance/mask-kit.zip) · [Download the spatial inspector](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.17.0/results/clearance/explore.html) · [Get the masks](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.17.0/results/clearance/w023-mask.zip) · [Read the study](CLEARANCE.md)
+
+**Checking only labeled positions left 68 of 69 close patches in place.** On PHerc1667 we mapped two surfaces to one scan and checked the full footprint of each patch that Villa found. The new mask removed all 69 within 100 µm of the reserve and kept the other 1,593. The test covers nominal surface positions in one fixed sampling configuration. Nearby positions can belong to different sheets.
+
+![Four filters on the same PHerc1667 training mask with retained positions in teal and exclusions in orange](results/clearance/distance.png)
+
+[Run on your own masks](DISTANCE.md) or [examine 167 fields](CLEARANCE_VIEW.md). A [separate w023 ink test](W023.md) found a small gain in pooled average precision and worse precision among the highest scores. [Save the field atlas](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.17.0/results/clearance/w023/review.html) to inspect all 52 fields, including the losses. No model was retrained with the new mask.
+
 ## Explore the full PHerc0500P2 fragment
 
 [Save the offline explorer · 20.7 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.16.0/results/fragment/explore.html) · [Download the eight-view TIFF](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.16.0/results/fragment/full.tif) · [Run one field on CPU · 2.2 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.16.0/results/fragment/example.zip) · [Get all five maps and the results](FRAGMENT.md)

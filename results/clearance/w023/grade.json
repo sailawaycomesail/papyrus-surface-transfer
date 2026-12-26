@@ -1,0 +1,3859 @@
+{
+  "byte": {
+    "all": {
+      "ap_change": 0.0013311109086873163,
+      "diagonal": {
+        "ap": 0.6224563364556382,
+        "auroc": 0.8408600176885597,
+        "top_tenth": 0.7128005422574432
+      },
+      "full": {
+        "ap": 0.624314255282113,
+        "auroc": 0.85423917706053,
+        "top_tenth": 0.7072158191416185
+      },
+      "marked": 122060,
+      "mirror": {
+        "ap": 0.6211252255469509,
+        "auroc": 0.8326979188508625,
+        "top_tenth": 0.7284947456376243
+      },
+      "n": 589349,
+      "single": {
+        "ap": 0.5971874832957,
+        "auroc": 0.8119655638022755,
+        "top_tenth": 0.7114027056746416
+      },
+      "weave": {
+        "ap": 0.6229163225881551,
+        "auroc": 0.8532119608040306,
+        "top_tenth": 0.6811459606736897
+      }
+    },
+    "clearance": {
+      "ap_change": 0.004572572649746864,
+      "diagonal": {
+        "ap": 0.7871028797511893,
+        "auroc": 0.8726905017100981,
+        "top_tenth": 0.9625558291704778
+      },
+      "full": {
+        "ap": 0.7983169200634986,
+        "auroc": 0.887649887672336,
+        "top_tenth": 0.9543549369762121
+      },
+      "marked": 60694,
+      "mirror": {
+        "ap": 0.7825303071014424,
+        "auroc": 0.8624817513506063,
+        "top_tenth": 0.964641873835938
+      },
+      "n": 233005,
+      "single": {
+        "ap": 0.779473771637733,
+        "auroc": 0.8681753999636188,
+        "top_tenth": 0.9546978753911586
+      },
+      "weave": {
+        "ap": 0.7955343416931735,
+        "auroc": 0.887599104672013,
+        "top_tenth": 0.9497975725103196
+      }
+    },
+    "fields": [
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 122,
+        "origin": [
+          6784,
+          9728
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 1733,
+        "origin": [
+          6784,
+          9856
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 2173,
+        "origin": [
+          6784,
+          9984
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 2162,
+        "origin": [
+          6784,
+          10112
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 2195,
+        "origin": [
+          6784,
+          10240
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 56,
+        "origin": [
+          6912,
+          9344
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 7230,
+        "origin": [
+          6912,
+          9472
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 10887,
+        "origin": [
+          6912,
+          9600
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 15114,
+        "origin": [
+          6912,
+          9728
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 16384,
+        "origin": [
+          6912,
+          9856
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 16384,
+        "origin": [
+          6912,
+          9984
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 16384,
+        "origin": [
+          6912,
+          10112
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 16384,
+        "origin": [
+          6912,
+          10240
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 7765,
+        "origin": [
+          6912,
+          10368
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 2107,
+        "origin": [
+          7040,
+          9344
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 16384,
+        "origin": [
+          7040,
+          9472
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 16384,
+        "origin": [
+          7040,
+          9600
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": -0.0012956442300374738,
+        "diagonal": {
+          "ap": 0.987475007074404,
+          "auroc": 0.9933578548511769,
+          "top_tenth": 1.0
+        },
+        "full": {
+          "ap": 0.9916064596345664,
+          "auroc": 0.9957081117509773,
+          "top_tenth": 1.0
+        },
+        "marked": 5569,
+        "mirror": {
+          "ap": 0.9887706513044415,
+          "auroc": 0.994124075493201,
+          "top_tenth": 1.0
+        },
+        "n": 16384,
+        "origin": [
+          7040,
+          9728
+        ],
+        "single": {
+          "ap": 0.9793992669966712,
+          "auroc": 0.9888339677066105,
+          "top_tenth": 1.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": 0.9874100563694943,
+          "auroc": 0.9932441217634739,
+          "top_tenth": 1.0
+        }
+      },
+      {
+        "ap_change": 0.033496334519064086,
+        "diagonal": {
+          "ap": 0.598307103522209,
+          "auroc": 0.8887841226405693,
+          "top_tenth": 0.5816762602476888
+        },
+        "full": {
+          "ap": 0.5515536355043066,
+          "auroc": 0.8792281082235797,
+          "top_tenth": 0.5479160479160479
+        },
+        "marked": 2585,
+        "mirror": {
+          "ap": 0.5648107690031449,
+          "auroc": 0.8766433892064334,
+          "top_tenth": 0.5653038717554847
+        },
+        "n": 16384,
+        "origin": [
+          7040,
+          9856
+        ],
+        "single": {
+          "ap": 0.40597248941754693,
+          "auroc": 0.7976012754547431,
+          "top_tenth": 0.549345290724601
+        },
+        "strict": true,
+        "weave": {
+          "ap": 0.5548293990480306,
+          "auroc": 0.8704506101204598,
+          "top_tenth": 0.5614356403830089
+        }
+      },
+      {
+        "ap_change": 0.17256475489995693,
+        "diagonal": {
+          "ap": 0.7576244707786058,
+          "auroc": 0.9062677701752012,
+          "top_tenth": 0.838342783548263
+        },
+        "full": {
+          "ap": 0.6869587593885903,
+          "auroc": 0.860524751439643,
+          "top_tenth": 0.8460790909770501
+        },
+        "marked": 4026,
+        "mirror": {
+          "ap": 0.5850597158786489,
+          "auroc": 0.8287875752904711,
+          "top_tenth": 0.7027553159628631
+        },
+        "n": 16384,
+        "origin": [
+          7040,
+          9984
+        ],
+        "single": {
+          "ap": 0.4348730709412259,
+          "auroc": 0.727859552574876,
+          "top_tenth": 0.5103608147086408
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.718941502562421,
+          "auroc": 0.8634509186806232,
+          "top_tenth": 0.9190456809504428
+        }
+      },
+      {
+        "ap_change": -0.02751057421075634,
+        "diagonal": {
+          "ap": 0.1879348674817037,
+          "auroc": 0.33839035204467466,
+          "top_tenth": 0.025277816417056925
+        },
+        "full": {
+          "ap": 0.2483981264486947,
+          "auroc": 0.5207524929992106,
+          "top_tenth": 0.18832652128865937
+        },
+        "marked": 4153,
+        "mirror": {
+          "ap": 0.21544544169246005,
+          "auroc": 0.38446218386595005,
+          "top_tenth": 0.2169543217578152
+        },
+        "n": 16384,
+        "origin": [
+          7040,
+          10112
+        ],
+        "single": {
+          "ap": 0.2123778346469626,
+          "auroc": 0.35550459812821816,
+          "top_tenth": 0.13593813593813595
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.290984774311637,
+          "auroc": 0.5900784251028682,
+          "top_tenth": 0.27012337842662754
+        }
+      },
+      {
+        "ap_change": -0.024325870079129563,
+        "diagonal": {
+          "ap": 0.9269523354036449,
+          "auroc": 0.9800307570418008,
+          "top_tenth": 0.9739412634149476
+        },
+        "full": {
+          "ap": 0.9575965665556746,
+          "auroc": 0.9821385833284325,
+          "top_tenth": 1.0
+        },
+        "marked": 2393,
+        "mirror": {
+          "ap": 0.9512782054827744,
+          "auroc": 0.9861746983606529,
+          "top_tenth": 0.9988073941562313
+        },
+        "n": 16384,
+        "origin": [
+          7040,
+          10240
+        ],
+        "single": {
+          "ap": 0.9616839948992592,
+          "auroc": 0.9905853601845351,
+          "top_tenth": 1.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.9555238402468124,
+          "auroc": 0.9840160215227609,
+          "top_tenth": 1.0
+        }
+      },
+      {
+        "ap_change": -0.017843016689137348,
+        "diagonal": {
+          "ap": 0.9340560477704049,
+          "auroc": 0.9151832903958856,
+          "top_tenth": 1.0
+        },
+        "full": {
+          "ap": 0.9133992869727484,
+          "auroc": 0.878106446786192,
+          "top_tenth": 1.0
+        },
+        "marked": 4837,
+        "mirror": {
+          "ap": 0.9518990644595422,
+          "auroc": 0.9414276792239463,
+          "top_tenth": 1.0
+        },
+        "n": 9140,
+        "origin": [
+          7040,
+          10368
+        ],
+        "single": {
+          "ap": 0.9720114987172045,
+          "auroc": 0.960097529448398,
+          "top_tenth": 1.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.8945421696254332,
+          "auroc": 0.8467887191703545,
+          "top_tenth": 1.0
+        }
+      },
+      {
+        "ap_change": -0.17914125822104587,
+        "diagonal": {
+          "ap": 0.7455470331812533,
+          "auroc": 0.9038147127743253,
+          "top_tenth": 0.8816827344434707
+        },
+        "full": {
+          "ap": 0.9106714445238033,
+          "auroc": 0.9788649698398775,
+          "top_tenth": 0.936411871994694
+        },
+        "marked": 651,
+        "mirror": {
+          "ap": 0.9246882914022991,
+          "auroc": 0.9826946258915223,
+          "top_tenth": 0.9486196319018405
+        },
+        "n": 3262,
+        "origin": [
+          7168,
+          9344
+        ],
+        "single": {
+          "ap": 0.9574817714407406,
+          "auroc": 0.9870305295862183,
+          "top_tenth": 1.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.9408489925693564,
+          "auroc": 0.9870431784233196,
+          "top_tenth": 0.9780707479441326
+        }
+      },
+      {
+        "ap_change": -0.018727183593251207,
+        "diagonal": {
+          "ap": 0.8910717090818339,
+          "auroc": 0.7814247249222375,
+          "top_tenth": 0.9799177430756378
+        },
+        "full": {
+          "ap": 0.8929178911611066,
+          "auroc": 0.7947078291317536,
+          "top_tenth": 0.9507246376811593
+        },
+        "marked": 11705,
+        "mirror": {
+          "ap": 0.9097988926750851,
+          "auroc": 0.8021679112111619,
+          "top_tenth": 1.0
+        },
+        "n": 16384,
+        "origin": [
+          7168,
+          9472
+        ],
+        "single": {
+          "ap": 0.9110300683051433,
+          "auroc": 0.7930582800682044,
+          "top_tenth": 1.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": 0.8947047060940343,
+          "auroc": 0.8023130789053656,
+          "top_tenth": 0.9394030940422693
+        }
+      },
+      {
+        "ap_change": 0.04431551161727043,
+        "diagonal": {
+          "ap": 0.580876326128066,
+          "auroc": 0.605611446235782,
+          "top_tenth": 0.5337268407920581
+        },
+        "full": {
+          "ap": 0.7993301016772023,
+          "auroc": 0.7775977120271479,
+          "top_tenth": 1.0
+        },
+        "marked": 8438,
+        "mirror": {
+          "ap": 0.5365608145107955,
+          "auroc": 0.5179692197636249,
+          "top_tenth": 0.5129577039689399
+        },
+        "n": 16384,
+        "origin": [
+          7168,
+          9600
+        ],
+        "single": {
+          "ap": 0.7120052487115951,
+          "auroc": 0.6573629301053026,
+          "top_tenth": 1.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": 0.7212036695137385,
+          "auroc": 0.7427813210252399,
+          "top_tenth": 0.7780030110127198
+        }
+      },
+      {
+        "ap_change": -0.03494650593312165,
+        "diagonal": {
+          "ap": 0.9003994088040166,
+          "auroc": 0.8108925670304543,
+          "top_tenth": 1.0
+        },
+        "full": {
+          "ap": 0.9336941863108471,
+          "auroc": 0.8774005515212658,
+          "top_tenth": 1.0
+        },
+        "marked": 11038,
+        "mirror": {
+          "ap": 0.9353459147371382,
+          "auroc": 0.8820805631696292,
+          "top_tenth": 1.0
+        },
+        "n": 16384,
+        "origin": [
+          7168,
+          9728
+        ],
+        "single": {
+          "ap": 0.971707195159037,
+          "auroc": 0.9522913209999236,
+          "top_tenth": 1.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": 0.9336320093927989,
+          "auroc": 0.8846071290505668,
+          "top_tenth": 1.0
+        }
+      },
+      {
+        "ap_change": -0.014914903834523874,
+        "diagonal": {
+          "ap": 0.7245575449664169,
+          "auroc": 0.8605731510233781,
+          "top_tenth": 0.7500632500632501
+        },
+        "full": {
+          "ap": 0.7583135928369249,
+          "auroc": 0.8682374082089613,
+          "top_tenth": 0.8575625763125763
+        },
+        "marked": 4697,
+        "mirror": {
+          "ap": 0.7394724488009408,
+          "auroc": 0.8619900677742725,
+          "top_tenth": 0.852388958946336
+        },
+        "n": 16384,
+        "origin": [
+          7168,
+          9856
+        ],
+        "single": {
+          "ap": 0.5702809203736438,
+          "auroc": 0.7619115872001592,
+          "top_tenth": 0.5746257857368968
+        },
+        "strict": true,
+        "weave": {
+          "ap": 0.7433236618370924,
+          "auroc": 0.8438033273642968,
+          "top_tenth": 0.9044172673204932
+        }
+      },
+      {
+        "ap_change": 0.11392298424205327,
+        "diagonal": {
+          "ap": 0.8196255383223736,
+          "auroc": 0.7320958257721772,
+          "top_tenth": 0.9744156187455156
+        },
+        "full": {
+          "ap": 0.7596720750696216,
+          "auroc": 0.6408153232914168,
+          "top_tenth": 0.9374236874236874
+        },
+        "marked": 10213,
+        "mirror": {
+          "ap": 0.7057025540803203,
+          "auroc": 0.5679488251721083,
+          "top_tenth": 0.8963644890797209
+        },
+        "n": 16384,
+        "origin": [
+          7168,
+          9984
+        ],
+        "single": {
+          "ap": 0.7279456109485314,
+          "auroc": 0.5100284218389433,
+          "top_tenth": 0.9891819291819292
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.6645076243391574,
+          "auroc": 0.5457286614111485,
+          "top_tenth": 0.6549145299145299
+        }
+      },
+      {
+        "ap_change": 0.043809201824322574,
+        "diagonal": {
+          "ap": 0.7764368239802325,
+          "auroc": 0.7595145091723148,
+          "top_tenth": 0.9498290598290597
+        },
+        "full": {
+          "ap": 0.748990906518668,
+          "auroc": 0.724563673983309,
+          "top_tenth": 0.9155315170940171
+        },
+        "marked": 8967,
+        "mirror": {
+          "ap": 0.7326276221559099,
+          "auroc": 0.6317405652553814,
+          "top_tenth": 0.9694552759068888
+        },
+        "n": 16384,
+        "origin": [
+          7168,
+          10112
+        ],
+        "single": {
+          "ap": 0.7557141062632188,
+          "auroc": 0.5931289204635233,
+          "top_tenth": 0.9897369897369898
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.7825798188641547,
+          "auroc": 0.7161774122451204,
+          "top_tenth": 0.9751914751914751
+        }
+      },
+      {
+        "ap_change": -0.006456189089921294,
+        "diagonal": {
+          "ap": 0.9508275937046764,
+          "auroc": 0.897229221304627,
+          "top_tenth": 1.0
+        },
+        "full": {
+          "ap": 0.9674756256370064,
+          "auroc": 0.9271098668026253,
+          "top_tenth": 1.0
+        },
+        "marked": 11183,
+        "mirror": {
+          "ap": 0.9572837827945977,
+          "auroc": 0.9059587210605105,
+          "top_tenth": 1.0
+        },
+        "n": 16384,
+        "origin": [
+          7168,
+          10240
+        ],
+        "single": {
+          "ap": 0.9234133859360307,
+          "auroc": 0.8816710335198369,
+          "top_tenth": 0.9786429145403505
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.9720731054688556,
+          "auroc": 0.9382528944668964,
+          "top_tenth": 1.0
+        }
+      },
+      {
+        "ap_change": -0.06620769402573756,
+        "diagonal": {
+          "ap": 0.8537785679469561,
+          "auroc": 0.8942144112981459,
+          "top_tenth": 1.0
+        },
+        "full": {
+          "ap": 0.8998931819516709,
+          "auroc": 0.9167207526345543,
+          "top_tenth": 1.0
+        },
+        "marked": 2197,
+        "mirror": {
+          "ap": 0.9199862619726936,
+          "auroc": 0.9398818375412401,
+          "top_tenth": 1.0
+        },
+        "n": 7536,
+        "origin": [
+          7168,
+          10368
+        ],
+        "single": {
+          "ap": 0.8776103441300211,
+          "auroc": 0.9400021722481993,
+          "top_tenth": 0.9459417233028669
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.881688710853324,
+          "auroc": 0.899843799326893,
+          "top_tenth": 1.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 2595,
+        "origin": [
+          7296,
+          9344
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": -0.005687310326739969,
+        "diagonal": {
+          "ap": 0.9621079056293501,
+          "auroc": 0.9427996844751514,
+          "top_tenth": 1.0
+        },
+        "full": {
+          "ap": 0.9632555560033913,
+          "auroc": 0.9455632601058346,
+          "top_tenth": 1.0
+        },
+        "marked": 9464,
+        "mirror": {
+          "ap": 0.9677952159560901,
+          "auroc": 0.953328959696373,
+          "top_tenth": 1.0
+        },
+        "n": 16384,
+        "origin": [
+          7296,
+          9472
+        ],
+        "single": {
+          "ap": 0.9848261436537512,
+          "auroc": 0.9783119878676237,
+          "top_tenth": 1.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": 0.9538601692534814,
+          "auroc": 0.9337941710357228,
+          "top_tenth": 1.0
+        }
+      },
+      {
+        "ap_change": 0.003162265903663289,
+        "diagonal": {
+          "ap": 0.01254330409864456,
+          "auroc": 0.5258056301995805,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": 0.00926160589943847,
+          "auroc": 0.2960122790771187,
+          "top_tenth": 0.0
+        },
+        "marked": 197,
+        "mirror": {
+          "ap": 0.00938103819498127,
+          "auroc": 0.33369637037178734,
+          "top_tenth": 0.0
+        },
+        "n": 16384,
+        "origin": [
+          7296,
+          9600
+        ],
+        "single": {
+          "ap": 0.017924187654983076,
+          "auroc": 0.6913909733291647,
+          "top_tenth": 0.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": 0.010269338961831924,
+          "auroc": 0.41267025397017537,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": 0.058853964853942786,
+        "diagonal": {
+          "ap": 0.8045687238515369,
+          "auroc": 0.7992488954305615,
+          "top_tenth": 1.0
+        },
+        "full": {
+          "ap": 0.8091831714296043,
+          "auroc": 0.7937363277050777,
+          "top_tenth": 1.0
+        },
+        "marked": 6481,
+        "mirror": {
+          "ap": 0.7457147589975941,
+          "auroc": 0.7752389195096775,
+          "top_tenth": 1.0
+        },
+        "n": 16384,
+        "origin": [
+          7296,
+          9728
+        ],
+        "single": {
+          "ap": 0.5211974243451097,
+          "auroc": 0.6185675874685265,
+          "top_tenth": 0.5510352531629128
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.8284445739100968,
+          "auroc": 0.822655635298875,
+          "top_tenth": 1.0
+        }
+      },
+      {
+        "ap_change": 0.05819671504318791,
+        "diagonal": {
+          "ap": 0.7317803805571494,
+          "auroc": 0.9630834509421579,
+          "top_tenth": 0.3784826284826285
+        },
+        "full": {
+          "ap": 0.7263828640279358,
+          "auroc": 0.9595000178879094,
+          "top_tenth": 0.3647678339036364
+        },
+        "marked": 766,
+        "mirror": {
+          "ap": 0.6735836655139615,
+          "auroc": 0.8520736349936991,
+          "top_tenth": 0.35783162706239624
+        },
+        "n": 16384,
+        "origin": [
+          7296,
+          9856
+        ],
+        "single": {
+          "ap": 0.7284011401961041,
+          "auroc": 0.9402820505361859,
+          "top_tenth": 0.372475544889338
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.7022163408031101,
+          "auroc": 0.8790590508307513,
+          "top_tenth": 0.3708994708994709
+        }
+      },
+      {
+        "ap_change": 0.03056600073824589,
+        "diagonal": {
+          "ap": 0.9008292900850517,
+          "auroc": 0.9553881533817046,
+          "top_tenth": 1.0
+        },
+        "full": {
+          "ap": 0.9198112493396488,
+          "auroc": 0.9632243002152918,
+          "top_tenth": 1.0
+        },
+        "marked": 5159,
+        "mirror": {
+          "ap": 0.8702632893468059,
+          "auroc": 0.9277316221656879,
+          "top_tenth": 1.0
+        },
+        "n": 16384,
+        "origin": [
+          7296,
+          9984
+        ],
+        "single": {
+          "ap": 0.8725576142310422,
+          "auroc": 0.9429462469850729,
+          "top_tenth": 0.9989382598078251
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.9175234919481156,
+          "auroc": 0.9545681795517251,
+          "top_tenth": 1.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 16384,
+        "origin": [
+          7296,
+          10112
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 16384,
+        "origin": [
+          7296,
+          10240
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 5798,
+        "origin": [
+          7296,
+          10368
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": -0.08525583390387426,
+        "diagonal": {
+          "ap": 0.6311404954787824,
+          "auroc": 0.682690491927108,
+          "top_tenth": 0.8144290123456791
+        },
+        "full": {
+          "ap": 0.7885986211876007,
+          "auroc": 0.8668397696157114,
+          "top_tenth": 0.9791666666666666
+        },
+        "marked": 340,
+        "mirror": {
+          "ap": 0.7163963293826566,
+          "auroc": 0.8212633367953923,
+          "top_tenth": 0.8798076923076924
+        },
+        "n": 963,
+        "origin": [
+          7424,
+          9344
+        ],
+        "single": {
+          "ap": 0.6782741994161853,
+          "auroc": 0.7282622037579076,
+          "top_tenth": 0.8901515151515151
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.4025011879688426,
+          "auroc": 0.5694599187989803,
+          "top_tenth": 0.3422348484848485
+        }
+      },
+      {
+        "ap_change": 0.007235349160443438,
+        "diagonal": {
+          "ap": 0.9573940811897933,
+          "auroc": 0.9523818275067751,
+          "top_tenth": 1.0
+        },
+        "full": {
+          "ap": 0.9580524118194911,
+          "auroc": 0.9566230777296558,
+          "top_tenth": 1.0
+        },
+        "marked": 7001,
+        "mirror": {
+          "ap": 0.9501587320293499,
+          "auroc": 0.9444081609055006,
+          "top_tenth": 1.0
+        },
+        "n": 16320,
+        "origin": [
+          7424,
+          9472
+        ],
+        "single": {
+          "ap": 0.9278194474628177,
+          "auroc": 0.926998824183426,
+          "top_tenth": 0.9947109073755025
+        },
+        "strict": true,
+        "weave": {
+          "ap": 0.9622410740775452,
+          "auroc": 0.9607474636209666,
+          "top_tenth": 1.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 15866,
+        "origin": [
+          7424,
+          9600
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 13603,
+        "origin": [
+          7424,
+          9728
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 13161,
+        "origin": [
+          7424,
+          9856
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 13026,
+        "origin": [
+          7424,
+          9984
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 11651,
+        "origin": [
+          7424,
+          10112
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 10146,
+        "origin": [
+          7424,
+          10240
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 1512,
+        "origin": [
+          7424,
+          10368
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 2887,
+        "origin": [
+          7552,
+          9472
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 739,
+        "origin": [
+          7552,
+          9600
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      }
+    ],
+    "mixed": {
+      "losses": 12,
+      "mean": 0.00380959539385792,
+      "median": -0.0034914772783887216,
+      "ties": 0,
+      "undefined": 30,
+      "wins": 10
+    },
+    "remaining": {
+      "ap_change": 0.00959467799209629,
+      "diagonal": {
+        "ap": 0.40752607366176374,
+        "auroc": 0.8152036403863626,
+        "top_tenth": 0.49859360766079075
+      },
+      "full": {
+        "ap": 0.40479855418834443,
+        "auroc": 0.8263671113950625,
+        "top_tenth": 0.51105077101442
+      },
+      "marked": 61366,
+      "mirror": {
+        "ap": 0.39793139566966745,
+        "auroc": 0.8036355021146752,
+        "top_tenth": 0.4865672028940114
+      },
+      "n": 356344,
+      "single": {
+        "ap": 0.4076359620816017,
+        "auroc": 0.7604766833877182,
+        "top_tenth": 0.49603729579833666
+      },
+      "weave": {
+        "ap": 0.39746003177441863,
+        "auroc": 0.8233901192167489,
+        "top_tenth": 0.4738898328051439
+      }
+    }
+  },
+  "float32": {
+    "all": {
+      "ap_change": 0.0011728075372284819,
+      "diagonal": {
+        "ap": 0.625650764653236,
+        "auroc": 0.8410362655267517,
+        "top_tenth": 0.7128482709471612
+      },
+      "full": {
+        "ap": 0.6276840196921961,
+        "auroc": 0.85439478789283,
+        "top_tenth": 0.7074014999830318
+      },
+      "marked": 122060,
+      "mirror": {
+        "ap": 0.6244779571160075,
+        "auroc": 0.8328969714783113,
+        "top_tenth": 0.7284419859503852
+      },
+      "n": 589349,
+      "single": {
+        "ap": 0.5996387956099871,
+        "auroc": 0.8120957713613073,
+        "top_tenth": 0.7113720433026776
+      },
+      "weave": {
+        "ap": 0.626207241273582,
+        "auroc": 0.8533941960141338,
+        "top_tenth": 0.6810839243899955
+      }
+    },
+    "clearance": {
+      "ap_change": 0.0047899847289285535,
+      "diagonal": {
+        "ap": 0.7904771780190921,
+        "auroc": 0.8729391870573975,
+        "top_tenth": 0.9625751072961374
+      },
+      "full": {
+        "ap": 0.8017144496640909,
+        "auroc": 0.8878714313690383,
+        "top_tenth": 0.9541630901287553
+      },
+      "marked": 60694,
+      "mirror": {
+        "ap": 0.7856871932901636,
+        "auroc": 0.8625841134218099,
+        "top_tenth": 0.9646351931330472
+      },
+      "n": 233005,
+      "single": {
+        "ap": 0.7822589581048911,
+        "auroc": 0.8683714006528871,
+        "top_tenth": 0.9548068669527897
+      },
+      "weave": {
+        "ap": 0.7987870590500136,
+        "auroc": 0.8877489675959299,
+        "top_tenth": 0.9498712446351931
+      }
+    },
+    "fields": [
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 122,
+        "origin": [
+          6784,
+          9728
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 1733,
+        "origin": [
+          6784,
+          9856
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 2173,
+        "origin": [
+          6784,
+          9984
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 2162,
+        "origin": [
+          6784,
+          10112
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 2195,
+        "origin": [
+          6784,
+          10240
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 56,
+        "origin": [
+          6912,
+          9344
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 7230,
+        "origin": [
+          6912,
+          9472
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 10887,
+        "origin": [
+          6912,
+          9600
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 15114,
+        "origin": [
+          6912,
+          9728
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 16384,
+        "origin": [
+          6912,
+          9856
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 16384,
+        "origin": [
+          6912,
+          9984
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 16384,
+        "origin": [
+          6912,
+          10112
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 16384,
+        "origin": [
+          6912,
+          10240
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 7765,
+        "origin": [
+          6912,
+          10368
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 2107,
+        "origin": [
+          7040,
+          9344
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 16384,
+        "origin": [
+          7040,
+          9472
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 16384,
+        "origin": [
+          7040,
+          9600
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": -0.0013111984981962754,
+        "diagonal": {
+          "ap": 0.987735289147511,
+          "auroc": 0.9933617898499778,
+          "top_tenth": 1.0
+        },
+        "full": {
+          "ap": 0.9918331510884658,
+          "auroc": 0.9957142300929946,
+          "top_tenth": 1.0
+        },
+        "marked": 5569,
+        "mirror": {
+          "ap": 0.9890464876457072,
+          "auroc": 0.9941204642601243,
+          "top_tenth": 1.0
+        },
+        "n": 16384,
+        "origin": [
+          7040,
+          9728
+        ],
+        "single": {
+          "ap": 0.9799853638452537,
+          "auroc": 0.9888449757412305,
+          "top_tenth": 1.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": 0.9876488484383983,
+          "auroc": 0.9932450017421086,
+          "top_tenth": 1.0
+        }
+      },
+      {
+        "ap_change": 0.03296253739507693,
+        "diagonal": {
+          "ap": 0.6017023506794779,
+          "auroc": 0.8888038869186131,
+          "top_tenth": 0.5811965811965812
+        },
+        "full": {
+          "ap": 0.5549770232580052,
+          "auroc": 0.8792220247507634,
+          "top_tenth": 0.5494505494505495
+        },
+        "marked": 2585,
+        "mirror": {
+          "ap": 0.5687398132844009,
+          "auroc": 0.8767151853994409,
+          "top_tenth": 0.5647130647130647
+        },
+        "n": 16384,
+        "origin": [
+          7040,
+          9856
+        ],
+        "single": {
+          "ap": 0.40530716664463434,
+          "auroc": 0.7977275145242914,
+          "top_tenth": 0.5488400488400489
+        },
+        "strict": true,
+        "weave": {
+          "ap": 0.5586687550392487,
+          "auroc": 0.8704511708091986,
+          "top_tenth": 0.5598290598290598
+        }
+      },
+      {
+        "ap_change": 0.17203565691339484,
+        "diagonal": {
+          "ap": 0.7595209245071975,
+          "auroc": 0.9062624740449419,
+          "top_tenth": 0.8357753357753358
+        },
+        "full": {
+          "ap": 0.688274430948063,
+          "auroc": 0.8605470816131462,
+          "top_tenth": 0.8455433455433455
+        },
+        "marked": 4026,
+        "mirror": {
+          "ap": 0.5874852675938027,
+          "auroc": 0.8287692850493479,
+          "top_tenth": 0.7051282051282052
+        },
+        "n": 16384,
+        "origin": [
+          7040,
+          9984
+        ],
+        "single": {
+          "ap": 0.43723753611659294,
+          "auroc": 0.7282791427657433,
+          "top_tenth": 0.5103785103785103
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.7199483209739533,
+          "auroc": 0.8635285919078989,
+          "top_tenth": 0.9181929181929182
+        }
+      },
+      {
+        "ap_change": -0.027564573335362108,
+        "diagonal": {
+          "ap": 0.18235000752723937,
+          "auroc": 0.3377876589985818,
+          "top_tenth": 0.025030525030525032
+        },
+        "full": {
+          "ap": 0.2454748787391435,
+          "auroc": 0.5212411598441219,
+          "top_tenth": 0.18864468864468864
+        },
+        "marked": 4153,
+        "mirror": {
+          "ap": 0.20991458086260148,
+          "auroc": 0.38430598844464936,
+          "top_tenth": 0.21672771672771673
+        },
+        "n": 16384,
+        "origin": [
+          7040,
+          10112
+        ],
+        "single": {
+          "ap": 0.20678457877198,
+          "auroc": 0.35354802112469247,
+          "top_tenth": 0.1349206349206349
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.29053543801907467,
+          "auroc": 0.5909048788193043,
+          "top_tenth": 0.27106227106227104
+        }
+      },
+      {
+        "ap_change": -0.023815971991075435,
+        "diagonal": {
+          "ap": 0.9297225024002369,
+          "auroc": 0.9801192862834662,
+          "top_tenth": 0.9731379731379731
+        },
+        "full": {
+          "ap": 0.9596070018149273,
+          "auroc": 0.982250872695518,
+          "top_tenth": 1.0
+        },
+        "marked": 2393,
+        "mirror": {
+          "ap": 0.9535384743913123,
+          "auroc": 0.9862429620522273,
+          "top_tenth": 0.9987789987789988
+        },
+        "n": 16384,
+        "origin": [
+          7040,
+          10240
+        ],
+        "single": {
+          "ap": 0.9624462059809524,
+          "auroc": 0.990593170709736,
+          "top_tenth": 1.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.9577600806626275,
+          "auroc": 0.9840955604466999,
+          "top_tenth": 1.0
+        }
+      },
+      {
+        "ap_change": -0.018964265615162845,
+        "diagonal": {
+          "ap": 0.9371029719691718,
+          "auroc": 0.9154671190885618,
+          "top_tenth": 1.0
+        },
+        "full": {
+          "ap": 0.9173424285247098,
+          "auroc": 0.8783508781825509,
+          "top_tenth": 1.0
+        },
+        "marked": 4837,
+        "mirror": {
+          "ap": 0.9560672375843347,
+          "auroc": 0.942040955795705,
+          "top_tenth": 1.0
+        },
+        "n": 9140,
+        "origin": [
+          7040,
+          10368
+        ],
+        "single": {
+          "ap": 0.9738473055009695,
+          "auroc": 0.9601387284503395,
+          "top_tenth": 1.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.8991441965376991,
+          "auroc": 0.8468589856897009,
+          "top_tenth": 1.0
+        }
+      },
+      {
+        "ap_change": -0.17122183606540164,
+        "diagonal": {
+          "ap": 0.7565016910044189,
+          "auroc": 0.9036758697252143,
+          "top_tenth": 0.8865030674846626
+        },
+        "full": {
+          "ap": 0.9150596353237846,
+          "auroc": 0.9789511584275672,
+          "top_tenth": 0.9355828220858896
+        },
+        "marked": 651,
+        "mirror": {
+          "ap": 0.9277235270698205,
+          "auroc": 0.9827375731058661,
+          "top_tenth": 0.950920245398773
+        },
+        "n": 3262,
+        "origin": [
+          7168,
+          9344
+        ],
+        "single": {
+          "ap": 0.9586799692851377,
+          "auroc": 0.9870681819385196,
+          "top_tenth": 1.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.9448976309390558,
+          "auroc": 0.9871299553290139,
+          "top_tenth": 0.9754601226993865
+        }
+      },
+      {
+        "ap_change": -0.01877623715117349,
+        "diagonal": {
+          "ap": 0.8925998682740179,
+          "auroc": 0.7816059722798266,
+          "top_tenth": 0.981074481074481
+        },
+        "full": {
+          "ap": 0.8947447199194954,
+          "auroc": 0.7950899430768449,
+          "top_tenth": 0.9505494505494505
+        },
+        "marked": 11705,
+        "mirror": {
+          "ap": 0.9113761054251914,
+          "auroc": 0.8022914968395146,
+          "top_tenth": 1.0
+        },
+        "n": 16384,
+        "origin": [
+          7168,
+          9472
+        ],
+        "single": {
+          "ap": 0.912963506138089,
+          "auroc": 0.7930933554899471,
+          "top_tenth": 1.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": 0.8958223611367506,
+          "auroc": 0.8024136856590368,
+          "top_tenth": 0.938949938949939
+        }
+      },
+      {
+        "ap_change": 0.047627592489665194,
+        "diagonal": {
+          "ap": 0.5841551199189163,
+          "auroc": 0.6065094773103135,
+          "top_tenth": 0.5341880341880342
+        },
+        "full": {
+          "ap": 0.8131539844364222,
+          "auroc": 0.7791095762717375,
+          "top_tenth": 1.0
+        },
+        "marked": 8438,
+        "mirror": {
+          "ap": 0.5365275274292511,
+          "auroc": 0.5156555162253961,
+          "top_tenth": 0.5128205128205128
+        },
+        "n": 16384,
+        "origin": [
+          7168,
+          9600
+        ],
+        "single": {
+          "ap": 0.7203370541041526,
+          "auroc": 0.6578936516079412,
+          "top_tenth": 1.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": 0.7285617986390666,
+          "auroc": 0.7435865683073951,
+          "top_tenth": 0.7765567765567766
+        }
+      },
+      {
+        "ap_change": -0.03464189936238693,
+        "diagonal": {
+          "ap": 0.9016678888261258,
+          "auroc": 0.8109636322829131,
+          "top_tenth": 1.0
+        },
+        "full": {
+          "ap": 0.9348690993162317,
+          "auroc": 0.8775777613328699,
+          "top_tenth": 1.0
+        },
+        "marked": 11038,
+        "mirror": {
+          "ap": 0.9363097881885127,
+          "auroc": 0.8821264204661962,
+          "top_tenth": 1.0
+        },
+        "n": 16384,
+        "origin": [
+          7168,
+          9728
+        ],
+        "single": {
+          "ap": 0.9723041798883849,
+          "auroc": 0.9523053611958607,
+          "top_tenth": 1.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": 0.9347373244272305,
+          "auroc": 0.8847335416535754,
+          "top_tenth": 1.0
+        }
+      },
+      {
+        "ap_change": -0.01785666370969008,
+        "diagonal": {
+          "ap": 0.7278858031788723,
+          "auroc": 0.8606461464646333,
+          "top_tenth": 0.7490842490842491
+        },
+        "full": {
+          "ap": 0.763737722046191,
+          "auroc": 0.8681771464371438,
+          "top_tenth": 0.8577533577533577
+        },
+        "marked": 4697,
+        "mirror": {
+          "ap": 0.7457424668885624,
+          "auroc": 0.8623513742589582,
+          "top_tenth": 0.8516483516483516
+        },
+        "n": 16384,
+        "origin": [
+          7168,
+          9856
+        ],
+        "single": {
+          "ap": 0.5768081495309396,
+          "auroc": 0.7628156868387361,
+          "top_tenth": 0.575091575091575
+        },
+        "strict": true,
+        "weave": {
+          "ap": 0.7486334848666669,
+          "auroc": 0.843984203764652,
+          "top_tenth": 0.9041514041514042
+        }
+      },
+      {
+        "ap_change": 0.11628742395000813,
+        "diagonal": {
+          "ap": 0.822318734238406,
+          "auroc": 0.7320938106803453,
+          "top_tenth": 0.9743589743589743
+        },
+        "full": {
+          "ap": 0.7609863681626363,
+          "auroc": 0.6409088425926565,
+          "top_tenth": 0.9358974358974359
+        },
+        "marked": 10213,
+        "mirror": {
+          "ap": 0.7060313102883978,
+          "auroc": 0.5679789722152633,
+          "top_tenth": 0.8962148962148963
+        },
+        "n": 16384,
+        "origin": [
+          7168,
+          9984
+        ],
+        "single": {
+          "ap": 0.7282868234877005,
+          "auroc": 0.5100142209949308,
+          "top_tenth": 0.9896214896214897
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.6660960526944402,
+          "auroc": 0.5457849173803622,
+          "top_tenth": 0.6556776556776557
+        }
+      },
+      {
+        "ap_change": 0.04309181451107025,
+        "diagonal": {
+          "ap": 0.7788158906322361,
+          "auroc": 0.75971948377704,
+          "top_tenth": 0.9499389499389499
+        },
+        "full": {
+          "ap": 0.7515156659503095,
+          "auroc": 0.7248063281302637,
+          "top_tenth": 0.9163614163614163
+        },
+        "marked": 8967,
+        "mirror": {
+          "ap": 0.7357240761211659,
+          "auroc": 0.6318812545916304,
+          "top_tenth": 0.9700854700854701
+        },
+        "n": 16384,
+        "origin": [
+          7168,
+          10112
+        ],
+        "single": {
+          "ap": 0.7565919567433494,
+          "auroc": 0.5931063518310866,
+          "top_tenth": 0.9896214896214897
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.7868676051186433,
+          "auroc": 0.7163654340629888,
+          "top_tenth": 0.9743589743589743
+        }
+      },
+      {
+        "ap_change": -0.006312287437915787,
+        "diagonal": {
+          "ap": 0.9519154622297787,
+          "auroc": 0.8973245485863357,
+          "top_tenth": 1.0
+        },
+        "full": {
+          "ap": 0.9683244570645533,
+          "auroc": 0.9271383128279814,
+          "top_tenth": 1.0
+        },
+        "marked": 11183,
+        "mirror": {
+          "ap": 0.9582277496676945,
+          "auroc": 0.9059543883930038,
+          "top_tenth": 1.0
+        },
+        "n": 16384,
+        "origin": [
+          7168,
+          10240
+        ],
+        "single": {
+          "ap": 0.9239730892027066,
+          "auroc": 0.881707938562706,
+          "top_tenth": 0.9792429792429792
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.9729373991025762,
+          "auroc": 0.9382767155416205,
+          "top_tenth": 1.0
+        }
+      },
+      {
+        "ap_change": -0.06512261837160138,
+        "diagonal": {
+          "ap": 0.8571364867792857,
+          "auroc": 0.8943032449960924,
+          "top_tenth": 1.0
+        },
+        "full": {
+          "ap": 0.9018177459229899,
+          "auroc": 0.916536222366603,
+          "top_tenth": 1.0
+        },
+        "marked": 2197,
+        "mirror": {
+          "ap": 0.922259105150887,
+          "auroc": 0.9399166207934111,
+          "top_tenth": 1.0
+        },
+        "n": 7536,
+        "origin": [
+          7168,
+          10368
+        ],
+        "single": {
+          "ap": 0.8794014562490875,
+          "auroc": 0.9400294958568287,
+          "top_tenth": 0.9442231075697212
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.8838404143792642,
+          "auroc": 0.8998499801743988,
+          "top_tenth": 1.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 2595,
+        "origin": [
+          7296,
+          9344
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": -0.005669527412666242,
+        "diagonal": {
+          "ap": 0.9625096068368898,
+          "auroc": 0.9428192978930807,
+          "top_tenth": 1.0
+        },
+        "full": {
+          "ap": 0.9636636003638248,
+          "auroc": 0.9455770177465931,
+          "top_tenth": 1.0
+        },
+        "marked": 9464,
+        "mirror": {
+          "ap": 0.968179134249556,
+          "auroc": 0.9533518407448488,
+          "top_tenth": 1.0
+        },
+        "n": 16384,
+        "origin": [
+          7296,
+          9472
+        ],
+        "single": {
+          "ap": 0.9850479259807808,
+          "auroc": 0.9783216533355484,
+          "top_tenth": 1.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": 0.9544509758920775,
+          "auroc": 0.9338033020780909,
+          "top_tenth": 1.0
+        }
+      },
+      {
+        "ap_change": 0.003032025838826625,
+        "diagonal": {
+          "ap": 0.011486645950392421,
+          "auroc": 0.5266473158412827,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": 0.00804905152851872,
+          "auroc": 0.29621940775310385,
+          "top_tenth": 0.0
+        },
+        "marked": 197,
+        "mirror": {
+          "ap": 0.008454620111565796,
+          "auroc": 0.3341945140535474,
+          "top_tenth": 0.0
+        },
+        "n": 16384,
+        "origin": [
+          7296,
+          9600
+        ],
+        "single": {
+          "ap": 0.017599841978183525,
+          "auroc": 0.6918781412294569,
+          "top_tenth": 0.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": 0.00944119516919727,
+          "auroc": 0.4123300047446735,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": 0.058871458250092656,
+        "diagonal": {
+          "ap": 0.807531672996139,
+          "auroc": 0.7993126211148308,
+          "top_tenth": 1.0
+        },
+        "full": {
+          "ap": 0.8118123706879309,
+          "auroc": 0.7937695305004758,
+          "top_tenth": 1.0
+        },
+        "marked": 6481,
+        "mirror": {
+          "ap": 0.7486602147460464,
+          "auroc": 0.7753460222856352,
+          "top_tenth": 1.0
+        },
+        "n": 16384,
+        "origin": [
+          7296,
+          9728
+        ],
+        "single": {
+          "ap": 0.523501400904849,
+          "auroc": 0.6188313868720385,
+          "top_tenth": 0.5518925518925519
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.8310920845934295,
+          "auroc": 0.8227863742271644,
+          "top_tenth": 1.0
+        }
+      },
+      {
+        "ap_change": 0.06044302747259511,
+        "diagonal": {
+          "ap": 0.7365413207702682,
+          "auroc": 0.9631549189911754,
+          "top_tenth": 0.38095238095238093
+        },
+        "full": {
+          "ap": 0.7308492197038476,
+          "auroc": 0.9598642959669953,
+          "top_tenth": 0.36568986568986567
+        },
+        "marked": 766,
+        "mirror": {
+          "ap": 0.6760982932976731,
+          "auroc": 0.8523394041888468,
+          "top_tenth": 0.35775335775335776
+        },
+        "n": 16384,
+        "origin": [
+          7296,
+          9856
+        ],
+        "single": {
+          "ap": 0.733252377787449,
+          "auroc": 0.941103180804635,
+          "top_tenth": 0.3724053724053724
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.7049527947407719,
+          "auroc": 0.879377940429584,
+          "top_tenth": 0.3711843711843712
+        }
+      },
+      {
+        "ap_change": 0.029310234060375695,
+        "diagonal": {
+          "ap": 0.9022047473500131,
+          "auroc": 0.9553799077962226,
+          "top_tenth": 1.0
+        },
+        "full": {
+          "ap": 0.9218495143899936,
+          "auroc": 0.9632578178727167,
+          "top_tenth": 1.0
+        },
+        "marked": 5159,
+        "mirror": {
+          "ap": 0.8728945132896374,
+          "auroc": 0.9278679635691902,
+          "top_tenth": 1.0
+        },
+        "n": 16384,
+        "origin": [
+          7296,
+          9984
+        ],
+        "single": {
+          "ap": 0.8743350838014382,
+          "auroc": 0.9430745413878745,
+          "top_tenth": 0.9987789987789988
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.9197329210750153,
+          "auroc": 0.9546269865493348,
+          "top_tenth": 1.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 16384,
+        "origin": [
+          7296,
+          10112
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 16384,
+        "origin": [
+          7296,
+          10240
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 5798,
+        "origin": [
+          7296,
+          10368
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": -0.08643810793291307,
+        "diagonal": {
+          "ap": 0.6392732379989517,
+          "auroc": 0.6820366348786706,
+          "top_tenth": 0.8125
+        },
+        "full": {
+          "ap": 0.800137929271048,
+          "auroc": 0.865277122084789,
+          "top_tenth": 0.9791666666666666
+        },
+        "marked": 340,
+        "mirror": {
+          "ap": 0.7257113459318648,
+          "auroc": 0.8209800774242281,
+          "top_tenth": 0.875
+        },
+        "n": 963,
+        "origin": [
+          7424,
+          9344
+        ],
+        "single": {
+          "ap": 0.6833471456358002,
+          "auroc": 0.7274431120762912,
+          "top_tenth": 0.8854166666666666
+        },
+        "strict": false,
+        "weave": {
+          "ap": 0.40480272669967765,
+          "auroc": 0.5718062505901237,
+          "top_tenth": 0.3541666666666667
+        }
+      },
+      {
+        "ap_change": 0.007131201047161029,
+        "diagonal": {
+          "ap": 0.9581183000654837,
+          "auroc": 0.9523809538407119,
+          "top_tenth": 1.0
+        },
+        "full": {
+          "ap": 0.9588035495540796,
+          "auroc": 0.956644497875681,
+          "top_tenth": 1.0
+        },
+        "marked": 7001,
+        "mirror": {
+          "ap": 0.9509870990183227,
+          "auroc": 0.9444688960243733,
+          "top_tenth": 1.0
+        },
+        "n": 16320,
+        "origin": [
+          7424,
+          9472
+        ],
+        "single": {
+          "ap": 0.929269681184928,
+          "auroc": 0.9269147223292293,
+          "top_tenth": 0.9950980392156863
+        },
+        "strict": true,
+        "weave": {
+          "ap": 0.9628991820379308,
+          "auroc": 0.9607975461448574,
+          "top_tenth": 1.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 15866,
+        "origin": [
+          7424,
+          9600
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 13603,
+        "origin": [
+          7424,
+          9728
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 13161,
+        "origin": [
+          7424,
+          9856
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 13026,
+        "origin": [
+          7424,
+          9984
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 11651,
+        "origin": [
+          7424,
+          10112
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 10146,
+        "origin": [
+          7424,
+          10240
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 1512,
+        "origin": [
+          7424,
+          10368
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": false,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 2887,
+        "origin": [
+          7552,
+          9472
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      },
+      {
+        "ap_change": null,
+        "diagonal": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "full": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "marked": 0,
+        "mirror": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "n": 739,
+        "origin": [
+          7552,
+          9600
+        ],
+        "single": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        },
+        "strict": true,
+        "weave": {
+          "ap": null,
+          "auroc": null,
+          "top_tenth": 0.0
+        }
+      }
+    ],
+    "mixed": {
+      "losses": 12,
+      "mean": 0.00423171750203278,
+      "median": -0.0034903629554312587,
+      "ties": 0,
+      "undefined": 30,
+      "wins": 10
+    },
+    "remaining": {
+      "ap_change": 0.008897658812241194,
+      "diagonal": {
+        "ap": 0.4078312990933555,
+        "auroc": 0.815318231014492,
+        "top_tenth": 0.4986249087949711
+      },
+      "full": {
+        "ap": 0.4050598730227764,
+        "auroc": 0.8264925807456799,
+        "top_tenth": 0.5109446034685974
+      },
+      "marked": 61366,
+      "mirror": {
+        "ap": 0.39893364028111433,
+        "auroc": 0.8038631450003305,
+        "top_tenth": 0.48655778189369703
+      },
+      "n": 356344,
+      "single": {
+        "ap": 0.4095092584283075,
+        "auroc": 0.7605319611199253,
+        "top_tenth": 0.4962395465005332
+      },
+      "weave": {
+        "ap": 0.39800674211186016,
+        "auroc": 0.8236023073253841,
+        "top_tenth": 0.47406970870516923
+      }
+    }
+  },
+  "inputs": {
+    "2/c/0/0": "cc72b3727372b2f564f1713e1c229d477abe24ed07433ba0c05ffd72dc605ec2",
+    "2/zarr.json": "a19377d8b9e32929a150db70dbd29c4cc4e18f0102dd471ffb480dd2ca0403f8",
+    "zarr.json": "5ac7263fdfc26d6dee3840ff02e9b05f30b319902b4a272e04b72342edc3cdb2"
+  },
+  "mark_histogram": {
+    "0": 467289,
+    "255": 122060
+  },
+  "mark_sha256": "d6bd5bdc925726c6deaa292d1d6964d917e0c1430514dbc81ac4f4b748f117ac",
+  "predictions": "502d03c5f41a1b2becf14b53dcf9ed1cd827748a693a6e3ea8781fe5827f917f",
+  "prefix": "PHerc1667/segments/20240304161941-w023_20240304161941_flatboi/ink-labels/2.399um-volume-20251217075048/20260918/inklabels.zarr/",
+  "protocol": "aee46e95a36bec5006f4a2c7c4ce01b13d4f81e5dee271591c1683d04c853bee"
+}

@@ -1,0 +1,364 @@
+{
+  "cases": {
+    "w023": {
+      "complete": 25,
+      "context": {
+        "all": {
+          "depth_lower": {
+            "le1250": 52,
+            "le250": 34,
+            "maximum": 582.6645436939322,
+            "median": 130.40672363775224,
+            "minimum": 0.0,
+            "zero": 18
+          },
+          "surface_lower": {
+            "le1250": 52,
+            "le250": 16,
+            "maximum": 870.5445436939322,
+            "median": 418.28672363775223,
+            "minimum": 0.0,
+            "zero": 11
+          },
+          "um": {
+            "le1250": 52,
+            "le250": 13,
+            "maximum": 1074.0877940867272,
+            "median": 620.6425511654948,
+            "minimum": 50.84965303692461,
+            "zero": 0
+          }
+        },
+        "holes": 0,
+        "other": {
+          "depth_lower": {
+            "le1250": 52,
+            "le250": 32,
+            "maximum": 611.1223668946949,
+            "median": 218.6261787390858,
+            "minimum": 0.0,
+            "zero": 5
+          },
+          "surface_lower": {
+            "le1250": 52,
+            "le250": 0,
+            "maximum": 899.0023668946949,
+            "median": 506.5061787390858,
+            "minimum": 268.25509975756285,
+            "zero": 0
+          },
+          "um": {
+            "le1250": 52,
+            "le250": 0,
+            "maximum": 1098.6629392420707,
+            "median": 706.3061894587324,
+            "minimum": 469.35740057500806,
+            "zero": 0
+          }
+        }
+      },
+      "fields": 52,
+      "joint": 589349,
+      "strict_centers": 233005,
+      "strict_fields": 18,
+      "supervision": 5977906,
+      "tile": {
+        "all": {
+          "depth_lower": {
+            "le1250": 50,
+            "le250": 8,
+            "maximum": 1364.3154763178964,
+            "median": 468.15090001624617,
+            "minimum": 0.0,
+            "zero": 1
+          },
+          "surface_lower": {
+            "le1250": 46,
+            "le250": 0,
+            "maximum": 1652.1954763178965,
+            "median": 756.0309000162462,
+            "minimum": 281.84221883253946,
+            "zero": 0
+          },
+          "um": {
+            "le1250": 42,
+            "le250": 0,
+            "maximum": 1849.7938547407887,
+            "median": 937.1468243897848,
+            "minimum": 469.35740057500806,
+            "zero": 0
+          }
+        },
+        "holes": 0,
+        "other": {
+          "depth_lower": {
+            "le1250": 50,
+            "le250": 8,
+            "maximum": 1364.3154763178964,
+            "median": 468.15090001624617,
+            "minimum": 0.0,
+            "zero": 1
+          },
+          "surface_lower": {
+            "le1250": 46,
+            "le250": 0,
+            "maximum": 1652.1954763178965,
+            "median": 756.0309000162462,
+            "minimum": 281.84221883253946,
+            "zero": 0
+          },
+          "um": {
+            "le1250": 42,
+            "le250": 0,
+            "maximum": 1849.7938547407887,
+            "median": 937.1468243897848,
+            "minimum": 469.35740057500806,
+            "zero": 0
+          }
+        }
+      },
+      "validation": 589349
+    },
+    "w028": {
+      "complete": 15,
+      "context": {
+        "all": {
+          "depth_lower": {
+            "le1250": 42,
+            "le250": 42,
+            "maximum": 0.0,
+            "median": 0.0,
+            "minimum": 0.0,
+            "zero": 42
+          },
+          "surface_lower": {
+            "le1250": 42,
+            "le250": 42,
+            "maximum": 0.0,
+            "median": 0.0,
+            "minimum": 0.0,
+            "zero": 42
+          },
+          "um": {
+            "le1250": 42,
+            "le250": 42,
+            "maximum": 87.02139664128525,
+            "median": 52.20808538949819,
+            "minimum": 3.0075091096585105,
+            "zero": 0
+          }
+        },
+        "holes": 0,
+        "other": {
+          "depth_lower": {
+            "le1250": 42,
+            "le250": 42,
+            "maximum": 0.0,
+            "median": 0.0,
+            "minimum": 0.0,
+            "zero": 42
+          },
+          "surface_lower": {
+            "le1250": 42,
+            "le250": 42,
+            "maximum": 0.0,
+            "median": 0.0,
+            "minimum": 0.0,
+            "zero": 42
+          },
+          "um": {
+            "le1250": 42,
+            "le250": 42,
+            "maximum": 87.02139664128525,
+            "median": 52.20808538949819,
+            "minimum": 3.0075091096585105,
+            "zero": 0
+          }
+        }
+      },
+      "fields": 42,
+      "joint": 401932,
+      "strict_centers": 0,
+      "strict_fields": 0,
+      "supervision": 1243462,
+      "tile": {
+        "all": {
+          "depth_lower": {
+            "le1250": 42,
+            "le250": 42,
+            "maximum": 123.64643325365972,
+            "median": 0.0,
+            "minimum": 0.0,
+            "zero": 41
+          },
+          "surface_lower": {
+            "le1250": 42,
+            "le250": 41,
+            "maximum": 411.5264332536597,
+            "median": 0.0,
+            "minimum": 0.0,
+            "zero": 30
+          },
+          "um": {
+            "le1250": 42,
+            "le250": 31,
+            "maximum": 599.3115412460718,
+            "median": 92.48458159040375,
+            "minimum": 13.517186435400518,
+            "zero": 0
+          }
+        },
+        "holes": 0,
+        "other": {
+          "depth_lower": {
+            "le1250": 42,
+            "le250": 42,
+            "maximum": 123.64643325365972,
+            "median": 0.0,
+            "minimum": 0.0,
+            "zero": 41
+          },
+          "surface_lower": {
+            "le1250": 42,
+            "le250": 41,
+            "maximum": 411.5264332536597,
+            "median": 0.0,
+            "minimum": 0.0,
+            "zero": 30
+          },
+          "um": {
+            "le1250": 42,
+            "le250": 31,
+            "maximum": 599.3115412460718,
+            "median": 92.48458159040375,
+            "minimum": 13.517186435400518,
+            "zero": 0
+          }
+        }
+      },
+      "validation": 401932
+    },
+    "w031": {
+      "complete": 14,
+      "context": {
+        "all": {
+          "depth_lower": {
+            "le1250": 70,
+            "le250": 56,
+            "maximum": 1524.9424780862792,
+            "median": 0.0,
+            "minimum": 0.0,
+            "zero": 40
+          },
+          "surface_lower": {
+            "le1250": 68,
+            "le250": 38,
+            "maximum": 1812.8224780862793,
+            "median": 210.56328816604992,
+            "minimum": 0.0,
+            "zero": 20
+          },
+          "um": {
+            "le1250": 66,
+            "le250": 24,
+            "maximum": 2006.4843476101667,
+            "median": 404.0466324262602,
+            "minimum": 0.0,
+            "zero": 9
+          }
+        },
+        "holes": 8,
+        "other": {
+          "depth_lower": {
+            "le1250": 70,
+            "le250": 49,
+            "maximum": 1524.9424780862792,
+            "median": 120.96572150901699,
+            "minimum": 0.0,
+            "zero": 31
+          },
+          "surface_lower": {
+            "le1250": 65,
+            "le250": 29,
+            "maximum": 1812.8224780862793,
+            "median": 408.845721509017,
+            "minimum": 0.0,
+            "zero": 11
+          },
+          "um": {
+            "le1250": 63,
+            "le250": 15,
+            "maximum": 2006.4843476101667,
+            "median": 591.6158872260359,
+            "minimum": 125.0790161261206,
+            "zero": 0
+          }
+        }
+      },
+      "fields": 73,
+      "joint": 594493,
+      "strict_centers": 186305,
+      "strict_fields": 16,
+      "supervision": 3218826,
+      "tile": {
+        "all": {
+          "depth_lower": {
+            "le1250": 52,
+            "le250": 21,
+            "maximum": 2381.4652847296466,
+            "median": 697.0224625982117,
+            "minimum": 0.0,
+            "zero": 13
+          },
+          "surface_lower": {
+            "le1250": 50,
+            "le250": 11,
+            "maximum": 2669.3452847296467,
+            "median": 984.9024625982117,
+            "minimum": 0.0,
+            "zero": 3
+          },
+          "um": {
+            "le1250": 46,
+            "le250": 8,
+            "maximum": 2854.490726289251,
+            "median": 1184.2481610979487,
+            "minimum": 125.0790161261206,
+            "zero": 0
+          }
+        },
+        "holes": 2,
+        "other": {
+          "depth_lower": {
+            "le1250": 51,
+            "le250": 21,
+            "maximum": 2381.4652847296466,
+            "median": 697.5986157476867,
+            "minimum": 0.0,
+            "zero": 13
+          },
+          "surface_lower": {
+            "le1250": 49,
+            "le250": 11,
+            "maximum": 2669.3452847296467,
+            "median": 985.4786157476867,
+            "minimum": 0.0,
+            "zero": 3
+          },
+          "um": {
+            "le1250": 45,
+            "le250": 8,
+            "maximum": 2854.490726289251,
+            "median": 1184.8243142474237,
+            "minimum": 125.0790161261206,
+            "zero": 0
+          }
+        }
+      },
+      "validation": 594493
+    }
+  },
+  "pairs": 2004,
+  "potential_blocks": 2546,
+  "training_blocks": 58880
+}

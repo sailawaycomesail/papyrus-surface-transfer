@@ -1,5 +1,11 @@
 # Release history
 
+## [2.17.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.17.0) · 26 December 2026
+
+- [Check distance in the original scan](CLEARANCE.md). Added an offline inspector, six-surface historical audit, 2,004 control comparisons and targeted examples on PHerc1667.
+- [Write a new training mask](DISTANCE.md). Compare centers, all patch shifts, an aligned grid and the actual Villa default patch list in a fixed example. Includes a CPU kit and four full status maps.
+- [Review the separate w023 experiment](W023.md) on 589,349 annotated positions. The 52-field inspector and offline regrading include regional losses and the drop in precision at the top tenth.
+
 ## [2.16.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.16.0) · 26 December 2026
 
 - Extended [PHerc0500P2 coverage](FRAGMENT.md) from 4,055,040 positions to all 14,024,871 with fine-scan signal. Added five aligned TIFFs and an [offline explorer with crop export](FRAGMENT_VIEW.md).

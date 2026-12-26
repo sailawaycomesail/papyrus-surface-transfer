@@ -1,0 +1,181 @@
+{
+  "events_utc": [
+    {
+      "event": "Study plan saved before acquiring detector inputs for w023.",
+      "time": "2026-12-26T04:26Z"
+    },
+    {
+      "event": "Prediction checks completed and the digest of the 84-entry ledger recorded locally.",
+      "time": "2026-12-26T04:29:30Z"
+    },
+    {
+      "event": "Grading plan saved with the physical sensitivity criterion after prediction.",
+      "time": "2026-12-26T04:30Z"
+    },
+    {
+      "event": "First local w023 reference class request recorded.",
+      "time": "2026-12-26T04:31:31.276687+00:00"
+    },
+    {
+      "event": "The initial grader printed three aggregate byte rows, then failed at the first field. Field indexing was corrected and all results recomputed.",
+      "time": "2026-12-26T04:31Z"
+    }
+  ],
+  "notice": "Project-local timing only. Hashes identify specific files. They cannot certify chronology, independence or accuracy on a new specimen.",
+  "original": {
+    "control": {
+      "cpu_logits_sha256": "9a1eee4242094c64e4e9da81993cebe7bd4efb3aa5791e0453b529fc83ee365b",
+      "input_sha256": "dd22cea2b73d4e66c2ab731aba88209f978c9cc2f0a0a9284a45bfd165e4b67b",
+      "max_abs_probability": 2.2649765014648438e-06,
+      "mean_abs_probability": 1.1955503964600211e-07,
+      "window_indices": [
+        0,
+        20,
+        40,
+        60,
+        81,
+        101,
+        121,
+        142,
+        162,
+        182,
+        202,
+        223,
+        243,
+        263,
+        284
+      ],
+      "windows": 15
+    },
+    "field_repair": "Replace truth = y[mask] with truth = truth_source[mask]. Default to all fields for the three aggregates and pass y[i] with keep[i] for each field.",
+    "first_three_byte_rows_unchanged": true,
+    "ink_sweep_cached_replay": {
+      "diagonal": {
+        "byte_changes": 0,
+        "changed": 0,
+        "comparisons": 1032192,
+        "max_difference": 0.0,
+        "passes": 1140
+      },
+      "full": {
+        "byte_changes": 0,
+        "changed": 0,
+        "comparisons": 1032192,
+        "max_difference": 0.0,
+        "passes": 2280
+      },
+      "mirror": {
+        "byte_changes": 0,
+        "changed": 0,
+        "comparisons": 1032192,
+        "max_difference": 0.0,
+        "passes": 1140
+      },
+      "single": {
+        "byte_changes": 0,
+        "changed": 0,
+        "comparisons": 1032192,
+        "max_difference": 0.0,
+        "passes": 285
+      },
+      "weave": {
+        "byte_changes": 0,
+        "changed": 0,
+        "comparisons": 1032192,
+        "max_difference": 0.0,
+        "passes": 1140
+      }
+    },
+    "ledger_sha256": "502d03c5f41a1b2becf14b53dcf9ed1cd827748a693a6e3ea8781fe5827f917f",
+    "prediction_ledger_entries": 84,
+    "predictions": {
+      "ct": "ad9ee6c183f0b42f0dd6100a012964456eab279d345d5f607b8db8257662371e",
+      "gpu": "NVIDIA GeForce RTX 3060 Ti",
+      "logits": "ee17d2217b4af0ff97ed66c1a9394a90c0a9edcb217cbd4dae89b3d2d8818fa1",
+      "numpy": "2.5.5",
+      "probabilities": "41191c447f889fe983ece2144be0ce187c3918cbcd45f28187c0578fee3be11a",
+      "results": {
+        "diagonal": {
+          "bytes": "618291fdd258457c242f0be8b0a87923e6d51ddb4e1960a73ad595bb31a81332",
+          "evaluations": 1140,
+          "float": "fb45ed63ba5d27c953ab4a3802e027f6a14836a26f628e05e5d167701d910cdb"
+        },
+        "full": {
+          "bytes": "a474ed3a93e92ff7ae5b987fbdd3babad7ef9f8ae36e79439a788304b7da0186",
+          "evaluations": 2280,
+          "float": "842360a5beeae1f787e70a545b91871860b8928fc5d49ddea8c0da1a16d16c8b"
+        },
+        "mirror": {
+          "bytes": "3bd6af6f5bf892015486d6f795c76cf8f76d765ba75a33e4ff2f3476de682fe4",
+          "evaluations": 1140,
+          "float": "3effe93dcd07d45be18613318bcad8794f2554133d27f416e9ed8164bdd84d83"
+        },
+        "single": {
+          "bytes": "0382f80c4477771411d05d225a1bf65451b7df03151eeb7b6efa6aab2353fc61",
+          "evaluations": 285,
+          "float": "c4cc0a761ad6d5f73f31da02735f4725c0af7571c5cec7c2de718ebdc07d3287"
+        },
+        "weave": {
+          "bytes": "04e5100c58dd0c18329c40a8f709fa2d2c93c81e7a4dc918525f082e2e6ecb16",
+          "evaluations": 1140,
+          "float": "afc17bbe180b7c77860249860f815857b6913b2080663ea65f545b17c42e2bfb"
+        }
+      },
+      "source": "da2f5cae749f20479100c3a1a59e6875d068e8931e0b2e36df5dc2db2e32f27b",
+      "taper": "4733c824a2daffd50af0cbcc91a203de0412f2335c49eb7191900b8c352e366f",
+      "torch": "2.6.0+cu124",
+      "windows": 285
+    },
+    "private_grader_sha256": {
+      "corrected": "513996817e29f8acb777246e9658e50af176d91416cee47f427bc185e6473910",
+      "initial": "fa8d02d4cafa98f3073866c97e89d8030ae19b20a6a9c99c84e4f27a5a051702"
+    },
+    "published_files_sha256": {
+      "grade-plan.md": "1528b5c3ff02bdd75a64eff0a75317e7a8e861c218ff3aa18ff664c56f0a0a76",
+      "grade.json": "e1f0ff7b6277af1ab06a22606988901951dc526eaff2ad6e6c0233cbc52e048a",
+      "input.json": "da2f5cae749f20479100c3a1a59e6875d068e8931e0b2e36df5dc2db2e32f27b",
+      "maps.npz": "c944e51325040857d35735c320a14b8260f73504f64f162621c82cfc0e3280ad",
+      "protocol.md": "aee46e95a36bec5006f4a2c7c4ce01b13d4f81e5dee271591c1683d04c853bee"
+    },
+    "secondary_offline_check": {
+      "rankings": {
+        "max_gap": 2.220446049250313e-16,
+        "null": 660,
+        "scalars": 1112
+      },
+      "sources_and_maps": {
+        "byte_mismatches": 0,
+        "control": {
+          "max_abs_probability": 2.2649765014648438e-06,
+          "mean_abs_probability": 1.1955503964600211e-07,
+          "windows": 15
+        },
+        "ct_chunks": 99,
+        "float_mismatches": 0,
+        "grade_repair_exact": true,
+        "model_probabilities": 1966080,
+        "reconstructed_score_positions": 5160960,
+        "tables": {
+          "field-repair": 2,
+          "frozen": 10,
+          "grade-lock": 5,
+          "grading": 2,
+          "predictions": 84
+        },
+        "windows": 285
+      }
+    }
+  },
+  "publication": {
+    "checkpoint_sha256": "e635558ae6a1a807a7e5ec1e83adfd45bc3c0ac53883ea43f1d4e085d62a9cab",
+    "checkpoint_url": "https://huggingface.co/scrollprize/ink_9um/resolve/7109667e2607db1b90c37c8b09cb876ea7fe7bb1/hybrid_3d2d-seed42/step-075000.pth",
+    "cohort_decoded_sha256": {
+      "joint_bool": "9c7a8b5605a6a8523c91e84094f53857310e2e009746c34fa483544699abeb0c",
+      "origins_int32": "9b71b9d2afa7e6e41d7a5f29f13d4d5d127bc5315126737969f93a71d3f65de4",
+      "screen_bool": "7529a0d9a37b5115fb13e94b910137b8746209c74f45ef90cab79e161e93a5f3"
+    },
+    "distribution": "Public replay scripts were prepared after grading. The original batch logits, weights, system paths and private logs are omitted.",
+    "reference_npz_sha256": "b83f8e3e055e9194687fff8090fd73a534cb662498f02baa08d501668b57d187"
+  },
+  "schema": "w023-history-1"
+}
