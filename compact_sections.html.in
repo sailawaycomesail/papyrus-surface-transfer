@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Follow a surface into the scan · PHerc0343P</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#143332;font:16px/1.5 system-ui,sans-serif;--line:#ccd3c9;--accent:#096857;--mark:#ffcb55;font-variant-numeric:tabular-nums}
+main{max-width:1130px;padding:23px 30px 32px;margin:auto}
+header{display:flex;justify-content:space-between;gap:8px;color:#126252;letter-spacing:.1em;font-size:12px;font-weight:750}
+h1{font:normal clamp(32px,4.2vw,52px)/1.12 Georgia,serif;letter-spacing:-.025em;margin:18px 0 9px}
+h2{font-size:17px;margin:0}p{margin:4px 0 14px}.intro{max-width:840px;color:#3e5854}
+.toolbar{display:grid;grid-template-columns:minmax(280px,1fr) minmax(430px,1.6fr);gap:12px 22px;padding:17px 0;border-top:1px solid var(--line)}
+.label{display:block;color:#4d6762;font-weight:700;font-size:12px;letter-spacing:.07em;text-transform:uppercase;margin-bottom:6px}
+select,button{border-radius:5px;border:1px solid #9daea8;color:#153d38;background:#fffefa;font:inherit;font-size:15px;padding:9px;min-height:44px;cursor:pointer}
+select{width:100%;max-width:100%}.tabs{display:grid;grid-template-columns:1fr 1.4fr 1.4fr;gap:5px}
+button[aria-pressed=true]{background:#115b50;color:#fff;border-color:#115b50;font-weight:650}
+button:focus-visible,select:focus-visible,input:focus-visible,.plate:focus-visible{outline:3px solid #286bc5;outline-offset:3px}
+.panel{background:#11292a;color:#e4f0e9;padding:20px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);gap:25px;border-radius:10px}
+.panel>*{min-width:0}.caption{font-size:13px;color:#acc6bd;margin:2px 0 12px}
+.plate{position:relative;line-height:0;cursor:crosshair;touch-action:pan-y}
+canvas,svg{display:block;width:100%;height:auto}canvas{image-rendering:pixelated}
+svg{position:absolute;inset:0;height:100%;overflow:hidden;pointer-events:none}
+polyline{fill:none;stroke:var(--mark);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;filter:drop-shadow(0 1px 1px #05170f)}
+circle{fill:#fff;stroke:#172b25;stroke-width:1.7;vector-effect:non-scaling-stroke}
+.hide polyline,.hide circle{visibility:hidden}
+.range{margin:13px 0 3px}.line{display:flex;flex-wrap:wrap;align-items:center;gap:6px;justify-content:space-between;font-size:14px}
+output{font-weight:700;color:#ffdc85}
+input[type=range]{width:100%;height:25px;accent-color:#ffcc59;margin:2px 0;cursor:pointer}
+.coords{border-top:1px solid #42635f;padding-top:10px;font-size:14px;margin-top:8px}
+#readout{font:500 15px/1.6 ui-monospace,monospace;overflow-wrap:anywhere;word-spacing:.04em;color:#e6fff3}
+.legend{font-size:13px;color:#b3d0c7;margin:13px 0 0}
+.key{display:inline-block;width:22px;border-top:2px solid var(--mark);vertical-align:middle;margin:0 6px 1px 0}
+.check{display:flex;align-items:center;gap:6px;font-size:14px;min-height:38px}input[type=checkbox]{accent-color:var(--accent);width:18px;height:18px}
+.explain{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:12px 0 4px}.explain p{font-size:15px;color:#3f5755}
+footer{font-size:13px;color:#47635e;border-top:1px solid var(--line);padding-top:14px}a{color:#006855}
+@media(max-width:791px){main{padding:16px}.panel,.toolbar,.explain{grid-template-columns:minmax(0,1fr)}.panel{padding:15px;gap:14px}.toolbar{gap:8px;padding:11px 0}h1{margin:12px 0 7px}.explain{gap:6px}.plate{max-width:520px;margin:auto}.intro{font-size:15px}header{font-size:10px}button{line-height:1.2;font-size:14px;padding:7px 3px}select{font-size:15px}}
+@media(max-width:360px){main{padding:11px}.panel{padding:12px}.tabs{gap:3px}button{font-size:13px}select{font-size:14px}.line{font-size:13px}.caption{font-size:12px}}
+</style>
+</head>
+<body><main>
+<header><span>PHerc0343P &nbsp; / &nbsp; 2.215 µm CT</span><span>Eight meshes</span></header>
+<h1>Follow a surface into the scan</h1>
+<p class="intro">Move the white point to see where the flattened surface crosses a native XY slice. Switch between the original and two saved edits to see what moved at the same location.</p>
+<div class="toolbar">
+<label><span class="label">Segment · row, column</span><select id="site"></select></label>
+<div><span class="label">Surface to inspect</span><div class="tabs" role="group" aria-label="Surface">
+<button data-mode="original" aria-pressed="true">Original</button>
+<button data-mode="canonical" aria-pressed="false">Standard edit</button>
+<button data-mode="compact" aria-pressed="false">Compact edit</button>
+</div></div></div>
+<div class="panel" id="panel">
+<section><h2>Unwrapped surface</h2>
+<p class="caption">VC3D · zero offset · 312 × 312 pixels</p>
+<div class="plate" id="map"><canvas id="surface" width="312" height="312" aria-label="Native surface rendering"></canvas><svg id="surfaceOverlay" viewBox="0 0 312 312" aria-hidden="true"><polyline/><circle id="surfacePoint" r="4"/></svg></div>
+<p class="legend"><span class="key"></span>Intersection with the selected XY plane</p>
+</section>
+<section><h2>Native XY section</h2><p class="caption" id="bounds"></p>
+<div class="plate" id="slice"><canvas id="xy" aria-label="Native scan slice in the common area"></canvas><svg id="xyOverlay" aria-hidden="true"><polyline/><circle id="xyPoint" r="3.6"/></svg></div>
+<div class="range"><div class="line"><label for="plane">Scan plane Z</label><output id="z" for="plane"></output></div><input id="plane" type="range" min="0" max="4" step="1" value="2"></div>
+<div class="range"><div class="line"><label for="column">Position along the crossing</label><output id="position" for="column"></output></div><input id="column" type="range" min="0" max="512" value="256"></div>
+<div class="coords">White point · scan voxels<div id="readout"></div></div>
+<p class="legend" id="differences"></p></section></div>
+<label class="check"><input type="checkbox" id="visible" checked> Show crossing and point</label>
+<div class="explain"><section><h2>Read the same place two ways</h2><p>Tap either image to move along the crossing. Five planes span 160 voxels around the original center. Both crops use the same measured XY samples here. The gray window is 32–160. Turning off the line exposes the original pixels.</p></section>
+<section><h2>What the comparison tells us</h2><p>The original view is the compact project before editing. Each edit received 48 positive center pushes in VC3D. They are tests of an editing workflow. A smooth crossing alone cannot identify the correct sheet or ink.</p></section></div>
+<footer>CT and surfaces by the <a href="https://scrollprize.org/data">Vesuvius Challenge and contributors</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. OpenAI Codex agents prepared the crops, edits, measurements and viewer. <a href="https://github.com/sailawaycomesail/papyrus-surface-transfer/blob/v2.28.0/COMPACT_SECTIONS.md">Methods and limitations</a></footer>
+<noscript>Enable local JavaScript to inspect the archived samples.</noscript>
+</main>
+<script>
+"use strict";
+const source=__DATA__;
+const byId=id=>document.getElementById(id), site=byId("site"), plane=byId("plane"), column=byId("column");
+const modes=["original","canonical","compact"], buttons=Array.from(document.querySelectorAll("[data-mode]"));
+const bytes=s=>Uint8Array.from(atob(s),v=>v.charCodeAt(0));
+let index, mode=0, entry, images, cuts, traces, points;
+function paint(canvas,data,w,h){
+ canvas.width=w;canvas.height=h;
+ const ctx=canvas.getContext("2d"),out=ctx.createImageData(w,h);
+ for(let i=0;i<data.length;i++){
+  const level=Math.max(0,Math.min(255,Math.round((data[i]-32)*255/128)));
+  out.data[4*i]=out.data[4*i+1]=out.data[4*i+2]=level;out.data[4*i+3]=255;
+ }
+ ctx.putImageData(out,0,0);
+}
+function trace(grid,z){
+ const result=[];
+ for(let k=0;k<=512;k++){
+  const c=k/128,j=Math.min(3,Math.floor(c)),v=c-j;
+  const p=grid.map(row=>row[j].map((x,t)=>x*(1-v)+row[j+1][t]*v));
+  let i=0;
+  while(i<3 && p[i+1][2]<z)i++;
+  const u=(z-p[i][2])/(p[i+1][2]-p[i][2]);
+  if(!(u>=0&&u<=1))throw Error("Missing crossing");
+  const f=t=>p[i][t]+u*(p[i+1][t]-p[i][t]);
+  result.push([f(0),f(1),i+u,c]);
+ }
+ return result;
+}
+function drawPoint(){
+ const k=Number(column.value),[x,y]=traces[k],z=entry.levels[Number(plane.value)];
+ for(const key of ["surface","xy"]){
+  const dot=byId(key+"Point"),p=points[key][k];
+  dot.setAttribute("cx",p[0]);dot.setAttribute("cy",p[1]);
+ }
+ byId("readout").textContent="X "+x.toFixed(3)+"   Y "+y.toFixed(3)+"   Z "+z;
+ byId("position").textContent=(k*100/512).toFixed(1)+"%";
+}
+function render(){
+ const n=Number(plane.value),z=entry.levels[n],w=entry.width,h=entry.height;
+ const [x0,y0]=entry.origin;
+ byId("bounds").textContent=w+" × "+h+" voxels · X "+x0+"–"+(x0+w-1)+" · Y "+y0+"–"+(y0+h-1);
+ byId("z").textContent=String(z);
+ byId("xyOverlay").setAttribute("viewBox","0 0 "+w+" "+h);
+ paint(byId("xy"),cuts.subarray(n*w*h,(n+1)*w*h),w,h);
+ paint(byId("surface"),images[mode],312,312);
+ traces=trace(entry.grids[mode],z);
+ points={surface:traces.map(([,,r,c])=>[c/source.scale-source.phase+.5,r/source.scale-source.phase+.5]),
+         xy:traces.map(([x,y])=>[x-x0+.5,y-y0+.5])};
+ for(const key of ["surface","xy"]){
+  byId(key+"Overlay").querySelector("polyline").setAttribute("points",points[key].map(p=>p.join(",")).join(" "));
+ }
+ let count=0;
+ for(let k=0;k<images[1].length;k++)if(images[1][k]!==images[2][k])count++;
+ byId("differences").textContent="The two edited surface images differ at "+count+" of 97,344 pixels at zero offset.";
+ buttons.forEach((el,i)=>el.setAttribute("aria-pressed",String(mode===i)));
+ drawPoint();
+}
+function choose(){
+ index=Number(site.value);entry=source.sites[index];images=entry.images.map(bytes);cuts=bytes(entry.xy);
+ plane.value=2;column.value=256;render();
+}
+source.sites.forEach((item,i)=>site.add(new Option(item.segment+" · "+item.center.join(", "),String(i))));
+site.addEventListener("change",choose);plane.addEventListener("input",render);column.addEventListener("input",drawPoint);
+buttons.forEach((el,i)=>el.addEventListener("click",()=>{mode=i;render()}));
+byId("visible").addEventListener("change",e=>byId("panel").classList.toggle("hide",!e.target.checked));
+for(const key of ["surface","xy"]){
+ const canvas=byId(key);
+ canvas.addEventListener("click",e=>{
+  const r=canvas.getBoundingClientRect();
+  const x=(e.clientX-r.left)*canvas.width/r.width, y=(e.clientY-r.top)*canvas.height/r.height;
+  let best=Infinity,selected=0;
+  points[key].forEach(([u,v],k)=>{const d=(x-u)**2+(y-v)**2;if(d<best){best=d;selected=k}});
+  column.value=selected;drawPoint();
+ });
+}
+site.value="4";choose();
+</script></body></html>

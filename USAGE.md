@@ -1,5 +1,19 @@
 # Transfer and inspect a surface
 
+## Find a smaller crop or check a saved edit
+
+**[Inspect eight edits in XY · 5.55 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.28.0/results/compact/sections.html)** · **[Download the crop planner · 2.71 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.28.0/results/compact/view.html)** · **[Get two VC3D projects · 32.23 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.28.0/results/compact/PHerc0343P-compact.zip)**
+
+Save the HTML files locally and open them in a browser. In the planner, use **Plan another field** for your segment and center. In the [linked surface viewer](COMPACT_SECTIONS.md), move the white point and compare the saved grids with native XY. The [two-project starter](COMPACT_QUICK.md) includes an otherwise blocked field.
+
+For a read-only check after [installation](#install), run the following. A smaller crop needs its own origin and return routine. Keep the original field pin and follow the [source and return instructions](COMPACT.md) for a new project.
+
+```sh
+python compact_field.py 20250511003658 134 69
+python compact_kit.py --verify
+python compact_sections.py --verify
+```
+
 ## Check local CT before committing to a full field
 
 **[Save the offline viewer · 2.07 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.27.0/results/contrast/inspect.html)** · **[Get both VC3D projects · 33.85 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.27.0/results/contrast/PHerc0343P-contrast.zip)** · [Try a saved edit](CONTRAST_QUICK.md)

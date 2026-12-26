@@ -1,5 +1,11 @@
 # Release history
 
+## [2.28.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.28.0) · 26 December 2026
+
+- [Recover a field after a failed border request](COMPACT.md). Check all 59,682 eligible PHerc0343P centers in a local [planner](COMPACT_VIEW.md). The optional builder keeps the original dimensions, guard and starting world coordinates. Centered projects keep their existing rules.
+- [Inspect eight surface edits on native XY sections](COMPACT_SECTIONS.md), or start with [two editable projects](COMPACT_QUICK.md). The new return tool checks the exact shifted box and both December placements.
+- [Eight geometry-selected comparisons](COMPACT_TRIAL.md) saved 54 reads while matching all 137,343,488 shared voxels. [Sixteen real VC3D edits](COMPACT_STROKES.md) revealed small numerical and rendering differences. These are checks on one fragment and do not determine physical sheet identity.
+
 ## [2.27.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.27.0) · 26 December 2026
 
 - [Inspect local CT](CONTRAST.md) across 82 overlapping fields and two separate follow-up groups. [Replay both VC3D edits](CONTRAST_QUICK.md) and compare the surface response at a flat center and a nearby varying center.

@@ -2,6 +2,18 @@
 
 A point on a flattened image can fall on another sheet if you copy it to a different grid. Here you can find a documented patch, compare it with the original CT, edit it in VC3D and take the change back to the other grids.
 
+## Open a blocked field and follow the edit into CT
+
+**[Inspect eight edits in XY · 5.55 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.28.0/results/compact/sections.html)** · **[Download the crop planner · 2.71 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.28.0/results/compact/view.html)** · **[Get two VC3D projects · 32.23 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.28.0/results/compact/PHerc0343P-compact.zip)**
+
+Save the first HTML file and open it offline. Move the white point along the surface at **row 34, column 65**. The second image shows the same point on a native XY section. Switch between the original surface and the two saved edits. [How the two views line up](COMPACT_SECTIONS.md).
+
+![Native CT, two unwrapped surfaces and a comparison of the pixels that changed after editing and after shifting the crop](results/compact/examples.png)
+
+A single unavailable edge block stopped a real PHerc0343P project from opening. Moving the crop boundary two voxels kept all 25 controls in place and let us build it from 24 cached blocks. [Try that field](COMPACT_QUICK.md) or use **Plan another field** in the planner to check any of 59,682 eligible locations. [7,551 of them need fewer blocks](COMPACT_CENSUS.md).
+
+On [eight new sites chosen for savings](COMPACT_TRIAL.md), both crops contained identical CT throughout their overlap. The smaller requests saved 108 MiB in total. We tested both versions in VC3D. [After 16 edits](COMPACT_STROKES.md), three of 200 returned fine controls differed by less than 0.0005 voxel each. The option leaves existing projects unchanged. [Build or verify a crop](COMPACT.md).
+
 ## Can the scan show a small edit?
 
 **[Save the offline viewer · 2.07 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.27.0/results/contrast/inspect.html)** · **[Get both VC3D projects · 33.85 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.27.0/results/contrast/PHerc0343P-contrast.zip)** · [Try a saved edit](CONTRAST_QUICK.md)

@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Fewer blocks, same coordinates · PHerc0343P</title>
+<style>
+:root{--paper:#f8f7f0;--white:#fffffc;--ink:#142e30;--soft:#4b6465;--line:#cdd7cd;--teal:#08665e;--pale:#e5f0e8;--fail:#a33229;--gold:#ffbd53;--mono:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 system-ui,-apple-system,sans-serif;-webkit-text-size-adjust:100%;font-variant-numeric:tabular-nums}
+main{max-width:1140px;padding:0 30px;margin:auto}
+h1,h2,h3,p,figure{margin:0}
+h1,h2{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.032em;font-weight:500;line-height:1.08}
+h1{font-size:clamp(34px,4.6vw,56px);margin:22px 0 8px}h2{font-size:clamp(29px,3.4vw,40px)}
+h3{font-size:18px;line-height:1.27;font-weight:680}
+a{color:var(--teal);text-underline-offset:3px}
+button,select{font:inherit;color:inherit;background:var(--white);cursor:pointer;border:1px solid var(--line);border-radius:6px;min-height:38px;padding:6px 12px}
+button:hover,select:hover{border-color:var(--teal)}
+button[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
+button:focus-visible,canvas:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #c65d16;outline-offset:3px}
+canvas{display:block;width:100%;image-rendering:pixelated}
+[hidden]{display:none!important}
+small,.caption{font-size:13px;color:var(--soft);line-height:1.48}
+.flex{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.id,.eyebrow{font:600 12px/1.4 var(--mono);letter-spacing:.09em;text-transform:uppercase}
+.id{border-bottom:1px solid var(--line);padding:20px 0 14px;color:var(--teal)}
+.brand{display:flex;align-items:center;gap:11px}
+.id svg{width:29px;height:25px;flex:none}
+.id .code{font-weight:400;letter-spacing:.02em;text-transform:none;color:var(--soft);text-align:right}
+header p{max-width:850px;color:var(--soft);font-size:clamp(16px,1.65vw,18px);line-height:1.43}
+.tabs{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin:22px 0 14px}
+.tabs button{display:flex;text-align:left;align-items:center;gap:13px;padding:12px 17px;font-weight:630;background:transparent}
+.tabs button[aria-pressed=true]{background:var(--ink);border-color:var(--ink)}
+.tabs span{font:13px var(--mono);font-weight:400}
+.tabs .num{color:var(--teal);font-weight:700}
+.tabs button[aria-pressed=true] .num{color:#88dac7}
+.tabs .address{margin-left:auto}
+.primary{display:grid;grid-template-columns:1fr 1.09fr;gap:18px;align-items:stretch}
+.panel{border-radius:12px;background:var(--white);border:1px solid var(--line);padding:22px;min-width:0}
+.photo{background:#10282c;color:#f1f7f1;padding:17px 18px 18px;border:0;display:flex;flex-direction:column;gap:12px}
+.photo .caption{color:#bdd2cf}
+.photo h3{font-size:17px}
+.segment{display:flex;gap:4px;flex:none}
+.segment button{font:600 13px var(--mono);padding:6px 10px;min-height:34px}
+.photo button{background:transparent;border:1px solid #65817f;color:#d9eeee}
+.photo button[aria-pressed=true]{background:#d2f0e7;color:#123d3b;border-color:#d2f0e7}
+.photo button:focus-visible,.photo canvas:focus-visible{outline-color:var(--gold)}
+.well{position:relative;display:grid;place-items:center;background:#08191c;border-radius:5px;min-height:0;flex:1}
+#stage{width:100%;position:relative}
+#section{cursor:crosshair}
+#overlay,.marker{position:absolute;inset:0;pointer-events:none;height:100%;image-rendering:auto}
+#pixel{font:13px/1.5 var(--mono);color:#effcf8;display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap}
+#pixel strong{color:var(--gold)}
+.overlayOptions{display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap;font-size:13px}
+.overlayOptions label{display:flex;align-items:center;gap:5px;cursor:pointer}
+.overlayOptions input{width:16px;height:16px;margin:0;accent-color:var(--mark)}
+.overlayOptions label::after{content:"";display:block;background:var(--mark);height:3px;width:14px}
+.eyebrow{color:var(--teal)}
+.metrics{display:flex;gap:16px;align-items:center;margin:6px 0 9px;flex-wrap:wrap}
+.big{font:500 40px/1.15 Georgia,serif;letter-spacing:-.04em;white-space:nowrap}
+.big b{font-weight:500;color:var(--teal)}
+.arrow{color:#79928a;font-family:system-ui;font-size:.74em;vertical-align:6%}
+#bytes{border-left:2px solid var(--line);padding-left:14px;font-size:14px;color:var(--soft)}
+#bytes strong{color:var(--ink);font-size:16px}
+#reason{font-size:15px;line-height:1.48}
+.controls{margin-top:16px;border-top:1px solid var(--line);padding-top:15px}
+.muted{color:var(--soft)}
+#offset{font:600 14px var(--mono);color:var(--teal)}
+#steps{display:flex;margin:9px 0 6px;gap:4px}
+#steps button{font:600 15px var(--mono);padding:4px 0;flex:1 1 0;min-width:0;min-height:36px}
+#steps button:not([aria-pressed=true])[data-ref=best]{border:2px solid var(--teal)}
+#steps button:not([aria-pressed=true])[data-ref=orig]{border-color:var(--soft)}
+#blocks{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0 7px}
+.slab{min-width:0;border-radius:6px;background:#edf3ed;padding:7px 6px;display:flex;align-items:center;flex-direction:column;gap:7px}
+.slab strong{font:600 13px/1.2 var(--mono)}
+.slab small{font-size:12px;white-space:nowrap}
+.slab.off{background:#f3f2ea}
+.squares{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;width:min(100%,85px)}
+.squares i{position:relative;display:block;aspect-ratio:1;border-radius:2px;box-sizing:border-box;background:#287e74}
+.off i{background:transparent;border:1px solid #aabbb5}
+.squares .fail{background:var(--fail);border:1px solid var(--fail)}
+.squares .fail::after,.squares .fail::before{content:"";position:absolute;left:7%;width:86%;top:calc(50% - 1px);height:2px;background:#fff;transform:rotate(-45deg)}
+.squares .fail::after{transform:rotate(45deg)}
+.off .fail{background:#faf7f2;border:1px solid #bb7567}
+.off .fail::before,.off .fail::after{background:#aa524c}
+.planStatus{display:flex;align-items:flex-start;background:var(--pale);padding:10px 12px;border-radius:5px;gap:8px;color:#18524a;font-size:14px;margin:12px 0}
+.planStatus.fail{background:#f8e6df;color:#842e21}
+.planStatus b{font-size:16px;line-height:1.3}
+#extent{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;margin:13px 0 0;font-size:13px}
+#extent dd,#extent dt{margin:0}
+#extent dd{font:13px/1.5 var(--mono);text-align:right}
+details{margin-top:14px;border-top:1px solid var(--line);padding:12px 0 0}
+summary{cursor:pointer;color:var(--teal);font-weight:650;font-size:14px}
+details p{margin-top:8px;font-size:14px;line-height:1.6}
+.secondary{margin-top:36px}
+.secondary .eyebrow{margin-bottom:9px}
+.secondary h2{margin-bottom:10px}
+#resultLead{max-width:832px;margin-bottom:16px}
+.compareBox{border:1px solid var(--line);background:var(--white);padding:20px;border-radius:12px}
+.modes{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:0 0 16px}
+.modes label{font-weight:650;font-size:14px}
+.modes select{flex:1;font-size:15px;max-width:100%}
+.modes small{font:14px var(--mono)}
+.pair{display:grid;grid-template-columns:1fr 1fr .94fr;gap:16px}
+.shot{min-width:0}
+.shot figcaption{font-size:14px;font-weight:650;margin-bottom:8px}
+.mount{position:relative;overflow:hidden;background:#132c2d;border-radius:5px}
+.mount canvas:first-child{aspect-ratio:1}
+.context{border-left:1px solid var(--line);padding:2px 0 0 18px;min-width:0}
+.context h3{font-size:17px;margin-bottom:7px}
+.sampleline{padding-bottom:10px;margin-bottom:11px;border-bottom:1px solid var(--line)}
+.sampleline b{display:block;font:33px/1.33 Georgia,serif;color:var(--teal)}
+.sampleline p{font-size:14px;margin-top:4px}
+#gallery{display:flex;flex-wrap:wrap;gap:4px;margin-top:10px}
+#gallery button{flex:1 1 24px;padding:3px 6px;min-height:34px;font-size:14px}
+#details{font-size:14px;margin:9px 0}
+#loupes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#loupes figure{text-align:center}
+#loupes canvas{border-radius:3px}
+#loupes figcaption{font:600 17px var(--mono);margin:4px 0}
+.footnote{margin-top:14px}
+.secondary details{margin-top:20px}
+footer{display:grid;grid-template-columns:1fr 1fr;gap:24px;border-top:1px solid var(--line);margin:30px 0;padding-top:18px;line-height:1.55}
+footer p{font-size:13px;color:var(--soft)}
+footer b{display:block;color:var(--ink);margin-bottom:6px}
+@media(max-width:930px){
+ .tabs .address{display:none}.tabs button{padding:12px}.primary{grid-template-columns:1fr 1.08fr;gap:12px}
+ main{padding:0 18px}.panel{padding:14px}.photo h3{font-size:15px}.segment button{padding:4px 7px}.pair{gap:10px;grid-template-columns:1fr 1fr}
+ .context{border-left:0;padding:10px 0 0;grid-column:1 / 3;border-top:1px solid var(--line)}
+ #inspector{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:20px}
+ #readings{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.sampleline{margin-bottom:0;border-bottom:0}
+}
+@media(max-width:760px){
+ main{padding:0 14px;max-width:590px}.id{font-size:11px;letter-spacing:0;gap:6px}.id svg{width:23px}.brand{gap:6px}.id .code{font-size:11px}
+ .primary{grid-template-columns:1fr}.tabs{gap:7px;margin-top:17px}.tabs button{padding:10px 11px;display:block;line-height:1.33;font-size:14px}
+ .tabs button span.address{display:block;font-size:12px;margin-top:5px}.tabs .num{display:none}
+ .photo{gap:10px}.well{min-height:0}.panel,.compareBox{padding:15px}.secondary{margin-top:25px}.modes{gap:7px}
+ .modes label{width:100%}.modes select{font-size:16px;flex-basis:100%;min-width:100%;padding:8px}.modes small{font-size:13px}
+ footer{grid-template-columns:1fr;gap:15px}.shot figcaption{font-size:13px}
+}
+@media(max-width:450px){
+ .id .code{max-width:132px;overflow-wrap:anywhere}.photo h3{max-width:130px}.photo .flex{gap:6px}
+ .metrics{gap:10px}.big{font-size:34px}#bytes{font-size:13px;padding-left:10px}#bytes strong{font-size:14px}
+ .squares{gap:2px}.slab{padding:8px 3px}.slab small{font-size:10px}.slab strong{font-size:12px}
+ #blocks{gap:4px}#extent{font-size:12px;gap:7px 4px}#extent dd{font-size:12px}
+ #inspector,#readings{display:block}#loupes{margin-top:8px}.sampleline{padding:7px 0;border-bottom:1px solid var(--line)}
+ .overlayOptions{gap:9px}.overlayOptions label{font-size:12px}.overlayOptions label::after{display:none}
+ .overlayOptions label{color:var(--mark)}.photo .caption{font-size:12px}
+}
+.jump{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border:1px solid #8eb7ac;border-radius:6px;font:600 14px/1.3 system-ui,sans-serif;text-decoration:none;color:var(--teal);letter-spacing:0;text-transform:none;white-space:nowrap}
+.jump:hover,.jump:focus{background:#e1eee5}
+.logoRow{display:flex;gap:18px;align-items:center}
+#planner{scroll-margin-top:14px;border-top:1px solid var(--line);padding-top:26px}
+#fieldLead{max-width:860px;color:var(--soft);margin-bottom:16px}
+#lookupLayout{display:grid;grid-template-columns:minmax(280px,.82fr) minmax(0,1.35fr);gap:22px}
+.searchFields{display:grid;grid-template-columns:minmax(180px,1.9fr) 1fr 1fr;gap:10px}
+.searchFields label{display:block;font-size:13px;font-weight:650}
+.searchFields select,.searchFields input{display:block;border:1px solid #a4b9ad;margin-top:5px;height:43px;width:100%;min-width:0;padding:7px 10px;font:16px var(--mono);color:var(--ink);background:#fff;border-radius:5px}
+.searchFields input:focus-visible{outline-offset:2px}
+.searchFields input[aria-invalid=true]{border-color:var(--fail);background:#fff9f6}
+#fieldRange{margin:7px 0 14px}
+#plannerMap{display:flex;flex-direction:column;gap:10px;background:#edf2e9}
+#mapShell{width:min(100%,295px);margin:auto;position:relative;line-height:0;box-shadow:0 0 0 1px #bbccc1}
+#atlas{cursor:crosshair}
+#cursor{position:absolute;inset:0;pointer-events:none;height:100%;image-rendering:auto}
+.keyMap{display:grid;grid-template-columns:1fr 1fr;gap:5px 10px;font-size:12px;color:#2e4e4b}
+.keyMap span{display:flex;align-items:center;gap:6px}
+.keyMap i{display:inline-block;width:13px;height:13px;background:var(--tile);border:1px solid #163b3626;flex:none}
+#math{padding:13px 0 2px;border-top:1px solid var(--line)}
+#answer{margin-bottom:8px;font-size:20px}
+#builderNote{font-size:15px}
+#badPlan{padding:13px 15px;background:#f9ebe3;color:#712c21;font-size:15px;border-radius:7px}
+#cert{margin-top:12px}
+#cert table{width:100%;border-collapse:collapse;margin:0 0 11px}
+#cert th,#cert td{font-size:15px;text-align:right;padding:5px 4px;border-bottom:1px solid #dce3db;white-space:nowrap}
+#cert th:first-child,#cert td:first-child{text-align:left;padding-left:0}
+#cert thead th{font-size:12px;color:var(--soft);font-weight:500;padding-top:0}
+#cert td{font-family:var(--mono)}
+#costNote{font-size:13px;color:var(--soft)}
+#notices p{font-size:14px;margin-top:10px;padding:9px 12px;border-radius:5px;background:#fbefdc;color:#654019}
+#notices p.safe{background:#e4f0e9;color:#18554a}
+#notices p.blocked{background:#f9e5de;color:#8e2e20}
+#pickerHelp{font-size:13px;margin-top:15px;color:var(--soft)}
+.cmdline{display:flex;background:#122f30;align-items:center;gap:8px;border-radius:6px;margin:6px 0;padding:7px}
+.cmdline textarea{width:100%;min-width:0;align-self:center;resize:none;background:transparent;color:#eaf6e7;font:14px/1.42 var(--mono);padding:3px 5px;white-space:pre-wrap;border:0;box-shadow:none;overflow-wrap:anywhere}
+.cmdline button{border-color:#99beb3;min-height:36px;color:#093e36;background:#e1f4ec;white-space:nowrap;font-size:14px}
+#examples{display:flex;flex-wrap:wrap;gap:6px;padding-top:14px;margin-top:14px;border-top:1px solid var(--line)}
+#examples button{font-size:13px;padding:5px 9px;min-height:35px}
+@media(max-width:930px){
+ #lookupLayout{grid-template-columns:minmax(240px,.78fr) minmax(0,1.22fr);gap:14px}
+ .searchFields{grid-template-columns:1fr 1fr}.searchFields label:first-child{grid-column:span 2}
+ .keyMap{gap:4px}.keyMap span{font-size:11px}#cert td,#cert th{font-size:13px}
+ #cert thead th{font-size:11px}
+ #plannerMap{align-self:start}
+}
+@media(max-width:760px){
+ #lookupLayout{grid-template-columns:1fr}#plannerMap{order:2}
+ #mapShell{width:min(100%,240px)}
+ .id .code{display:none}
+ .jump{font-size:13px;padding:7px 8px}
+ .keyMap span{font-size:12px}
+ #cert th,#cert td{font-size:14px}
+ #plannerMap{align-self:stretch}
+}
+@media(max-width:440px){
+ .id{gap:3px}.brand{font-size:10px}
+ .jump{font-size:11px;padding:7px 5px}
+ #cert th,#cert td{font-size:12px;padding:5px 2px}
+ #cert thead th{font-size:11px}
+ .cmdline textarea{font-size:13px}
+ .cmdline{flex-direction:column;align-items:stretch}
+ #examples button{flex:1 1 45%;padding:5px 4px}
+}
+</style>
+</head>
+<body><main>
+<header>
+<div class="id flex"><div class="brand"><svg viewBox="0 0 33 29" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"><path d="M2 9 16.5 2 31 9 16.5 16Z" fill="#add8c5"/><path d="M2 14.5 16.5 21.5 31 14.5M2 20 16.5 27 31 20"/></svg>PHerc0343P · Fine CT</div><div class="logoRow"><span class="code">Examples · 20250511003658</span><a href="#planner" class="jump">Plan another field ↓</a></div></div>
+<h1>Fewer blocks, same coordinates</h1>
+<p>One failed request stopped a CT crop. Shift its origin by two voxels and the full surface field still fits. See why that works and where two real edits differed.</p>
+</header>
+<noscript>This offline page needs JavaScript to draw the supplied CT data.</noscript>
+<nav class="tabs" aria-label="Choose a recorded field">
+<button aria-pressed="true" aria-label="Recover the field, row 134, column 69" id="first"><span class="num">01</span>Recover the field<span class="address">134, 69</span></button>
+<button aria-pressed="false" aria-label="Check two edits, row 131, column 78" id="second"><span class="num">02</span>Check two edits<span class="address">131, 78</span></button>
+</nav>
+<div class="primary">
+<figure class="panel photo">
+<div class="flex"><h3>Compact crop</h3><div role="group" aria-label="Section orientation" class="segment" id="axes">
+<button value="1" aria-pressed="true">XZ</button><button value="2" aria-pressed="false">XY</button><button value="0" aria-pressed="false">YZ</button></div></div>
+<div class="well"><div id="stage"><canvas id="section" tabindex="0" aria-label="Fine CT section. Click or use arrow keys to inspect coordinates."></canvas><canvas id="overlay" aria-hidden="true"></canvas></div></div>
+<div id="pixel"><span id="world"></span><strong id="gray"></strong></div>
+<div class="overlayOptions">
+<label style="--mark:#ffc568"><input type="checkbox" id="nodes" checked>Controls</label>
+<label style="--mark:#81e3bc"><input type="checkbox" id="guard" checked>Guard</label>
+<label style="--mark:#a9d4ef"><input type="checkbox" id="lines" checked>Block edges</label></div>
+<figcaption class="caption" id="ctNote"></figcaption>
+</figure>
+<section class="panel" aria-label="Source block planner">
+<div class="eyebrow">Source blocks · 128³ voxels each</div>
+<div class="metrics"><div class="big"><span id="normal"></span><span class="arrow"> → </span><b id="count"></b></div><div id="bytes"><strong id="cost"></strong><br><span id="saving"></span></div></div>
+<p id="reason"></p>
+<div class="controls">
+<div class="flex"><h3>Shift the crop in Z</h3><span id="offset"></span></div>
+<div id="steps" role="group" aria-label="Test guard-preserving Z shifts in voxels"></div>
+<p class="caption" id="rule"></p>
+</div>
+<div id="blocks" aria-label="Requested source blocks by Z index"></div>
+<p class="caption" id="matrixKey"></p>
+<p class="planStatus" role="status" id="status"><b id="statusMark" aria-hidden="true"></b><span id="statusText"></span></p>
+<dl id="extent">
+<dt>Crop Z range</dt><dd id="extentZ"></dd>
+<dt>Required guard range</dt><dd id="safeZ"></dd>
+<dt>Spare planes</dt><dd id="slack"></dd>
+</dl>
+<details><summary>What stays fixed?</summary><p id="shape"></p>
+<p>We keep a full 24-voxel margin beyond the outward-rounded control box. Moving by an even number preserves nearest-integer ties when the local coordinates are rounded. The compact plan chooses the fewest blocks, then the smallest movement, then the lower signed shift.</p>
+<p>Every colored square is a complete 2 MiB source block. An outlined square is avoided. Counts assume an empty cache and omit a 241-byte header. On 26 December 2026 the first field’s original request stopped after 12 additional blocks (24 MiB) and one HTTP 404. Current availability is unknown.</p></details>
+</section>
+</div>
+<section class="secondary">
+<div class="eyebrow">Native VC3D render · 48 pushes per edit</div>
+<h2 id="resultTitle"></h2><p id="resultLead"></p>
+<div class="compareBox">
+<div class="modes" id="modes"><label for="pairChoice">Compare</label>
+<select id="pairChoice">
+<option>Each crop with its own edit</option>
+<option>Same unedited grid in both crops</option>
+<option>Same standard edit in both crops</option>
+<option>Same compact edit in both crops</option>
+<option>Both edits in the standard crop</option>
+<option>Both edits in the compact crop</option>
+</select>
+<small id="differences"></small></div>
+<div class="pair">
+<figure class="shot"><figcaption id="leftTitle"></figcaption><div class="mount"><canvas id="before" aria-labelledby="leftTitle"></canvas><canvas class="marker" id="leftRing" aria-hidden="true"></canvas></div></figure>
+<figure class="shot"><figcaption id="rightTitle"></figcaption><div class="mount"><canvas id="after" aria-labelledby="rightTitle"></canvas><canvas class="marker" id="rightRing" aria-hidden="true"></canvas></div></figure>
+<div class="context">
+<div id="readings">
+<div class="sampleline"><small>Fine CT at the center, before and after</small><b>31 → 31</b><p>The center moved 2.461 voxels. Its trilinear samples at both endpoints were equal.</p></div>
+<div class="sampleline"><small>Changed pixels at zero offset</small><b>74,836</b><p>Most pixels changed across this 312 × 312 image. A single center sample misses that.</p></div>
+<button id="next">Check the second field →</button></div>
+<div id="inspector"><div><h3 id="witnessTitle">Inspect a changed pixel</h3><div id="gallery" role="group" aria-label="All changed pixels"></div>
+<p id="details" aria-live="polite"></p>
+<p class="caption" id="loupeNote"></p></div>
+<div id="loupes">
+<figure><canvas id="magA" aria-label="Left pixel neighborhood"></canvas><figcaption id="valueA"></figcaption></figure>
+<figure><canvas id="magB" aria-label="Right pixel neighborhood"></canvas><figcaption id="valueB"></figcaption></figure>
+</div>
+</div></div>
+</div>
+<p class="caption footnote" id="stackNote"></p>
+</div>
+<details id="precision"><summary>What changed in the saved coordinates?</summary><p id="rounding"></p><p>Re-rendering an identical grid under two crop origins can change a few native bytes even before any edit. Replaying the same 48 pushes once in each crop does not identify the cause of the saved-coordinate difference. Treat the crops as separate projects.</p></details>
+</section>
+<section class="secondary" id="planner">
+<div class="eyebrow">Offline planner · 8 meshes · 59,682 eligible centers</div>
+<h2>Plan another field</h2>
+<p id="fieldLead">Select a mesh and enter its zero-based control row and column, or choose a point on the map. The compact plan reduces the block count at 7,551 centers. This lookup checks geometry only. It cannot check your cache or current scan availability.</p>
+<div id="lookupLayout">
+<figure class="panel" id="plannerMap">
+<h3 id="mapCount"></h3>
+<p class="caption" id="mapHelp">One pixel per center. Columns increase rightward and rows downward. Select a point or use arrow keys.</p>
+<div id="mapShell"><canvas id="atlas" tabindex="0" aria-label="Interactive map of planned centers" aria-describedby="mapHelp"></canvas><canvas aria-hidden="true" id="cursor"></canvas></div>
+<figcaption class="keyMap"><span><i style="--tile:#08736a"></i>Fewer blocks</span><span><i style="--tile:#95b7af"></i>No saving</span><span><i style="--tile:#ba3f2d"></i>Still needs 404 key</span><span><i style="--tile:#f8f7f0"></i>Ineligible</span></figcaption>
+</figure>
+<div class="panel">
+<div class="searchFields">
+<label>Mesh ID<select id="mesh"></select></label>
+<label>Row<input id="row" type="text" inputmode="numeric" autocomplete="off" aria-describedby="fieldRange" value="134"></label>
+<label>Column<input id="col" type="text" inputmode="numeric" autocomplete="off" aria-describedby="fieldRange" value="69"></label>
+</div>
+<div class="caption" id="fieldRange"></div>
+<div id="math">
+<div role="status" aria-live="polite"><h3 id="answer"></h3><p id="badPlan" hidden></p><p id="builderNote"></p></div>
+<div id="cert">
+<table aria-label="Comparison of offline source plans">
+<thead><tr><th scope="col">Plan</th><th scope="col">Blocks</th><th scope="col">MiB</th><th scope="col">Shift Z, Y, X</th></tr></thead>
+<tbody><tr><th scope="row">Standard</th><td id="normalN"></td><td id="normalM"></td><td>0, 0, 0</td></tr>
+<tr><th scope="row">Compact</th><td id="smallN"></td><td id="smallM"></td><td id="xyzShift"></td></tr></tbody>
+</table>
+<p id="costNote">Cold payloads exclude the 241-byte header. Shifts move the crop origin in fine voxels.</p>
+<div id="notices"></div>
+<p id="pickerHelp">Run this plan from the full project checkout. No downloads or project edits.</p>
+<div class="cmdline"><textarea id="command" aria-label="Offline Python command" readonly spellcheck="false" rows="2"></textarea><button id="copyPlan">Copy</button></div>
+<p role="status" class="caption" id="copyState"></p>
+</div>
+</div>
+<div id="examples" aria-label="Example centers">
+<button id="best">Largest saving on mesh</button>
+<button id="current">Use field shown above</button>
+<button id="equal">No saving</button>
+<button id="fails">Still needs 404 key</button>
+</div>
+</div>
+</div>
+</section>
+<footer>
+<p><b>How to read this example</b>These two previously examined fields belong to a single fragment. Coordinates and pixel indices are zero-based. CT sections come from level zero of the masked scan <span style="white-space:nowrap">20260304131111</span> at 2.215 µm. This comparison tests requests and numerical behavior. It cannot establish sheet identity, a better edit or recovered text.</p>
+<p><b>Data and reuse</b><a href="https://scrollprize.org/data">Vesuvius Challenge and contributors</a> supplied the CT and surfaces under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. Retain attribution and noncommercial terms. OpenAI Codex agents selected the crops, exercised VC3D, checked the measurements and built this offline page. Code under the MIT license.</p>
+</footer>
+</main>
+<script>
+"use strict";
+const evidence=__EVIDENCE__;
+const $=id=>document.getElementById(id);
+function put(id,value){$(id).textContent=value}
+function pressed(button,yes){button.setAttribute("aria-pressed",String(yes))}
+const bytes=code=>Uint8Array.from(atob(code),c=>c.charCodeAt(0));
+const signed=d=>d<0?"−"+(-d):d>0?"+"+d:"0";
+
+const axisNames="XYZ";
+const stacks={};
+function stack(name){
+ if(stacks[name])return stacks[name];
+ const src=evidence.stacks[name];
+ if(typeof src==="string")return stacks[name]=bytes(src);
+ const result=stack(src[0]).slice();
+ for(const [d,r,c,a,b] of src[1]){
+  const j=(d*312+r)*312+c;
+  if(result[j]!==a)throw new Error("Inconsistent recorded native data");
+  result[j]=b;
+ }
+ return stacks[name]=result;
+}
+function blank(node){node.replaceChildren()}
+function add(parent,tag,label){
+ const child=document.createElement(tag);
+ if(label!==undefined)child.textContent=label;
+ parent.appendChild(child);
+ return child;
+}
+function image(canvas,data,w,h){
+ canvas.width=w;canvas.height=h;
+ const ctx=canvas.getContext("2d"),pixels=ctx.createImageData(w,h);
+ if(data.length!==w*h)throw new Error("Wrong CT dimensions");
+ for(let i=0;i<data.length;i++){
+  const v=Math.round((data[i]-20)*255/144);
+  pixels.data.fill(v,4*i,4*i+3);pixels.data[i*4+3]=255;
+ }
+ ctx.putImageData(pixels,0,0);
+}
+let which=0,axis=1,p,probe,cut,w,h,u,v,choice=0;
+function plot(){
+ const screen=$("overlay"),cw=$("section").getBoundingClientRect().width;
+ const scale=2*Math.max(1,cw/w);
+ screen.width=Math.round(w*scale);screen.height=Math.round(h*scale);
+ const ctx=screen.getContext("2d");
+ ctx.scale(screen.width/w,screen.height/h);
+ const ox=p.origin[u],oy=p.origin[v],factor=w/Math.max(220,cw);
+ const stroke=(color,width,dashes=[])=>{
+  ctx.setLineDash(dashes.map(n=>n*factor));
+  ctx.strokeStyle=color;ctx.lineWidth=width*factor;ctx.stroke();
+ };
+ if($("lines").checked){
+  ctx.beginPath();
+  for(let i=128-ox%128;i<w;i+=128){ctx.moveTo(i,0);ctx.lineTo(i,h)}
+  for(let j=128-oy%128;j<h;j+=128){ctx.moveTo(0,j);ctx.lineTo(w,j)}
+  stroke("#04131caa",2.8);stroke("#a9d4ef",1.4,[5,4]);
+ }
+ if($("guard").checked){
+  const [lo,hi]=p.guard;
+  ctx.beginPath();ctx.rect(lo[u]-ox,lo[v]-oy,hi[u]-lo[u],hi[v]-lo[v]);
+  stroke("#071919cc",3.3);stroke("#81e3bc",1.65);
+ }
+ if($("nodes").checked){
+  for(const a of p.points){
+   const x=a[u]-ox+.5,y=a[v]-oy+.5;
+   ctx.beginPath();ctx.arc(x,y,3.5*factor,0,Math.PI*2);
+   ctx.fillStyle="#ffc568";ctx.fill();stroke("#311e10",1.2);
+  }
+ }
+ const x=probe[u]+.5,y=probe[v]+.5;
+ ctx.beginPath();ctx.arc(x,y,7*factor,0,Math.PI*2);stroke("#111b22",3.4);stroke("white",1.55);
+ const value=cut[probe[v]*w+probe[u]];
+ put("world",probe.map((n,i)=>axisNames[i]+" "+(n+p.origin[i])).join("  ·  "));
+ put("gray","Value "+value);
+}
+function section(){
+ [u,v]=[0,1,2].filter(i=>i!==axis);w=p.size[u];h=p.size[v];
+ cut=bytes(p.sections["xyz"[axis]]);
+ probe=p.points[12].map((n,i)=>Math.round(n-p.origin[i]));
+ for(const b of $("axes").children)pressed(b,Number(b.value)===axis);
+ image($("section"),cut,w,h);
+ $("stage").style.width=(Math.min(1,w/h)*100)+"%";
+ put("ctNote",axisNames[u]+" right, "+axisNames[v]+" down at "+axisNames[axis]+" = "+(probe[axis]+p.origin[axis])+". All 25 controls project onto this plane. The image stays fixed as you test shifts. Select a pixel for its raw value. Display window 20–164.");
+ plot();
+}
+$("section").onclick=e=>{
+ const rect=e.target.getBoundingClientRect();
+ probe[u]=Math.max(0,Math.min(w-1,Math.floor(w*(e.clientX-rect.left)/rect.width)));
+ probe[v]=Math.max(0,Math.min(h-1,Math.floor(h*(e.clientY-rect.top)/rect.height)));
+ plot();
+};
+$("section").onkeydown=e=>{
+ const step={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];
+ if(!step)return;
+ e.preventDefault();probe[u]=Math.min(w-1,Math.max(0,probe[u]+step[0]));probe[v]=Math.min(h-1,Math.max(0,probe[v]+step[1]));plot();
+};
+for(const b of $("axes").children)b.onclick=()=>{axis=+b.value;section()};
+for(const k of ["lines","guard","nodes"])$(k).onchange=plot;
+window.addEventListener("resize",()=>requestAnimationFrame(plot));
+function blocks(d){
+ const standard=p.moves.find(q=>q[0]===0)[1],plan=p.moves.find(q=>q[0]===d)[1];
+ const [xx,yy]=p.xy,per=xx.length*yy.length,n=plan.length*per;
+ const problem=!which&&plan.some(([k])=>k===103);
+ for(const b of $("steps").children)pressed(b,+b.value===d);
+ put("normal",p.original);put("count",n);
+ put("cost",n*2+" MiB cold start");
+ put("saving",n===p.original?"Same as standard":2*(p.original-n)+" MiB below standard");
+ put("offset",signed(d)+" voxels");
+ blank($("blocks"));
+ for(const [k] of standard){
+  const q=plan.find(v=>v[0]===k),sub=add($("blocks"),"section");
+  sub.className="slab"+(q?"":" off");
+  add(sub,"strong","Z "+k);
+  const group=add(sub,"div");group.className="squares";
+  for(const [y] of yy)for(const [x] of xx){
+   const el=add(group,"i");
+   const key=[k,y,x].join("/"),bad=key==="103/46/57";
+   if(bad)el.className="fail";
+   const hint=key+(bad?" · recorded 404":"")+(q?" · requested":" · avoided");
+   el.title=hint;el.setAttribute("aria-label",hint);el.setAttribute("role","img");
+  }
+  add(sub,"small",q?q[1]+(q[1]===1?" plane":" planes"):"avoided");
+ }
+ put("matrixKey","Each square is one block. X "+xx[0][0]+"–"+xx[xx.length-1][0]+" runs right and Y "+yy[0][0]+"–"+yy[yy.length-1][0]+" runs down. Plane counts show how much of each Z layer the crop uses.");
+ const chosen=d===p.best;
+ $("status").className="planStatus"+(problem?" fail":"");
+ put("statusMark",problem?"×":chosen?"✓":"·");
+ let message;
+ if(problem)message="Includes 103/46/57, the block that returned HTTP 404. The original crop did not complete.";
+ else if(chosen)message=which?"All 36 blocks were verified. The 25 starting controls match the standard crop exactly.":"All 24 blocks were already cached. Recovery needed no new requests or substitute values.";
+ else if(n<p.original)message="This also avoids 8 blocks. Shifting by −2 uses the same 24 with less movement.";
+ else message=d===0?"The original field was complete. Its final five planes needed 12 blocks.":"This shift preserves the guard but still requests all 48 blocks.";
+ if(d!==0&&!chosen)message="Plan only. "+message;
+ put("statusText",message);
+ const a=p.start[2]+d,b=a+p.size[2],lo=p.guard[0][2],hi=p.guard[1][2];
+ put("extentZ",a+"–"+(b-1));put("safeZ",lo+"–"+(hi-1));
+ put("slack",(lo-a)+" before · "+(b-hi)+" after");
+}
+function resetPlan(){
+ put("reason",which?"The standard crop crossed a block boundary by five planes. Moving it six voxels earlier removes a layer of 12 blocks. Both crops were complete.":"The last plane, Z 13184, required eight extra blocks. One returned HTTP 404 (Z/Y/X 103/46/57). Moving the crop two voxels earlier avoids that layer.");
+ blank($("steps"));
+ for(const [d] of p.moves){
+  const b=add($("steps"),"button",signed(d));b.value=String(d);
+  b.dataset.ref=d===0?"orig":d===p.best?"best":"";
+  const tip=d===0?"Standard plan":d===p.best?"Compact plan":"Other safe offset";
+  b.title=tip;b.setAttribute("aria-label",tip+", Z offset "+d+" voxels");
+  b.onclick=()=>blocks(d);
+ }
+ put("rule","0 is standard. "+signed(p.best)+" is compact. All options keep the 24-voxel guard.");
+ put("shape","Field ("+p.row+", "+p.col+") stays "+p.size.join(" × ")+" voxels in X, Y, Z. All 25 starting controls keep the same scan coordinates. The ranges above include both ends.");
+ blocks(p.best);
+}
+const area=312*312;
+function circle(target,x,y){
+ target.width=624;target.height=624;
+ const ctx=target.getContext("2d");
+ if(x===null)return;
+ ctx.beginPath();ctx.arc(2*x+1,2*y+1,22,0,2*Math.PI);
+ ctx.strokeStyle="#142526";ctx.lineWidth=7;ctx.stroke();
+ ctx.strokeStyle="#ffbb4e";ctx.lineWidth=4;ctx.stroke();
+}
+function loupe(canvas,img,x,y){
+ const w=13,s=18,left=Math.max(0,Math.min(312-w,x-6)),top=Math.max(0,Math.min(312-w,y-6));
+ canvas.width=canvas.height=s*w;
+ const ctx=canvas.getContext("2d");
+ for(let r=0;r<w;r++)for(let c=0;c<w;c++){
+  const v=Math.max(0,Math.min(255,Math.round((img[(r+top)*312+c+left]-20)*255/144)));
+  ctx.fillStyle="rgb("+v+","+v+","+v+")";ctx.fillRect(c*s,r*s,s,s);
+ }
+ ctx.lineWidth=5;ctx.strokeStyle="#331508";ctx.strokeRect((x-left)*s-1,(y-top)*s-1,s+2,s+2);
+ ctx.lineWidth=3;ctx.strokeStyle="#ffc568";ctx.strokeRect((x-left)*s-1,(y-top)*s-1,s+2,s+2);
+}
+function witness(i){
+ const [l,r,deltas]=evidence.pairs[choice];
+ const [depth,y,x,a,b]=deltas.length?deltas[i]:[2,null,null];
+ const current=code=>stack(code).subarray(depth*area,(depth+1)*area);
+ const left=current(l),right=current(r);
+ image($("before"),left,312,312);image($("after"),right,312,312);
+ for(const id of ["leftRing","rightRing"])circle($(id),x,y);
+ for(const [j,button] of Array.from($("gallery").children).entries())pressed(button,i===j);
+ put("details",deltas.length?"Plane "+depth+" · row "+y+" · column "+x:"No unequal bytes across all five planes. The center plane is shown.");
+ put("loupeNote",deltas.length?"Magnified 13 × 13 neighborhoods. The outline marks the exact pixel.":"This pair matched here. Other comparisons have small differences.");
+ $("loupes").hidden=!deltas.length;
+ if(deltas.length){
+  loupe($("magA"),left,x,y);loupe($("magB"),right,x,y);
+  put("valueA",String(a));put("valueB",String(b));
+ }
+ put("stackNote","The five 312 × 312 planes run from 0 to 4. Plane 2 is the surface. The spacing is 25.92 µm along its normal. The display uses 20–164 and the values use the original bytes.");
+}
+function pair(){
+ choice=$("pairChoice").selectedIndex;
+ const [l,r,diff]=evidence.pairs[choice];
+ const names={
+  canonical_saved:"Standard · own edit",compact_saved:"Compact · own edit",
+  canonical_base:"Standard · unedited",compact_base:"Compact · unedited",
+  canonical_other:"Standard · compact edit",compact_other:"Compact · standard edit"
+ };
+ put("leftTitle",names[l]);put("rightTitle",names[r]);
+ put("differences",diff.length+" of 486,720 changed");
+ put("witnessTitle",diff.length?"Inspect a changed pixel":"No changed pixels");
+ const title=["Three native pixels differed by one gray level","Nine pixels differed before editing","Four pixels differed with the standard edit","Three pixels differed with the compact edit","Both edits rendered identically in the standard crop","One pixel differed in the compact crop"];
+ put("resultTitle",title[choice]);
+ const lead=[
+  "Both crops started from identical global coordinates and received 48 pushes each. Two pixels differed on the surface and one on plane 4. Try another comparison to isolate the effect of changing only the crop or only the saved grid.",
+  "The same 25 original controls were rendered in both crops. Every point kept its exact scan coordinates. Nine bytes changed by one gray level.",
+  "Apply the standard project’s saved edit to each crop with no change to its global coordinates. Four bytes change by one gray level.",
+  "Apply the compact project’s saved edit to each crop with no change to its global coordinates. Three bytes change by one gray level.",
+  "Use the same standard CT crop for both saved edits. One control differs slightly between the grids, yet every rendered byte matches in this test.",
+  "Use the same compact CT crop for both saved edits. One control differs slightly between the grids. A single byte changes by one gray level."];
+ put("resultLead",lead[choice]);
+ blank($("gallery"));
+ for(const [i,[d,y,x]] of diff.entries()){
+  const b=add($("gallery"),"button",String(i+1));
+  b.setAttribute("aria-label","Difference "+(i+1)+", plane "+d+", row "+y+", column "+x);
+  b.onclick=()=>witness(i);
+ }
+ witness(0);
+}
+function render(){
+ $("modes").hidden=$("inspector").hidden=$("precision").hidden=!which;
+ $("readings").hidden=!!which;
+ if(!which){
+  put("resultTitle","The center sample stayed at 31");
+  put("resultLead","The recovered crop opened in VC3D. The edit moved all 25 controls and changed much of the rendered image. The dark bands are values in the masked source scan.");
+  put("leftTitle","Before the edit");put("rightTitle","After the edit");
+  ["before","after"].forEach((id,i)=>image($(id),bytes(evidence.recovered[i]),312,312));
+  for(const key of ["leftRing","rightRing"])circle($(key),null,null);
+  put("stackNote","Zero-offset surface renders from the recovered field. Both show 312 × 312 native pixels with the same display window of 20–164. There is no render of the incomplete standard crop.");
+ }else{
+  const [[a,b],[x,y]]=evidence.corners;
+  put("rounding","Only the top-left control differed after restoring full scan coordinates. Its saved Z values were "+a+" and "+b+". Stored as float32 in the full grid, these become "+x+" and "+y+" — a difference of "+(y-x)+" fine voxel.");
+  $("pairChoice").selectedIndex=0;pair();
+ }
+}
+function select(i){
+ which=i;p=evidence.fields[i];
+ pressed($("first"),!i);pressed($("second"),!!i);
+ $("precision").open=false;resetPlan();section();render();
+}
+$("first").onclick=()=>select(0);$("second").onclick=()=>select(1);
+$("next").onclick=()=>{select(1);$("pairChoice").focus({preventScroll:true});$("resultTitle").scrollIntoView({block:"start"})};
+$("pairChoice").onchange=pair;
+select(0);
+// Expand each palette once. All shifts, source counts, costs and warnings are precomputed.
+const books=evidence.plans;
+const paletteColors=["#f8f7f0","#95b7af","#08736a","#ba3f2d"];
+for(const [mesh,book] of Object.entries(books)){
+ const [height,width]=book.shape, binary=bytes(book.runs);
+ book.codes=new Uint16Array(width*height);
+ let dst=0;
+ for(let i=0;i<binary.length;i+=4){
+  const n=binary[i]+256*binary[i+1], key=binary[i+2]+256*binary[i+3];
+  if(!n||key>=book.palette.length||dst+n>book.codes.length)throw Error("Invalid field inventory");
+  book.codes.fill(key,dst,dst+n);dst+=n;
+ }
+ if(dst!==book.codes.length)throw Error("Incomplete field inventory");
+ $("mesh").add(new Option(mesh,mesh));
+}
+function lookup(mesh,row,col){
+ const book=books[mesh];
+ if(!book||!Number.isInteger(row)||!Number.isInteger(col)||row<0||col<0||row>=book.shape[0]||col>=book.shape[1])return null;
+ return book.palette[book.codes[row*book.shape[1]+col]];
+}
+function commandFor(mesh,row,col){
+ const item=lookup(mesh,row,col);
+ if(!item||item[0])return "";
+ return "python "+(item[12]===2?"compact_field":"fieldmap_build")+".py "+mesh+" "+row+" "+col;
+}
+function drawMap(){
+ const s=$("mesh").value,m=books[s],[rows,cols]=m.shape,c=$("atlas");
+ put("fieldRange","Rows 0–"+(rows-1)+"  ·  Columns 0–"+(cols-1)+"  ·  PHerc0343P");
+ put("mapCount",m.wins.toLocaleString("en-US")+" of "+m.n.toLocaleString("en-US")+" use fewer blocks");
+ c.width=cols;c.height=rows;const g=c.getContext("2d");
+ for(let r=0;r<rows;r++)for(let x=0;x<cols;x++){
+  const v=lookup(s,r,x);
+  g.fillStyle=paletteColors[v[7]===2?3:v[12]];
+  g.fillRect(x,r,1,1);
+ }
+}
+function markMap(r,c){
+ const [rows,cols]=books[$("mesh").value].shape,canvas=$("cursor");
+ canvas.width=cols*6;canvas.height=rows*6;
+ if(r===null||c===null)return;
+ const g=canvas.getContext("2d"),x=6*c+3,y=6*r+3;
+ g.beginPath();g.arc(x,y,21,0,Math.PI*2);g.lineWidth=11;g.strokeStyle="#102526";g.stroke();
+ g.lineWidth=6;g.strokeStyle="#ffbf4c";g.stroke();
+ g.fillStyle="#08191c";g.fillRect(x-3,y-3,6,6);
+}
+function parseLocation(id,bound){
+ const text=$(id).value.trim(),q=/^[0-9]{1,4}$/.test(text)?Number(text):-1;
+ const valid=q>=0&&q<bound;
+ $(id).setAttribute("aria-invalid",String(!valid));
+ return valid?q:null;
+}
+function notices(bits,kind){
+ const text=add($("notices"),"p",bits);
+ if(kind)text.className=kind;
+}
+function syncLookup(){
+ const sid=$("mesh").value,book=books[sid],r=parseLocation("row",book.shape[0]),c=parseLocation("col",book.shape[1]);
+ const item=lookup(sid,r,c);
+ markMap(r,c);
+ put("copyState","");$("command").value="";blank($("notices"));
+ const invalid=!item||item[0]!==0;
+ $("badPlan").hidden=!invalid;$("cert").hidden=invalid;
+ $("builderNote").hidden=invalid;
+ if(invalid){
+  put("answer",item?"This center is ineligible":"Check the coordinates");
+  const failures=[
+   [1,"The surrounding 9 × 9 control area crosses the mesh edge."],
+   [2,"Historical control support is incomplete."],
+   [12,"At least one December placement is incomplete."],
+   [48,"The fine scan lacks matching control support."],
+   [64,"A control lies outside the historical registration hull."],
+   [1920,"A local face check failed."],
+   [2048,"The crop extends outside the scan."],
+   [4096,"The local CT crop exceeds 64 MiB."],
+   [8192,"A crop dimension exceeds the limit."]
+  ];
+  put("badPlan",item?failures.filter(([code])=>item[0]&code).map(q=>q[1]).join(" ")+" Select a colored point on this mesh.":"Enter whole numbers within this mesh’s row and column ranges.");
+  return;
+ }
+ const [,a,b,dz,dy,dx,caution,failed,gap,am,bm,saved,method]=item;
+ put("normalN",a);put("normalM",am);put("smallN",b);put("smallM",bm);
+ put("xyzShift",[dz,dy,dx].map(signed).join(", "));
+ put("answer",method===2?"Compact plan saves "+saved+" MiB":"No saving at this center");
+ put("builderNote",method===2?"The compact plan needs fewer source blocks. Keep edits paired with the project that created them.":"Use the standard builder. The compact builder skips fields with no saving.");
+ if(failed===2)notices("This plan still needs block 103/46/57. One request returned HTTP 404. If that block is unavailable, the field cannot be built.","blocked");
+ if(failed===1)notices("The compact plan avoids block 103/46/57, which returned HTTP 404 once. Other blocks are still required.","safe");
+ if(caution&1)notices("Near the December training boundary. A small edit may leave the supported region.");
+ if(caution&2)notices("Local CT storage exceeds 64 MiB after padding, before project files.");
+ if(gap)notices("The two December placements disagree at this field. Inspect both before returning an edit.");
+ $("command").value=commandFor(sid,r,c);
+}
+function goTo(mesh,row,col){
+ if($("mesh").value!==mesh){$("mesh").value=mesh;drawMap()}
+ $("row").value=row;$("col").value=col;syncLookup();
+}
+$("mesh").onchange=()=>{drawMap();syncLookup()};
+for(const key of ["row","col"])$(key).oninput=syncLookup;
+$("best").onclick=()=>{const sid=$("mesh").value;goTo(sid,...books[sid].sample)};
+$("current").onclick=()=>goTo("20250511003658",p.row,p.col);
+$("equal").onclick=()=>goTo("20250511003658",35,84);
+$("fails").onclick=()=>goTo("20250511003658",134,70);
+$("atlas").onclick=e=>{
+ const sid=$("mesh").value,[nr,nc]=books[sid].shape,m=e.target.getBoundingClientRect();
+ goTo(sid,Math.min(nr-1,Math.max(0,Math.floor((e.clientY-m.top)*nr/m.height))),Math.min(nc-1,Math.max(0,Math.floor((e.clientX-m.left)*nc/m.width))));
+};
+$("atlas").onkeydown=e=>{
+ const d={ArrowLeft:[0,-1],ArrowRight:[0,1],ArrowDown:[1,0],ArrowUp:[-1,0]}[e.key];
+ if(!d)return;
+ e.preventDefault();
+ const sid=$("mesh").value,[nr,nc]=books[sid].shape;
+ const r=parseLocation("row",nr)??0,c=parseLocation("col",nc)??0;
+ goTo(sid,Math.min(nr-1,Math.max(0,r+d[0])),Math.min(nc-1,Math.max(0,c+d[1])));
+};
+$("copyPlan").onclick=async()=>{
+ const box=$("command"),value=box.value;
+ if(!value)return;
+ let ok=false;
+ try{await navigator.clipboard.writeText(value);ok=true}catch(e){
+  if(box.value!==value)return;
+  box.focus();box.select();
+  try{ok=document.execCommand("copy")}catch(e2){}
+ }
+ if(box.value===value)put("copyState",ok?"Copied offline command.":"Command selected. Copy the text with your device’s copy action.");
+};
+$("command").onclick=e=>e.target.select();
+drawMap();syncLookup();
+
+</script></body></html>
