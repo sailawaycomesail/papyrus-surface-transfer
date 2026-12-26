@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Inspect two placements · PHerc0343P</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#132f33;--soft:#4c6566;--teal:#075e59;--paper:#f8f7f1;--line:#c7cfca;--warn:#763312;--accent:#d58542;--mono:ui-monospace,Consolas,monospace}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.47 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,footer{max-width:1200px;margin:auto;padding:0 clamp(12px,3.2vw,40px)}
+header,.pick,.bar,.sectionTitle,.mast,.footer,.axes,.legend{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header{padding:20px 0 16px;border-bottom:1px solid var(--line)}
+.kicker,small,.num{font:600 12px/1.5 var(--mono);letter-spacing:.095em;text-transform:uppercase}
+.kicker{color:var(--teal)}.mast{gap:8px}.seal{display:inline-block;width:26px;height:20px;background:repeating-linear-gradient(-22deg,var(--teal) 0 3px,transparent 3px 6px);border-radius:50%}
+h1,h2,h3,p{margin:0}h1,h2{font:normal clamp(32px,4.8vw,58px)/1.08 Georgia,serif;letter-spacing:-.034em}h1{margin:.44em 0 .18em}h2{font-size:clamp(25px,3.2vw,36px)}h3{font-size:17px}p{color:var(--soft);max-width:81ch}.deck{max-width:78ch}
+button,select,.download{font:inherit;min-width:0;max-width:100%;font-weight:600;cursor:pointer;color:var(--ink);background:white;border:1px solid #9eaeaa;border-radius:6px;padding:9px 14px;min-height:44px;touch-action:manipulation}
+select{font-size:16px;width:100%;padding:9px 8px}button[aria-pressed=true],.download{color:white;background:var(--teal);border-color:var(--teal)}
+button:hover,.download:hover,select:hover{box-shadow:inset 0 0 0 2px #68948e}*:focus-visible{outline:3px solid #bf6325;outline-offset:3px}
+.pick{margin:24px 0 14px;gap:15px}.picker{flex:1;min-width:min(375px,100%)}.picker small{display:block;margin:0 0 5px}.facts{display:flex;gap:clamp(17px,3vw,44px);flex-wrap:wrap}strong{font-weight:700}.facts b{font:normal clamp(20px,2.2vw,27px)/1.1 Georgia,serif;display:block}.facts small{letter-spacing:.02em;color:var(--soft);font-weight:500}
+#notice{border-left:4px solid var(--teal);background:#e2ede8;padding:12px 16px;margin-bottom:18px;font-size:15px}
+#notice.warn{background:#f7e8d5;color:var(--warn);border-color:#b35e26}
+#flat:not(:empty){margin:-5px 0 18px;padding:10px 16px;background:#f6e5dc;border-left:4px solid #994121}.bar{gap:10px;padding-bottom:14px}.buttons{display:inline-flex;flex-wrap:wrap;gap:4px}.buttons button{font-size:14px;padding:9px 12px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+figure{min-width:0;margin:0}.cap{display:flex;justify-content:space-between;align-items:baseline;gap:6px;flex-wrap:wrap;padding:8px 0;color:var(--ink)}
+.cap span,.meta,.legend,.caption,details,.pixel,footer,.download span{font-size:14px}
+.cap span,.meta,.caption,.legend{color:var(--soft)}
+.mount{aspect-ratio:1;background:#142428;display:grid;place-items:center;overflow:hidden;border-radius:5px;position:relative}
+.stage{position:relative;width:100%;line-height:0}
+canvas{display:block;width:100%;image-rendering:pixelated}
+.raw{cursor:crosshair}.trace{position:absolute;inset:0;pointer-events:none;height:100%;image-rendering:auto}
+.meta,.pixel{font:12px/1.6 var(--mono);overflow-wrap:anywhere}.meta{padding-top:6px}.pixel{color:var(--teal)}
+.legend{margin:15px 0 8px;gap:8px;justify-content:flex-start}.legend span{display:inline-flex;align-items:center;gap:7px;background:#142428;color:#f8fbfb;border-radius:4px;padding:5px 10px;font-size:13px}.legend i{display:inline-block;width:23px;border-top:3px solid #61f6ee}.legend .d{border-top:3px dashed #ffbf53}.legend .s{border-color:white}
+.num{color:var(--teal);display:block;margin-bottom:6px}
+section{border-top:1px solid var(--line);padding:23px 0 27px}.sectionTitle{margin-bottom:13px}
+section>p{margin:9px 0}.paper{margin:18px 0}.readout{display:grid;grid-template-columns:minmax(215px,.8fr) 2fr;gap:26px;align-items:center}
+#matrix{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}
+#matrix button{font:600 13px/1 var(--mono);border-radius:3px;min-height:42px;padding:6px 1px;border:1px solid #c4d1cd;color:var(--ink);background:#e6eee9}
+#matrix .one{background:#f4dfc3;color:#643109;border-color:#d8b98e}
+#matrix .two{background:#863817;color:white;border-color:#863817}
+#matrix button[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:1px;z-index:1}
+#inspect{margin:.5em 0;font:normal clamp(21px,2.5vw,28px)/1.22 Georgia,serif}
+details{margin-top:12px;color:var(--soft)}summary{cursor:pointer;font-weight:600;color:var(--teal);padding:6px 0}code{font:12px/1.55 var(--mono);overflow-wrap:anywhere}
+.exports{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:19px}.download{text-decoration:none;display:block;font-size:17px;padding:13px 17px}.download span{display:block;font-weight:400;color:#e9fbf2}
+.download.alt{background:#203840;border-color:#203840}.digest{margin-top:6px;display:block;color:var(--soft)}.exports div{min-width:0}
+footer{padding-bottom:38px}footer p{padding-top:16px;border-top:1px solid var(--line);max-width:none}a{color:var(--teal)}.fallback{color:#8a3113;font-weight:600}
+@media(max-width:830px){.pick{align-items:end}.buttons button{padding:9px 10px}.grid{gap:10px}.bar{justify-content:flex-start}.cap{gap:0;display:block}.cap span{display:block;font-size:13px}.meta,.pixel{font-size:11px}.readout{gap:17px}.facts{width:100%;justify-content:flex-start}}
+@media(max-width:650px){.grid,.readout,.exports{grid-template-columns:1fr}.grid{gap:16px}.cap{display:flex;gap:7px}.cap span{font-size:14px}.buttons button{font-size:14px;padding:8px}.facts{gap:14px;justify-content:space-between}.facts small{font-size:11px;letter-spacing:0}.facts b{font-size:20px}.meta,.pixel{font-size:12px}.legend{margin-top:16px}.readout{grid-template-columns:minmax(0,1fr)}#matrix button{min-height:44px}.bar{gap:7px}.stage{max-height:100%}.mount{max-width:465px;margin-inline:auto}.kicker{font-size:11px}header{padding:14px 0;gap:4px}.picker{min-width:100%}.picker select{font-size:16px}.pick{margin-top:17px}.grid figure{max-width:465px;width:100%;margin:auto}.caption,.deck{font-size:15px}}
+@media(max-width:370px){.buttons button{padding:7px 6px;font-size:13px}.facts{gap:9px}.facts b{font-size:18px}.facts small{font-size:10px}body{font-size:15px}.picker select{padding-left:2px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="mast"><span class="seal"></span><span class="kicker">PHerc0343P / Surface transfer</span></div><small>Offline review</small></header>
+<h1>One edit, two placements</h1>
+<p class="deck">Inspect a saved surface edit on three CT volumes. The December reconstruction has two possible placements. Compare their traces on the same voxels before choosing a grid.</p>
+<noscript>This viewer needs JavaScript. The local Python workflow also writes both full-grid ZIPs separately.</noscript>
+<div class="pick">
+<label class="picker"><small>Segment · row, column · saved edit</small><select id="trial"></select></label>
+<div class="facts"><div><small>Peak edit</small><b id="peak"></b></div><div><small>Same-index gap</small><b id="gap"></b></div><div><small>Flagged controls</small><b id="flags"></b></div></div>
+</div>
+<div id="notice" role="status"></div>
+<div id="flat" class="fallback" role="status"></div>
+<div class="bar">
+<div class="buttons" id="state" role="group" aria-label="Surface revision"><button value="base">Before</button><button value="edit">After</button></div>
+<div class="buttons" id="depth" role="group" aria-label="Native plane"><button value="0">Z −</button><button value="1">Center</button><button value="2">Z +</button></div>
+<div class="buttons" id="mode" role="group" aria-label="Traces on CT"><button value="both">Both</button><button value="axial">Axial</button><button value="profile">Profile</button><button value="raw">Raw CT</button></div>
+</div>
+<div class="grid" id="scans"></div>
+<div class="legend"><span><i class="s"></i>Shared surface</span><span><i></i>Axial</span><span><i class="d"></i>Profile</span></div>
+<p class="caption">Select a pixel or use arrow keys for the native value. Each view stays on its original center, rounded independently. Z steps are 4 fine voxels or 1 coarse voxel. Teal margins lie outside the fine crop. Uniform dark regions inside it can be part of the masked scan. No cross-scan pixel correspondence is implied.</p>
+<details><summary>How the traces work</summary><p>Each line is the section through a bilinear 5 × 5 grid at the displayed Z, sampled along 513 positions. Only supported intersections are drawn. A white line is shared by both packages. Historical and December reconstruct the same scan. The fine volume comes from a separate acquisition. The December window stays fixed on the original profile center. Raw grayscale spans 0–255. X points right and Y down. All coordinates are zero-based in the full volumes.</p><p id="readback"></p></details>
+<div class="paper"></div>
+<section>
+<div class="sectionTitle"><div><small class="num">01 / Placement check</small><h2>How far apart are the surfaces?</h2></div></div>
+<div class="readout">
+<div><div id="matrix" role="group" aria-label="Lower bound at each original control in micrometers"></div><p class="caption">Lower bounds in µm, rounded for display. Select a control.</p></div>
+<div><small id="rc"></small><div id="inspect" aria-live="polite"></div><p id="same"></p><p class="caption"><strong id="texture"></strong> The same control can slide along a sheet. We also bound the distance to the nearest point anywhere on the opposing clipped mesh, taking the smaller direction. Values use the original placements. Trace toggles leave this check unchanged.</p><details><summary>What triggers a warning?</summary><p>Tan exceeds a one-placement movement allowance of 11.31 µm. Rust exceeds the combined allowance of 20.93 µm for the two returns. These bounds are specific to the transfer model. Neither color identifies the physical sheet or establishes a registration error. A pale cell can still need inspection.</p></details></div>
+</div></section>
+<section>
+<div class="sectionTitle"><div><small class="num">02 / Fine scan</small><h2>What changed on the surface?</h2></div></div>
+<div class="grid" id="surface"></div>
+<p id="change"></p><p class="caption">Both 312 × 312 images sample the fine scan at zero offset on the same parameter grid. The portable renderer uses trilinear interpolation. Differences reflect sampled intensity and can include texture, noise and displacement. They do not establish readable ink.</p>
+</section>
+<section>
+<small class="num">03 / Full coordinates</small><h2>Keep a candidate for review</h2>
+<p>Each ZIP contains the saved <strong>after</strong> grids for all three full volumes and their checks. The December grid differs. Keep the original project and load each TIFXYZ only against its matching full volume at level zero. Never load these into the local crop.</p>
+<p class="caption" id="checks"></p>
+<div class="exports"><div><a class="download" id="axial" href="#">↓ Axial ZIP<span>Three full TIFXYZ grids</span></a><code class="digest" id="axialSha"></code></div><div><a class="download alt" id="profile" href="#">↓ Profile ZIP<span>Three full TIFXYZ grids</span></a><code class="digest" id="profileSha"></code></div></div>
+<details><summary>Volume IDs and original field hash</summary><div id="ids"></div><code id="hash"></code></details>
+</section></main>
+<footer><p>Vesuvius Challenge contributors · PHerc0343P. <a href="https://scrollprize.org/data">CT and surface sources</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. Cropping, resampling, transfer, saved examples and software by OpenAI Codex agents. Test edits carry no expert endorsement. This file needs no server.</p></footer>
+<script>
+"use strict";
+const trials=__TRIALS__;
+const $=id=>document.getElementById(id), text=(id,x)=>{$(id).textContent=x},raw=s=>Uint8Array.from(atob(s),x=>x.charCodeAt(0));
+const names={historical:"Historical",fine:"Fine scan",december:"December"};
+const roles=["historical","fine","december"], views={state:"edit",depth:"1",mode:"both"},px={},urls={};
+let active,stack,control=12;
+const unit=x=>x.toFixed(2)+" µm";
+function make(tag,parent,cls="",s=""){
+ const n=document.createElement(tag);n.className=cls;n.textContent=s;parent.appendChild(n);return n;
+}
+function card(id,parent,name,hint){
+ const f=make("figure",$(parent)),cap=make("figcaption",f,"cap");make("h3",cap,"",name);make("span",cap,"",hint).id=id+"Hint";
+ const m=make("div",f,"mount"),s=make("div",m,"stage"),c=make("canvas",s);c.id=id;c.setAttribute("aria-label",name);return [f,s,c];
+}
+function draw(c,w,h,data,diff=false){
+ c.width=w;c.height=h;const ctx=c.getContext("2d"),frame=ctx.createImageData(w,h);
+ for(let i=0;i<data.length;++i){
+  const v=data[i],j=i*4,a=frame.data;
+  if(diff){const t=Math.min(1,Math.abs(v)/32),col=v<0?[43,188,219]:[255,161,67];for(let k=0;k<3;k++)a[j+k]=Math.round(18+t*(col[k]-18))}
+  else a[j]=a[j+1]=a[j+2]=v;
+  a[j+3]=255;
+ }
+ ctx.putImageData(frame,0,0);
+}
+function section(grid,z){
+ const dz=grid.slice(1).flatMap((row,i)=>row.map((v,j)=>v[2]-grid[i][j][2]));
+ if(!(dz.every(v=>v>0)||dz.every(v=>v<0)))return [];
+ const pts=[];
+ for(let i=0;i<=512;i++){
+  const u=i/128,j=Math.min(3,Math.floor(u)),t=u-j;
+  const rows=grid.map(r=>r[j].map((v,k)=>v+t*(r[j+1][k]-v)));
+  let hit=null;
+  for(let k=0;k<4;k++){
+   const a=rows[k],b=rows[k+1],s=(z-a[2])/(b[2]-a[2]);
+   if(s>=0&&s<=1){hit=[a[0]+s*(b[0]-a[0]),a[1]+s*(b[1]-a[1])];break}
+  }
+  pts.push(hit);
+ }
+ return pts;
+}
+function overlay(role){
+ const p=active.planes[role],z=p.z[+views.depth],[h,w]=p.shape,c=$(role+"Trace"),scale=1100/w;
+ c.width=1100;c.height=Math.round(h*scale);const ctx=c.getContext("2d"),sx=c.width/w,sy=c.height/h;
+ const keys=views.mode==="raw"?[]:role==="december"?(views.mode==="both"?["axial","profile"]:[views.mode]):[role];
+ const skipped=[];
+ for(const k of keys){
+  const points=section(active[views.state][k],z);
+  let pen=false,n=0;
+  ctx.beginPath();
+  for(const q of points){
+   if(!q){pen=false;continue}
+   const x=(q[0]-p.origin[0]+.5)*sx,y=(q[1]-p.origin[1]+.5)*sy;
+   if(pen)ctx.lineTo(x,y);else ctx.moveTo(x,y);pen=true;
+   if(x>=0&&x<c.width&&y>=0&&y<c.height)n++;
+  }
+  ctx.setLineDash(k==="profile"?[25,14]:[]);ctx.lineJoin="round";
+  ctx.lineWidth=12;ctx.strokeStyle="#07161bd6";ctx.stroke();ctx.lineWidth=6;
+  ctx.strokeStyle=k==="profile"?"#ffbf53":k==="axial"?"#61f6ee":"#fff";ctx.stroke();
+  if(n<2)skipped.push(k);
+ }
+ return skipped;
+}
+function inspect(k,x,y){
+ const p=active.planes[k],[h,w]=p.shape,d=+views.depth;
+ x=Math.min(w-1,Math.max(0,x));y=Math.min(h-1,Math.max(0,y));px[k]=[x,y];
+ text(k+"Pixel","X "+(p.origin[0]+x)+" · Y "+(p.origin[1]+y)+" · value "+stack[k][(d*h+y)*w+x]);
+}
+function paint(){
+ for(const [key,v] of Object.entries(views))for(const b of $(key).children)b.setAttribute("aria-pressed",String(v===b.value));
+ const issues=[];
+ for(const k of roles){
+  const p=active.planes[k],[h,w]=p.shape,n=+views.depth;
+  const c=$(k);draw(c,w,h,stack[k].subarray(n*h*w,(n+1)*h*w));
+  c.parentElement.style.width=(100*w/Math.max(w,h))+"%";
+  text(k+"Hint",p.pitch+" µm / voxel");
+  text(k+"Meta","Z "+p.z[n]+" · "+w+" × "+h+" px · "+Math.round(w*p.pitch)+" × "+Math.round(h*p.pitch)+" µm");
+  const missing=overlay(k);if(missing.length)issues.push(...missing);
+  text(k+"Missing",missing.length?"Trace outside view or uncertain • "+missing.join(", "):"");
+  inspect(k,...px[k]);
+ }
+ text("readback",issues.length?"Some traces cannot be shown on this plane.":"");
+}
+function selectControl(i){
+ control=i;const [v,lo,hi]=active.gap.points[i];
+ const range=active.support.map(a=>a[i].join("–"));
+ text("texture","Fine CT in a 13³ voxel box around this control spans "+range[0]+" before and "+range[1]+" after.");
+ for(const [j,b] of Array.from($("matrix").children).entries())b.setAttribute("aria-pressed",String(j===i));
+ text("rc","Row "+(active.center[0]+Math.floor(i/5)-2)+" · column "+(active.center[1]+i%5-2));
+ text("inspect",lo.toFixed(2)+"–"+unit(hi)+" to the other surface");
+ text("same","The matching control is "+unit(v)+" away.");
+}
+function show(n){
+ active=trials[n];stack={};const g=active.gap;
+ text("peak",unit(active.peak));text("gap",unit(g.paired_um));text("flags",g.above_both+" / 25");
+ $("notice").className=g.above_both?"warn":"";
+ text("notice",g.above_both?"Inspect both placements. At "+g.above_both+" control"+(g.above_both===1?"":"s")+" the original surfaces remain over 20.93 µm apart even allowing a slide along the other mesh. Neither placement has expert confirmation.":"No control clears the combined warning threshold. A large shift at matching indices may run along the sheet. Check both traces.");
+ const counts=active.support.map(a=>a.filter(v=>v[0]===v[1]).length),center=active.support.some(a=>a[12][0]===a[12][1]);
+ text("flat",counts[0]+counts[1]?"Uniform fine CT in 13³ voxel boxes around "+counts[0]+" controls before and "+counts[1]+" after."+ (center?" The center has no local contrast. Do not infer a sheet there.":" Inspect these locations before using either grid."):"");
+ $("matrix").replaceChildren();
+ g.points.forEach((row,i)=>{
+  const b=make("button",$("matrix"),row[1]>g.both_bound_um?"two":row[1]>g.one_bound_um?"one":"",row[1].toFixed(1));
+  b.setAttribute("aria-label","Row "+(active.center[0]+Math.floor(i/5)-2)+", column "+(active.center[1]+i%5-2)+", lower bound "+unit(row[1]));
+  b.onclick=()=>selectControl(i);
+ });
+ selectControl(12);
+ for(const k of roles){const p=active.planes[k];stack[k]=raw(p.bytes);px[k]=p.shape.slice().reverse().map(x=>Math.floor(x/2))}
+ const [a,b]=active.surface.map(raw),d=Int16Array.from(b,(v,i)=>v-a[i]);
+ draw($("before"),312,312,a);draw($("after"),312,312,b);draw($("delta"),312,312,d,true);
+ text("change",d.reduce((s,x)=>s+(x!==0),0).toLocaleString("en-US")+" of 97,344 pixels changed. Blue is darker and orange brighter. Color saturates at ±32 levels.");
+ text("checks",active.moved+" of 25 controls moved"+(active.rim?", including the outer rim":"")+". Maximum return cycle "+active.cycle.toFixed(5)+" fine voxel. A small round trip checks arithmetic only.");
+ text("hash","field.json SHA-256 · "+active.field);
+ text("ids",roles.map(k=>names[k]+" "+active.planes[k].volume).join(" / "));
+ for(const k of ["axial","profile"]){
+  if(urls[k])URL.revokeObjectURL(urls[k]);
+  urls[k]=URL.createObjectURL(new Blob([raw(active.zip[k])],{type:"application/zip"}));
+  $(k).href=urls[k];$(k).download=active.id+"-"+k+".zip";
+  text(k+"Sha","SHA-256 · "+active.sha[k]);
+ }
+ paint();
+}
+for(const k of roles){
+ const [f,s,c]=card(k,"scans",names[k],"");c.tabIndex=0;c.className="raw";
+ const trace=make("canvas",s,"trace");trace.id=k+"Trace";trace.setAttribute("aria-hidden","true");
+ make("div",f,"meta").id=k+"Meta";const out=make("div",f,"pixel");out.id=k+"Pixel";out.setAttribute("aria-live","polite");make("div",f,"fallback").id=k+"Missing";
+ c.onclick=e=>{const box=c.getBoundingClientRect();inspect(k,Math.floor((e.clientX-box.left)*c.width/box.width),Math.floor((e.clientY-box.top)*c.height/box.height))};
+ c.onkeydown=e=>{const move={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowDown:[0,1],ArrowUp:[0,-1]}[e.key];if(move){e.preventDefault();inspect(k,px[k][0]+move[0],px[k][1]+move[1])}};
+}
+for(const [k,name,hint] of [["before","Before","Original"],["after","After","Saved edit"],["delta","After − before","Signed change"]])card(k,"surface",name,hint);
+for(const k of Object.keys(views))for(const b of $(k).children)b.onclick=()=>{views[k]=b.value;paint()};
+trials.forEach((v,i)=>{const label=v.segment+" · "+v.center.join(", ")+" · "+(v.pulse?v.pulse+" pair"+(v.pulse===1?"":"s"):"saved");$("trial").add(new Option(label,String(i)))});
+$("trial").onchange=()=>show(+$("trial").value);
+show(0);
+</script>
+</body>
+</html>

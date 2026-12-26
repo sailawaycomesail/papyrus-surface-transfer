@@ -2,6 +2,18 @@
 
 A point on a flattened image can fall on another sheet if you copy it to a different grid. Here you can find a documented patch, compare it with the original CT, edit it in VC3D and take the change back to the other grids.
 
+## One edit, two December placements
+
+**[Save the offline comparison · 17.51 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.26.0/results/paired/review.html)** · **[Get the editable project · 46.54 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.26.0/PHerc0343P-paired.zip)** · [Run the starter](PAIRED_QUICK.md)
+
+Open the saved HTML and look at **December**. Switch between **Axial** and **Profile**. Both transfers pass their round-trip checks, yet their original center controls sit more than **21 µm** from the opposing surface. The two lines cross different features on exactly the same CT pixels.
+
+![A saved VC3D edit on three native CT sections, with the December alternatives and the corresponding change on the fine surface](results/paired/comparison.png)
+
+[Inspect 12 saved edits](PAIRED.md) at 10 sites on the PHerc0343P fragment. Change the slice, check individual controls and export either set of three full-coordinate grids. The second example shows how nonzero CT can have [no local contrast](PAIRED_TRIAL.md). These are test strokes with no expert assessment of the correct sheet.
+
+The [placement warning](PAIRED_GAP.md) flags 82 overlapping fields around 12 controls. It also helps distinguish a slide along the surface from a large gap between candidate surfaces. [See two nearly equal shifts with very different effects](PAIRED_NORMALS.md).
+
 ## Choose a field on PHerc0343P
 
 **[Save the offline viewer and planner · 17.28 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.25.0/results/fieldmap/fields.html)** · **[Get the editable starter · 28.78 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.25.0/results/fieldmap/PHerc0343P-fields.zip)** · [Run the example](FIELDMAP_QUICK.md)

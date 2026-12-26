@@ -1,0 +1,601 @@
+{
+  "available_blocks": 3236,
+  "candidates": {
+    "20250511003658": {
+      "high": {
+        "geometry": 115,
+        "available": 0
+      },
+      "low": {
+        "geometry": 45,
+        "available": 0
+      }
+    },
+    "20250902170435": {
+      "high": {
+        "geometry": 103,
+        "available": 0
+      },
+      "low": {
+        "geometry": 116,
+        "available": 1
+      }
+    },
+    "20250902170441": {
+      "high": {
+        "geometry": 96,
+        "available": 0
+      },
+      "low": {
+        "geometry": 299,
+        "available": 32
+      }
+    },
+    "20250902170447": {
+      "high": {
+        "geometry": 372,
+        "available": 39
+      },
+      "low": {
+        "geometry": 358,
+        "available": 59
+      }
+    },
+    "20250902171202": {
+      "high": {
+        "geometry": 221,
+        "available": 42
+      },
+      "low": {
+        "geometry": 234,
+        "available": 83
+      }
+    },
+    "20250902171204": {
+      "high": {
+        "geometry": 148,
+        "available": 59
+      },
+      "low": {
+        "geometry": 144,
+        "available": 81
+      }
+    },
+    "20250904233748": {
+      "high": {
+        "geometry": 357,
+        "available": 179
+      },
+      "low": {
+        "geometry": 170,
+        "available": 136
+      }
+    },
+    "20250905172054": {
+      "high": {
+        "geometry": 164,
+        "available": 64
+      },
+      "low": {
+        "geometry": 196,
+        "available": 133
+      }
+    }
+  },
+  "study": [
+    {
+      "segment": "20250904233748",
+      "difference_um": 0.0006500519262182536,
+      "high": {
+        "rc": [
+          37,
+          16
+        ],
+        "center_um": 18.74496256940823,
+        "axial": {
+          "total": 6400,
+          "converged": 6400,
+          "complete_stencil": 6400,
+          "n": 6400,
+          "max_residual": 1.2757921039830462e-11,
+          "max_rc_shift": 0.08796491102621062,
+          "matched_distance_um": 18.740146098136467,
+          "normal_um": 10.775523757969053,
+          "direct": {
+            "mean": 25.76068265232685,
+            "median": 21.30299593240737,
+            "correlation": 0.6399308379027506
+          },
+          "normal": {
+            "mean": 26.144903740974904,
+            "median": 21.671868261268877,
+            "correlation": 0.6355522529688977
+          }
+        },
+        "profile": {
+          "total": 6400,
+          "converged": 6400,
+          "complete_stencil": 6400,
+          "n": 6400,
+          "max_residual": 1.4362315617080456e-11,
+          "max_rc_shift": 0.08838934696000189,
+          "matched_distance_um": 18.740146098136467,
+          "normal_um": 10.988233365402627,
+          "direct": {
+            "mean": 25.76068265232685,
+            "median": 21.30299593240737,
+            "correlation": 0.6399308379027507
+          },
+          "normal": {
+            "mean": 27.007962496184074,
+            "median": 22.41111250478773,
+            "correlation": 0.6217466013809199
+          }
+        }
+      },
+      "low": {
+        "rc": [
+          42,
+          34
+        ],
+        "center_um": 18.74561262133445,
+        "axial": {
+          "total": 6400,
+          "converged": 6400,
+          "complete_stencil": 6400,
+          "n": 6400,
+          "max_residual": 1.0193089287085856e-11,
+          "max_rc_shift": 0.10961932315831069,
+          "matched_distance_um": 18.744853592781656,
+          "normal_um": 0.470646825078239,
+          "direct": {
+            "mean": 19.574605576789878,
+            "median": 14.148813363696895,
+            "correlation": 0.7532639414310062
+          },
+          "normal": {
+            "mean": 1.152514550493428,
+            "median": 0.8103155339462305,
+            "correlation": 0.9990644332651197
+          }
+        },
+        "profile": {
+          "total": 6400,
+          "converged": 6400,
+          "complete_stencil": 6400,
+          "n": 6400,
+          "max_residual": 1.0212323871323758e-11,
+          "max_rc_shift": 0.11040720244805757,
+          "matched_distance_um": 18.744853592781656,
+          "normal_um": 0.4629747915434255,
+          "direct": {
+            "mean": 19.574605576789878,
+            "median": 14.148813363696895,
+            "correlation": 0.7532639414310062
+          },
+          "normal": {
+            "mean": 1.106461447735924,
+            "median": 0.7663350194063341,
+            "correlation": 0.999069214828263
+          }
+        }
+      }
+    },
+    {
+      "segment": "20250902170447",
+      "difference_um": 0.0018575866953760567,
+      "high": {
+        "rc": [
+          112,
+          46
+        ],
+        "center_um": 16.332868013835572,
+        "axial": {
+          "total": 6400,
+          "converged": 6400,
+          "complete_stencil": 6400,
+          "n": 6400,
+          "max_residual": 2.817344689960373e-12,
+          "max_rc_shift": 0.061242401477199504,
+          "matched_distance_um": 16.32883500102395,
+          "normal_um": 12.550801504556826,
+          "direct": {
+            "mean": 18.656268521485806,
+            "median": 15.094691080944656,
+            "correlation": 0.5317253531796828
+          },
+          "normal": {
+            "mean": 16.09206383403567,
+            "median": 13.368048079464565,
+            "correlation": 0.6753018807897558
+          }
+        },
+        "profile": {
+          "total": 6400,
+          "converged": 6400,
+          "complete_stencil": 6400,
+          "n": 6400,
+          "max_residual": 9.787819048873125e-12,
+          "max_rc_shift": 0.061298342920107496,
+          "matched_distance_um": 16.32883500102395,
+          "normal_um": 12.730631246430498,
+          "direct": {
+            "mean": 18.656268521485806,
+            "median": 15.094691080944656,
+            "correlation": 0.5317253531796828
+          },
+          "normal": {
+            "mean": 16.126414898891543,
+            "median": 13.389748257087042,
+            "correlation": 0.6371436273033954
+          }
+        }
+      },
+      "low": {
+        "rc": [
+          106,
+          79
+        ],
+        "center_um": 16.33472560053095,
+        "axial": {
+          "total": 6400,
+          "converged": 6400,
+          "complete_stencil": 6400,
+          "n": 6400,
+          "max_residual": 1.3358787799519281e-11,
+          "max_rc_shift": 0.09776895989312617,
+          "matched_distance_um": 16.33539120510374,
+          "normal_um": 0.3719907698297964,
+          "direct": {
+            "mean": 12.050765184008169,
+            "median": 9.769151364965474,
+            "correlation": 0.7515328377814775
+          },
+          "normal": {
+            "mean": 0.7435207024129536,
+            "median": 0.5066344115956909,
+            "correlation": 0.9989876395182815
+          }
+        },
+        "profile": {
+          "total": 6400,
+          "converged": 6400,
+          "complete_stencil": 6400,
+          "n": 6400,
+          "max_residual": 1.2450148559758542e-11,
+          "max_rc_shift": 0.09826762063701633,
+          "matched_distance_um": 16.33539120510374,
+          "normal_um": 0.36665598173660463,
+          "direct": {
+            "mean": 12.050765184008169,
+            "median": 9.769151364965474,
+            "correlation": 0.7515328377814776
+          },
+          "normal": {
+            "mean": 0.7653175121946612,
+            "median": 0.5015921610335283,
+            "correlation": 0.9989510743006866
+          }
+        }
+      }
+    },
+    {
+      "segment": "20250902171202",
+      "difference_um": 0.0035922525031928387,
+      "high": {
+        "rc": [
+          108,
+          36
+        ],
+        "center_um": 16.44919040995095,
+        "axial": {
+          "total": 6400,
+          "converged": 6400,
+          "complete_stencil": 6400,
+          "n": 6400,
+          "max_residual": 1.3577844217485992e-11,
+          "max_rc_shift": 0.06559496818816057,
+          "matched_distance_um": 16.446280153517577,
+          "normal_um": 12.36343492911502,
+          "direct": {
+            "mean": 19.710221376041957,
+            "median": 15.89914233320092,
+            "correlation": 0.3125602654573496
+          },
+          "normal": {
+            "mean": 18.472752020833838,
+            "median": 14.944578978600696,
+            "correlation": 0.3936534069617083
+          }
+        },
+        "profile": {
+          "total": 6400,
+          "converged": 6400,
+          "complete_stencil": 6400,
+          "n": 6400,
+          "max_residual": 1.145885816826747e-11,
+          "max_rc_shift": 0.06541764837525732,
+          "matched_distance_um": 16.446280153517577,
+          "normal_um": 12.35741425266087,
+          "direct": {
+            "mean": 19.710221376041957,
+            "median": 15.89914233320092,
+            "correlation": 0.3125602654573496
+          },
+          "normal": {
+            "mean": 18.53239034700569,
+            "median": 14.839651629822889,
+            "correlation": 0.40120486621767165
+          }
+        }
+      },
+      "low": {
+        "rc": [
+          102,
+          67
+        ],
+        "center_um": 16.452782662454144,
+        "axial": {
+          "total": 6400,
+          "converged": 6400,
+          "complete_stencil": 6400,
+          "n": 6400,
+          "max_residual": 1.1446659383408055e-11,
+          "max_rc_shift": 0.09883052088964295,
+          "matched_distance_um": 16.456085985228356,
+          "normal_um": 0.44334411179514466,
+          "direct": {
+            "mean": 11.252536829621873,
+            "median": 9.024729838087268,
+            "correlation": 0.9253940414833676
+          },
+          "normal": {
+            "mean": 2.3550343264708697,
+            "median": 1.956033793487812,
+            "correlation": 0.9978366515637579
+          }
+        },
+        "profile": {
+          "total": 6400,
+          "converged": 6400,
+          "complete_stencil": 6400,
+          "n": 6400,
+          "max_residual": 1.1795556621843334e-11,
+          "max_rc_shift": 0.09947113903138227,
+          "matched_distance_um": 16.456085985228356,
+          "normal_um": 0.4382085346672911,
+          "direct": {
+            "mean": 11.252536829621873,
+            "median": 9.024729838087268,
+            "correlation": 0.9253940414833677
+          },
+          "normal": {
+            "mean": 2.282787507626133,
+            "median": 1.939552016450076,
+            "correlation": 0.997913536092
+          }
+        }
+      }
+    },
+    {
+      "segment": "20250902171204",
+      "difference_um": 0.007343929309609365,
+      "high": {
+        "rc": [
+          99,
+          39
+        ],
+        "center_um": 16.073757224920488,
+        "axial": {
+          "total": 6400,
+          "converged": 6400,
+          "complete_stencil": 6400,
+          "n": 6400,
+          "max_residual": 1.459725074010351e-11,
+          "max_rc_shift": 0.06788891752038229,
+          "matched_distance_um": 16.106703397729937,
+          "normal_um": 11.909279436297275,
+          "direct": {
+            "mean": 20.18837119466859,
+            "median": 17.001812780312044,
+            "correlation": 0.6197925949992372
+          },
+          "normal": {
+            "mean": 18.81360389354056,
+            "median": 15.969276730826294,
+            "correlation": 0.6824926736487328
+          }
+        },
+        "profile": {
+          "total": 6400,
+          "converged": 6400,
+          "complete_stencil": 6400,
+          "n": 6400,
+          "max_residual": 1.465603078268241e-11,
+          "max_rc_shift": 0.068492169670336,
+          "matched_distance_um": 16.106703397729937,
+          "normal_um": 11.377262489217317,
+          "direct": {
+            "mean": 20.18837119466859,
+            "median": 17.001812780312044,
+            "correlation": 0.6197925949992372
+          },
+          "normal": {
+            "mean": 18.931601228376294,
+            "median": 16.128930735612762,
+            "correlation": 0.6812499183920786
+          }
+        }
+      },
+      "low": {
+        "rc": [
+          38,
+          86
+        ],
+        "center_um": 16.081101154230097,
+        "axial": {
+          "total": 6400,
+          "converged": 6400,
+          "complete_stencil": 6400,
+          "n": 6400,
+          "max_residual": 9.471273441009326e-12,
+          "max_rc_shift": 0.10128320635701349,
+          "matched_distance_um": 16.082738587115205,
+          "normal_um": 1.1625754222482678,
+          "direct": {
+            "mean": 23.137579452808982,
+            "median": 18.510755221777003,
+            "correlation": 0.7338945839704204
+          },
+          "normal": {
+            "mean": 4.112223556078494,
+            "median": 2.7807000025994597,
+            "correlation": 0.9918158532662126
+          }
+        },
+        "profile": {
+          "total": 6400,
+          "converged": 6400,
+          "complete_stencil": 6400,
+          "n": 6400,
+          "max_residual": 8.430856953749056e-12,
+          "max_rc_shift": 0.10221789791688363,
+          "matched_distance_um": 16.082738587115205,
+          "normal_um": 0.8065439370855556,
+          "direct": {
+            "mean": 23.137579452808982,
+            "median": 18.510755221777003,
+            "correlation": 0.7338945839704203
+          },
+          "normal": {
+            "mean": 3.834610888337232,
+            "median": 2.5226075753403023,
+            "correlation": 0.9933132965830151
+          }
+        }
+      }
+    },
+    {
+      "segment": "20250905172054",
+      "difference_um": 0.023393536981631158,
+      "high": {
+        "rc": [
+          103,
+          26
+        ],
+        "center_um": 15.19007863851236,
+        "axial": {
+          "total": 6400,
+          "converged": 6400,
+          "complete_stencil": 6400,
+          "n": 6400,
+          "max_residual": 1.3971955249325936e-11,
+          "max_rc_shift": 0.061867767183202416,
+          "matched_distance_um": 15.190071093424786,
+          "normal_um": 11.821128105964624,
+          "direct": {
+            "mean": 19.91996473759679,
+            "median": 15.43320573814922,
+            "correlation": 0.5314757666770795
+          },
+          "normal": {
+            "mean": 18.45879839532053,
+            "median": 14.469065672853386,
+            "correlation": 0.5999507144213577
+          }
+        },
+        "profile": {
+          "total": 6400,
+          "converged": 6400,
+          "complete_stencil": 6400,
+          "n": 6400,
+          "max_residual": 1.3989271008779387e-11,
+          "max_rc_shift": 0.06185435807546669,
+          "matched_distance_um": 15.190071093424786,
+          "normal_um": 11.808603767371594,
+          "direct": {
+            "mean": 19.91996473759679,
+            "median": 15.43320573814922,
+            "correlation": 0.5314757666770795
+          },
+          "normal": {
+            "mean": 18.575717032273488,
+            "median": 14.637957148162208,
+            "correlation": 0.6104737916493695
+          }
+        }
+      },
+      "low": {
+        "rc": [
+          38,
+          71
+        ],
+        "center_um": 15.166685101530728,
+        "axial": {
+          "total": 6400,
+          "converged": 6400,
+          "complete_stencil": 6400,
+          "n": 6400,
+          "max_residual": 1.2006937129240652e-11,
+          "max_rc_shift": 0.09531839398377939,
+          "matched_distance_um": 15.167841234202982,
+          "normal_um": 1.1873188107971544,
+          "direct": {
+            "mean": 15.311355107603944,
+            "median": 11.974007121671978,
+            "correlation": 0.6587416029116558
+          },
+          "normal": {
+            "mean": 2.5615615356265566,
+            "median": 1.6709445125730866,
+            "correlation": 0.9890852507543498
+          }
+        },
+        "profile": {
+          "total": 6400,
+          "converged": 6400,
+          "complete_stencil": 6400,
+          "n": 6400,
+          "max_residual": 1.048284543474275e-11,
+          "max_rc_shift": 0.09598192820378804,
+          "matched_distance_um": 15.167841234202982,
+          "normal_um": 1.1075056796123255,
+          "direct": {
+            "mean": 15.311355107603944,
+            "median": 11.974007121671978,
+            "correlation": 0.6587416029116558
+          },
+          "normal": {
+            "mean": 2.479370618210428,
+            "median": 1.5682028999429534,
+            "correlation": 0.9891058139589007
+          }
+        }
+      }
+    }
+  ],
+  "medians": {
+    "high": {
+      "directions": 10,
+      "samples": 64000,
+      "matched_distance_um": 16.32883500102395,
+      "normal_um": 11.86520377113095,
+      "direct_mean": 19.91996473759679,
+      "normal_mean": 18.554053689639588,
+      "direct_correlation": 0.5317253531796828,
+      "normal_correlation": 0.6286494271749088,
+      "larger_mean_difference": 2
+    },
+    "low": {
+      "directions": 10,
+      "samples": 64000,
+      "matched_distance_um": 16.33539120510374,
+      "normal_um": 0.46681080831083227,
+      "direct_mean": 15.311355107603944,
+      "normal_mean": 2.3189109170485014,
+      "direct_correlation": 0.7515328377814776,
+      "normal_correlation": 0.9978750938278789,
+      "larger_mean_difference": 0
+    }
+  }
+}

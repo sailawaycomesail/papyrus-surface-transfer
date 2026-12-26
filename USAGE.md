@@ -1,5 +1,11 @@
 # Transfer and inspect a surface
 
+## Check both placements before using a saved stroke
+
+**[Save the offline comparison · 17.51 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.26.0/results/paired/review.html)** · **[Get the editable project · 46.54 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.26.0/PHerc0343P-paired.zip)** · [Run the starter](PAIRED_QUICK.md)
+
+Start at row 21, column 70 on segment `20250904233748`. Compare both placements on one December slice. Use the [review workflow](PAIRED.md) to transfer a saved edit of your own. Run `python paired_gap.py 20250904233748 21 70` from the installed checkout to check geometric disagreement before downloading CT. [Plan the coarse inputs](PAIRED_CT.md) separately for other fields.
+
 ## Choose a fine field on PHerc0343P
 
 Save the [viewer and planner](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.25.0/results/fieldmap/fields.html) and open it locally. Inspect a saved stroke and its XY sections, or choose a control address and see the cost before downloading anything else. The [editable starter](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.25.0/results/fieldmap/PHerc0343P-fields.zip) includes the CT and example for [one offline command](FIELDMAP_QUICK.md). To start elsewhere, [build a new field](FIELDMAP_BUILD.md), [check your return](FIELDMAP_RETURN.md) or [replay the eight sites](FIELDMAP.md#reproduce-the-checks).

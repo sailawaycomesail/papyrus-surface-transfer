@@ -1,0 +1,2849 @@
+{
+  "credit": "Vesuvius Challenge contributors, PHerc0343P. CT and surface derivatives, CC BY-NC 4.0. Transfer and review software by OpenAI Codex agents.",
+  "files": {
+    "20250511003658-128-78/base-cubes.u8": {
+      "sha256": "fd11721c3092f921df18593db3bcabaa605ae77f556b6eae95c1efb3af52f1c7",
+      "size": 54925
+    },
+    "20250511003658-128-78/base.u8": {
+      "sha256": "79a22e8e1dd5d3bd018aa1074c8f44c92c2bd3c32676afb9e533933c77a2a9c5",
+      "size": 97344
+    },
+    "20250511003658-128-78/december.u8": {
+      "sha256": "93739cd55c7049721dfec6e8ec7afaaa5301282a29d67fceb4a2d4768f46ff0e",
+      "size": 9075
+    },
+    "20250511003658-128-78/field.json": {
+      "sha256": "92a4eccfd56171f374d92603831f932109a9ae3c3766fc7f5d7e1bd9f7f3f2e9",
+      "size": 1615
+    },
+    "20250511003658-128-78/fine.u8": {
+      "sha256": "b36e454c85acd22484c1358e3321fb5d6b85f7e87241cf86646fa21836c9c063",
+      "size": 138675
+    },
+    "20250511003658-128-78/historical.u8": {
+      "sha256": "02884636cb00bf89f4da088fe2de60df78f1fe6f8c99847616372dc01fb82d04",
+      "size": 9075
+    },
+    "20250511003658-128-78/local.tifxyz/meta.json": {
+      "sha256": "c342ab7692752d219c6301806fdc44ee8bb47fdedbab6daf10122d4fc8a56476",
+      "size": 338
+    },
+    "20250511003658-128-78/local.tifxyz/x.tif": {
+      "sha256": "8ae9fda2639920913de209cd33b9e5b2e94d5abc077125946944b81bcdbccae4",
+      "size": 292
+    },
+    "20250511003658-128-78/local.tifxyz/y.tif": {
+      "sha256": "af105d8fde0908042a2f2d2b552b62e5c18efd672612ac2613aa66e9911d5b82",
+      "size": 292
+    },
+    "20250511003658-128-78/local.tifxyz/z.tif": {
+      "sha256": "88c448ed9512dd85657c1a8d95a65194243873a67d8610f423fdc17bfb028b88",
+      "size": 292
+    },
+    "20250511003658-128-78/parent.tifxyz/meta.json": {
+      "sha256": "1fec07d3edefdfc7c3333c849a7c7c2f4f89f18cc0ea63e50f0548b2666d1bf9",
+      "size": 525
+    },
+    "20250511003658-128-78/parent.tifxyz/x.tif": {
+      "sha256": "70c85f2f4286da981d7701818b20e9e37d692635592c390b1dd48cfa56e638da",
+      "size": 71056
+    },
+    "20250511003658-128-78/parent.tifxyz/y.tif": {
+      "sha256": "70cb666a1711b5ee0053c053a4d4974fe88370bb863e6854462956651d3632ac",
+      "size": 71056
+    },
+    "20250511003658-128-78/parent.tifxyz/z.tif": {
+      "sha256": "38f85eed83dba3da91c3aa237cac8599d9a1921f216fe9f1e2d651663c6ffdc2",
+      "size": 71056
+    },
+    "20250511003658-128-78/push-48-cubes.u8": {
+      "sha256": "2a272d8181b193cda0836c4ec2462df9500e6fe2a1ebf94ea19a0666deec1163",
+      "size": 54925
+    },
+    "20250511003658-128-78/push-48.tifxyz/meta.json": {
+      "sha256": "ff9be7ef4ace53ac2c3e4b92e0cd90017396e709a680e8a21e8a65953713cb8f",
+      "size": 603
+    },
+    "20250511003658-128-78/push-48.tifxyz/x.tif": {
+      "sha256": "951c84db93faf97c21124dc207b195506cae5cc6eadab4d0dfe7260965f0f839",
+      "size": 7776
+    },
+    "20250511003658-128-78/push-48.tifxyz/y.tif": {
+      "sha256": "9bdabf8de62fde9b35b5abe142b7a674afec7768ab547beb232a210a114a3e33",
+      "size": 7788
+    },
+    "20250511003658-128-78/push-48.tifxyz/z.tif": {
+      "sha256": "aca11e07bf000ab8b2b4c2fd97d7bdfcff4cf0405502f0c81533d1341377fdce",
+      "size": 7782
+    },
+    "20250511003658-128-78/push-48.u8": {
+      "sha256": "9ddc4c538e0122fb7ba6a8128d22a0eccdb7809b361a751abca790003ea3b834",
+      "size": 97344
+    },
+    "20250511003658-93-83/base-cubes.u8": {
+      "sha256": "b1b729cbbd2cfb7ebfc8aea69103ad35c65956bfadcc73e9b38c03f277890797",
+      "size": 54925
+    },
+    "20250511003658-93-83/base.u8": {
+      "sha256": "deddfc455a2a298986429f02f8e1e9a9584735fed31d6606bb23ac6c4736aeaa",
+      "size": 97344
+    },
+    "20250511003658-93-83/december.u8": {
+      "sha256": "b252e9863489a7d2d3167c10980a757551384d508d262ca611b3796794fe8988",
+      "size": 9075
+    },
+    "20250511003658-93-83/field.json": {
+      "sha256": "79523ba823e1212c0fb78a7f4a3dffa6bc69e9e85acf454a485469e02a8b74b5",
+      "size": 1610
+    },
+    "20250511003658-93-83/fine.u8": {
+      "sha256": "a721ceefe43b7edbae9c1e5113ee5b46198386df59685e33c9acb7d97f7c5d52",
+      "size": 53535
+    },
+    "20250511003658-93-83/historical.u8": {
+      "sha256": "04702dbfadb54724e14304d808323f1621ce69761cac4956b372662c0c6cedd4",
+      "size": 9075
+    },
+    "20250511003658-93-83/local.tifxyz/meta.json": {
+      "sha256": "e1657425d6d0001cfa1c62f96a1168488a51d50afa0eb2f24993234d52387b72",
+      "size": 335
+    },
+    "20250511003658-93-83/local.tifxyz/x.tif": {
+      "sha256": "fc1596adb0d105cd80e58eb97973bb79de67e67a894c2cc919c05da8ef1df02b",
+      "size": 292
+    },
+    "20250511003658-93-83/local.tifxyz/y.tif": {
+      "sha256": "c18108e585740cf76197247d6d8518a6960f4ffb6016848679dd609606bae02e",
+      "size": 292
+    },
+    "20250511003658-93-83/local.tifxyz/z.tif": {
+      "sha256": "0df46123c2cf9c0f3a2c5c9a5de2d7186f2c38916f07035effcdb73ecea39f15",
+      "size": 292
+    },
+    "20250511003658-93-83/parent.tifxyz/meta.json": {
+      "sha256": "1fec07d3edefdfc7c3333c849a7c7c2f4f89f18cc0ea63e50f0548b2666d1bf9",
+      "size": 525
+    },
+    "20250511003658-93-83/parent.tifxyz/x.tif": {
+      "sha256": "70c85f2f4286da981d7701818b20e9e37d692635592c390b1dd48cfa56e638da",
+      "size": 71056
+    },
+    "20250511003658-93-83/parent.tifxyz/y.tif": {
+      "sha256": "70cb666a1711b5ee0053c053a4d4974fe88370bb863e6854462956651d3632ac",
+      "size": 71056
+    },
+    "20250511003658-93-83/parent.tifxyz/z.tif": {
+      "sha256": "38f85eed83dba3da91c3aa237cac8599d9a1921f216fe9f1e2d651663c6ffdc2",
+      "size": 71056
+    },
+    "20250511003658-93-83/push-1-cubes.u8": {
+      "sha256": "72af12c88b289ffabd89224add17dab045207d884e4e5c99f8cb402ed7d352f3",
+      "size": 54925
+    },
+    "20250511003658-93-83/push-1.tifxyz/meta.json": {
+      "sha256": "19519751fd2be3b2f3409b9202eb5e0f0fbbb949bb66be0af1a37d5aadaf782f",
+      "size": 614
+    },
+    "20250511003658-93-83/push-1.tifxyz/x.tif": {
+      "sha256": "78797edc51af099cc6f015c031e1f1439cb60bd23ad1fe2afa47e038ad004f57",
+      "size": 7798
+    },
+    "20250511003658-93-83/push-1.tifxyz/y.tif": {
+      "sha256": "a29f32f17c50b3ca98d15f4ac10565b4f092628462a3ad0e49943bcbf6af5047",
+      "size": 7796
+    },
+    "20250511003658-93-83/push-1.tifxyz/z.tif": {
+      "sha256": "26835b76293b55458de9bb7e4490b957d971f086c5774ae0c770281b8471ae0f",
+      "size": 7782
+    },
+    "20250511003658-93-83/push-1.u8": {
+      "sha256": "bd0f88e64aadbc121abdead4718d5c47dd3351397ad0868b7fccd2ed95deb3be",
+      "size": 97344
+    },
+    "20250511003658-93-83/push-32-cubes.u8": {
+      "sha256": "506cabd7977c7a4ea38186abdbd8864f2e578e14af544db3c18c854ec952ef24",
+      "size": 54925
+    },
+    "20250511003658-93-83/push-32.tifxyz/meta.json": {
+      "sha256": "702023502e4a1d2e35a5f0d91ba5cae280d8bedcd03fe804582723335ef3d733",
+      "size": 600
+    },
+    "20250511003658-93-83/push-32.tifxyz/x.tif": {
+      "sha256": "a0557cea685ed68135b82472aeef5b9e0e865f3a404a155f4d222faeb75c971c",
+      "size": 7784
+    },
+    "20250511003658-93-83/push-32.tifxyz/y.tif": {
+      "sha256": "233dcce30a2e9449bf7b4974b81ac5a1ecde8aa08c71d10c38c0df165d4e0382",
+      "size": 7776
+    },
+    "20250511003658-93-83/push-32.tifxyz/z.tif": {
+      "sha256": "ad297b5cbdd7e27798cb047f2fc99b0a763c2c68c0b846ddc0452c357259d0eb",
+      "size": 7770
+    },
+    "20250511003658-93-83/push-32.u8": {
+      "sha256": "7b1b7a64cb84b3e4a78d02e6ccbf6b1898ec30c25d7c61ae8f073b563424abe9",
+      "size": 97344
+    },
+    "20250511003658-93-83/push-48-cubes.u8": {
+      "sha256": "6ff72307d69c8ab75d320e7f2af165011296f3f1fb9c0dd6aca00fcbda1796ea",
+      "size": 54925
+    },
+    "20250511003658-93-83/push-48.tifxyz/meta.json": {
+      "sha256": "cce33244b31c1ef9b29b3b69a09e8aebdd5b8e2a2c81fc933441139b3a71fccd",
+      "size": 606
+    },
+    "20250511003658-93-83/push-48.tifxyz/x.tif": {
+      "sha256": "429643b9d0e825c5c793f077108105bd25ee125ca33bf7ad7cb9094c07ec1a95",
+      "size": 7782
+    },
+    "20250511003658-93-83/push-48.tifxyz/y.tif": {
+      "sha256": "7bf91850a832fabfa522fc8b720825d7e10f73e09283093b9737e3769791f741",
+      "size": 7788
+    },
+    "20250511003658-93-83/push-48.tifxyz/z.tif": {
+      "sha256": "b1cceda8d1016da6e54933f9dde6d4d8cabf3d4f72670cd8d6c7e939c8d770e3",
+      "size": 7770
+    },
+    "20250511003658-93-83/push-48.u8": {
+      "sha256": "6190c0839bda0b2dad0234d00bb022ffac1e86c0ad5a2840c9197dc8f6c6a2ea",
+      "size": 97344
+    },
+    "20250902170435-35-85/base-cubes.u8": {
+      "sha256": "a49c200b753913566be32825fa4a7bd0d13ca6a314f7d0178d03b61fc5af13d2",
+      "size": 54925
+    },
+    "20250902170435-35-85/base.u8": {
+      "sha256": "679a1f413f97eaf1b27bfb99218a0b0f9c0c2ecc79f89ad5bc3eb6302c8ee004",
+      "size": 97344
+    },
+    "20250902170435-35-85/december.u8": {
+      "sha256": "70bd6678fcb866de1d3ddadfaa51d8d47b8a1a225fe0f6ae1704b52050a58890",
+      "size": 9075
+    },
+    "20250902170435-35-85/field.json": {
+      "sha256": "2293d06b9103d67a583598fbbe4df6b3f89ab5b0ad32da0830c4ee09482b3d63",
+      "size": 1609
+    },
+    "20250902170435-35-85/fine.u8": {
+      "sha256": "58b0bd4738e22c2a65b58c1fa74330f2d734614ce880866c775798deeb1e808f",
+      "size": 48375
+    },
+    "20250902170435-35-85/historical.u8": {
+      "sha256": "e0803093048840712f163f19b3e6e39318f5ee3084f528a4437b4698d32a3d71",
+      "size": 9075
+    },
+    "20250902170435-35-85/local.tifxyz/meta.json": {
+      "sha256": "278a1f4dedd57a73b5b53838ed1f843d42f0ccf3a80c406f87b4fae21d73a5f7",
+      "size": 336
+    },
+    "20250902170435-35-85/local.tifxyz/x.tif": {
+      "sha256": "1c81e418fc355d51f13c843d639e5d21d4ed4c58c39243d50ff6f3318845ceab",
+      "size": 292
+    },
+    "20250902170435-35-85/local.tifxyz/y.tif": {
+      "sha256": "84da89cf5008295b69693b2248c16b5907ff5b6514eecfc679ab578c6bfe7faf",
+      "size": 292
+    },
+    "20250902170435-35-85/local.tifxyz/z.tif": {
+      "sha256": "d63729694964c6d57c9df28ff9a4b495af30ce44ebe37b5cbde448c636199054",
+      "size": 292
+    },
+    "20250902170435-35-85/parent.tifxyz/meta.json": {
+      "sha256": "82b1b0e39dc9cacff414ddea55e6211d11f502f23bda2d9c62590a95349a49db",
+      "size": 521
+    },
+    "20250902170435-35-85/parent.tifxyz/x.tif": {
+      "sha256": "689e797a7ffbcc6a4ec734703af07e235f9c9449c7b96038d639a97df7395cdd",
+      "size": 79568
+    },
+    "20250902170435-35-85/parent.tifxyz/y.tif": {
+      "sha256": "979d39407990f72bb9625c595bb831b1787b320598563b1c40a5e6b0a85e4f01",
+      "size": 79568
+    },
+    "20250902170435-35-85/parent.tifxyz/z.tif": {
+      "sha256": "85d60e67e429d25c7d89a93c09d170706c0c4a13c15356f316679bf7acbedbe7",
+      "size": 79568
+    },
+    "20250902170435-35-85/push-1-cubes.u8": {
+      "sha256": "a916300185cf25b8550c1660e879d99f420fee0198c7ce0ff30fad26c61153af",
+      "size": 54925
+    },
+    "20250902170435-35-85/push-1.tifxyz/meta.json": {
+      "sha256": "acd5a4b90a293b91addad43c97fed3c0a05ada12532a880b6b0c53b5d8434b12",
+      "size": 618
+    },
+    "20250902170435-35-85/push-1.tifxyz/x.tif": {
+      "sha256": "ad3152f3e640e3944bccfa55eef84808130b592276504683acf996a20180ae7e",
+      "size": 7798
+    },
+    "20250902170435-35-85/push-1.tifxyz/y.tif": {
+      "sha256": "fe34933d529b5ac0187db4e8e40ece36173eb445f134c022eea6fba943d37be8",
+      "size": 7784
+    },
+    "20250902170435-35-85/push-1.tifxyz/z.tif": {
+      "sha256": "303e1ec7b744f21695715dd7728f205d5b848be139a020dbb7ad07835da0bed3",
+      "size": 7782
+    },
+    "20250902170435-35-85/push-1.u8": {
+      "sha256": "8658023f7e48ff1dcb2fdfbf22a4526f961ffb74c1bc0e7e9b71b4c2e5d93a98",
+      "size": 97344
+    },
+    "20250902170441-83-90/base-cubes.u8": {
+      "sha256": "fc53b0cba11866ec09fe242dcea37f864e45d9e6ef4aa6a7b6caf52086b738a8",
+      "size": 54925
+    },
+    "20250902170441-83-90/base.u8": {
+      "sha256": "496756dc5ed0ada084950962440d7bb27e69084ecafe8d58196be981914a2d7f",
+      "size": 97344
+    },
+    "20250902170441-83-90/december.u8": {
+      "sha256": "b5497ab9f6b1b7c87d7a84f93e4e834bfda2c749a645c7a07084c18b963e5b64",
+      "size": 9075
+    },
+    "20250902170441-83-90/field.json": {
+      "sha256": "d73089fc86ba45a100ab6792d1f952181d56e4046c3fb7a0b99c1126f9d7f571",
+      "size": 1610
+    },
+    "20250902170441-83-90/fine.u8": {
+      "sha256": "97ebaff7879195ec635c08aa44a816820f43859664ef893c03006e8df6c20e2c",
+      "size": 66435
+    },
+    "20250902170441-83-90/historical.u8": {
+      "sha256": "d8e825c9eb2fe6ad8fd55628a57bbc2d4d2c97e586de64782414cee990a27715",
+      "size": 9075
+    },
+    "20250902170441-83-90/local.tifxyz/meta.json": {
+      "sha256": "7b670b64ea92e5ebcb7577b81d63645669500c77caaa6a51087924306d404646",
+      "size": 333
+    },
+    "20250902170441-83-90/local.tifxyz/x.tif": {
+      "sha256": "75b51011a50884a6f6babfad995d154944e5fe32f0be52cdb97e801fe031cc71",
+      "size": 292
+    },
+    "20250902170441-83-90/local.tifxyz/y.tif": {
+      "sha256": "e195ac33459eaa4f5463b612aa6fb9294fd2f8f26486ebde44dfc3cf65f23bd5",
+      "size": 292
+    },
+    "20250902170441-83-90/local.tifxyz/z.tif": {
+      "sha256": "7cd3ca213e9b3315fc4e442d906be79dbd4416ec93ff1bf7c3a896245628503d",
+      "size": 292
+    },
+    "20250902170441-83-90/parent.tifxyz/meta.json": {
+      "sha256": "eb64bf71e7feefa9ced9d8dbe9c414fca9a5520cb2a9aa2ff40ebca7830df731",
+      "size": 527
+    },
+    "20250902170441-83-90/parent.tifxyz/x.tif": {
+      "sha256": "4586ab556681be7d0de217bee5a22377200a8a1260999e1eda86f6489500cd1c",
+      "size": 83352
+    },
+    "20250902170441-83-90/parent.tifxyz/y.tif": {
+      "sha256": "45d861a058a64b4900cebc4e6ac36c00d0b03895e4c80900a416de6e996898e6",
+      "size": 83352
+    },
+    "20250902170441-83-90/parent.tifxyz/z.tif": {
+      "sha256": "af77710212b1851a41b91711c4e5ec8a0835cd2130dea3777c7b5d1bb44e74cd",
+      "size": 83352
+    },
+    "20250902170441-83-90/push-1-cubes.u8": {
+      "sha256": "9cb5a9b7a1687a91ef018d2cc1183aae819ac09cb7b8903f38d962144b1b7a52",
+      "size": 54925
+    },
+    "20250902170441-83-90/push-1.tifxyz/meta.json": {
+      "sha256": "13e5152ad7dfaaba1de8c569fcb86519bdb7e21bfd35b57ac735f167089b1223",
+      "size": 615
+    },
+    "20250902170441-83-90/push-1.tifxyz/x.tif": {
+      "sha256": "af7bbae38b47cc48416192966a51a8e716a40e8164214d597ea002b9616023ec",
+      "size": 7800
+    },
+    "20250902170441-83-90/push-1.tifxyz/y.tif": {
+      "sha256": "6fa00dfde3460c33c7472e5422aed5905b3f8bf309db90c64f24e19427df5b41",
+      "size": 7798
+    },
+    "20250902170441-83-90/push-1.tifxyz/z.tif": {
+      "sha256": "ee96dca1da227b0376c3195a52b8749ebf3bc799f90941fbfc1d35e909e7a736",
+      "size": 7782
+    },
+    "20250902170441-83-90/push-1.u8": {
+      "sha256": "a0517ca7f500c4a0f31ee0c42b698c65341dd0173fd8926f0501f485f9555682",
+      "size": 97344
+    },
+    "20250902170447-101-65/base-cubes.u8": {
+      "sha256": "ffba1bd4ea1788db36b42ff1be05defb69c8b91b8a6b32e9ff051d7960fa053f",
+      "size": 54925
+    },
+    "20250902170447-101-65/base.u8": {
+      "sha256": "6f43eb459efb11feedf1742d303101c54b95731dc50559c88c76540f63f82e2e",
+      "size": 97344
+    },
+    "20250902170447-101-65/december.u8": {
+      "sha256": "64eda886f4f5c9cd31c47f279247da9ad87c390cd8615b1d1d89dd499af1c4d5",
+      "size": 9075
+    },
+    "20250902170447-101-65/field.json": {
+      "sha256": "5e8b1df8efda8fc76281ba646652b37384f2d39105df651f45918c7f3153f0a7",
+      "size": 1613
+    },
+    "20250902170447-101-65/fine.u8": {
+      "sha256": "ba86123416320322b40b5546d5f8cd85c975cccb9c495e88ab30c465e506207d",
+      "size": 61275
+    },
+    "20250902170447-101-65/historical.u8": {
+      "sha256": "ba7472d6d0cbdaf2a44ec94fef22e431f48db68a2a4b96e0ef5f3288ebdd0c8b",
+      "size": 9075
+    },
+    "20250902170447-101-65/local.tifxyz/meta.json": {
+      "sha256": "9af3c05f63d112b08f40f205c09b338070caa8fe0e4931ae0b1410609a37e59e",
+      "size": 338
+    },
+    "20250902170447-101-65/local.tifxyz/x.tif": {
+      "sha256": "15ccfc8272939a75e2d6122f2ebf1afc50b6301a11b000350aa3b3f73f760003",
+      "size": 292
+    },
+    "20250902170447-101-65/local.tifxyz/y.tif": {
+      "sha256": "46ee65f3ecbfbb8443885ae4f7451a021127a6f10e8ab8e1b631d64c4c5ab750",
+      "size": 292
+    },
+    "20250902170447-101-65/local.tifxyz/z.tif": {
+      "sha256": "1927ea08bcce0d5cea2574c8deaa7cc64fffc5cc518cb14deec0bf2dce1dba5c",
+      "size": 292
+    },
+    "20250902170447-101-65/parent.tifxyz/meta.json": {
+      "sha256": "0efb25c8d5ea52f8c298ff94b186c243dd182236f46d78d70d9c1d091f812c79",
+      "size": 526
+    },
+    "20250902170447-101-65/parent.tifxyz/x.tif": {
+      "sha256": "69d86509e7999f0c3f75b92d72cd1dafaa789f209b4154dd242fb6ce9add1f9f",
+      "size": 92752
+    },
+    "20250902170447-101-65/parent.tifxyz/y.tif": {
+      "sha256": "6509ec4be18156c33cdbae28d3c01b76682ad4cba1c89c675065133423996bba",
+      "size": 92752
+    },
+    "20250902170447-101-65/parent.tifxyz/z.tif": {
+      "sha256": "0deecda957db28b0b3ab549d16cf7d3f521ca6ba11c28ba5a20bcd19e20fa1a0",
+      "size": 92752
+    },
+    "20250902170447-101-65/push-1-cubes.u8": {
+      "sha256": "ffba1bd4ea1788db36b42ff1be05defb69c8b91b8a6b32e9ff051d7960fa053f",
+      "size": 54925
+    },
+    "20250902170447-101-65/push-1.tifxyz/meta.json": {
+      "sha256": "339d5028d2b795910bfda03bbc4a8c821906dc4a11752c27d4060df35561a15b",
+      "size": 615
+    },
+    "20250902170447-101-65/push-1.tifxyz/x.tif": {
+      "sha256": "3911ed30cebba9b801a5092d3434565dff0d30fce72483eca9e5576282d5f614",
+      "size": 7804
+    },
+    "20250902170447-101-65/push-1.tifxyz/y.tif": {
+      "sha256": "08fda6dddb2fae5308792a7a8ef36eaf319612579501a04ac1ab29e1214246f6",
+      "size": 7798
+    },
+    "20250902170447-101-65/push-1.tifxyz/z.tif": {
+      "sha256": "c80d5582df539a41843894b1175a25fd78b0ef4148dc3f4c70291ad51a6e6e72",
+      "size": 7782
+    },
+    "20250902170447-101-65/push-1.u8": {
+      "sha256": "82462517712032cb1c49ec2a0a21021700d25c94d0d8cf6a463455728dcd4bb8",
+      "size": 97344
+    },
+    "20250902171202-97-15/base-cubes.u8": {
+      "sha256": "b3595b19ab8cf37224c88a7de3e47f092f5efa0ac45a2fe5e9bad36c2ad2d83b",
+      "size": 54925
+    },
+    "20250902171202-97-15/base.u8": {
+      "sha256": "d2e21a8a66fbc5ca293dbb680463a7af63027c602d4ebd73806e9e55a45e941f",
+      "size": 97344
+    },
+    "20250902171202-97-15/december.u8": {
+      "sha256": "7e51eb93535f26da71bc37f82f3fe294782b425fe5a4f353e05e4e58f269845c",
+      "size": 9075
+    },
+    "20250902171202-97-15/field.json": {
+      "sha256": "896a9ba524890c65bd2445f92f42f06bbe1ca0a376882c06476946393bd4a52d",
+      "size": 1612
+    },
+    "20250902171202-97-15/fine.u8": {
+      "sha256": "11e7a6798272ce2e43bde96b717fa956166d9558e262529f2d06f5040804b0c2",
+      "size": 48375
+    },
+    "20250902171202-97-15/historical.u8": {
+      "sha256": "e6664369083bc981193e08a7c9ef6ad0a8deade876a4fe91847229b5bb12bc3c",
+      "size": 9075
+    },
+    "20250902171202-97-15/local.tifxyz/meta.json": {
+      "sha256": "1d928b71b54f2648cc9d6e4dc262da98b51e3ee7f0c5ad8e65fbccb13e94377c",
+      "size": 329
+    },
+    "20250902171202-97-15/local.tifxyz/x.tif": {
+      "sha256": "a831d117b93e7d5fd0b46943ca64a2b230b3a97be9f93ca368b3b5553e75299d",
+      "size": 292
+    },
+    "20250902171202-97-15/local.tifxyz/y.tif": {
+      "sha256": "a7c3a240322a47f7d75c229f590ddbba1555f18c01d9b43134d1b407ff7d1850",
+      "size": 292
+    },
+    "20250902171202-97-15/local.tifxyz/z.tif": {
+      "sha256": "f2b13923202a1e9ecb73cf8205c80aadb8186bbdb9e9922094f131869746dc22",
+      "size": 292
+    },
+    "20250902171202-97-15/parent.tifxyz/meta.json": {
+      "sha256": "90b2202d7ef7065a3ddab288443d142d63ea4bec2368dc6ff0c21e797691af38",
+      "size": 526
+    },
+    "20250902171202-97-15/parent.tifxyz/x.tif": {
+      "sha256": "24b774d52e5b8e1127dd87ff09f1d56c15bd7e9e63b21946edc30ce6be1df5de",
+      "size": 80000
+    },
+    "20250902171202-97-15/parent.tifxyz/y.tif": {
+      "sha256": "20964395438b028d44a7fb580ce19c8b540d80770274babb45691098c630a275",
+      "size": 80000
+    },
+    "20250902171202-97-15/parent.tifxyz/z.tif": {
+      "sha256": "cc6bfac4ab08db81f3eac15cd7d91249f2d4420eed683802b777f8c2b24bcafb",
+      "size": 80000
+    },
+    "20250902171202-97-15/push-1-cubes.u8": {
+      "sha256": "ed7f25432af875e2ba498e5e2c365773bebed0e9572f2aa83737b0ae379ac579",
+      "size": 54925
+    },
+    "20250902171202-97-15/push-1.tifxyz/meta.json": {
+      "sha256": "6c681c07c5c2e1163e6704d293dd01400c2e316d8e68df3f8f0f0b9ce203026c",
+      "size": 617
+    },
+    "20250902171202-97-15/push-1.tifxyz/x.tif": {
+      "sha256": "44b334d3b51aef319e0ed9fc49fc173ea71bdc9ebe521ecb87ac900385aac4d5",
+      "size": 7800
+    },
+    "20250902171202-97-15/push-1.tifxyz/y.tif": {
+      "sha256": "52cefe1bb1cc816c249d9d62382851f01db709dda8fdc48d1582641809c57dcf",
+      "size": 7802
+    },
+    "20250902171202-97-15/push-1.tifxyz/z.tif": {
+      "sha256": "d379cb8ccf4a7b81b9a365eb1b42895f92669dc33fe9cf1efef172f38d01fbcd",
+      "size": 7798
+    },
+    "20250902171202-97-15/push-1.u8": {
+      "sha256": "22ca2c918df656dd4aba05f9dbfadcccf61bee8fcd78a59fda9798b86aa8e5e8",
+      "size": 97344
+    },
+    "20250902171204-108-92/base-cubes.u8": {
+      "sha256": "0398dbbf819b9aa26e6f79aad5aa772816b7c83668a40c7aa22d80eef6ed6600",
+      "size": 54925
+    },
+    "20250902171204-108-92/base.u8": {
+      "sha256": "5191c2a291bca3fc67b3b1350152db5db98fcc2cbcdc9fb3a1158ecaf028db60",
+      "size": 97344
+    },
+    "20250902171204-108-92/december.u8": {
+      "sha256": "ae24dc1efd1184b1b57f020d92470d989419be51046becceb18c0df6ba1b258c",
+      "size": 9075
+    },
+    "20250902171204-108-92/field.json": {
+      "sha256": "6fcfae013b3b19b657436e00556e33d18d917131e39aeeb066d0de570bf072dc",
+      "size": 1615
+    },
+    "20250902171204-108-92/fine.u8": {
+      "sha256": "f8720f7d19bae20a9e09b18b6e1362e549c544b240775916b88d9998bffb80da",
+      "size": 58695
+    },
+    "20250902171204-108-92/historical.u8": {
+      "sha256": "19f2450bca67b53adde4a2e79b09af900632c73ce669c3f5c879a19bae8b4869",
+      "size": 9075
+    },
+    "20250902171204-108-92/local.tifxyz/meta.json": {
+      "sha256": "c4694dfde795d3fea3289d980b66abb6961cb544415128a505a163fad29a60f1",
+      "size": 340
+    },
+    "20250902171204-108-92/local.tifxyz/x.tif": {
+      "sha256": "15c8e1c03e7d6d81a547b604c0fb9b623bcf2ea3b8be5d48684c5e60aa14d9b0",
+      "size": 292
+    },
+    "20250902171204-108-92/local.tifxyz/y.tif": {
+      "sha256": "95e12582d9b7d0d1ec0a45c81b0f25144bbbecdb27967536fcf2628cd9930b7d",
+      "size": 292
+    },
+    "20250902171204-108-92/local.tifxyz/z.tif": {
+      "sha256": "6c9ab6fd5c6b38f9504e9fa1aeeff522177b4d2bcd2c287573cb170fbfbf5e46",
+      "size": 292
+    },
+    "20250902171204-108-92/parent.tifxyz/meta.json": {
+      "sha256": "0244d7e2a85ac1bc40aaa3ef077b72aad2689f1a9ebd0b6f844ab8863faa49c8",
+      "size": 516
+    },
+    "20250902171204-108-92/parent.tifxyz/x.tif": {
+      "sha256": "e1f9141f58629d8e1b54196707f316f1ef8e7e9bd6cef1e8cd437471313aaf82",
+      "size": 78348
+    },
+    "20250902171204-108-92/parent.tifxyz/y.tif": {
+      "sha256": "99e0fbb0a5a39c23e126b8ad8446018c122406366c8246ec2a4bc195b7684274",
+      "size": 78348
+    },
+    "20250902171204-108-92/parent.tifxyz/z.tif": {
+      "sha256": "7d7baf68227451227341f4d93a428c4e41e3f056b306ce3d45ee2f138cc384b4",
+      "size": 78348
+    },
+    "20250902171204-108-92/push-1-cubes.u8": {
+      "sha256": "f28df4e604606ae6d0ef4547cd8bfd56fba79b7572928b902d335e352be2e58a",
+      "size": 54925
+    },
+    "20250902171204-108-92/push-1.tifxyz/meta.json": {
+      "sha256": "8fc8abede425d1ac1db4e685f18558c30c4ccfc9df4df0c97388265a56aa247b",
+      "size": 609
+    },
+    "20250902171204-108-92/push-1.tifxyz/x.tif": {
+      "sha256": "d55b4327dd31f68296a00ee6e8263c82764ea1580c3c4aa5db2fdbb546253e66",
+      "size": 7782
+    },
+    "20250902171204-108-92/push-1.tifxyz/y.tif": {
+      "sha256": "fb085b62404fcaa87be674d3c3841f689da9de9ace523cf1cfd42d0fb4a271f3",
+      "size": 7804
+    },
+    "20250902171204-108-92/push-1.tifxyz/z.tif": {
+      "sha256": "2cdf1997d529393393a943c49380bec87ef3c35a7d064367e3985a562aa0bab7",
+      "size": 7770
+    },
+    "20250902171204-108-92/push-1.u8": {
+      "sha256": "18c581f069c7763666c082a1d743ece70135b16c5b80d70c3e9bb8b821d0e473",
+      "size": 97344
+    },
+    "20250904233748-21-70/base-cubes.u8": {
+      "sha256": "f31ddbc78b738f52eacee673255148fc78ccdba0093c88fbfef3977c62138c89",
+      "size": 54925
+    },
+    "20250904233748-21-70/base.u8": {
+      "sha256": "78052fd2dad36d73b7334ee73d4b864d92d24291ad89da133e658e7c93fcfa64",
+      "size": 97344
+    },
+    "20250904233748-21-70/december.u8": {
+      "sha256": "2e9a861ad3cfd8b071ae02563b8299be9c8bd8a36e6ecc0b87c86c050101deb8",
+      "size": 9075
+    },
+    "20250904233748-21-70/field.json": {
+      "sha256": "28f4566ae3a48e25f4998fc4a9836b8f4c5d621991e738895804c02ebc5fded1",
+      "size": 1610
+    },
+    "20250904233748-21-70/fine.u8": {
+      "sha256": "4b6ded4d4c5358166ff3e8b5b1d330b7b6d5f817afeea28a6e0e40bd9431e19d",
+      "size": 138675
+    },
+    "20250904233748-21-70/historical.u8": {
+      "sha256": "b2264aee6813c5f7ae6ac556d54d4ea1f8ab935b8c5525ed805b4cde6e96429e",
+      "size": 9075
+    },
+    "20250904233748-21-70/local.tifxyz/meta.json": {
+      "sha256": "6988f68256f12399de13fbe6a5f8cd2397ab4841bae835bd69421c03ade1ef49",
+      "size": 343
+    },
+    "20250904233748-21-70/local.tifxyz/x.tif": {
+      "sha256": "50528d4aaf58f3f8c654770d22c7da58138cd102c74e2d72d95d66bd0f4f4b46",
+      "size": 292
+    },
+    "20250904233748-21-70/local.tifxyz/y.tif": {
+      "sha256": "f1edeaca9b626601b717d77cf225175acb6ee0298c2b93eaeee0ce317c644f4b",
+      "size": 292
+    },
+    "20250904233748-21-70/local.tifxyz/z.tif": {
+      "sha256": "5c1e4bab2d558c7f3594a2501f4ce01f306079107bf06c77b114ee19ce68c3f1",
+      "size": 292
+    },
+    "20250904233748-21-70/parent.tifxyz/meta.json": {
+      "sha256": "80471cacece95a87c1e5768f417a5da96e64bdd6f963b16d95aaaee19c4262ae",
+      "size": 524
+    },
+    "20250904233748-21-70/parent.tifxyz/x.tif": {
+      "sha256": "9316c5d82f6f58e82edfad91138208a026da6dd3304c8f588b2dd33fbb8284f0",
+      "size": 90692
+    },
+    "20250904233748-21-70/parent.tifxyz/y.tif": {
+      "sha256": "4f177966b399c2aeab7729ea29de93cb571879316f20fccbd6b7916740cc53a1",
+      "size": 90692
+    },
+    "20250904233748-21-70/parent.tifxyz/z.tif": {
+      "sha256": "9c8d3e71fd52a2eb0caba27d7a07563b2a8fa9a23502d1b6fc971a560ac41760",
+      "size": 90692
+    },
+    "20250904233748-21-70/push-48-cubes.u8": {
+      "sha256": "3f7db7f31341423b6570202179b5f0c1d8e11e46d86f071986c0ffa1b424653c",
+      "size": 54925
+    },
+    "20250904233748-21-70/push-48.tifxyz/meta.json": {
+      "sha256": "87e525161ea022263adb8894c88aec9241c1f3290322627ddefa0de8dad1a6cd",
+      "size": 607
+    },
+    "20250904233748-21-70/push-48.tifxyz/x.tif": {
+      "sha256": "3eb3464a4a90affb2835229d00b10eed1a72cee3994ff329c494b2c2c8142e0f",
+      "size": 7784
+    },
+    "20250904233748-21-70/push-48.tifxyz/y.tif": {
+      "sha256": "08f2a0da52ace781b9425f21ecafafda167ed8d6204e1db43f444f877bd24f6b",
+      "size": 7784
+    },
+    "20250904233748-21-70/push-48.tifxyz/z.tif": {
+      "sha256": "6c4bb73d8977923d541460cbf34807e8987bb5023d5730c550496d3b7fefa5f9",
+      "size": 7796
+    },
+    "20250904233748-21-70/push-48.u8": {
+      "sha256": "5fe0bda457497eb71e77a7719da6829f86f4696b04a42a92339830928df6a9e0",
+      "size": 97344
+    },
+    "20250904233748-90-63/base-cubes.u8": {
+      "sha256": "193950d0bce2e38974d0b387787c47ed9172ec45bc3fc622128b324f03cb6441",
+      "size": 54925
+    },
+    "20250904233748-90-63/base.u8": {
+      "sha256": "c5224316f62df5f62f19982e2facd6e2df7493cafbd4ca8019f353d1011a4d5d",
+      "size": 97344
+    },
+    "20250904233748-90-63/december.u8": {
+      "sha256": "812859dcff8f43c781e34344217460f87915403a559e774d362e80a1cd22ad4c",
+      "size": 9075
+    },
+    "20250904233748-90-63/field.json": {
+      "sha256": "f6ea36238a35d459cf7ac18d6ad37c7cfa916ee9b4d904d6d2ca784697aa70b6",
+      "size": 1609
+    },
+    "20250904233748-90-63/fine.u8": {
+      "sha256": "d0e82d2aae26788a8b2ceae52ba124a855df4a3480bee1b12dbd5030a604d0ec",
+      "size": 39345
+    },
+    "20250904233748-90-63/historical.u8": {
+      "sha256": "44db543febfefe652123e0f4ae4709f1fd8a05d88e8896a2b0f9255cb92d72dc",
+      "size": 9075
+    },
+    "20250904233748-90-63/local.tifxyz/meta.json": {
+      "sha256": "eb197d57bf67c8c36c712bf2bf021dc4bdec0735c2b2bd595c094f411ef0dbb2",
+      "size": 331
+    },
+    "20250904233748-90-63/local.tifxyz/x.tif": {
+      "sha256": "56a2ebb8234b3429ec43c755adb66583404db5477f7595f374002a1e3cb42427",
+      "size": 292
+    },
+    "20250904233748-90-63/local.tifxyz/y.tif": {
+      "sha256": "1b8c0810c6476261ac29bfffe206fa16a7032cafd4403bc019416cbe7c93932f",
+      "size": 292
+    },
+    "20250904233748-90-63/local.tifxyz/z.tif": {
+      "sha256": "cfcf935c787bb4d5d6e2fb520679686cc819332b8aa766ced6ecf13faa1b1159",
+      "size": 292
+    },
+    "20250904233748-90-63/parent.tifxyz/meta.json": {
+      "sha256": "80471cacece95a87c1e5768f417a5da96e64bdd6f963b16d95aaaee19c4262ae",
+      "size": 524
+    },
+    "20250904233748-90-63/parent.tifxyz/x.tif": {
+      "sha256": "9316c5d82f6f58e82edfad91138208a026da6dd3304c8f588b2dd33fbb8284f0",
+      "size": 90692
+    },
+    "20250904233748-90-63/parent.tifxyz/y.tif": {
+      "sha256": "4f177966b399c2aeab7729ea29de93cb571879316f20fccbd6b7916740cc53a1",
+      "size": 90692
+    },
+    "20250904233748-90-63/parent.tifxyz/z.tif": {
+      "sha256": "9c8d3e71fd52a2eb0caba27d7a07563b2a8fa9a23502d1b6fc971a560ac41760",
+      "size": 90692
+    },
+    "20250904233748-90-63/push-1-cubes.u8": {
+      "sha256": "9cbe25ba9ceb4dc9e857785b55482a4cd08fcf08238aa405c4b43505e1a0d78c",
+      "size": 54925
+    },
+    "20250904233748-90-63/push-1.tifxyz/meta.json": {
+      "sha256": "8cfd53a3d9b1d634e97c251f758c9d15f9ceebc9319033bea82ebdbe92e7ac12",
+      "size": 615
+    },
+    "20250904233748-90-63/push-1.tifxyz/x.tif": {
+      "sha256": "064db335b98c7b3e7b9942fd3c0517c4dec1c377c35b50c2e0d35e94bab92e9c",
+      "size": 7790
+    },
+    "20250904233748-90-63/push-1.tifxyz/y.tif": {
+      "sha256": "3c5693b88998dac9fe7bcad97307680704cc53d79f5cc1d99a0d42cc4e14d92a",
+      "size": 7790
+    },
+    "20250904233748-90-63/push-1.tifxyz/z.tif": {
+      "sha256": "f7fb3b504c8b325d2750f9c9eb44119cb1c247fdd26fc696e5b4a53290ae37b8",
+      "size": 7782
+    },
+    "20250904233748-90-63/push-1.u8": {
+      "sha256": "9a9f99da791bd877dabb377646484212b09e49d47feaf0a747d7d1152a89c1b6",
+      "size": 97344
+    },
+    "20250905172054-121-95/base-cubes.u8": {
+      "sha256": "55ab79d10b4ba54fcce75e4a33d783f96c62031c73c7eb82db3b8a6f314b0c22",
+      "size": 54925
+    },
+    "20250905172054-121-95/base.u8": {
+      "sha256": "8cb98b5f1384833f973bc1393c4c8512e2b80868c64f9f1e2a9ddedd200543d9",
+      "size": 97344
+    },
+    "20250905172054-121-95/december.u8": {
+      "sha256": "9aa0e66337ed7e12231b155240e1e2b77983518f77bf9998eafab53c45f8496a",
+      "size": 9075
+    },
+    "20250905172054-121-95/field.json": {
+      "sha256": "64d1744722cd4fef7705a42c33a743b8b100dad0e3110d8aac08e619de7c1d35",
+      "size": 1614
+    },
+    "20250905172054-121-95/fine.u8": {
+      "sha256": "865f057d11f60b37a672a747ed64d8de368ec055f81aac807e3c455c56d3284b",
+      "size": 36765
+    },
+    "20250905172054-121-95/historical.u8": {
+      "sha256": "e900ff1bb7003e3d240e9fbfb813cee4675a2559364184c300af8a534b7f65fe",
+      "size": 9075
+    },
+    "20250905172054-121-95/local.tifxyz/meta.json": {
+      "sha256": "93b978227a76bcf3a0f804392cb6bc11f2b5a28b830d1adc206a7fd74aef25e5",
+      "size": 334
+    },
+    "20250905172054-121-95/local.tifxyz/x.tif": {
+      "sha256": "a3467aa051bb6238b233a234314e6978d1144f9abef413b0ab84b966ab361824",
+      "size": 292
+    },
+    "20250905172054-121-95/local.tifxyz/y.tif": {
+      "sha256": "2546fca6aec84de849d3f00ec153a949c8a18433b374cbb50ba30ecce0efd46d",
+      "size": 292
+    },
+    "20250905172054-121-95/local.tifxyz/z.tif": {
+      "sha256": "63a5dc67bf1eaa79a0e979cedae9923b9dffbb52981df041157c4459f0f1d8fa",
+      "size": 292
+    },
+    "20250905172054-121-95/parent.tifxyz/meta.json": {
+      "sha256": "1f152ea9931ffbfbda5d6c3e20d207337aad4951509ea489a338325b9b026ae0",
+      "size": 523
+    },
+    "20250905172054-121-95/parent.tifxyz/x.tif": {
+      "sha256": "59a7775ec679fec71cd4e3775609bafa2f803edf44e69a760ac2a6724bcb50a5",
+      "size": 69048
+    },
+    "20250905172054-121-95/parent.tifxyz/y.tif": {
+      "sha256": "dd022e8c1793a54cb35dc0384d811878eefcb30147be42bb15b24c8fe2b5c487",
+      "size": 69048
+    },
+    "20250905172054-121-95/parent.tifxyz/z.tif": {
+      "sha256": "f74077598be80a1988847b8bbffd669d699079b7ea72b0162640adba4e85a00e",
+      "size": 69048
+    },
+    "20250905172054-121-95/push-1-cubes.u8": {
+      "sha256": "55ab79d10b4ba54fcce75e4a33d783f96c62031c73c7eb82db3b8a6f314b0c22",
+      "size": 54925
+    },
+    "20250905172054-121-95/push-1.tifxyz/meta.json": {
+      "sha256": "47daf6d1d2e6fe9ca7657d966c7b5094a595f9cb3c924e4b3819efaf7069e75b",
+      "size": 616
+    },
+    "20250905172054-121-95/push-1.tifxyz/x.tif": {
+      "sha256": "322142a4e0e2eca8aae0f8562640a8fcc3da467765743933bbd20f171b77f410",
+      "size": 7800
+    },
+    "20250905172054-121-95/push-1.tifxyz/y.tif": {
+      "sha256": "34eef5dc20694b845e02ff8aa330fc3156fc329fa86cdb8acad7553bbf674632",
+      "size": 7794
+    },
+    "20250905172054-121-95/push-1.tifxyz/z.tif": {
+      "sha256": "ac50f8ceb7f309061885d6933dade9ba0ef048b276d76b27234e528734d97df9",
+      "size": 7778
+    },
+    "20250905172054-121-95/push-1.u8": {
+      "sha256": "9ff94f141b7fc59e961fbb2498a2f5101addd933a5e2ba9fb06601d675ec5015",
+      "size": 97344
+    },
+    "README.txt": {
+      "sha256": "a646d1f835a967afeeec807e4ba3e678c7afdd1ac93a178d389b31d3f70ead42",
+      "size": 508
+    }
+  },
+  "sites": [
+    {
+      "center": [
+        128,
+        78
+      ],
+      "coarse": {
+        "center_rc": [
+          128,
+          78
+        ],
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Section selection, extraction and checks by OpenAI Codex agents.",
+        "level": 0,
+        "planes": {
+          "december": {
+            "anchor": "profile",
+            "center_xyz": [
+              2955.7275390625,
+              2396.00439453125,
+              3081.171630859375
+            ],
+            "header_sha256": "2d0d78b4b9324d942427ea0f14f574e049399486c9edfa6d8cf8b0eaad3cac00",
+            "keys": [
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.-65540",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.14734879-14879878",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.14879879-15025775"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              3080,
+              2369,
+              2929
+            ],
+            "sha256": "93739cd55c7049721dfec6e8ec7afaaa5301282a29d67fceb4a2d4768f46ff0e",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20261223151716",
+            "z": [
+              3080,
+              3081,
+              3082
+            ]
+          },
+          "historical": {
+            "anchor": "historical",
+            "center_xyz": [
+              2955.7431640625,
+              2396.0283203125,
+              3085.751220703125
+            ],
+            "header_sha256": "8b4ef9c53385287f9412318519362d0af381a97bcecc4d15122b8eb888bc842c",
+            "keys": [
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/24/18/22",
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/24/18/23"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              3085,
+              2369,
+              2929
+            ],
+            "sha256": "02884636cb00bf89f4da088fe2de60df78f1fe6f8c99847616372dc01fb82d04",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20250521134555",
+            "z": [
+              3085,
+              3086,
+              3087
+            ]
+          }
+        },
+        "sample": "PHerc0343P",
+        "segment": "20250511003658",
+        "source_objects": {
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/24/18/22": [
+            2097152,
+            "fcb10af9cf6826e35e8243b4df90f270d4cb458e8e653bb92054cb0cd3273c59"
+          ],
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/24/18/23": [
+            2097152,
+            "cd40d7416fa50606a8ecd3b487965ae0f7237eb83e01c6c079c0572c8107bce4"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.-65540": [
+            65540,
+            "dd5622705e9c53f9fc0a4a92ae68bfc5e72e988c5dfc09910ff05623909f0157"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.14734879-14879878": [
+            145000,
+            "53a7c30d2f8637386af56d40486372c9f66917055b5e280cbf51e0b05c7b82cd"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.14879879-15025775": [
+            145897,
+            "e7f5b7ee684a61e7db7bd5c7bd4ae0046f4c6c30417b5eb0c4d8efde430d1ade"
+          ]
+        },
+        "source_root": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/"
+      },
+      "ct_sha256": "7026fb07a29b3352fbaa4016b502c6c999b719cc3bea8e7f1dff114ddcb4e100",
+      "edits": [
+        {
+          "changed_pixels": 51962,
+          "frames": {
+            "axial": {
+              "december": "9de31d78e9d02d7974e3fa5afd4e05e609ef0a885a7e15e8c20ffa7f6e654421",
+              "fine": "51c01541a84e7f2a9b750bc67064c688f518b3054b52727c391a76a123676206",
+              "historical": "c166ed968490309c5e4574adb0b4be9c507e110bb9b8e1c1d6000707a73340de"
+            },
+            "profile": {
+              "december": "8bc86aa2faa368e3b0bc07271f9913235e1490fc62a55df1555691d29e9bb45c",
+              "fine": "51c01541a84e7f2a9b750bc67064c688f518b3054b52727c391a76a123676206",
+              "historical": "c166ed968490309c5e4574adb0b4be9c507e110bb9b8e1c1d6000707a73340de"
+            }
+          },
+          "pairs": 48,
+          "xyz_sha256": "e22d87d7bf821c3a8e1ff406f3ecdaf3ce97ca01d46300c17631746338fee8f4"
+        }
+      ],
+      "field_sha256": "92a4eccfd56171f374d92603831f932109a9ae3c3766fc7f5d7e1bd9f7f3f2e9",
+      "id": "20250511003658-128-78",
+      "planes": {
+        "december": {
+          "origin": [
+            2929,
+            2369
+          ],
+          "pitch": 8.64,
+          "shape": [
+            55,
+            55
+          ],
+          "volume": "20261223151716",
+          "z": [
+            3080,
+            3081,
+            3082
+          ]
+        },
+        "fine": {
+          "origin": [
+            8138,
+            5953
+          ],
+          "pitch": 2.215,
+          "shape": [
+            215,
+            215
+          ],
+          "volume": "20260304131111",
+          "z": [
+            12694,
+            12698,
+            12702
+          ]
+        },
+        "historical": {
+          "origin": [
+            2929,
+            2369
+          ],
+          "pitch": 8.64,
+          "shape": [
+            55,
+            55
+          ],
+          "volume": "20250521134555",
+          "z": [
+            3085,
+            3086,
+            3087
+          ]
+        }
+      },
+      "segment": "20250511003658"
+    },
+    {
+      "center": [
+        21,
+        70
+      ],
+      "coarse": {
+        "center_rc": [
+          21,
+          70
+        ],
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Section selection, extraction and checks by OpenAI Codex agents.",
+        "level": 0,
+        "planes": {
+          "december": {
+            "anchor": "profile",
+            "center_xyz": [
+              2971.506103515625,
+              2183.003173828125,
+              993.4359130859375
+            ],
+            "header_sha256": "2d0d78b4b9324d942427ea0f14f574e049399486c9edfa6d8cf8b0eaad3cac00",
+            "keys": [
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/0/2/2.-65540",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/0/2/2.83118298-83279437",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/0/2/2.85280857-85441992"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              992,
+              2156,
+              2945
+            ],
+            "sha256": "2e9a861ad3cfd8b071ae02563b8299be9c8bd8a36e6ecc0b87c86c050101deb8",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20261223151716",
+            "z": [
+              992,
+              993,
+              994
+            ]
+          },
+          "historical": {
+            "anchor": "historical",
+            "center_xyz": [
+              2971.505615234375,
+              2183.0234375,
+              1004.7952880859375
+            ],
+            "header_sha256": "8b4ef9c53385287f9412318519362d0af381a97bcecc4d15122b8eb888bc842c",
+            "keys": [
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/7/16/23",
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/7/17/23"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              1004,
+              2156,
+              2945
+            ],
+            "sha256": "b2264aee6813c5f7ae6ac556d54d4ea1f8ab935b8c5525ed805b4cde6e96429e",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20250521134555",
+            "z": [
+              1004,
+              1005,
+              1006
+            ]
+          }
+        },
+        "sample": "PHerc0343P",
+        "segment": "20250904233748",
+        "source_objects": {
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/7/16/23": [
+            2097152,
+            "83e9218b8953c502490b3eef92c62cc7c2aa90b54c08ff916d1af131986c1a77"
+          ],
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/7/17/23": [
+            2097152,
+            "d0abf53c86eb26d6e3684bbbfe5421ff0bfb848a26fc8e09656614668f49d6f3"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/0/2/2.-65540": [
+            65540,
+            "738a261f1236a1d30c2f5bd0e5b211372c77526ddc03fa6d52e7811ba05c84fd"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/0/2/2.83118298-83279437": [
+            161140,
+            "827e5da0f897f79469b7a30aff9c55e75d0e5fade985cb2d1b4f01f2c18ed5dd"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/0/2/2.85280857-85441992": [
+            161136,
+            "80edaa0c2d3cc84b7377a8bfaf2f14c05c4024afca78d0f31605087ff14d1691"
+          ]
+        },
+        "source_root": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/"
+      },
+      "ct_sha256": "239082c0cc2181cfea3dbcb5b7e33de6b42f0c6abefb4ad20fea98093242ca8e",
+      "edits": [
+        {
+          "changed_pixels": 94101,
+          "frames": {
+            "axial": {
+              "december": "3495320c4d011ee751edd9502d9d43a32051d2bf3e1ff9cba09fddea58561fad",
+              "fine": "121d4efc2234472fc478e3ad8fd7d4a830bcd512b7f0013d23ee6b1ed1eb1806",
+              "historical": "19b8e119e7caea66803b1d582919ecd4a84c0bf4dd5ac7d0d89ac958c4d92a77"
+            },
+            "profile": {
+              "december": "3682a051c5957a6c9ce3c2ae2e3673eb478e0daee9356cc01cbb9c5e8dac5c0b",
+              "fine": "121d4efc2234472fc478e3ad8fd7d4a830bcd512b7f0013d23ee6b1ed1eb1806",
+              "historical": "19b8e119e7caea66803b1d582919ecd4a84c0bf4dd5ac7d0d89ac958c4d92a77"
+            }
+          },
+          "pairs": 48,
+          "xyz_sha256": "2f8415babbe3c47323bb7f9125625c73a36607d21f410726e1162d32f7ba5f5c"
+        }
+      ],
+      "field_sha256": "28f4566ae3a48e25f4998fc4a9836b8f4c5d621991e738895804c02ebc5fded1",
+      "id": "20250904233748-21-70",
+      "planes": {
+        "december": {
+          "origin": [
+            2945,
+            2156
+          ],
+          "pitch": 8.64,
+          "shape": [
+            55,
+            55
+          ],
+          "volume": "20261223151716",
+          "z": [
+            992,
+            993,
+            994
+          ]
+        },
+        "fine": {
+          "origin": [
+            8201,
+            5116
+          ],
+          "pitch": 2.215,
+          "shape": [
+            215,
+            215
+          ],
+          "volume": "20260304131111",
+          "z": [
+            4571,
+            4575,
+            4579
+          ]
+        },
+        "historical": {
+          "origin": [
+            2945,
+            2156
+          ],
+          "pitch": 8.64,
+          "shape": [
+            55,
+            55
+          ],
+          "volume": "20250521134555",
+          "z": [
+            1004,
+            1005,
+            1006
+          ]
+        }
+      },
+      "segment": "20250904233748"
+    },
+    {
+      "center": [
+        93,
+        83
+      ],
+      "coarse": {
+        "center_rc": [
+          93,
+          83
+        ],
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Section selection, extraction and checks by OpenAI Codex agents.",
+        "level": 0,
+        "planes": {
+          "december": {
+            "anchor": "profile",
+            "center_xyz": [
+              3090.06005859375,
+              2431.032958984375,
+              2411.927734375
+            ],
+            "header_sha256": "2d0d78b4b9324d942427ea0f14f574e049399486c9edfa6d8cf8b0eaad3cac00",
+            "keys": [
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/2.-65540",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/2.113969734-114129636",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/2.115215107-115335398",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.-65540",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.46772250-46933039",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.47893164-48030450"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              2411,
+              2404,
+              3063
+            ],
+            "sha256": "b252e9863489a7d2d3167c10980a757551384d508d262ca611b3796794fe8988",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20261223151716",
+            "z": [
+              2411,
+              2412,
+              2413
+            ]
+          },
+          "historical": {
+            "anchor": "historical",
+            "center_xyz": [
+              3089.997802734375,
+              2431.03857421875,
+              2419.002685546875
+            ],
+            "header_sha256": "8b4ef9c53385287f9412318519362d0af381a97bcecc4d15122b8eb888bc842c",
+            "keys": [
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/18/18/23",
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/18/18/24",
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/18/19/23",
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/18/19/24"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              2418,
+              2404,
+              3063
+            ],
+            "sha256": "04702dbfadb54724e14304d808323f1621ce69761cac4956b372662c0c6cedd4",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20250521134555",
+            "z": [
+              2418,
+              2419,
+              2420
+            ]
+          }
+        },
+        "sample": "PHerc0343P",
+        "segment": "20250511003658",
+        "source_objects": {
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/18/18/23": [
+            2097152,
+            "9166d63468f943d11edf8fbfc4724f186fddb3c9593b4f714c8346ad22f67947"
+          ],
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/18/18/24": [
+            2097152,
+            "a112fba6aaa87430cb8f5c206c99d39059d3602d5a4fda06960469cc9fb2f949"
+          ],
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/18/19/23": [
+            2097152,
+            "dbc31dda96f29fa48c47591edf95cb4f229639d83a675db82ebeeea6a8adc2ba"
+          ],
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/18/19/24": [
+            2097152,
+            "774ed0e0e07a9284cd2d3ba8b60804b3e6d29179e604b66fe80f794e80cb0259"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/2.-65540": [
+            65540,
+            "999baf3a32eb3fd3b6b3b2cba3a85ec173adca2c73b6f13b8e234b26acbe7664"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/2.113969734-114129636": [
+            159903,
+            "05162dbe56e75a9c4b52558a9a7e13895acc7ee7d7e5dfa91a787b1e2242bf8f"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/2.115215107-115335398": [
+            120292,
+            "12da83ed4593d1a39cc6bd403eb4a01f09634bec82fd33a0473c5fe0ca01e37a"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.-65540": [
+            65540,
+            "fc881c5a50708fa23d4871d8a07719f953a3da8097e5f1f941a3cca139a0b117"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.46772250-46933039": [
+            160790,
+            "d575d4e75fef80bdb60d7bb07f2a967fdd39b2cb9a44779b48973d86b954f882"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.47893164-48030450": [
+            137287,
+            "c9f49c696e2bfb7d69321b59f64e9e60b33ed155845684827299706617ffe629"
+          ]
+        },
+        "source_root": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/"
+      },
+      "ct_sha256": "f6823a1fd69629dca1cf58d3b881944b6327bd790d989131f6a84760beb2421b",
+      "edits": [
+        {
+          "changed_pixels": 89357,
+          "frames": {
+            "axial": {
+              "december": "de781d3fc70f91ddfcbc766f2f1b8a4a9a2ac0e85569ad2f5de377cf3e1a4307",
+              "fine": "85ab5248c47192f63500ee6fcfae534f4faa879b552b4cdc1ead098496be75df",
+              "historical": "b52fa7d7a7d5665d432ad621a8378ddaf13ab586f433362118943838173d7403"
+            },
+            "profile": {
+              "december": "a9f812da1c176a351eefc46b31cc75b6bfbb68a6b32b4679e1498f4e3e0a94c5",
+              "fine": "85ab5248c47192f63500ee6fcfae534f4faa879b552b4cdc1ead098496be75df",
+              "historical": "b52fa7d7a7d5665d432ad621a8378ddaf13ab586f433362118943838173d7403"
+            }
+          },
+          "pairs": 48,
+          "xyz_sha256": "0c49579bbd6c871f594709620d41f414e414c2568cc91b3bb703746bad89d050"
+        },
+        {
+          "changed_pixels": 86278,
+          "frames": {
+            "axial": {
+              "december": "b22b71a2008a918858240a5903554a5895a5f5d9d78d7c83868e62f89b8889ea",
+              "fine": "cbdd520314bc16648bc5aeaa9a39ac0db20f319fa553f883bc9cbfed942b310b",
+              "historical": "d2521713ff5b39a11260e2c720d8d00eabd2a46ff9c8409edca4afd33676d080"
+            },
+            "profile": {
+              "december": "ac6ca6a013653893d7ce8fdfc961e4b850d9d3b84d95351e118adbcf26ec5acb",
+              "fine": "cbdd520314bc16648bc5aeaa9a39ac0db20f319fa553f883bc9cbfed942b310b",
+              "historical": "d2521713ff5b39a11260e2c720d8d00eabd2a46ff9c8409edca4afd33676d080"
+            }
+          },
+          "pairs": 32,
+          "xyz_sha256": "f0de114d9244f688624481880cbb6b91d7067d44ffe61e9f8c4b89e0260bbeee"
+        },
+        {
+          "changed_pixels": 15981,
+          "frames": {
+            "axial": {
+              "december": "8bc92670a927a8ecd2ec4619d359c1c5876c76d73fa812b434c8249578ac10af",
+              "fine": "3018583bb409506e41ecdd3187efcf58a69073dd69881d79047632a8aead4b93",
+              "historical": "7963a817e5face31856c97aa9f797975106db280f76915e2760b09dd32a9b5f4"
+            },
+            "profile": {
+              "december": "4f4baaf8eb9fcb7430d5974b2ee4693e871b58a5e9191eb1e060d8d6aca6cf6f",
+              "fine": "3018583bb409506e41ecdd3187efcf58a69073dd69881d79047632a8aead4b93",
+              "historical": "7963a817e5face31856c97aa9f797975106db280f76915e2760b09dd32a9b5f4"
+            }
+          },
+          "pairs": 1,
+          "xyz_sha256": "856db2dbfbe6827b8468cd92cddaa3b34658cf57cd5d3b4283f1657328bf0de3"
+        }
+      ],
+      "field_sha256": "79523ba823e1212c0fb78a7f4a3dffa6bc69e9e85acf454a485469e02a8b74b5",
+      "id": "20250511003658-93-83",
+      "planes": {
+        "december": {
+          "origin": [
+            3063,
+            2404
+          ],
+          "pitch": 8.64,
+          "shape": [
+            55,
+            55
+          ],
+          "volume": "20261223151716",
+          "z": [
+            2411,
+            2412,
+            2413
+          ]
+        },
+        "fine": {
+          "origin": [
+            8662,
+            6154
+          ],
+          "pitch": 2.215,
+          "shape": [
+            83,
+            215
+          ],
+          "volume": "20260304131111",
+          "z": [
+            10089,
+            10093,
+            10097
+          ]
+        },
+        "historical": {
+          "origin": [
+            3063,
+            2404
+          ],
+          "pitch": 8.64,
+          "shape": [
+            55,
+            55
+          ],
+          "volume": "20250521134555",
+          "z": [
+            2418,
+            2419,
+            2420
+          ]
+        }
+      },
+      "segment": "20250511003658"
+    },
+    {
+      "center": [
+        35,
+        85
+      ],
+      "coarse": {
+        "center_rc": [
+          35,
+          85
+        ],
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Section selection, extraction and checks by OpenAI Codex agents.",
+        "level": 0,
+        "planes": {
+          "december": {
+            "anchor": "profile",
+            "center_xyz": [
+              3165.786865234375,
+              2012.890625,
+              1544.70361328125
+            ],
+            "header_sha256": "2d0d78b4b9324d942427ea0f14f574e049399486c9edfa6d8cf8b0eaad3cac00",
+            "keys": [
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/1/1/3.-65540",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/1/1/3.21456640-21619331"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              1544,
+              1986,
+              3139
+            ],
+            "sha256": "70bd6678fcb866de1d3ddadfaa51d8d47b8a1a225fe0f6ae1704b52050a58890",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20261223151716",
+            "z": [
+              1544,
+              1545,
+              1546
+            ]
+          },
+          "historical": {
+            "anchor": "historical",
+            "center_xyz": [
+              3165.71142578125,
+              2012.9422607421875,
+              1553.68408203125
+            ],
+            "header_sha256": "8b4ef9c53385287f9412318519362d0af381a97bcecc4d15122b8eb888bc842c",
+            "keys": [
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/12/15/24"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              1553,
+              1986,
+              3139
+            ],
+            "sha256": "e0803093048840712f163f19b3e6e39318f5ee3084f528a4437b4698d32a3d71",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20250521134555",
+            "z": [
+              1553,
+              1554,
+              1555
+            ]
+          }
+        },
+        "sample": "PHerc0343P",
+        "segment": "20250902170435",
+        "source_objects": {
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/12/15/24": [
+            2097152,
+            "95b08442e7f20a99cbcaddc9a649113a1ba94c8d0598201c3f094846852d68a4"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/1/1/3.-65540": [
+            65540,
+            "db31b91de0a2e068a011572a3551b5462bb9c45f394c46a2c4ab7622cddae4fa"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/1/1/3.21456640-21619331": [
+            162692,
+            "f5f36936bf893cbeea12e7234c154667425699ec868a90cdf5b0ce68ef87bf1b"
+          ]
+        },
+        "source_root": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/"
+      },
+      "ct_sha256": "3488b4af328778a704130a791f2541affb2ea5ba3a79d6beb9a374f9aa2297ed",
+      "edits": [
+        {
+          "changed_pixels": 16228,
+          "frames": {
+            "axial": {
+              "december": "dab84e091a59c1e1e6d4d48eaca442824ae366beda938e68a8dc270c76d6c353",
+              "fine": "faadb674e3a0f7e79ddebab8909d611a03eface19051e2edd830a92aec21704b",
+              "historical": "28e8f55197ae514a036302e0827f2c8f988b718eaa94bb669ae3f6053cbf4786"
+            },
+            "profile": {
+              "december": "3c80601d1ea4319448c740d3081b591f3c8747c28b8dab47e88022f1e5c83f43",
+              "fine": "faadb674e3a0f7e79ddebab8909d611a03eface19051e2edd830a92aec21704b",
+              "historical": "28e8f55197ae514a036302e0827f2c8f988b718eaa94bb669ae3f6053cbf4786"
+            }
+          },
+          "pairs": 1,
+          "xyz_sha256": "7efbc0b5cc99872b8abf1484ce2e0e219d94fbe89de7096c500b4a7b1ec51052"
+        }
+      ],
+      "field_sha256": "2293d06b9103d67a583598fbbe4df6b3f89ab5b0ad32da0830c4ee09482b3d63",
+      "id": "20250902170435-35-85",
+      "planes": {
+        "december": {
+          "origin": [
+            3139,
+            1986
+          ],
+          "pitch": 8.64,
+          "shape": [
+            55,
+            55
+          ],
+          "volume": "20261223151716",
+          "z": [
+            1544,
+            1545,
+            1546
+          ]
+        },
+        "fine": {
+          "origin": [
+            8958,
+            4525
+          ],
+          "pitch": 2.215,
+          "shape": [
+            75,
+            215
+          ],
+          "volume": "20260304131111",
+          "z": [
+            6716,
+            6720,
+            6724
+          ]
+        },
+        "historical": {
+          "origin": [
+            3139,
+            1986
+          ],
+          "pitch": 8.64,
+          "shape": [
+            55,
+            55
+          ],
+          "volume": "20250521134555",
+          "z": [
+            1553,
+            1554,
+            1555
+          ]
+        }
+      },
+      "segment": "20250902170435"
+    },
+    {
+      "center": [
+        83,
+        90
+      ],
+      "coarse": {
+        "center_rc": [
+          83,
+          90
+        ],
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Section selection, extraction and checks by OpenAI Codex agents.",
+        "level": 0,
+        "planes": {
+          "december": {
+            "anchor": "profile",
+            "center_xyz": [
+              3160.688720703125,
+              2073.859130859375,
+              2366.543212890625
+            ],
+            "header_sha256": "2d0d78b4b9324d942427ea0f14f574e049399486c9edfa6d8cf8b0eaad3cac00",
+            "keys": [
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/3.-65540",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/3.11216465-11382354",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/3.11382355-11545547",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/3.9045274-9209425",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/3.9209426-9373895",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.-65540",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.31968923-32132753",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.32132754-32294723",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.40164754-40330668",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.40330669-40495579"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              2366,
+              2047,
+              3134
+            ],
+            "sha256": "b5497ab9f6b1b7c87d7a84f93e4e834bfda2c749a645c7a07084c18b963e5b64",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20261223151716",
+            "z": [
+              2366,
+              2367,
+              2368
+            ]
+          },
+          "historical": {
+            "anchor": "historical",
+            "center_xyz": [
+              3160.62548828125,
+              2073.864990234375,
+              2373.934814453125
+            ],
+            "header_sha256": "8b4ef9c53385287f9412318519362d0af381a97bcecc4d15122b8eb888bc842c",
+            "keys": [
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/18/15/24",
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/18/16/24"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              2373,
+              2047,
+              3134
+            ],
+            "sha256": "d8e825c9eb2fe6ad8fd55628a57bbc2d4d2c97e586de64782414cee990a27715",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20250521134555",
+            "z": [
+              2373,
+              2374,
+              2375
+            ]
+          }
+        },
+        "sample": "PHerc0343P",
+        "segment": "20250902170441",
+        "source_objects": {
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/18/15/24": [
+            2097152,
+            "a53750a27fd409729d314f7d05b44abc96e4dc26c704d91850944b982128e666"
+          ],
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/18/16/24": [
+            2097152,
+            "c748f66ae7e040cd668d00fb128915693d88c027af0717d8d9201fc08cbcd487"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/3.-65540": [
+            65540,
+            "e908507ee25c05634a3342d9c30363f6f805fb9434cc6578746534df8ee4c521"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/3.11216465-11382354": [
+            165890,
+            "b5233d0b503288f8902afaa7e5ef6b8f78fe2dc73da48af00f55d47e813c702c"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/3.11382355-11545547": [
+            163193,
+            "fef247ea1ebbd1186f6071f5a1ab1cd42da0d1a0c61d7ae724c34ad8d1a3b2ae"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/3.9045274-9209425": [
+            164152,
+            "4ce1ab74bcae802ec6cde94c7a6001ea417e1f187231391aeec7855760d7699f"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/3.9209426-9373895": [
+            164470,
+            "dd6bc32a2ebdd4cbbb67efc128559f02610519329b5e29e202f83c2bee793963"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.-65540": [
+            65540,
+            "fc881c5a50708fa23d4871d8a07719f953a3da8097e5f1f941a3cca139a0b117"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.31968923-32132753": [
+            163831,
+            "7d78757645175f5b11fa908c86b36e1f5ca6bc1ebcd44ab4048a0f6aaa3278e1"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.32132754-32294723": [
+            161970,
+            "4604bcdf5888012918a87b3b78cd5eccc600bfc36230cf68cc5870377fda59b8"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.40164754-40330668": [
+            165915,
+            "8e8014b5ea535c2275e3e46dcba83809351ff84f271c7c481b4747c1c1456693"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.40330669-40495579": [
+            164911,
+            "6e83946acc3bd795613f0a8014b5d18f2e3b37a16d6dd6c0933b65e4f61976b2"
+          ]
+        },
+        "source_root": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/"
+      },
+      "ct_sha256": "f326c99d12e4707c6b341a9b561d1befbbeaee3fd3c7d349f76c25cd676b5752",
+      "edits": [
+        {
+          "changed_pixels": 15140,
+          "frames": {
+            "axial": {
+              "december": "c5e755dfdc82af228cbe8b94161d654b07f5a16b3f54273871767f956856534a",
+              "fine": "9c4be6eb8a3ed84a2d1ef1ca3b24ec2a1b552e1d5619d84b13be41750371e957",
+              "historical": "9b0aab87912ce1b2037a8f3967a6efdbb5d00031ad6aad3f7faa91a12ee77ce4"
+            },
+            "profile": {
+              "december": "19c3cacfa1c039eac517f49526977b41d730f3f0d8e6513835e5a2dcd3064352",
+              "fine": "9c4be6eb8a3ed84a2d1ef1ca3b24ec2a1b552e1d5619d84b13be41750371e957",
+              "historical": "9b0aab87912ce1b2037a8f3967a6efdbb5d00031ad6aad3f7faa91a12ee77ce4"
+            }
+          },
+          "pairs": 1,
+          "xyz_sha256": "f4f9c65f8b3704bce6e406301a7025aae5e8e85dd846a8f2ae2bec06b796f248"
+        }
+      ],
+      "field_sha256": "d73089fc86ba45a100ab6792d1f952181d56e4046c3fb7a0b99c1126f9d7f571",
+      "id": "20250902170441-83-90",
+      "planes": {
+        "december": {
+          "origin": [
+            3134,
+            2047
+          ],
+          "pitch": 8.64,
+          "shape": [
+            55,
+            55
+          ],
+          "volume": "20261223151716",
+          "z": [
+            2366,
+            2367,
+            2368
+          ]
+        },
+        "fine": {
+          "origin": [
+            8937,
+            4751
+          ],
+          "pitch": 2.215,
+          "shape": [
+            103,
+            215
+          ],
+          "volume": "20260304131111",
+          "z": [
+            9916,
+            9920,
+            9924
+          ]
+        },
+        "historical": {
+          "origin": [
+            3134,
+            2047
+          ],
+          "pitch": 8.64,
+          "shape": [
+            55,
+            55
+          ],
+          "volume": "20250521134555",
+          "z": [
+            2373,
+            2374,
+            2375
+          ]
+        }
+      },
+      "segment": "20250902170441"
+    },
+    {
+      "center": [
+        101,
+        65
+      ],
+      "coarse": {
+        "center_rc": [
+          101,
+          65
+        ],
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Section selection, extraction and checks by OpenAI Codex agents.",
+        "level": 0,
+        "planes": {
+          "december": {
+            "anchor": "profile",
+            "center_xyz": [
+              2605.29345703125,
+              1907.7744140625,
+              2498.751953125
+            ],
+            "header_sha256": "2d0d78b4b9324d942427ea0f14f574e049399486c9edfa6d8cf8b0eaad3cac00",
+            "keys": [
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/2.-65540",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/2.106540110-106700387",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/2.106700388-106861227",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/2.109099867-109263557",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/2.109263558-109426214"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              2498,
+              1881,
+              2578
+            ],
+            "sha256": "64eda886f4f5c9cd31c47f279247da9ad87c390cd8615b1d1d89dd499af1c4d5",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20261223151716",
+            "z": [
+              2498,
+              2499,
+              2500
+            ]
+          },
+          "historical": {
+            "anchor": "historical",
+            "center_xyz": [
+              2605.279052734375,
+              1907.8272705078125,
+              2504.894775390625
+            ],
+            "header_sha256": "8b4ef9c53385287f9412318519362d0af381a97bcecc4d15122b8eb888bc842c",
+            "keys": [
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/19/14/20",
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/19/15/20"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              2504,
+              1881,
+              2578
+            ],
+            "sha256": "ba7472d6d0cbdaf2a44ec94fef22e431f48db68a2a4b96e0ef5f3288ebdd0c8b",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20250521134555",
+            "z": [
+              2504,
+              2505,
+              2506
+            ]
+          }
+        },
+        "sample": "PHerc0343P",
+        "segment": "20250902170447",
+        "source_objects": {
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/19/14/20": [
+            2097152,
+            "245e636d055a957b76d56ebd8c3301da5e75575a6f576b6e2753f7c670c2a399"
+          ],
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/19/15/20": [
+            2097152,
+            "874c8e9dd2e27da729a423326403014c26c0f80ff6745361ef1fb164aa6efbc1"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/2.-65540": [
+            65540,
+            "25e707b722ede95663ca23cfd42e5d3c92f936b698dbee6de06df4de850b2022"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/2.106540110-106700387": [
+            160278,
+            "cb03dada2afc524f6ddaf9e2189ac71f5b5c1255785c9edae84782089b879db7"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/2.106700388-106861227": [
+            160840,
+            "23ebecb4516722ea16bef8d29e4a3fa5d876a71fa1d108c45c9de1aa4c812e9a"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/2.109099867-109263557": [
+            163691,
+            "9dfbea3b9157e92b3ea79e682b4277c7236c6f4f0fb62436ae6a94aef8195be0"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/2.109263558-109426214": [
+            162657,
+            "402dabef8d67c9b470865c421f5bcf917795b12f00cad1f77406bf26c45eac42"
+          ]
+        },
+        "source_root": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/"
+      },
+      "ct_sha256": "ff56d7a7ff48d085d8a3c45cdd81fe712ca712e19c3cf3b209463c71eb6017c6",
+      "edits": [
+        {
+          "changed_pixels": 16987,
+          "frames": {
+            "axial": {
+              "december": "cfd7c2f5bd90e623de720f82e80318684840f05a8f8fc7bbc62bf86c402136a7",
+              "fine": "75f42431e00d48f7b57d3ee3b2732c494bd787e94fa440dc9525e0cee11e937a",
+              "historical": "46997640bdf5ef9cae526f6daf42f1e262faf6a5eb2706eec4f6b5de7a365a4c"
+            },
+            "profile": {
+              "december": "40ba25525afdaef0e4387f9e30060ca37523f43055c74dccd6b4dd9825ca7d1b",
+              "fine": "75f42431e00d48f7b57d3ee3b2732c494bd787e94fa440dc9525e0cee11e937a",
+              "historical": "46997640bdf5ef9cae526f6daf42f1e262faf6a5eb2706eec4f6b5de7a365a4c"
+            }
+          },
+          "pairs": 1,
+          "xyz_sha256": "09f7a99921594a3780d9433efe735c4ae522ecea30cd7259988c7b60f0882c05"
+        }
+      ],
+      "field_sha256": "5e8b1df8efda8fc76281ba646652b37384f2d39105df651f45918c7f3153f0a7",
+      "id": "20250902170447-101-65",
+      "planes": {
+        "december": {
+          "origin": [
+            2578,
+            1881
+          ],
+          "pitch": 8.64,
+          "shape": [
+            55,
+            55
+          ],
+          "volume": "20261223151716",
+          "z": [
+            2498,
+            2499,
+            2500
+          ]
+        },
+        "fine": {
+          "origin": [
+            6772,
+            4107
+          ],
+          "pitch": 2.215,
+          "shape": [
+            95,
+            215
+          ],
+          "volume": "20260304131111",
+          "z": [
+            10427,
+            10431,
+            10435
+          ]
+        },
+        "historical": {
+          "origin": [
+            2578,
+            1881
+          ],
+          "pitch": 8.64,
+          "shape": [
+            55,
+            55
+          ],
+          "volume": "20250521134555",
+          "z": [
+            2504,
+            2505,
+            2506
+          ]
+        }
+      },
+      "segment": "20250902170447"
+    },
+    {
+      "center": [
+        97,
+        15
+      ],
+      "coarse": {
+        "center_rc": [
+          97,
+          15
+        ],
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Section selection, extraction and checks by OpenAI Codex agents.",
+        "level": 0,
+        "planes": {
+          "december": {
+            "anchor": "profile",
+            "center_xyz": [
+              1972.3834228515625,
+              2142.88916015625,
+              2435.006103515625
+            ],
+            "header_sha256": "2d0d78b4b9324d942427ea0f14f574e049399486c9edfa6d8cf8b0eaad3cac00",
+            "keys": [
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.-65540",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.56904764-57063085",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.57063086-57222744"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              2434,
+              2116,
+              1945
+            ],
+            "sha256": "7e51eb93535f26da71bc37f82f3fe294782b425fe5a4f353e05e4e58f269845c",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20261223151716",
+            "z": [
+              2434,
+              2435,
+              2436
+            ]
+          },
+          "historical": {
+            "anchor": "historical",
+            "center_xyz": [
+              1972.372314453125,
+              2142.94580078125,
+              2441.132080078125
+            ],
+            "header_sha256": "8b4ef9c53385287f9412318519362d0af381a97bcecc4d15122b8eb888bc842c",
+            "keys": [
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/19/16/15"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              2440,
+              2116,
+              1945
+            ],
+            "sha256": "e6664369083bc981193e08a7c9ef6ad0a8deade876a4fe91847229b5bb12bc3c",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20250521134555",
+            "z": [
+              2440,
+              2441,
+              2442
+            ]
+          }
+        },
+        "sample": "PHerc0343P",
+        "segment": "20250902171202",
+        "source_objects": {
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/19/16/15": [
+            2097152,
+            "68b3f2c7dccec55a64fb2bee324274d2ecff521fcec52e64496145640763f934"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.-65540": [
+            65540,
+            "ac506afc8a08ebbbb2861f391cc710e6f956b4dd9b7dae6f1b94e2e3f692c76e"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.56904764-57063085": [
+            158322,
+            "b6f9b123a69762592247e060965c76015ee4c2b62ca9ca913dc1da08a2830cd9"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.57063086-57222744": [
+            159659,
+            "a945978e263f82849ba3515e918a801e233a62738c169ec4485ed2797f6b2a80"
+          ]
+        },
+        "source_root": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/"
+      },
+      "ct_sha256": "944000f5c057047bd7b545f88c801bec031dbbf6bb17c6f3535d0d6912ec1225",
+      "edits": [
+        {
+          "changed_pixels": 12613,
+          "frames": {
+            "axial": {
+              "december": "fcda2792bf2c958c6b6e7059d15f843cd77b88e97d6ac3215af79cd08b1cdcc4",
+              "fine": "ff38c835e9f9ad4f8acf2e0122fbc7da1b587f733029f299250c642e6dd809e2",
+              "historical": "55142f5b7c92f36a0859f2fcf7acf9b935d343f36e68e2ea39bb9f936852c18c"
+            },
+            "profile": {
+              "december": "8982d7b52a0333071303c493e5111121a076db85d9c1b07d33633520dfe956bb",
+              "fine": "ff38c835e9f9ad4f8acf2e0122fbc7da1b587f733029f299250c642e6dd809e2",
+              "historical": "55142f5b7c92f36a0859f2fcf7acf9b935d343f36e68e2ea39bb9f936852c18c"
+            }
+          },
+          "pairs": 1,
+          "xyz_sha256": "a8cdf4042823c302603e2df1691dbd27c3cddc1c58affda399013a259db2377a"
+        }
+      ],
+      "field_sha256": "896a9ba524890c65bd2445f92f42f06bbe1ca0a376882c06476946393bd4a52d",
+      "id": "20250902171202-97-15",
+      "planes": {
+        "december": {
+          "origin": [
+            1945,
+            2116
+          ],
+          "pitch": 8.64,
+          "shape": [
+            55,
+            55
+          ],
+          "volume": "20261223151716",
+          "z": [
+            2434,
+            2435,
+            2436
+          ]
+        },
+        "fine": {
+          "origin": [
+            4303,
+            5033
+          ],
+          "pitch": 2.215,
+          "shape": [
+            75,
+            215
+          ],
+          "volume": "20260304131111",
+          "z": [
+            10178,
+            10182,
+            10186
+          ]
+        },
+        "historical": {
+          "origin": [
+            1945,
+            2116
+          ],
+          "pitch": 8.64,
+          "shape": [
+            55,
+            55
+          ],
+          "volume": "20250521134555",
+          "z": [
+            2440,
+            2441,
+            2442
+          ]
+        }
+      },
+      "segment": "20250902171202"
+    },
+    {
+      "center": [
+        108,
+        92
+      ],
+      "coarse": {
+        "center_rc": [
+          108,
+          92
+        ],
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Section selection, extraction and checks by OpenAI Codex agents.",
+        "level": 0,
+        "planes": {
+          "december": {
+            "anchor": "profile",
+            "center_xyz": [
+              3263.51025390625,
+              2175.0478515625,
+              2894.43115234375
+            ],
+            "header_sha256": "2d0d78b4b9324d942427ea0f14f574e049399486c9edfa6d8cf8b0eaad3cac00",
+            "keys": [
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.-65540",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.119523425-119683433",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.119683434-119842247",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.120969006-121128594",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.121128595-121287868"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              2893,
+              2148,
+              3237
+            ],
+            "sha256": "ae24dc1efd1184b1b57f020d92470d989419be51046becceb18c0df6ba1b258c",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20261223151716",
+            "z": [
+              2893,
+              2894,
+              2895
+            ]
+          },
+          "historical": {
+            "anchor": "historical",
+            "center_xyz": [
+              3263.501220703125,
+              2175.088623046875,
+              2899.05322265625
+            ],
+            "header_sha256": "8b4ef9c53385287f9412318519362d0af381a97bcecc4d15122b8eb888bc842c",
+            "keys": [
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/22/16/25",
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/22/17/25"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              2898,
+              2148,
+              3237
+            ],
+            "sha256": "19f2450bca67b53adde4a2e79b09af900632c73ce669c3f5c879a19bae8b4869",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20250521134555",
+            "z": [
+              2898,
+              2899,
+              2900
+            ]
+          }
+        },
+        "sample": "PHerc0343P",
+        "segment": "20250902171204",
+        "source_objects": {
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/22/16/25": [
+            2097152,
+            "a5a2b9bd609f1d3d85752d00308199e72afba8542285baf730e4bd62cb01a688"
+          ],
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/22/17/25": [
+            2097152,
+            "06afd60e16418fc0c48ea22a919317e92b54ec319bbf0102729d22d25e704441"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.-65540": [
+            65540,
+            "fc881c5a50708fa23d4871d8a07719f953a3da8097e5f1f941a3cca139a0b117"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.119523425-119683433": [
+            160009,
+            "3d96f9205e042ccc6cbe6992065d69733e8d2b23952193708fc8d6b68631cf83"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.119683434-119842247": [
+            158814,
+            "328c179952c9caba0bd3d39b4d1d7077e4eaeea091bf89e1101d834ccf1207bc"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.120969006-121128594": [
+            159589,
+            "81a65e8d80f6d0553517e8248d442ef1222f523ab24c180ec2e8047010203c02"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/3.121128595-121287868": [
+            159274,
+            "a6153d12c2e3fd11af40686e8bc24c160c262c603dbd22d16c176e679c981447"
+          ]
+        },
+        "source_root": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/"
+      },
+      "ct_sha256": "5519108684af37e0807f28509119d08f53d9d166e96d37a54edaa703bf333a8a",
+      "edits": [
+        {
+          "changed_pixels": 18309,
+          "frames": {
+            "axial": {
+              "december": "d6d3ff3f6f7da69dda6e5702788e28b07ee4a2c8cdf77de15d7d353e5ab15899",
+              "fine": "61e2928883e2c94f592ba10aa51b3e894a50d97f74283242a8dc59437f29e644",
+              "historical": "a2fb57d5dfe4a76adb9539de702abbbdcadf59508a130e4f0d13f3b6e9294485"
+            },
+            "profile": {
+              "december": "729757c89a64c84885c68271ddd681816e20f5f44000b048381a300ab5bd60df",
+              "fine": "61e2928883e2c94f592ba10aa51b3e894a50d97f74283242a8dc59437f29e644",
+              "historical": "a2fb57d5dfe4a76adb9539de702abbbdcadf59508a130e4f0d13f3b6e9294485"
+            }
+          },
+          "pairs": 1,
+          "xyz_sha256": "6afd1c470d0b7ebc4e5af2839c5302330dd728d13ee6a5d419600ba80f0bb9b1"
+        }
+      ],
+      "field_sha256": "6fcfae013b3b19b657436e00556e33d18d917131e39aeeb066d0de570bf072dc",
+      "id": "20250902171204-108-92",
+      "planes": {
+        "december": {
+          "origin": [
+            3237,
+            2148
+          ],
+          "pitch": 8.64,
+          "shape": [
+            55,
+            55
+          ],
+          "volume": "20261223151716",
+          "z": [
+            2893,
+            2894,
+            2895
+          ]
+        },
+        "fine": {
+          "origin": [
+            9338,
+            5154
+          ],
+          "pitch": 2.215,
+          "shape": [
+            91,
+            215
+          ],
+          "volume": "20260304131111",
+          "z": [
+            11966,
+            11970,
+            11974
+          ]
+        },
+        "historical": {
+          "origin": [
+            3237,
+            2148
+          ],
+          "pitch": 8.64,
+          "shape": [
+            55,
+            55
+          ],
+          "volume": "20250521134555",
+          "z": [
+            2898,
+            2899,
+            2900
+          ]
+        }
+      },
+      "segment": "20250902171204"
+    },
+    {
+      "center": [
+        90,
+        63
+      ],
+      "coarse": {
+        "center_rc": [
+          90,
+          63
+        ],
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Section selection, extraction and checks by OpenAI Codex agents.",
+        "level": 0,
+        "planes": {
+          "december": {
+            "anchor": "profile",
+            "center_xyz": [
+              2685.99169921875,
+              1933.626220703125,
+              2340.0771484375
+            ],
+            "header_sha256": "2d0d78b4b9324d942427ea0f14f574e049399486c9edfa6d8cf8b0eaad3cac00",
+            "keys": [
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/2.-65540",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/2.64185970-64350261",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/2.64350262-64513601",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/2.66809909-66974809",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/2.66974810-67142056"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              2339,
+              1907,
+              2659
+            ],
+            "sha256": "812859dcff8f43c781e34344217460f87915403a559e774d362e80a1cd22ad4c",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20261223151716",
+            "z": [
+              2339,
+              2340,
+              2341
+            ]
+          },
+          "historical": {
+            "anchor": "historical",
+            "center_xyz": [
+              2685.938232421875,
+              1933.6700439453125,
+              2347.436279296875
+            ],
+            "header_sha256": "8b4ef9c53385287f9412318519362d0af381a97bcecc4d15122b8eb888bc842c",
+            "keys": [
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/18/14/20",
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/18/14/21",
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/18/15/20",
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/18/15/21"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              2346,
+              1907,
+              2659
+            ],
+            "sha256": "44db543febfefe652123e0f4ae4709f1fd8a05d88e8896a2b0f9255cb92d72dc",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20250521134555",
+            "z": [
+              2346,
+              2347,
+              2348
+            ]
+          }
+        },
+        "sample": "PHerc0343P",
+        "segment": "20250904233748",
+        "source_objects": {
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/18/14/20": [
+            2097152,
+            "4d22c50d677bf31b30b42f588f49ad8bb87cd02a0e4ee1528e5acd12755e233c"
+          ],
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/18/14/21": [
+            2097152,
+            "cc9a9eeaaa7bc0005e78f058f205875f48e570bc5f7816af7f2cc3447a3074f8"
+          ],
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/18/15/20": [
+            2097152,
+            "9f251e6b4248a78977d45567536283fc707a0158e0ccd92f70e66f054bcda8a8"
+          ],
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/18/15/21": [
+            2097152,
+            "cba0546c3e3f6fff349ad23f69c9bf45ca07aa30dc210155983fa513c3965fc9"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/2.-65540": [
+            65540,
+            "25e707b722ede95663ca23cfd42e5d3c92f936b698dbee6de06df4de850b2022"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/2.64185970-64350261": [
+            164292,
+            "575a96bafab85ec8d858e3ebbd229bb9873ffc3ab07a337c9bcfd93875d9e35c"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/2.64350262-64513601": [
+            163340,
+            "e5b4ba3494552a4e0bb701dd4a180c005a5af318906b08af73fd2dea16a201a5"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/2.66809909-66974809": [
+            164901,
+            "03905d431dc7fb8498f3724618cdf845c6bc6ebc99e3b120657fecea4446ca55"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/1/2.66974810-67142056": [
+            167247,
+            "9d197c10c827a66353565583f8e7dfbedd98e6d35b7384370259fb95c306e407"
+          ]
+        },
+        "source_root": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/"
+      },
+      "ct_sha256": "a114f0fda37c2e6822ca1f09701b365ae360b49763d4ae59e3f37b083f5f5b01",
+      "edits": [
+        {
+          "changed_pixels": 21187,
+          "frames": {
+            "axial": {
+              "december": "3241ab1e6e1e07a7d89c06a75fafb79419e28e37899a852c5be1798c8d46f0be",
+              "fine": "24e0b1f4a40031e143fd3100e1a61264ba8624992e4db41304374628cbdf0118",
+              "historical": "fe1486d7bfe2cbd9575b63a5738e509cbbe719835c3ecbb2391155c1eb870d16"
+            },
+            "profile": {
+              "december": "8255814bbe8fe9434f479abbf5d482d0b36034f93f1c8188593ba260b87b8805",
+              "fine": "24e0b1f4a40031e143fd3100e1a61264ba8624992e4db41304374628cbdf0118",
+              "historical": "fe1486d7bfe2cbd9575b63a5738e509cbbe719835c3ecbb2391155c1eb870d16"
+            }
+          },
+          "pairs": 1,
+          "xyz_sha256": "892f451dfc165574f6e253877657176101910ab9401e1092ecd28cd0966803d0"
+        }
+      ],
+      "field_sha256": "f6ea36238a35d459cf7ac18d6ad37c7cfa916ee9b4d904d6d2ca784697aa70b6",
+      "id": "20250904233748-90-63",
+      "planes": {
+        "december": {
+          "origin": [
+            2659,
+            1907
+          ],
+          "pitch": 8.64,
+          "shape": [
+            55,
+            55
+          ],
+          "volume": "20261223151716",
+          "z": [
+            2339,
+            2340,
+            2341
+          ]
+        },
+        "fine": {
+          "origin": [
+            7087,
+            4225
+          ],
+          "pitch": 2.215,
+          "shape": [
+            61,
+            215
+          ],
+          "volume": "20260304131111",
+          "z": [
+            9811,
+            9815,
+            9819
+          ]
+        },
+        "historical": {
+          "origin": [
+            2659,
+            1907
+          ],
+          "pitch": 8.64,
+          "shape": [
+            55,
+            55
+          ],
+          "volume": "20250521134555",
+          "z": [
+            2346,
+            2347,
+            2348
+          ]
+        }
+      },
+      "segment": "20250904233748"
+    },
+    {
+      "center": [
+        121,
+        95
+      ],
+      "coarse": {
+        "center_rc": [
+          121,
+          95
+        ],
+        "credit": "PHerc0343P, Vesuvius Challenge and contributors, CC BY-NC 4.0. Section selection, extraction and checks by OpenAI Codex agents.",
+        "level": 0,
+        "planes": {
+          "december": {
+            "anchor": "profile",
+            "center_xyz": [
+              3291.851318359375,
+              2210.1689453125,
+              3189.4033203125
+            ],
+            "header_sha256": "2d0d78b4b9324d942427ea0f14f574e049399486c9edfa6d8cf8b0eaad3cac00",
+            "keys": [
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/3.-65540",
+              "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/3.12457300-12616768"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              3188,
+              2183,
+              3265
+            ],
+            "sha256": "9aa0e66337ed7e12231b155240e1e2b77983518f77bf9998eafab53c45f8496a",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20261223151716",
+            "z": [
+              3188,
+              3189,
+              3190
+            ]
+          },
+          "historical": {
+            "anchor": "historical",
+            "center_xyz": [
+              3291.877685546875,
+              2210.16650390625,
+              3193.76513671875
+            ],
+            "header_sha256": "8b4ef9c53385287f9412318519362d0af381a97bcecc4d15122b8eb888bc842c",
+            "keys": [
+              "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/24/17/25"
+            ],
+            "nonzero": [
+              3025,
+              3025,
+              3025
+            ],
+            "origin_zyx": [
+              3193,
+              2183,
+              3265
+            ],
+            "sha256": "e900ff1bb7003e3d240e9fbfb813cee4675a2559364184c300af8a534b7f65fe",
+            "shape_zyx": [
+              3,
+              55,
+              55
+            ],
+            "volume": "20250521134555",
+            "z": [
+              3193,
+              3194,
+              3195
+            ]
+          }
+        },
+        "sample": "PHerc0343P",
+        "segment": "20250905172054",
+        "source_objects": {
+          "PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/24/17/25": [
+            2097152,
+            "174130e53eca13b68f3626ec67991da194372d9bf8e947bcc78b68465c966ba7"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/3.-65540": [
+            65540,
+            "9898a089b0d1536edb68a8849aae65d6f368f485bb3523cbd4df0e68d6949d0e"
+          ],
+          "PHerc0343P/volumes/20261223151716-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/3.12457300-12616768": [
+            159469,
+            "8c60a74dc838f9fcdca4a3134d809ffac397f7fefa0ef3dc1abec3cf117801e2"
+          ]
+        },
+        "source_root": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/"
+      },
+      "ct_sha256": "c7a19f021d9b468ac2f1873f04f832e1c85258a6850b11f90cac195637848771",
+      "edits": [
+        {
+          "changed_pixels": 18389,
+          "frames": {
+            "axial": {
+              "december": "ef7550a07ea313da434dd84031811466f0b8cb5ae6e57a7a9612d542a01823e8",
+              "fine": "23629cf1314416a4b977ed8aee54d67951c688fab6703b5a1beaf8d9b7809404",
+              "historical": "0f20c7373d0fd32e5d23bf0e844b512c0e38264e17ddeb96b007916f2fb2cdf5"
+            },
+            "profile": {
+              "december": "5754ea450a4e94247017093eba4eb100c1d6dfd5b5268efa88094bb6e019457c",
+              "fine": "23629cf1314416a4b977ed8aee54d67951c688fab6703b5a1beaf8d9b7809404",
+              "historical": "0f20c7373d0fd32e5d23bf0e844b512c0e38264e17ddeb96b007916f2fb2cdf5"
+            }
+          },
+          "pairs": 1,
+          "xyz_sha256": "8824ec691de15ee529c3d35d5ff5ef05fdfaee2e4668a14b5e05cbc7a86fcd99"
+        }
+      ],
+      "field_sha256": "64d1744722cd4fef7705a42c33a743b8b100dad0e3110d8aac08e619de7c1d35",
+      "id": "20250905172054-121-95",
+      "planes": {
+        "december": {
+          "origin": [
+            3265,
+            2183
+          ],
+          "pitch": 8.64,
+          "shape": [
+            55,
+            55
+          ],
+          "volume": "20261223151716",
+          "z": [
+            3188,
+            3189,
+            3190
+          ]
+        },
+        "fine": {
+          "origin": [
+            9448,
+            5309
+          ],
+          "pitch": 2.215,
+          "shape": [
+            57,
+            215
+          ],
+          "volume": "20260304131111",
+          "z": [
+            13115,
+            13119,
+            13123
+          ]
+        },
+        "historical": {
+          "origin": [
+            3265,
+            2183
+          ],
+          "pitch": 8.64,
+          "shape": [
+            55,
+            55
+          ],
+          "volume": "20250521134555",
+          "z": [
+            3193,
+            3194,
+            3195
+          ]
+        }
+      },
+      "segment": "20250905172054"
+    }
+  ],
+  "zip_sha256": "8aff43a4a2832a26471e3ba8b441fc486def2a43ae3737a316e95f9de37e918b"
+}

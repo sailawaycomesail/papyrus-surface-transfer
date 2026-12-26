@@ -1,5 +1,11 @@
 # Release history
 
+## [2.26.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.26.0) · 26 December 2026
+
+- [Review both placements](PAIRED.md) for a saved fine edit in a single offline file, inspect CT and download either set of three full grids. A [portable field](PAIRED_QUICK.md) and [two additional desktop trials](PAIRED_TRIAL.md) bring the gallery to 12 revisions at 10 sites.
+- [Check geometry](PAIRED_GAP.md) at 59,682 eligible centers. The new warning flags 82 overlapping fields. Review also identifies constant 13³-voxel neighborhoods. [Read paired native coarse sections](PAIRED_CT.md) with an explicit download budget.
+- [Compare five matched pairs](PAIRED_NORMALS.md). A nearly identical control shift can have very different effects along the surface normal. The comparison retains cases where intensity agreement gets worse.
+
 ## [2.25.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.25.0) · 26 December 2026
 
 - [Plan a 5 × 5 edit](FIELDMAP_INDEX.md) on eight PHerc0343P meshes. Of 160,820 historical addresses, 59,682 pass the starting checks. [Estimate and limit downloads](FIELDMAP_BUILD.md), then build a local field.
