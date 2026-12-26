@@ -1,0 +1,11 @@
+# Compare the original and one test edit in VC3D
+
+This project contains **two versions of the same PHerc0211 surface**. The second version contains a deliberate brush stroke made on a small offline CT field. Use it to check how a local change lands in the complete scan. It has no claim to be a better tracing. For research without this test stroke, use [the original project](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.19.0/results/projects/PHerc0211-full.zip).
+
+1. Extract to a new writable directory and open `PHerc0211.vcproj` in [VC3D](https://github.com/ScrollPrize/villa/releases). Keep `surfaces.vcobj` beside it. The CT streams from the public Vesuvius Challenge bucket. Opening and navigating the scan can use bandwidth and local cache space.
+2. In **Volume Package**, select `20261028201525-smooth-on-20261223201402` for the original, or the name ending in `-field-6da36803fc09` for the returned edit. Press **Ctrl+0** in the main view to fit the active surface. Zoom in to inspect the change. The largest displacement is only 0.60 voxel, so an image at fit scale can look identical.
+3. Look near level-zero XYZ **3183, 4025, 8464**. The patch is centered at row 42 and column 149 in the full grid. Look at `return.json` for the before and after XYZ values at all 81 changed controls. The surrounding grid and 3,380 holes are unchanged. Coordinates are in the full scan frame. Do not add the crop origin again.
+
+`manifest.json` describes the single source surface. `returned-grid.json` describes the extra surface, including its full XYZ digest. The two surfaces share a coordinate frame but have different object identifiers. The project is editable. Keep a clean copy, and be aware that saving can add author and host details to the store.
+
+[Reproduce the return or use a different field](https://github.com/sailawaycomesail/papyrus-surface-transfer/blob/v2.19.0/PROJECT_BUILD.md#compare-a-returned-edit-in-the-full-scan). This project uses the registered surface, CT and derivatives from the Vesuvius Challenge and contributors under [CC BY-NC 4.0](DATA.md). Changes include geometric transfer, a test brush stroke and import into a shared project. The original software and documentation use the [MIT license](LICENSE). OpenAI Codex agents performed the implementation and automated testing.

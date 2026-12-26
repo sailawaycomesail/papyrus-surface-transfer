@@ -1,0 +1,123 @@
+{
+  "format": "vc3d-full-desktop-1",
+  "application": {
+    "version": "VC3D 54e1f07-2026-12-25",
+    "commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+    "release_id": 496827713,
+    "asset_id": 937941645,
+    "asset": "VC3D-54e1f07-2026-12-25-linux-x86_64.AppImage",
+    "appimage_sha256": "6ffe32932322610ff9cb13ea1edb3236162b9ff5886bc417f256d2444dd0145d"
+  },
+  "procedure": "Stock Linux VC3D GUI under Xvfb and software GL, fresh empty home and cache per project, anonymous access to the public sponsor bucket. Open with --project, then use the built-in local agent bridge for state.get, segments.list, segments.activate, state.get and viewer.center_on_point on the surface pane.",
+  "identity_check": "For every listing, compare the exact set of UUID/name pairs with live surface rows in the pristine SQLite store and names in the grid manifest. Check the project attachment, store UUID, volume URL, URL-derived ID and pitch. Pair digest uses UTF-8 sorted by lowercase UUID, one UUID, tab, name and LF per entry.",
+  "scope": "One linked cold open per project, including the earlier PHerc0211 comparison on identical project and store bytes. One surface activated per project. Writable is the reported GUI flag. No full-project edits, per-surface rendering sweep, exact displayed voxel comparison, geometric validation or reading claim.",
+  "limits": "Centering moves the surface camera, not the focus point or all cross-sections. The four new runs saved the listing, activation, active state and centering response before a transient byte-counter read stopped optional screenshot collection. All four applications exited normally. A further PHerc0009B screenshot run is excluded from the counts.",
+  "projects": {
+    "PHerc0009B": {
+      "project_sha256": "a36fe7996dbe7b7fb65abbc2cb2250cf85f11f5a2892321e609b68e4ef6ab23b",
+      "store_sha256": "e24261c6dd3592b86ab1666229a2d05de4cbe46ff22fc8c9801d98d76b84e5ff",
+      "listing_sha256": "488469ac564b3aeab9301038579f077249033af8391e53ea31400883f2974566",
+      "listed": 18,
+      "bound": 18,
+      "writable": 18,
+      "volume_id": "20261223152530-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-958058c455f182ee",
+      "pitch_um": 8.64,
+      "activation": {
+        "surface": "20250510172639-affine-on-20261223152530",
+        "uuid": "cb8e2a43-70d3-5e60-b778-914927c59654",
+        "active_confirmed": true,
+        "surface_camera_centered": true,
+        "grid_rc": [
+          128,
+          102
+        ]
+      }
+    },
+    "PHerc0139": {
+      "project_sha256": "e34e0f9351a9d188fe6880df5186bbaa5a94166d0971faedd34671c7ad471b23",
+      "store_sha256": "473088150ab7da9ab9240f5a926959a77f2bbc5ba9219c3d38cbd515210a989d",
+      "listing_sha256": "bee126d98a857834f700213815fc8fccea2db9da28b085d468c8c9a490879394",
+      "listed": 38,
+      "bound": 38,
+      "writable": 38,
+      "volume_id": "20261223220525-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-f46f8de7abefaf2f",
+      "pitch_um": 9.362,
+      "activation": {
+        "surface": "20250108000000-smooth-on-20261223220525",
+        "uuid": "292b1dcb-25a4-5303-8b4b-d0434a43608d",
+        "active_confirmed": true,
+        "surface_camera_centered": true,
+        "grid_rc": [
+          176,
+          165
+        ]
+      }
+    },
+    "PHerc0211": {
+      "project_sha256": "4a5306a316790a2ef77fb4d6b3ae33dd7b98e85256c9c5567680476cff77c0a9",
+      "store_sha256": "c50923d1bf28701941bfaf0c83d94e320c39f40effd7484f876e5f6eb8c8a102",
+      "listing_sha256": "213e599a9d6f20e71e8b8e39a79e52d01edcfffb45efa5d0aa231d1f8e771f64",
+      "listed": 1,
+      "bound": 1,
+      "writable": 1,
+      "volume_id": "20261223201402-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-beef08ce67987571",
+      "pitch_um": 9.362,
+      "activation": {
+        "surface": "20261028201525-smooth-on-20261223201402",
+        "uuid": "f0fbfbfd-b654-5b30-ab21-a15b9fd23f70",
+        "active_confirmed": true,
+        "surface_camera_centered": true,
+        "grid_rc": [
+          42,
+          149
+        ]
+      }
+    },
+    "PHerc0814": {
+      "project_sha256": "c8f1a6e074823352921688e44241ffe9ff73c5b596ac508690dd55440097fc85",
+      "store_sha256": "a6298d3ded26b25e88cc8fb939738b9aab2029796d4e5ad780f9f13723862bb9",
+      "listing_sha256": "522127c6a9e58b43f03358645eb79151cb42c5ede1cdfe3eec638a0507c3d153",
+      "listed": 19,
+      "bound": 19,
+      "writable": 19,
+      "volume_id": "20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-cb2dc61d171d49f1",
+      "pitch_um": 9.362,
+      "activation": {
+        "surface": "20250925161630-smooth-on-20261223201937",
+        "uuid": "bd624a97-11f5-57eb-8210-6394ed63b559",
+        "active_confirmed": true,
+        "surface_camera_centered": true,
+        "grid_rc": [
+          128,
+          474
+        ]
+      }
+    },
+    "PHerc1447": {
+      "project_sha256": "f5f97b39d0c3bfd7ffc242bc42415738d618bdb34d74c53c18f4cb8217c06e94",
+      "store_sha256": "8efa99af799b769f7f051597d5dc6837686a8965da8bbff339ff95d97f817548",
+      "listing_sha256": "9a86bebef198d1e18e72b126ca74970a8a097a9711a4b16dcb1c93878641e44a",
+      "listed": 18,
+      "bound": 18,
+      "writable": 18,
+      "volume_id": "20261223155235-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-99cb53cb0c9f5f08",
+      "pitch_um": 8.64,
+      "activation": {
+        "surface": "20250502182142-affine-on-20261223155235",
+        "uuid": "bfb0bcf1-9fc0-5fda-b54c-5d06e6d2920b",
+        "active_confirmed": true,
+        "surface_camera_centered": true,
+        "grid_rc": [
+          93,
+          63
+        ]
+      }
+    }
+  },
+  "totals": {
+    "listed": 94,
+    "bound": 94,
+    "writable": 94,
+    "activation_count": 5
+  }
+}

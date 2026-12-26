@@ -1,0 +1,12 @@
+# Open a complete surface collection
+
+Extract this ZIP to a fresh writable folder and keep a clean copy. The .vcproj project and its single .vcobj object store belong together. These surfaces are in **full level-zero scan coordinates**. The scan is streamed from the Vesuvius Challenge public S3 server when needed. This can consume bandwidth and disk cache. For a small offline CT project, see [the field kits](https://github.com/sailawaycomesail/papyrus-surface-transfer/blob/v2.19.0/PROJECTS.md).
+
+1. Before opening the project, verify `SHA256SUMS` if desired. On Linux run `sha256sum --check SHA256SUMS` from this folder.
+2. Open the `.vcproj` file with **File → Open Project** in [VC3D](https://github.com/ScrollPrize/villa/releases). The tested revision is `54e1f07`. If prompted, choose the author name you intend to have saved in your work.
+3. In **Volume Package**, select a surface. In the main view, `]` selects the next surface and **Ctrl+0** fits it. Allow time for the first CT tiles to load. Some regions have no CT signal. See [the sample coordinates and identity checks](https://github.com/sailawaycomesail/papyrus-surface-transfer/blob/v2.19.0/REMOTE_PROJECT.md).
+4. Save your work to your own copy. Leave the local object store beside the project. It can record a user and host name after edits. Inspect local metadata before sharing.
+
+The project contains one identity transform linking two names for the **same level-zero volume**. It lets the same surface resolve with or without a previously cached catalog. Preserve the exact URL, including its suffix. Never apply that identity mapping to different scans, levels or crops. The registered grids still have their original holes and include some locations with less registration support. Inspect the CT and [support masks](https://github.com/sailawaycomesail/papyrus-surface-transfer/blob/v2.19.0/COVERAGE.md) before tracing. No geometry has been approved as a correct reading.
+
+The [data credits](DATA.md) cover Vesuvius Challenge scans and surfaces under CC BY-NC 4.0. `manifest.json` lists the selected parent grids and their original sources. Changes include geometric transfer to the December reconstruction, import into a VC3D store and dual naming of one scan. The original software and documentation use the [MIT license](LICENSE). OpenAI Codex agents produced and tested this work. No independent human verification is claimed.

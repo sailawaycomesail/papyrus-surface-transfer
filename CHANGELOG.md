@@ -1,5 +1,12 @@
 # Release history
 
+## [2.19.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.19.0) · 26 December 2026
+
+- [Open five editable projects](PROJECTS.md) covering the 94 transferred surfaces. Link the cached and direct identifiers for the same level-zero volume in each project. Reproduce the [first-open failure and fix](PROJECT_BUILD.md#reproduce-the-first-open-comparison) without modifying Villa.
+- [Edit a local CT field](FIELD_KIT.md) and carry small changes into a new full grid. Includes five offline projects, verified test edits, refusal checks and [native save and restore tests](EDIT_BUILD.md).
+- [Compare an edited field with its source in a fresh full project](REVIEW_KIT.md). The desktop app reported all 94 original surfaces as bound on five fresh starts. Both versions of the PHerc0211 example passed a full desktop export check.
+- [Build the three command-line tools](PROJECT_BUILD.md#build-the-cpu-tools) or [verify the downloads offline](project_check.py). Includes application screenshots, the unsuccessful PHerc1447 probes and the limits of the comparisons.
+
 ## [2.18.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.18.0) · 26 December 2026
 
 - [Investigate five real CT outages](BANDS.md) on two PHerc1667 scans. Includes fixed comparisons, refusals, a separate deletion study and [optional replay](BAND_REPLAY.md).

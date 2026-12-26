@@ -4,6 +4,22 @@ A surface traced in one reconstruction can miss its sheet by tens of voxels in a
 
 [Try PHerc0814](REPLICA.md) · [Match w016](CROSS.md) · [Get the grids](USAGE.md#download-a-scroll) · [Find a complete patch](INSPECTION.md) · [Render a TIFF](RENDER.md) · [Inspect 2,873 CT sites](PROSPECTIVE.md) · [Test an ink detector](INK_TRANSFER.md)
 
+## Open a surface and its scan together in VC3D
+
+[Try PHerc0211 offline · 5.47 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.19.0/results/projects/PHerc0211-field.zip) · [Choose a full project or local field](PROJECTS.md) · [Return an edit](FIELD_KIT.md) · [Reproduce the checks](PROJECT_BUILD.md)
+
+Extract the ZIP. In VC3D select **File → Open Project** and open `PHerc0211.vcproj`. In the main view press `]` to select the surface, then **Ctrl+0** to fit it. Each of the five offline examples includes real CT. The five full projects stream their scans and include all 94 registered surfaces.
+
+| First open of PHerc0211 with only the catalog ID | Same project with both scan names linked |
+|---|---|
+| ![The CT loads at right but the requested surface fails to open at left](results/projects/unlinked.png) | ![The traced surface opens at left and the CT remains visible at right](results/projects/linked.png) |
+
+**The scan could load while its surface stayed blank.** On a fresh start VC3D can name a scan by its URL before the catalog arrives. Each project now links both names for that same grid without moving a point. With no catalog supplied at open, the native reader resolved **0 of 94** surfaces before the link and **94 of 94** after it. With the catalog it resolved all 94 both ways. The screenshots show our [Linux desktop comparison on PHerc0211](PROJECTS.md#why-a-surface-could-be-missing-on-first-open). Reopening the original with a populated catalog also worked.
+
+**Five fresh desktop starts.** The official Linux application [listed all 94 surfaces as bound and writable](results/projects/desktop.json). We activated one surface per scroll.
+
+**Edit a small field offline.** On all five scrolls we used the desktop brush, saved, reopened and transferred the edits to new full-size grids. The closed project and its native export produced identical coordinates. The [boundary checks](FIELD_KIT.md) catch changes to the outer controls. [Compare the original and edited PHerc0211 grids in one project · 0.36 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.19.0/results/projects/PHerc0211-review.zip). Both versions exported exactly as expected. The strokes test the workflow and have no assessed anatomical value.
+
 ## Inspect a blank band in the CT
 
 [Try the CPU kit · 3.27 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.18.0/results/bands/band-kit.zip) · [Save the offline viewer · 4.27 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.18.0/results/bands/review.html) · [Use your own data](BAND_KIT.md) · [Open in VC3D](BAND_PROJECT.md) · [See the results](BANDS.md)

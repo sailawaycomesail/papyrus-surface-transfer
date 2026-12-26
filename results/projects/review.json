@@ -1,0 +1,65 @@
+{
+  "format": "vc3d-review-desktop-1",
+  "sample": "PHerc0211",
+  "application": {
+    "version": "VC3D 54e1f07-2026-12-25",
+    "commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+    "release_id": 496827713,
+    "asset_id": 937941645,
+    "asset": "VC3D-54e1f07-2026-12-25-linux-x86_64.AppImage",
+    "appimage_sha256": "6ffe32932322610ff9cb13ea1edb3236162b9ff5886bc417f256d2444dd0145d"
+  },
+  "procedure": "Stock Linux GUI with software GL and Xvfb. Open a disposable copy using --project with an empty home, no cached catalog and anonymous access to the public sponsor bucket. Check the GUI listing against SQLite surface UUIDs and names. Activate each surface in turn via the local agent bridge, verify state.get, run objects.export with validOnly=false and wait for success.",
+  "scope": "Two surfaces in one generated review project. Project and store hashes identify this build before opening. Creation can regenerate IDs. Writable is the GUI flag. The exported controls and scales were checked, without assessing tracing quality or the display.",
+  "project_sha256": "79374423b81c322aeabb45249b64d9bbdd55c79346255dc670cf98cad71d4ebc",
+  "store_sha256": "9db428da3f712dc508b82b8410918cf03b481c2fa59c2ef7edc67efeff31027b",
+  "listed": 2,
+  "bound": 2,
+  "writable": 2,
+  "activated": 2,
+  "untrimmed_exports": 2,
+  "resolved_volume": "20261223201402-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-beef08ce67987571",
+  "pitch_um": 9.362,
+  "hash_convention": "SHA-256 of decoded little-endian float32 XYZ triples in row-major grid order including all (-1,-1,-1) holes.",
+  "surfaces": [
+    {
+      "role": "original",
+      "name": "20261028201525-smooth-on-20261223201402",
+      "uuid": "f0fbfbfd-b654-5b30-ab21-a15b9fd23f70",
+      "shape_rc": [
+        86,
+        300
+      ],
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "export_volume": "20261223201402",
+      "holes": 3380,
+      "valid": 22420,
+      "input_xyz_sha256": "a1ae1c6b6271a3a96b4e3a9e44f6b563c80f3d5d6e0aa4bc23c07c632ccc663d",
+      "export_xyz_sha256": "a1ae1c6b6271a3a96b4e3a9e44f6b563c80f3d5d6e0aa4bc23c07c632ccc663d"
+    },
+    {
+      "role": "returned",
+      "name": "20261028201525-smooth-on-20261223201402-field-6da36803fc09",
+      "uuid": "f5f68c99-4e43-5d86-b129-a1e0ab1822e6",
+      "shape_rc": [
+        86,
+        300
+      ],
+      "scale_xy": [
+        0.05,
+        0.05
+      ],
+      "export_volume": "20261223201402",
+      "holes": 3380,
+      "valid": 22420,
+      "input_xyz_sha256": "6da36803fc0937f8c422ab8c48cd6158895daddbeeaac6e0eefbc12610e87fea",
+      "export_xyz_sha256": "6da36803fc0937f8c422ab8c48cd6158895daddbeeaac6e0eefbc12610e87fea"
+    }
+  ],
+  "changed_controls": 81,
+  "hole_mask_preserved": true,
+  "all_before_and_after_coordinates_match_return_json": true
+}

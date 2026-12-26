@@ -1,0 +1,510 @@
+{
+  "application": {
+    "asset_id": 937941645,
+    "release": "VC3D Linux x86-64 54e1f07-2026-12-25",
+    "sha256": "6ffe32932322610ff9cb13ea1edb3236162b9ff5886bc417f256d2444dd0145d"
+  },
+  "pin": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+  "samples": {
+    "PHerc0009B": {
+      "field": {
+        "brush_border_changed": 28,
+        "desktop_volume": "field-PHerc0009B-20261223152530-20250510172639-r124-c98-4-504d46fbe2c2",
+        "native": {
+          "controls": 81,
+          "ct_bytes": 4816896,
+          "ct_sha256": "504d46fbe2c22699653a0913d7ec3b428efd573a7a6a67913a6bf98b1de110bd",
+          "sample": "PHerc0009B",
+          "scale": [
+            0.05,
+            0.05
+          ],
+          "shape_zyx": [
+            224,
+            96,
+            224
+          ],
+          "surface_uuid": "90020151-08bf-58a0-adbc-1cbc685f4e8d",
+          "volume": "field-PHerc0009B-20261223152530-20250510172639-r124-c98-4-504d46fbe2c2",
+          "voxel_um": 8.64
+        },
+        "returned": {
+          "brush": {
+            "controls_changed": 77,
+            "output_xyz_sha256": "bc9166d8fb9c1a4047350bffb0b0d07baefea0fdb2276d420f56fd6a1f827227",
+            "store_equal_to_export": true
+          },
+          "first": {
+            "controls_changed": 1,
+            "output_xyz_sha256": "57aadab4d6e1fa16d4bf96fe3e15a4bdda2699418d27917416dd0e441d321a46",
+            "store_equal_to_export": true
+          },
+          "initial": {
+            "controls_changed": 0,
+            "output_xyz_sha256": "3a41d582865469e11be3b3b93a4c419c8602372de7d5e26d032726f69d9173f3",
+            "store_equal_to_export": true
+          },
+          "restored": {
+            "controls_changed": 0,
+            "output_xyz_sha256": "3a41d582865469e11be3b3b93a4c419c8602372de7d5e26d032726f69d9173f3",
+            "store_equal_to_export": true
+          },
+          "second": {
+            "controls_changed": 1,
+            "output_xyz_sha256": "488689ea345f8b3a514de0271fd2502a4da4e605c29ad24adee51232d51753f7",
+            "store_equal_to_export": true
+          }
+        },
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "writable": true
+      },
+      "full": {
+        "history_versions_verified": 54,
+        "stale_write_rejected": true,
+        "surfaces": 18,
+        "tested_with_catalog": {
+          "annotation_id": "20261223152530",
+          "annotation_scale": 1.0,
+          "catalog": true,
+          "chunk_zyx": [
+            88,
+            58,
+            79
+          ],
+          "pitch_um": 8.64,
+          "resolved_saved_id": true,
+          "sha256": "68ef015f34c24e88f1bc5775c45e0fe9a69ed9dd8cf656d38955117d14e85150",
+          "shape_zyx": [
+            9597,
+            7837,
+            7837
+          ],
+          "volume_id": "20261223152530"
+        },
+        "tested_without_catalog": {
+          "annotation_id": "20261223152530-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-958058c455f182ee",
+          "annotation_scale": 1.0,
+          "catalog": false,
+          "chunk_zyx": [
+            88,
+            58,
+            79
+          ],
+          "pitch_um": 8.64,
+          "resolved_saved_id": false,
+          "sha256": "68ef015f34c24e88f1bc5775c45e0fe9a69ed9dd8cf656d38955117d14e85150",
+          "shape_zyx": [
+            9597,
+            7837,
+            7837
+          ],
+          "volume_id": "20261223152530-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-958058c455f182ee"
+        },
+        "unrelated_targets_rejected": 18
+      }
+    },
+    "PHerc0139": {
+      "field": {
+        "brush_border_changed": 28,
+        "desktop_volume": "field-PHerc0139-20261223220525-20250108000000-r172-c161-4-ac617f49fe2c",
+        "native": {
+          "controls": 81,
+          "ct_bytes": 5529600,
+          "ct_sha256": "ac617f49fe2cc7c4630f66c0ec7eeb73f137c04c3b42a0e543a22ce6f8fe33f3",
+          "sample": "PHerc0139",
+          "scale": [
+            0.048780741975823265,
+            0.048780741975823265
+          ],
+          "shape_zyx": [
+            240,
+            240,
+            96
+          ],
+          "surface_uuid": "4e2c3217-228c-51bd-8586-d1f4b98f6e5d",
+          "volume": "field-PHerc0139-20261223220525-20250108000000-r172-c161-4-ac617f49fe2c",
+          "voxel_um": 9.362
+        },
+        "returned": {
+          "brush": {
+            "controls_changed": 77,
+            "output_xyz_sha256": "6bdbd6f92818d33419edf17ec7bd8c0e4bb3d78438eb72aff2c4b836e669dfa6",
+            "store_equal_to_export": true
+          },
+          "first": {
+            "controls_changed": 1,
+            "output_xyz_sha256": "d6fd9d3105a7bf2378ce8a2c6034b2e3bd48c8b4484d64556324d714922fd8cb",
+            "store_equal_to_export": true
+          },
+          "initial": {
+            "controls_changed": 0,
+            "output_xyz_sha256": "2a1beeea7d97df8d2d88c9de3fe4f0f861ba95914bcd91aadad396dafae1693f",
+            "store_equal_to_export": true
+          },
+          "restored": {
+            "controls_changed": 0,
+            "output_xyz_sha256": "2a1beeea7d97df8d2d88c9de3fe4f0f861ba95914bcd91aadad396dafae1693f",
+            "store_equal_to_export": true
+          },
+          "second": {
+            "controls_changed": 1,
+            "output_xyz_sha256": "ce0b45dbc75cee6202e73349cc93166f70bfdf97325e9703c825af953f86824a",
+            "store_equal_to_export": true
+          }
+        },
+        "scale": [
+          0.048780741975823265,
+          0.048780741975823265
+        ],
+        "writable": true
+      },
+      "full": {
+        "history_versions_verified": 114,
+        "stale_write_rejected": true,
+        "surfaces": 38,
+        "tested_with_catalog": {
+          "annotation_id": "20261223220525",
+          "annotation_scale": 1.0,
+          "catalog": true,
+          "chunk_zyx": [
+            77,
+            52,
+            62
+          ],
+          "pitch_um": 9.362,
+          "resolved_saved_id": true,
+          "sha256": "cb8ec8c172b5ffcda8690dea85f1dae7ae813afbc579dda1be8bdad60142a911",
+          "shape_zyx": [
+            20975,
+            6624,
+            6624
+          ],
+          "volume_id": "20261223220525"
+        },
+        "tested_without_catalog": {
+          "annotation_id": "20261223220525-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-f46f8de7abefaf2f",
+          "annotation_scale": 1.0,
+          "catalog": false,
+          "chunk_zyx": [
+            77,
+            52,
+            62
+          ],
+          "pitch_um": 9.362,
+          "resolved_saved_id": false,
+          "sha256": "cb8ec8c172b5ffcda8690dea85f1dae7ae813afbc579dda1be8bdad60142a911",
+          "shape_zyx": [
+            20975,
+            6624,
+            6624
+          ],
+          "volume_id": "20261223220525-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-f46f8de7abefaf2f"
+        },
+        "unrelated_targets_rejected": 38
+      }
+    },
+    "PHerc0211": {
+      "field": {
+        "brush_border_changed": 32,
+        "desktop_volume": "field-PHerc0211-20261223201402-20261028201525-r38-c145-4-a6d2be776ee8",
+        "native": {
+          "controls": 81,
+          "ct_bytes": 5619712,
+          "ct_sha256": "a6d2be776ee842e15fe4f5657002d149f0130a8265434f3a42509d1cbe97c3e1",
+          "sample": "PHerc0211",
+          "scale": [
+            0.05,
+            0.05
+          ],
+          "shape_zyx": [
+            224,
+            112,
+            224
+          ],
+          "surface_uuid": "6ec4baf7-f7c3-556f-bec0-0911bf29890c",
+          "volume": "field-PHerc0211-20261223201402-20261028201525-r38-c145-4-a6d2be776ee8",
+          "voxel_um": 9.362
+        },
+        "returned": {
+          "brush": {
+            "controls_changed": 81,
+            "output_xyz_sha256": "6da36803fc0937f8c422ab8c48cd6158895daddbeeaac6e0eefbc12610e87fea",
+            "store_equal_to_export": true
+          },
+          "first": {
+            "controls_changed": 1,
+            "output_xyz_sha256": "30a93843e90d917ab9252a75ba1ccc8db60ddbde62eac907c4751a8bec802b95",
+            "store_equal_to_export": true
+          },
+          "initial": {
+            "controls_changed": 0,
+            "output_xyz_sha256": "a1ae1c6b6271a3a96b4e3a9e44f6b563c80f3d5d6e0aa4bc23c07c632ccc663d",
+            "store_equal_to_export": true
+          },
+          "restored": {
+            "controls_changed": 0,
+            "output_xyz_sha256": "a1ae1c6b6271a3a96b4e3a9e44f6b563c80f3d5d6e0aa4bc23c07c632ccc663d",
+            "store_equal_to_export": true
+          },
+          "second": {
+            "controls_changed": 1,
+            "output_xyz_sha256": "b0480c31703fe600f006610c3a91e39d904f9f44df81e0dced926e2cbcf6db10",
+            "store_equal_to_export": true
+          }
+        },
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "writable": true
+      },
+      "full": {
+        "history_versions_verified": 3,
+        "stale_write_rejected": true,
+        "surfaces": 1,
+        "tested_with_catalog": {
+          "annotation_id": "20261223201402",
+          "annotation_scale": 1.0,
+          "catalog": true,
+          "chunk_zyx": [
+            132,
+            62,
+            49
+          ],
+          "pitch_um": 9.362,
+          "resolved_saved_id": true,
+          "sha256": "60b0afbed27c04ee481edc89d76268e0bd643254a83d8e997a942c955c98e1c2",
+          "shape_zyx": [
+            19982,
+            7949,
+            7949
+          ],
+          "volume_id": "20261223201402"
+        },
+        "tested_without_catalog": {
+          "annotation_id": "20261223201402-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-beef08ce67987571",
+          "annotation_scale": 1.0,
+          "catalog": false,
+          "chunk_zyx": [
+            132,
+            62,
+            49
+          ],
+          "pitch_um": 9.362,
+          "resolved_saved_id": false,
+          "sha256": "60b0afbed27c04ee481edc89d76268e0bd643254a83d8e997a942c955c98e1c2",
+          "shape_zyx": [
+            19982,
+            7949,
+            7949
+          ],
+          "volume_id": "20261223201402-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-beef08ce67987571"
+        },
+        "unrelated_targets_rejected": 1
+      }
+    },
+    "PHerc0814": {
+      "field": {
+        "brush_border_changed": 28,
+        "desktop_volume": "field-PHerc0814-20261223201937-20250925161630-r113-c459-4-23c57bf43d6a",
+        "native": {
+          "controls": 81,
+          "ct_bytes": 7454720,
+          "ct_sha256": "23c57bf43d6a0f00e7efead769b5cb1f19492d15bf4aea7dfe3be8182351607f",
+          "sample": "PHerc0814",
+          "scale": [
+            0.05,
+            0.05
+          ],
+          "shape_zyx": [
+            224,
+            160,
+            208
+          ],
+          "surface_uuid": "77b09dba-6161-5d2b-83cd-5c60b4a79dae",
+          "volume": "field-PHerc0814-20261223201937-20250925161630-r113-c459-4-23c57bf43d6a",
+          "voxel_um": 9.362
+        },
+        "returned": {
+          "brush": {
+            "controls_changed": 77,
+            "output_xyz_sha256": "d64d212c1f6e0ea9988504b7760d5da1315f1040b8049127edac029302a9e391",
+            "store_equal_to_export": true
+          },
+          "first": {
+            "controls_changed": 1,
+            "output_xyz_sha256": "5ac16f39e8e04943d7966bf6255563fd8fe44b90c818b8cb89b0ab60e94b3d90",
+            "store_equal_to_export": true
+          },
+          "initial": {
+            "controls_changed": 0,
+            "output_xyz_sha256": "6fb5391e2c1e8934bdd97d9856ba1876a7e57876d75e04d1ec02a83317b25223",
+            "store_equal_to_export": true
+          },
+          "restored": {
+            "controls_changed": 0,
+            "output_xyz_sha256": "6fb5391e2c1e8934bdd97d9856ba1876a7e57876d75e04d1ec02a83317b25223",
+            "store_equal_to_export": true
+          },
+          "second": {
+            "controls_changed": 1,
+            "output_xyz_sha256": "9a98b4f9e5dfb3f0cf04db2143d7fdc87f8f5472ea3e8fc8a024779b8407461f",
+            "store_equal_to_export": true
+          }
+        },
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "writable": true
+      },
+      "full": {
+        "history_versions_verified": 57,
+        "stale_write_rejected": true,
+        "surfaces": 19,
+        "tested_with_catalog": {
+          "annotation_id": "20261223201937",
+          "annotation_scale": 1.0,
+          "catalog": true,
+          "chunk_zyx": [
+            50,
+            37,
+            51
+          ],
+          "pitch_um": 9.362,
+          "resolved_saved_id": true,
+          "sha256": "5c0a173e220e5dbde715d87fae5b557919b05086b9611b8e9aefc373bc64a076",
+          "shape_zyx": [
+            19981,
+            5787,
+            5787
+          ],
+          "volume_id": "20261223201937"
+        },
+        "tested_without_catalog": {
+          "annotation_id": "20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-cb2dc61d171d49f1",
+          "annotation_scale": 1.0,
+          "catalog": false,
+          "chunk_zyx": [
+            50,
+            37,
+            51
+          ],
+          "pitch_um": 9.362,
+          "resolved_saved_id": false,
+          "sha256": "5c0a173e220e5dbde715d87fae5b557919b05086b9611b8e9aefc373bc64a076",
+          "shape_zyx": [
+            19981,
+            5787,
+            5787
+          ],
+          "volume_id": "20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-cb2dc61d171d49f1"
+        },
+        "unrelated_targets_rejected": 19
+      }
+    },
+    "PHerc1447": {
+      "field": {
+        "brush_border_changed": 28,
+        "desktop_volume": "field-PHerc1447-20261223155235-20250502182142-r80-c68-4-f661b64de8aa",
+        "native": {
+          "controls": 81,
+          "ct_bytes": 10321920,
+          "ct_sha256": "f661b64de8aa12fe76ae72021ca241a011d93b66c1f4d4070766367482430365",
+          "sample": "PHerc1447",
+          "scale": [
+            0.05,
+            0.05
+          ],
+          "shape_zyx": [
+            192,
+            240,
+            224
+          ],
+          "surface_uuid": "cd7848ea-7115-5866-8dc9-52a2962b07ec",
+          "volume": "field-PHerc1447-20261223155235-20250502182142-r80-c68-4-f661b64de8aa",
+          "voxel_um": 8.64
+        },
+        "returned": {
+          "brush": {
+            "controls_changed": 77,
+            "output_xyz_sha256": "9b567e8248c0ea57471b040c4159cec81191c7b3e3541d2628c036dcfacd4f65",
+            "store_equal_to_export": true
+          },
+          "first": {
+            "controls_changed": 1,
+            "output_xyz_sha256": "37bbdc26cf6fb34ebe194ddb24ff74d90e6b727e3dfc143fcdff475b40538584",
+            "store_equal_to_export": true
+          },
+          "initial": {
+            "controls_changed": 0,
+            "output_xyz_sha256": "ac6d1a55fac49846e1e6b17d2b72713a09ffa1a65003969a78d9e859db08a6ee",
+            "store_equal_to_export": true
+          },
+          "restored": {
+            "controls_changed": 0,
+            "output_xyz_sha256": "ac6d1a55fac49846e1e6b17d2b72713a09ffa1a65003969a78d9e859db08a6ee",
+            "store_equal_to_export": true
+          },
+          "second": {
+            "controls_changed": 1,
+            "output_xyz_sha256": "0099cebb068a399ad47ad14075924b60c8ff0cb43361bb11b802433d182030be",
+            "store_equal_to_export": true
+          }
+        },
+        "scale": [
+          0.05,
+          0.05
+        ],
+        "writable": true
+      },
+      "full": {
+        "history_versions_verified": 54,
+        "stale_write_rejected": true,
+        "surfaces": 18,
+        "tested_with_catalog": {
+          "annotation_id": "20261223155235",
+          "annotation_scale": 1.0,
+          "catalog": true,
+          "chunk_zyx": [
+            345,
+            45,
+            81
+          ],
+          "pitch_um": 8.64,
+          "resolved_saved_id": true,
+          "sha256": "adcc5bbe9c6f7877dd44533290511a7880c5b8d2a12b10e5487a9293f88c7582",
+          "shape_zyx": [
+            24298,
+            8343,
+            8343
+          ],
+          "volume_id": "20261223155235"
+        },
+        "tested_without_catalog": {
+          "annotation_id": "20261223155235-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-99cb53cb0c9f5f08",
+          "annotation_scale": 1.0,
+          "catalog": false,
+          "chunk_zyx": [
+            345,
+            45,
+            81
+          ],
+          "pitch_um": 8.64,
+          "resolved_saved_id": false,
+          "sha256": "adcc5bbe9c6f7877dd44533290511a7880c5b8d2a12b10e5487a9293f88c7582",
+          "shape_zyx": [
+            24298,
+            8343,
+            8343
+          ],
+          "volume_id": "20261223155235-8.640um-1.2m-116keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-99cb53cb0c9f5f08"
+        },
+        "unrelated_targets_rejected": 18
+      }
+    }
+  }
+}

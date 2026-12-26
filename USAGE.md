@@ -1,5 +1,12 @@
 # Transfer and inspect a surface
 
+## Work in VC3D
+
+1. [Pick a project](PROJECTS.md). A field includes its own CT. A full project needs network access. Keep a clean copy of the ZIP and extract into a writable folder.
+2. Use **File → Open Project**, select the `.vcproj` file, press `]` and then **Ctrl+0**. For a full project, try a [known CT location](REMOTE_PROJECT.md#where-to-look). Inspect your own copies for author details before sharing.
+3. For a field, [test the saved edit on a new parent grid](FIELD_KIT.md). For a different location, [build your own field](PROJECT_BUILD.md#make-another-offline-field).
+4. [Return to the full scan](PROJECT_BUILD.md#compare-a-returned-edit-in-the-full-scan) with both versions of the grid, or [inspect the paired example](REVIEW_KIT.md).
+
 ## Check a blank CT band
 
 1. [Save the PHerc0841 viewer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.18.0/results/bands/review.html), open it locally and choose **Before**. Advance to Z 12849, the first deliberately hidden slice. [Compare a section and export a stack](BAND_VIEW.md).

@@ -1,0 +1,65 @@
+{
+  "project": "PHerc0211",
+  "application": "Official VC3D Linux x86-64 AppImage",
+  "commit": "54e1f07ad8097953035351f4b1db834ee1d59c99",
+  "appimage_sha256": "6ffe32932322610ff9cb13ea1edb3236162b9ff5886bc417f256d2444dd0145d",
+  "method": "One isolated GUI launch per project. Each used a fresh temporary home with no prior catalog or CT cache. Both opened the same public scan anonymously and requested segments.activate for the same surface. Every capture is a native window screenshot.",
+  "camera": "Both right panes were panned toward XYZ [3182.7751,4025.4104,8464.0293] at scale 0.375. The active left surface was centered at this XYZ at scale 1. Panning does not move the focus POI or synchronize slice depths.",
+  "conditions": {
+    "linked": {
+      "project_sha256": "4a5306a316790a2ef77fb4d6b3ae33dd7b98e85256c9c5567680476cff77c0a9",
+      "store_sha256": "c50923d1bf28701941bfaf0c83d94e320c39f40effd7484f876e5f6eb8c8a102",
+      "surface_manifest_sha256": "af1f18cceeb84d4f06b465bb16a83d456f5f46718ec1b4474d1d5dd6544d5a17",
+      "screenshot_sha256": "45db8b2dc8319e9cfd1320c5f4bdfd0778aae8c82552cd6db22dd3a9847ef6a3",
+      "volume_id": "20261223201402-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-beef08ce67987571",
+      "voxel_um": 9.362,
+      "surface_uuid": "f0fbfbfd-b654-5b30-ab21-a15b9fd23f70",
+      "surface_name": "20261028201525-smooth-on-20261223201402",
+      "bound_at_open": true,
+      "active_after_request": true,
+      "viewer_scales": {
+        "segmentation": 1,
+        "xy plane": 0.375,
+        "seg xz": 0.01171875,
+        "seg yz": 0.375
+      },
+      "tls_relay_bytes_including_reopen": 88350652
+    },
+    "unlinked": {
+      "project_sha256": "4a5306a316790a2ef77fb4d6b3ae33dd7b98e85256c9c5567680476cff77c0a9",
+      "store_sha256": "cf1fe577e5ccc87889cc7192de8c02583e1ef0f69bb56fb54cfba0a6b6d2a586",
+      "surface_manifest_sha256": "af1f18cceeb84d4f06b465bb16a83d456f5f46718ec1b4474d1d5dd6544d5a17",
+      "screenshot_sha256": "ed9fd06b74c70d83708a1d3e796ae2d9b78e44208456fa23d131b82144013b24",
+      "volume_id": "20261223201402-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-beef08ce67987571",
+      "voxel_um": 9.362,
+      "surface_uuid": "f0fbfbfd-b654-5b30-ab21-a15b9fd23f70",
+      "surface_name": "20261028201525-smooth-on-20261223201402",
+      "bound_at_open": false,
+      "active_after_request": false,
+      "viewer_scales": {
+        "segmentation": 1,
+        "xy plane": 0.375,
+        "seg xz": 0.01171875,
+        "seg yz": 0.375
+      },
+      "tls_relay_bytes_including_reopen": 52577649,
+      "activation_error": {
+        "code": -32005,
+        "data": {
+          "detail": "surface f0fbfbfd-b654-5b30-ab21-a15b9fd23f70 could not be opened: object has no unambiguous transform to volume 20261223201402-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr-beef08ce67987571"
+        },
+        "message": "Segment could not be activated"
+      },
+      "after_opening_another_copy_with_cached_catalog": {
+        "volume_id": "20261223201402",
+        "bound": true,
+        "activated": true
+      }
+    }
+  },
+  "display_check": {
+    "description": "As a display check only, compare equal grayscale values among pixels gray in both right panes. Colored intersection overlays are omitted. Rows [82,460) and [500,882), columns [722,1430).",
+    "gray_in_both": 532035,
+    "gray_and_equal": 532035
+  }
+}
