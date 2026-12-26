@@ -4,7 +4,17 @@ A surface traced in one reconstruction can miss its sheet by tens of voxels in a
 
 [Try PHerc0814](REPLICA.md) · [Match w016](CROSS.md) · [Get the grids](USAGE.md#download-a-scroll) · [Find a complete patch](INSPECTION.md) · [Render a TIFF](RENDER.md) · [Inspect 2,873 CT sites](PROSPECTIVE.md) · [Test an ink detector](INK_TRANSFER.md)
 
-## Compare four views at the same inference cost
+## Compare Villa ink scores on two scrolls
+
+[Save the offline inspector](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.15.0/results/native/context.html) · [Download the comparison kit · 1.1 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.15.0/results/native/compare.zip) · [See all five areas](NATIVE.md) · [Reproduce the runs](NATIVE_REPLAY.md)
+
+**The same change helped on one scroll and hurt on another.** We ran Villa’s stock four mirror views and a [four-view alternative](VILLA_XY.md) on five regions. Rotating the views on alternate windows raised pooled average precision from **0.8141 to 0.8267** on PHerc1667 but lowered it from **0.8332 to 0.8309** on the transferred PHerc0009B surface. Adding real CT around the first crop left a large local loss. These are retrospective tests against existing marks.
+
+![Native Villa scores, signed differences and published annotations in five areas on two scrolls](results/native/compare.png)
+
+**Try it offline.** Unzip the kit and open `example.html`. Select **Largest change**, save a point and export its coordinates. [Compare your own two aligned TIFFs](NATIVE_VIEW.md) without a model or GPU. The separate w029 inspector lets you follow one surface address between CT, scores and marks as the surrounding context changes.
+
+## Earlier comparison on the original PHerc1667 fields
 
 [Open the offline inspector · 42 fields](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.14.0/results/w029/inspect.html) · [Download the TIFF kit · 2.4 MiB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.14.0/results/w029/sweep.zip) · [Try the Villa patch](VILLA_XY.md) · [See every result](W029.md)
 
@@ -14,7 +24,7 @@ A surface traced in one reconstruction can miss its sheet by tens of voxels in a
 
 We [fixed the comparison](https://github.com/sailawaycomesail/papyrus-surface-transfer/commit/06d4988bd482722e6b87dd48eb88d94d0fdc9d0f) and [saved the predictions](https://github.com/sailawaycomesail/papyrus-surface-transfer/commit/632200574e20a1b4cf362d6e0123c49c684f6db1) locally before reading these marks. The checkpoint developers had already monitored this segment. A secondary four-view option using diagonal reflections scored 0.8429, close to all eight views at 0.8421. **Ordinary mirrors still won on PHerc0009B.** [Compare all ten earlier scroll regions](W029.md#what-happened-on-the-earlier-scrolls) and [check the replay](W029_METHODS.md).
 
-For your own data, [score a region of a TIFF](SWEEP.md) while retaining its surrounding CT and original window positions. The inspector can compare two local score TIFFs without uploading them. The [optional Villa patch](VILLA_XY.md) adds the same three options to a pinned flat Zarr inference command. We checked the numerical path with local adapters. A full installed Villa run remains unverified.
+For your own data, [score a region of a TIFF](SWEEP.md) while retaining its surrounding CT and original window positions. The inspector can compare two local score TIFFs without uploading them. The [optional Villa patch](VILLA_XY.md) adds the same three options to a pinned flat Zarr inference command. The original numerical check used local adapters. The [two-scroll replay](NATIVE.md) now covers the native flat CPU command from Zarr input through TIFF output.
 
 ## Compare ink scores on three scans of PHerc0500P2
 

@@ -1,0 +1,38 @@
+{
+  "input": "inputs-nine/area2.zarr",
+  "input_resolution": "0",
+  "parent_shape_yx": [
+    896,
+    640
+  ],
+  "roi_row_start_stop_col_start_stop": [
+    0,
+    896,
+    0,
+    640
+  ],
+  "patch_size": 128,
+  "stride": 64,
+  "blend_mode": "hann",
+  "layer_indices": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "direction": "forward",
+  "parent_grid_retained": true
+}

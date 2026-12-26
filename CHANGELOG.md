@@ -1,5 +1,11 @@
 # Release history
 
+## [2.15.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.15.0) · 26 December 2026
+
+- Ran the original and patched [Villa flat commands](NATIVE.md) on PHerc1667 and transferred PHerc0009B CT. Published all ten native output maps and five-area comparisons. The pooled AP changes had opposite signs.
+- Added an [offline viewer for paired TIFFs](NATIVE_VIEW.md) with region checks, coordinate export and a separate 42-field context inspector.
+- Added a [CPU build guide](NATIVE_SETUP.md), checked conversion of the pinned model tensors, [source and input checks, and independent regrading](NATIVE_REPLAY.md).
+
 ## [2.14.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.14.0) · 26 December 2026
 
 - Compared [nine inference schedules](W029.md) on all 42 PHerc1667 w029 fields. Added results on three earlier specimens, including a drop on PHerc0009B.

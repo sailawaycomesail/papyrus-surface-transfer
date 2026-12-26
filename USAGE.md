@@ -1,5 +1,11 @@
 # Transfer and inspect a surface
 
+## Inspect or reproduce native Villa results
+
+1. [Download the comparison kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.15.0/results/native/compare.zip), unzip it and open `example.html`. At parent row 366 and column 217, Mirror scores 93 and Weave scores 114. **Save point** records both values. **Download CSV** gives the parent and file coordinates. [Use your own maps](NATIVE_VIEW.md).
+2. [Save the context inspector](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.15.0/results/native/context.html) and open it locally. Select **Originally 1–3** to inspect the earlier boundary positions. The new run used four windows at each. See [the two-scroll results](NATIVE.md) for why a better pooled rank can still hide a local loss.
+3. [Regrade all ten TIFFs](NATIVE_REPLAY.md) with the standard Python dependencies or [build the native CPU reader](NATIVE_SETUP.md) and run both inference schedules.
+
 ## Compare local maps and keep the surrounding CT
 
 [Save the offline inspector](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.14.0/results/w029/inspect.html) and open it locally. Try **Largest loss**, then **Largest gain** and **Outline marks**. Switch to **Your TIFFs** to compare matching score outputs locally. Keep the input, rectangle and support fixed when changing detector settings.
