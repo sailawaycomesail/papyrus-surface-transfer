@@ -1,0 +1,150 @@
+Optional in-plane ink inference for ScrollPrize/villa 54e1f07ad8097953035351f4b1db834ee1d59c99
+Original infer.py and associated code
+MIT License
+
+Copyright (c) 2024 Vesuvius Challenge
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--- a/vesuvius/src/vesuvius/ink_detection/inference/infer.py
++++ b/vesuvius/src/vesuvius/ink_detection/inference/infer.py
+@@ -744,6 +744,56 @@
+     return probability_sum / float(len(variants))
+
+
++def predict_with_xy_tta(
++    model: nn.Module,
++    images_BCZYX: torch.Tensor,
++    *,
++    mode: str,
++    starts_yx: torch.Tensor,
++    stride: int,
++    tta_batch_size: int | None,
++) -> torch.Tensor:
++    """Four or eight aligned XY probabilities. Keep depth in the source order."""
++    x = images_BCZYX
++    if x.shape[-1] != x.shape[-2]:
++        raise ValueError("XY augmentation requires square windows")
++    if mode == "diagonal":
++        # Identity, half-turn, transpose and reflection in the other diagonal.
++        # Each transform is its own inverse.
++        def transform(a, i):
++            y = a.transpose(-2, -1) if i >= 2 else a
++            return y.flip((-2, -1)) if i % 2 else y
++
++        size = min(4, tta_batch_size or 4)
++        total = None
++        for start in range(0, 4, size):
++            ids = range(start, min(4, start + size))
++            data = torch.cat([transform(x, i) for i in ids])
++            p = logits_to_probabilities(model(data), image_hw=tuple(x.shape[-2:]))
++            for i, part in zip(ids, p.chunk(len(ids)), strict=True):
++                restored = transform(part, i)
++                total = restored if total is None else total + restored
++        return total / 4.0
++
++    def mirrors(batch):
++        return predict_with_mirror_tta(
++            model, batch, tta_axes=(1, 2), tta_batch_size=tta_batch_size
++        )
++
++    rotated = torch.rot90(x, 1, (-2, -1))
++    if mode == "full":
++        return (mirrors(x) + torch.rot90(mirrors(rotated), -1, (-2, -1))) * 0.5
++    if mode != "weave" or stride <= 0:
++        raise ValueError("Invalid XY schedule")
++    # The last step of each axis can be short. Ceil restores its ordinal.
++    # Use original starts, before clipping, independent of skipped windows.
++    indices = (starts_yx.to(dtype=torch.int64) + stride - 1) // stride
++    odd = (indices.sum(dim=1) % 2).to(device=x.device, dtype=torch.bool)
++    selected = torch.where(odd[:, None, None, None, None], rotated, x)
++    p = mirrors(selected)
++    return torch.where(odd[:, None, None, None], torch.rot90(p, -1, (-2, -1)), p)
++
++
+ def iter_overlapping_chunks(
+     y0: int,
+     x0: int,
+@@ -937,6 +987,8 @@
+     amp_dtype: torch.dtype | None,
+     tta_axes: Sequence[int],
+     tta_batch_size: int | None,
++    tta_xy: str | None = None,
++    tta_stride: int = 0,
+     roi_bounds: tuple[int, int, int, int] | None = None,
+ ) -> None:
+     """Forward nonempty flat patches and feed their weighted probabilities."""
+@@ -974,7 +1026,16 @@
+                 device, non_blocking=device.type == "cuda"
+             )
+             metadata = metadata[keep]
+-            if tta_axes:
++            if tta_xy:
++                probabilities = predict_with_xy_tta(
++                    model,
++                    images_BCZYX,
++                    mode=tta_xy,
++                    starts_yx=metadata[:, :2],
++                    stride=tta_stride,
++                    tta_batch_size=tta_batch_size,
++                )
++            elif tta_axes:
+                 probabilities = predict_with_mirror_tta(
+                     model,
+                     images_BCZYX,
+@@ -1297,6 +1358,8 @@
+         blend_mode,
+         bool(args.tta_mirror),
+     )
++    if getattr(args, "tta_xy", None):
++        LOGGER.info("In-plane augmentation: %s", args.tta_xy)
+     reader = FlatPatchReader(
+         input_path=input_zarr,
+         resolution=resolution,
+@@ -1441,6 +1504,8 @@
+                 amp_dtype=configured_model.amp_dtype,
+                 tta_axes=tta_axes,
+                 tta_batch_size=args.tta_batch_size,
++                tta_xy=getattr(args, "tta_xy", None),
++                tta_stride=stride,
+                 roi_bounds=roi_bounds,
+             )
+             accumulator.flush_remaining()
+@@ -1709,6 +1774,12 @@
+         default="auto",
+     )
+     parser.add_argument("--tta-mirror", action="store_true")
++    parser.add_argument(
++        "--tta-xy",
++        choices=("diagonal", "weave", "full"),
++        help="Average four diagonal symmetries, alternate four mirrors by window, "
++        "or average all eight square symmetries. This never reverses depth.",
++    )
+     parser.add_argument("--tta-batch-size", type=int)
+     parser.add_argument(
+         "--device",
+@@ -1731,6 +1802,8 @@
+         parser.error("--chunk-cache-size must be nonnegative")
+     if args.batch_size <= 0:
+         parser.error("--batch-size must be positive")
++    if args.tta_xy and args.tta_mirror:
++        parser.error("--tta-xy and --tta-mirror cannot be combined")
+     if args.tta_batch_size is not None and args.tta_batch_size <= 0:
+         parser.error("--tta-batch-size must be positive")
+     try:

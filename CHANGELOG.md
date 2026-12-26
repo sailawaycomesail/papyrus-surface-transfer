@@ -1,5 +1,11 @@
 # Release history
 
+## [2.14.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.14.0) · 26 December 2026
+
+- Compared [nine inference schedules](W029.md) on all 42 PHerc1667 w029 fields. Added results on three earlier specimens, including a drop on PHerc0009B.
+- Added a [local region scorer](SWEEP.md), optional CUDA, an offline field and TIFF inspector, and an [opt-in Villa patch](VILLA_XY.md). The patch check used the pinned flat driver with local adapters.
+- Published [support and prediction receipts](W029_METHODS.md), all regional and field results, a shortlist comparison and independent numerical checks.
+
 ## [2.13.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.13.0) · 26 December 2026
 
 - Added [two PHerc0500P2 grids](P2_GRID.md), a three-scan viewer and full-size score and mask TIFFs on the original fragment coordinates.

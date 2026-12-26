@@ -1,0 +1,2603 @@
+{
+  "audit": {
+    "absolute_tolerance": 2e-14,
+    "max_abs_rank_error": 0.0,
+    "null_ranks": 378,
+    "numeric_ranks": 486
+  },
+  "count4": {
+    "cycle": {
+      "ap": 0.7802285480267912,
+      "auroc": 0.8914465530144284
+    },
+    "delta_ap": {
+      "full_vs_mirror": 0.01812530428768211,
+      "weave_vs_mirror": 0.007227658948568472
+    },
+    "diagonal": {
+      "ap": 0.8499163372088886,
+      "auroc": 0.9374213731370227
+    },
+    "full": {
+      "ap": 0.8490573202940633,
+      "auroc": 0.9361921708368621
+    },
+    "mirror": {
+      "ap": 0.8309320160063812,
+      "auroc": 0.9242439616345987
+    },
+    "n": 345590,
+    "pair": {
+      "ap": 0.7996716937915125,
+      "auroc": 0.9050798264845441
+    },
+    "positives": 85736,
+    "reverse": {
+      "ap": 0.8446231459309496,
+      "auroc": 0.9363193440728327
+    },
+    "rotations": {
+      "ap": 0.8094840716116657,
+      "auroc": 0.9132967353808863
+    },
+    "single": {
+      "ap": 0.7555508497561297,
+      "auroc": 0.8738410203335741
+    },
+    "status": "ok",
+    "weave": {
+      "ap": 0.8381596749549497,
+      "auroc": 0.9282141280301514
+    }
+  },
+  "count_lt4": {
+    "cycle": {
+      "ap": 0.9233230945878209,
+      "auroc": 0.9987447334157717
+    },
+    "delta_ap": {
+      "full_vs_mirror": -0.0033485905510308722,
+      "weave_vs_mirror": -0.0911048205471523
+    },
+    "diagonal": {
+      "ap": 0.88520167654942,
+      "auroc": 0.9984451673806951
+    },
+    "full": {
+      "ap": 0.9959621845992803,
+      "auroc": 0.9998873634195944
+    },
+    "mirror": {
+      "ap": 0.9993107751503112,
+      "auroc": 0.9999809369895669
+    },
+    "n": 35220,
+    "pair": {
+      "ap": 0.8287408206401968,
+      "auroc": 0.9981544953439607
+    },
+    "positives": 938,
+    "reverse": {
+      "ap": 0.9988534145334405,
+      "auroc": 0.9999675026983644
+    },
+    "rotations": {
+      "ap": 0.8588875415000561,
+      "auroc": 0.9980658974373965
+    },
+    "single": {
+      "ap": 0.7968857387790095,
+      "auroc": 0.9970794255198542
+    },
+    "status": "ok",
+    "weave": {
+      "ap": 0.9082059546031589,
+      "auroc": 0.9985131162841149
+    }
+  },
+  "fields": [
+    {
+      "cycle": {
+        "ap": null,
+        "auroc": null
+      },
+      "delta_ap": {
+        "full_vs_mirror": null,
+        "weave_vs_mirror": null
+      },
+      "diagonal": {
+        "ap": null,
+        "auroc": null
+      },
+      "full": {
+        "ap": null,
+        "auroc": null
+      },
+      "mirror": {
+        "ap": null,
+        "auroc": null
+      },
+      "n": 4529,
+      "origin": [
+        3072,
+        6912
+      ],
+      "pair": {
+        "ap": null,
+        "auroc": null
+      },
+      "positives": 0,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "rotations": {
+        "ap": null,
+        "auroc": null
+      },
+      "single": {
+        "ap": null,
+        "auroc": null
+      },
+      "status": "single_class",
+      "weave": {
+        "ap": null,
+        "auroc": null
+      }
+    },
+    {
+      "cycle": {
+        "ap": null,
+        "auroc": null
+      },
+      "delta_ap": {
+        "full_vs_mirror": null,
+        "weave_vs_mirror": null
+      },
+      "diagonal": {
+        "ap": null,
+        "auroc": null
+      },
+      "full": {
+        "ap": null,
+        "auroc": null
+      },
+      "mirror": {
+        "ap": null,
+        "auroc": null
+      },
+      "n": 10934,
+      "origin": [
+        3072,
+        7040
+      ],
+      "pair": {
+        "ap": null,
+        "auroc": null
+      },
+      "positives": 0,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "rotations": {
+        "ap": null,
+        "auroc": null
+      },
+      "single": {
+        "ap": null,
+        "auroc": null
+      },
+      "status": "single_class",
+      "weave": {
+        "ap": null,
+        "auroc": null
+      }
+    },
+    {
+      "cycle": {
+        "ap": null,
+        "auroc": null
+      },
+      "delta_ap": {
+        "full_vs_mirror": null,
+        "weave_vs_mirror": null
+      },
+      "diagonal": {
+        "ap": null,
+        "auroc": null
+      },
+      "full": {
+        "ap": null,
+        "auroc": null
+      },
+      "mirror": {
+        "ap": null,
+        "auroc": null
+      },
+      "n": 3355,
+      "origin": [
+        3072,
+        7168
+      ],
+      "pair": {
+        "ap": null,
+        "auroc": null
+      },
+      "positives": 0,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "rotations": {
+        "ap": null,
+        "auroc": null
+      },
+      "single": {
+        "ap": null,
+        "auroc": null
+      },
+      "status": "single_class",
+      "weave": {
+        "ap": null,
+        "auroc": null
+      }
+    },
+    {
+      "cycle": {
+        "ap": 0.9668728271713077,
+        "auroc": 0.9950861686241272
+      },
+      "delta_ap": {
+        "full_vs_mirror": -0.017046123436266325,
+        "weave_vs_mirror": -0.2312979676116257
+      },
+      "diagonal": {
+        "ap": 0.9598769666570712,
+        "auroc": 0.994669239741955
+      },
+      "full": {
+        "ap": 0.9522477988042581,
+        "auroc": 0.9940221093138449
+      },
+      "mirror": {
+        "ap": 0.9692939222405245,
+        "auroc": 0.9962836401939872
+      },
+      "n": 9231,
+      "origin": [
+        3200,
+        6912
+      ],
+      "pair": {
+        "ap": 0.9518957308389675,
+        "auroc": 0.9934596850822921
+      },
+      "positives": 972,
+      "reverse": {
+        "ap": 0.9598950821220594,
+        "auroc": 0.9938209320970215
+      },
+      "rotations": {
+        "ap": 0.9320157147857766,
+        "auroc": 0.9908713502217559
+      },
+      "single": {
+        "ap": 0.9070487282840587,
+        "auroc": 0.9841431245724206
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.7379959546288988,
+        "auroc": 0.9665300903815117
+      }
+    },
+    {
+      "cycle": {
+        "ap": 0.9797868141573429,
+        "auroc": 0.9208289325115899
+      },
+      "delta_ap": {
+        "full_vs_mirror": 0.0006377695672973305,
+        "weave_vs_mirror": -0.0005490192474609801
+      },
+      "diagonal": {
+        "ap": 0.9748581246747867,
+        "auroc": 0.9110749346466851
+      },
+      "full": {
+        "ap": 0.981674593730832,
+        "auroc": 0.9279525828952893
+      },
+      "mirror": {
+        "ap": 0.9810368241635347,
+        "auroc": 0.927065662343575
+      },
+      "n": 16384,
+      "origin": [
+        3200,
+        7040
+      ],
+      "pair": {
+        "ap": 0.9764041551656969,
+        "auroc": 0.9149909425216253
+      },
+      "positives": 12957,
+      "reverse": {
+        "ap": 0.9818500421447732,
+        "auroc": 0.9296253849825236
+      },
+      "rotations": {
+        "ap": 0.9808383040705304,
+        "auroc": 0.9252400124233061
+      },
+      "single": {
+        "ap": 0.9635974011207491,
+        "auroc": 0.876588875970278
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.9804878049160737,
+        "auroc": 0.9228142765506223
+      }
+    },
+    {
+      "cycle": {
+        "ap": 0.6011259481189423,
+        "auroc": 0.7008281898166734
+      },
+      "delta_ap": {
+        "full_vs_mirror": -0.06533278887932514,
+        "weave_vs_mirror": -0.1346344594553458
+      },
+      "diagonal": {
+        "ap": 0.8222522951282532,
+        "auroc": 0.9267155161358669
+      },
+      "full": {
+        "ap": 0.7340577171631846,
+        "auroc": 0.8770826712275303
+      },
+      "mirror": {
+        "ap": 0.7993905060425097,
+        "auroc": 0.8969014145367769
+      },
+      "n": 6216,
+      "origin": [
+        3200,
+        7168
+      ],
+      "pair": {
+        "ap": 0.7749576563466855,
+        "auroc": 0.8803121794014006
+      },
+      "positives": 1128,
+      "reverse": {
+        "ap": 0.7409874282626125,
+        "auroc": 0.8744497552299388
+      },
+      "rotations": {
+        "ap": 0.6264479318998706,
+        "auroc": 0.795078776651501
+      },
+      "single": {
+        "ap": 0.6962447493278379,
+        "auroc": 0.796580014440876
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.6647560465871639,
+        "auroc": 0.8547893945983318
+      }
+    },
+    {
+      "cycle": {
+        "ap": 0.982355122063502,
+        "auroc": 0.9921384009143586
+      },
+      "delta_ap": {
+        "full_vs_mirror": -0.005232975522902139,
+        "weave_vs_mirror": -0.001955097821283336
+      },
+      "diagonal": {
+        "ap": 0.98949267364348,
+        "auroc": 0.9953011521845807
+      },
+      "full": {
+        "ap": 0.9887019252966786,
+        "auroc": 0.994911341626821
+      },
+      "mirror": {
+        "ap": 0.9939349008195807,
+        "auroc": 0.9976269653040151
+      },
+      "n": 9390,
+      "origin": [
+        3328,
+        6912
+      ],
+      "pair": {
+        "ap": 0.9938184371509723,
+        "auroc": 0.9975680067307435
+      },
+      "positives": 2754,
+      "reverse": {
+        "ap": 0.9773434740282835,
+        "auroc": 0.9906995381368675
+      },
+      "rotations": {
+        "ap": 0.9941461028689423,
+        "auroc": 0.9974189003621452
+      },
+      "single": {
+        "ap": 0.9599449416517898,
+        "auroc": 0.9762831136517742
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.9919798029982974,
+        "auroc": 0.9964393399178706
+      }
+    },
+    {
+      "cycle": {
+        "ap": 0.9003243240546449,
+        "auroc": 0.8603180130076712
+      },
+      "delta_ap": {
+        "full_vs_mirror": 0.0027898322741358728,
+        "weave_vs_mirror": 0.025241762346282837
+      },
+      "diagonal": {
+        "ap": 0.8709782062660802,
+        "auroc": 0.8313847874966788
+      },
+      "full": {
+        "ap": 0.8938016956479007,
+        "auroc": 0.8601907186277353
+      },
+      "mirror": {
+        "ap": 0.8910118633737648,
+        "auroc": 0.860310521228746
+      },
+      "n": 16384,
+      "origin": [
+        3328,
+        7040
+      ],
+      "pair": {
+        "ap": 0.8954704651059939,
+        "auroc": 0.8624312874207154
+      },
+      "positives": 10717,
+      "reverse": {
+        "ap": 0.8742543602968295,
+        "auroc": 0.835707848547317
+      },
+      "rotations": {
+        "ap": 0.9249316163030321,
+        "auroc": 0.8933468541007668
+      },
+      "single": {
+        "ap": 0.9260232340029276,
+        "auroc": 0.8906474755940482
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.9162536257200476,
+        "auroc": 0.8830707761198114
+      }
+    },
+    {
+      "cycle": {
+        "ap": 0.3772806619971955,
+        "auroc": 0.8480784448088234
+      },
+      "delta_ap": {
+        "full_vs_mirror": -0.003396915823908331,
+        "weave_vs_mirror": -0.026140636468784173
+      },
+      "diagonal": {
+        "ap": 0.9664845865688889,
+        "auroc": 0.9967393521124462
+      },
+      "full": {
+        "ap": 0.9728390246689079,
+        "auroc": 0.9977309251690691
+      },
+      "mirror": {
+        "ap": 0.9762359404928163,
+        "auroc": 0.9977827268055114
+      },
+      "n": 6071,
+      "origin": [
+        3328,
+        7168
+      ],
+      "pair": {
+        "ap": 0.9924944106051858,
+        "auroc": 0.9993747093805829
+      },
+      "positives": 435,
+      "reverse": {
+        "ap": 0.9789555898733721,
+        "auroc": 0.9982648491226352
+      },
+      "rotations": {
+        "ap": 0.9677692215623139,
+        "auroc": 0.9973279329107625
+      },
+      "single": {
+        "ap": 0.969984898917846,
+        "auroc": 0.9971345945196316
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.9500953040240321,
+        "auroc": 0.9948859140337567
+      }
+    },
+    {
+      "cycle": {
+        "ap": 0.9947722718248356,
+        "auroc": 0.9972857399098132
+      },
+      "delta_ap": {
+        "full_vs_mirror": -0.001308681737994033,
+        "weave_vs_mirror": -0.001224994215925923
+      },
+      "diagonal": {
+        "ap": 0.9974036603530232,
+        "auroc": 0.9985563495702713
+      },
+      "full": {
+        "ap": 0.9944483945098772,
+        "auroc": 0.9969645978314302
+      },
+      "mirror": {
+        "ap": 0.9957570762478712,
+        "auroc": 0.997685050445409
+      },
+      "n": 9682,
+      "origin": [
+        3456,
+        6912
+      ],
+      "pair": {
+        "ap": 0.9923324701372614,
+        "auroc": 0.9963541394036723
+      },
+      "positives": 3447,
+      "reverse": {
+        "ap": 0.9829861187207731,
+        "auroc": 0.990750484656067
+      },
+      "rotations": {
+        "ap": 0.9955162634680585,
+        "auroc": 0.9978349663794208
+      },
+      "single": {
+        "ap": 0.9343397120228086,
+        "auroc": 0.9750986004356496
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.9945320820319453,
+        "auroc": 0.9969380298617465
+      }
+    },
+    {
+      "cycle": {
+        "ap": 0.9798726075147945,
+        "auroc": 0.9842987332741207
+      },
+      "delta_ap": {
+        "full_vs_mirror": -0.006966795909865708,
+        "weave_vs_mirror": -0.018456355308161032
+      },
+      "diagonal": {
+        "ap": 0.9569809698966759,
+        "auroc": 0.978334409927808
+      },
+      "full": {
+        "ap": 0.9640658052665612,
+        "auroc": 0.9801097865249739
+      },
+      "mirror": {
+        "ap": 0.9710326011764269,
+        "auroc": 0.9844496874863166
+      },
+      "n": 16384,
+      "origin": [
+        3456,
+        7040
+      ],
+      "pair": {
+        "ap": 0.984991291290523,
+        "auroc": 0.9926140597614379
+      },
+      "positives": 4030,
+      "reverse": {
+        "ap": 0.9659085407648773,
+        "auroc": 0.981604756458663
+      },
+      "rotations": {
+        "ap": 0.9870869567609002,
+        "auroc": 0.9946223905137566
+      },
+      "single": {
+        "ap": 0.9484705742478087,
+        "auroc": 0.9603564672596774
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.9525762458682658,
+        "auroc": 0.971182408044571
+      }
+    },
+    {
+      "cycle": {
+        "ap": null,
+        "auroc": null
+      },
+      "delta_ap": {
+        "full_vs_mirror": null,
+        "weave_vs_mirror": null
+      },
+      "diagonal": {
+        "ap": null,
+        "auroc": null
+      },
+      "full": {
+        "ap": null,
+        "auroc": null
+      },
+      "mirror": {
+        "ap": null,
+        "auroc": null
+      },
+      "n": 4949,
+      "origin": [
+        3456,
+        7168
+      ],
+      "pair": {
+        "ap": null,
+        "auroc": null
+      },
+      "positives": 0,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "rotations": {
+        "ap": null,
+        "auroc": null
+      },
+      "single": {
+        "ap": null,
+        "auroc": null
+      },
+      "status": "single_class",
+      "weave": {
+        "ap": null,
+        "auroc": null
+      }
+    },
+    {
+      "cycle": {
+        "ap": 0.733572799367953,
+        "auroc": 0.8527898845352367
+      },
+      "delta_ap": {
+        "full_vs_mirror": 0.06160371547258692,
+        "weave_vs_mirror": 0.071666794141518
+      },
+      "diagonal": {
+        "ap": 0.9020769013224533,
+        "auroc": 0.9460268741332255
+      },
+      "full": {
+        "ap": 0.822311208815179,
+        "auroc": 0.9033406941940628
+      },
+      "mirror": {
+        "ap": 0.7607074933425921,
+        "auroc": 0.8787811267961145
+      },
+      "n": 11509,
+      "origin": [
+        3584,
+        6912
+      ],
+      "pair": {
+        "ap": 0.7981339216775912,
+        "auroc": 0.8984096345886595
+      },
+      "positives": 3469,
+      "reverse": {
+        "ap": 0.8098728832637246,
+        "auroc": 0.8980787902516819
+      },
+      "rotations": {
+        "ap": 0.7238628115469183,
+        "auroc": 0.8521487044454866
+      },
+      "single": {
+        "ap": 0.689846950206964,
+        "auroc": 0.8322600029543834
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.8323742874841101,
+        "auroc": 0.9047639791816358
+      }
+    },
+    {
+      "cycle": {
+        "ap": 0.925757173388335,
+        "auroc": 0.9886469624574451
+      },
+      "delta_ap": {
+        "full_vs_mirror": 0.11121263848455032,
+        "weave_vs_mirror": 0.172127448681624
+      },
+      "diagonal": {
+        "ap": 0.7423527651288641,
+        "auroc": 0.8819297753977617
+      },
+      "full": {
+        "ap": 0.7208909686608308,
+        "auroc": 0.8898147755665293
+      },
+      "mirror": {
+        "ap": 0.6096783301762805,
+        "auroc": 0.847929594070683
+      },
+      "n": 16383,
+      "origin": [
+        3584,
+        7040
+      ],
+      "pair": {
+        "ap": 0.7850719767370075,
+        "auroc": 0.9208225302427664
+      },
+      "positives": 1740,
+      "reverse": {
+        "ap": 0.6288909589477633,
+        "auroc": 0.8631091039537938
+      },
+      "rotations": {
+        "ap": 0.8918469385337798,
+        "auroc": 0.9744079592383007
+      },
+      "single": {
+        "ap": 0.7794338597357224,
+        "auroc": 0.9378687278296247
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.7818057788579045,
+        "auroc": 0.9271941361491624
+      }
+    },
+    {
+      "cycle": {
+        "ap": null,
+        "auroc": null
+      },
+      "delta_ap": {
+        "full_vs_mirror": null,
+        "weave_vs_mirror": null
+      },
+      "diagonal": {
+        "ap": null,
+        "auroc": null
+      },
+      "full": {
+        "ap": null,
+        "auroc": null
+      },
+      "mirror": {
+        "ap": null,
+        "auroc": null
+      },
+      "n": 2878,
+      "origin": [
+        3584,
+        7168
+      ],
+      "pair": {
+        "ap": null,
+        "auroc": null
+      },
+      "positives": 0,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "rotations": {
+        "ap": null,
+        "auroc": null
+      },
+      "single": {
+        "ap": null,
+        "auroc": null
+      },
+      "status": "single_class",
+      "weave": {
+        "ap": null,
+        "auroc": null
+      }
+    },
+    {
+      "cycle": {
+        "ap": null,
+        "auroc": null
+      },
+      "delta_ap": {
+        "full_vs_mirror": null,
+        "weave_vs_mirror": null
+      },
+      "diagonal": {
+        "ap": null,
+        "auroc": null
+      },
+      "full": {
+        "ap": null,
+        "auroc": null
+      },
+      "mirror": {
+        "ap": null,
+        "auroc": null
+      },
+      "n": 628,
+      "origin": [
+        3712,
+        6912
+      ],
+      "pair": {
+        "ap": null,
+        "auroc": null
+      },
+      "positives": 0,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "rotations": {
+        "ap": null,
+        "auroc": null
+      },
+      "single": {
+        "ap": null,
+        "auroc": null
+      },
+      "status": "single_class",
+      "weave": {
+        "ap": null,
+        "auroc": null
+      }
+    },
+    {
+      "cycle": {
+        "ap": null,
+        "auroc": null
+      },
+      "delta_ap": {
+        "full_vs_mirror": null,
+        "weave_vs_mirror": null
+      },
+      "diagonal": {
+        "ap": null,
+        "auroc": null
+      },
+      "full": {
+        "ap": null,
+        "auroc": null
+      },
+      "mirror": {
+        "ap": null,
+        "auroc": null
+      },
+      "n": 927,
+      "origin": [
+        3712,
+        7040
+      ],
+      "pair": {
+        "ap": null,
+        "auroc": null
+      },
+      "positives": 0,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "rotations": {
+        "ap": null,
+        "auroc": null
+      },
+      "single": {
+        "ap": null,
+        "auroc": null
+      },
+      "status": "single_class",
+      "weave": {
+        "ap": null,
+        "auroc": null
+      }
+    },
+    {
+      "cycle": {
+        "ap": null,
+        "auroc": null
+      },
+      "delta_ap": {
+        "full_vs_mirror": null,
+        "weave_vs_mirror": null
+      },
+      "diagonal": {
+        "ap": null,
+        "auroc": null
+      },
+      "full": {
+        "ap": null,
+        "auroc": null
+      },
+      "mirror": {
+        "ap": null,
+        "auroc": null
+      },
+      "n": 276,
+      "origin": [
+        4352,
+        4864
+      ],
+      "pair": {
+        "ap": null,
+        "auroc": null
+      },
+      "positives": 0,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "rotations": {
+        "ap": null,
+        "auroc": null
+      },
+      "single": {
+        "ap": null,
+        "auroc": null
+      },
+      "status": "single_class",
+      "weave": {
+        "ap": null,
+        "auroc": null
+      }
+    },
+    {
+      "cycle": {
+        "ap": null,
+        "auroc": null
+      },
+      "delta_ap": {
+        "full_vs_mirror": null,
+        "weave_vs_mirror": null
+      },
+      "diagonal": {
+        "ap": null,
+        "auroc": null
+      },
+      "full": {
+        "ap": null,
+        "auroc": null
+      },
+      "mirror": {
+        "ap": null,
+        "auroc": null
+      },
+      "n": 142,
+      "origin": [
+        4352,
+        4992
+      ],
+      "pair": {
+        "ap": null,
+        "auroc": null
+      },
+      "positives": 0,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "rotations": {
+        "ap": null,
+        "auroc": null
+      },
+      "single": {
+        "ap": null,
+        "auroc": null
+      },
+      "status": "single_class",
+      "weave": {
+        "ap": null,
+        "auroc": null
+      }
+    },
+    {
+      "cycle": {
+        "ap": null,
+        "auroc": null
+      },
+      "delta_ap": {
+        "full_vs_mirror": null,
+        "weave_vs_mirror": null
+      },
+      "diagonal": {
+        "ap": null,
+        "auroc": null
+      },
+      "full": {
+        "ap": null,
+        "auroc": null
+      },
+      "mirror": {
+        "ap": null,
+        "auroc": null
+      },
+      "n": 5788,
+      "origin": [
+        4480,
+        4864
+      ],
+      "pair": {
+        "ap": null,
+        "auroc": null
+      },
+      "positives": 0,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "rotations": {
+        "ap": null,
+        "auroc": null
+      },
+      "single": {
+        "ap": null,
+        "auroc": null
+      },
+      "status": "single_class",
+      "weave": {
+        "ap": null,
+        "auroc": null
+      }
+    },
+    {
+      "cycle": {
+        "ap": null,
+        "auroc": null
+      },
+      "delta_ap": {
+        "full_vs_mirror": null,
+        "weave_vs_mirror": null
+      },
+      "diagonal": {
+        "ap": null,
+        "auroc": null
+      },
+      "full": {
+        "ap": null,
+        "auroc": null
+      },
+      "mirror": {
+        "ap": null,
+        "auroc": null
+      },
+      "n": 15986,
+      "origin": [
+        4480,
+        4992
+      ],
+      "pair": {
+        "ap": null,
+        "auroc": null
+      },
+      "positives": 0,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "rotations": {
+        "ap": null,
+        "auroc": null
+      },
+      "single": {
+        "ap": null,
+        "auroc": null
+      },
+      "status": "single_class",
+      "weave": {
+        "ap": null,
+        "auroc": null
+      }
+    },
+    {
+      "cycle": {
+        "ap": null,
+        "auroc": null
+      },
+      "delta_ap": {
+        "full_vs_mirror": null,
+        "weave_vs_mirror": null
+      },
+      "diagonal": {
+        "ap": null,
+        "auroc": null
+      },
+      "full": {
+        "ap": null,
+        "auroc": null
+      },
+      "mirror": {
+        "ap": null,
+        "auroc": null
+      },
+      "n": 14267,
+      "origin": [
+        4480,
+        5120
+      ],
+      "pair": {
+        "ap": null,
+        "auroc": null
+      },
+      "positives": 0,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "rotations": {
+        "ap": null,
+        "auroc": null
+      },
+      "single": {
+        "ap": null,
+        "auroc": null
+      },
+      "status": "single_class",
+      "weave": {
+        "ap": null,
+        "auroc": null
+      }
+    },
+    {
+      "cycle": {
+        "ap": null,
+        "auroc": null
+      },
+      "delta_ap": {
+        "full_vs_mirror": null,
+        "weave_vs_mirror": null
+      },
+      "diagonal": {
+        "ap": null,
+        "auroc": null
+      },
+      "full": {
+        "ap": null,
+        "auroc": null
+      },
+      "mirror": {
+        "ap": null,
+        "auroc": null
+      },
+      "n": 1945,
+      "origin": [
+        4480,
+        5248
+      ],
+      "pair": {
+        "ap": null,
+        "auroc": null
+      },
+      "positives": 0,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "rotations": {
+        "ap": null,
+        "auroc": null
+      },
+      "single": {
+        "ap": null,
+        "auroc": null
+      },
+      "status": "single_class",
+      "weave": {
+        "ap": null,
+        "auroc": null
+      }
+    },
+    {
+      "cycle": {
+        "ap": null,
+        "auroc": null
+      },
+      "delta_ap": {
+        "full_vs_mirror": null,
+        "weave_vs_mirror": null
+      },
+      "diagonal": {
+        "ap": null,
+        "auroc": null
+      },
+      "full": {
+        "ap": null,
+        "auroc": null
+      },
+      "mirror": {
+        "ap": null,
+        "auroc": null
+      },
+      "n": 7342,
+      "origin": [
+        4608,
+        4864
+      ],
+      "pair": {
+        "ap": null,
+        "auroc": null
+      },
+      "positives": 0,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "rotations": {
+        "ap": null,
+        "auroc": null
+      },
+      "single": {
+        "ap": null,
+        "auroc": null
+      },
+      "status": "single_class",
+      "weave": {
+        "ap": null,
+        "auroc": null
+      }
+    },
+    {
+      "cycle": {
+        "ap": 0.6607935914217151,
+        "auroc": 0.9043000103344931
+      },
+      "delta_ap": {
+        "full_vs_mirror": -0.33352658921124245,
+        "weave_vs_mirror": 0.1185587551842765
+      },
+      "diagonal": {
+        "ap": 0.7914456616889788,
+        "auroc": 0.9767264344850551
+      },
+      "full": {
+        "ap": 0.4635814574808167,
+        "auroc": 0.9703739938222696
+      },
+      "mirror": {
+        "ap": 0.7971080466920591,
+        "auroc": 0.991768805906737
+      },
+      "n": 16384,
+      "origin": [
+        4608,
+        4992
+      ],
+      "pair": {
+        "ap": 0.9757322027220682,
+        "auroc": 0.9989786075992972
+      },
+      "positives": 550,
+      "reverse": {
+        "ap": 0.0937681040689764,
+        "auroc": 0.8406167395822568
+      },
+      "rotations": {
+        "ap": 0.5168527859126463,
+        "auroc": 0.9608819915716468
+      },
+      "single": {
+        "ap": 0.8159241252759566,
+        "auroc": 0.9903328855052993
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.9156668018763356,
+        "auroc": 0.9959360180049835
+      }
+    },
+    {
+      "cycle": {
+        "ap": 0.691667826396629,
+        "auroc": 0.7958703950676188
+      },
+      "delta_ap": {
+        "full_vs_mirror": 0.04638012690285975,
+        "weave_vs_mirror": 0.051383536395706364
+      },
+      "diagonal": {
+        "ap": 0.8908267727797972,
+        "auroc": 0.9428540009824382
+      },
+      "full": {
+        "ap": 0.9260803406783834,
+        "auroc": 0.9587697326549885
+      },
+      "mirror": {
+        "ap": 0.8797002137755237,
+        "auroc": 0.9295307049304355
+      },
+      "n": 16384,
+      "origin": [
+        4608,
+        5120
+      ],
+      "pair": {
+        "ap": 0.7961254376235565,
+        "auroc": 0.9027935249172443
+      },
+      "positives": 4972,
+      "reverse": {
+        "ap": 0.8682475293378722,
+        "auroc": 0.9350593872478731
+      },
+      "rotations": {
+        "ap": 0.8783854653309775,
+        "auroc": 0.9462642304088313
+      },
+      "single": {
+        "ap": 0.7148550484891295,
+        "auroc": 0.8286473388726606
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.93108375017123,
+        "auroc": 0.9541538292672403
+      }
+    },
+    {
+      "cycle": {
+        "ap": 0.03365910006137675,
+        "auroc": 0.11354033771106942
+      },
+      "delta_ap": {
+        "full_vs_mirror": -0.017031249959645167,
+        "weave_vs_mirror": -0.0788978671418552
+      },
+      "diagonal": {
+        "ap": 0.20438753790163164,
+        "auroc": 0.8918320825515947
+      },
+      "full": {
+        "ap": 0.26449347347418717,
+        "auroc": 0.9214277673545966
+      },
+      "mirror": {
+        "ap": 0.28152472343383234,
+        "auroc": 0.9285075046904315
+      },
+      "n": 4360,
+      "origin": [
+        4608,
+        5248
+      ],
+      "pair": {
+        "ap": 0.1529352064227427,
+        "auroc": 0.8460750469043152
+      },
+      "positives": 260,
+      "reverse": {
+        "ap": 0.4715366858763897,
+        "auroc": 0.9607748592870544
+      },
+      "rotations": {
+        "ap": 0.170088204939231,
+        "auroc": 0.8633555347091932
+      },
+      "single": {
+        "ap": 0.12945263034404061,
+        "auroc": 0.7923348968105066
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.20262685629197713,
+        "auroc": 0.8863480300187617
+      }
+    },
+    {
+      "cycle": {
+        "ap": 0.7842191167270622,
+        "auroc": 0.9540724797031154
+      },
+      "delta_ap": {
+        "full_vs_mirror": -0.0013672192144441597,
+        "weave_vs_mirror": -0.15034643491332256
+      },
+      "diagonal": {
+        "ap": 0.7849364357860374,
+        "auroc": 0.9614111669935369
+      },
+      "full": {
+        "ap": 0.9159719826084196,
+        "auroc": 0.9749240955424725
+      },
+      "mirror": {
+        "ap": 0.9173392018228638,
+        "auroc": 0.9659676104714112
+      },
+      "n": 8693,
+      "origin": [
+        4736,
+        4864
+      ],
+      "pair": {
+        "ap": 0.7855613691390111,
+        "auroc": 0.9571628255140939
+      },
+      "positives": 1892,
+      "reverse": {
+        "ap": 0.9474770204936478,
+        "auroc": 0.9830971723160971
+      },
+      "rotations": {
+        "ap": 0.8222906057975801,
+        "auroc": 0.9669573526838019
+      },
+      "single": {
+        "ap": 0.7921383304456886,
+        "auroc": 0.9610952157576628
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.7669927669095412,
+        "auroc": 0.9565159240044603
+      }
+    },
+    {
+      "cycle": {
+        "ap": 0.829700493782089,
+        "auroc": 0.9196828759906365
+      },
+      "delta_ap": {
+        "full_vs_mirror": -0.0026787100180386547,
+        "weave_vs_mirror": -0.006580671229950985
+      },
+      "diagonal": {
+        "ap": 0.9817120011380492,
+        "auroc": 0.9916368774224118
+      },
+      "full": {
+        "ap": 0.9834261280910274,
+        "auroc": 0.9926855543448122
+      },
+      "mirror": {
+        "ap": 0.986104838109066,
+        "auroc": 0.9932378267019565
+      },
+      "n": 16384,
+      "origin": [
+        4736,
+        4992
+      ],
+      "pair": {
+        "ap": 0.9532396920713935,
+        "auroc": 0.9715805430656415
+      },
+      "positives": 4961,
+      "reverse": {
+        "ap": 0.9847286242290872,
+        "auroc": 0.9931193326329331
+      },
+      "rotations": {
+        "ap": 0.9652113946616637,
+        "auroc": 0.981793126013475
+      },
+      "single": {
+        "ap": 0.7507259743728684,
+        "auroc": 0.8199586116010229
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.979524166879115,
+        "auroc": 0.9910472834039148
+      }
+    },
+    {
+      "cycle": {
+        "ap": 0.790426054771113,
+        "auroc": 0.5363795120975894
+      },
+      "delta_ap": {
+        "full_vs_mirror": -0.0007613826995160888,
+        "weave_vs_mirror": -0.008100181587713529
+      },
+      "diagonal": {
+        "ap": 0.9497113489623062,
+        "auroc": 0.8385223974228668
+      },
+      "full": {
+        "ap": 0.9485191007216411,
+        "auroc": 0.829957591044813
+      },
+      "mirror": {
+        "ap": 0.9492804834211572,
+        "auroc": 0.8400202516170692
+      },
+      "n": 16384,
+      "origin": [
+        4736,
+        5120
+      ],
+      "pair": {
+        "ap": 0.8976211170287883,
+        "auroc": 0.6766766197683358
+      },
+      "positives": 12728,
+      "reverse": {
+        "ap": 0.9350378170702267,
+        "auroc": 0.79032800579573
+      },
+      "rotations": {
+        "ap": 0.8762464174935443,
+        "auroc": 0.6142809745429364
+      },
+      "single": {
+        "ap": 0.8495646302687575,
+        "auroc": 0.5436829709683986
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.9411803018334437,
+        "auroc": 0.8113122337835775
+      }
+    },
+    {
+      "cycle": {
+        "ap": 0.24349041321492837,
+        "auroc": 0.27069278071814207
+      },
+      "delta_ap": {
+        "full_vs_mirror": 0.00585944813938899,
+        "weave_vs_mirror": -0.005047254735297713
+      },
+      "diagonal": {
+        "ap": 0.27190101722896237,
+        "auroc": 0.39401804453154404
+      },
+      "full": {
+        "ap": 0.2591299122315366,
+        "auroc": 0.3503831891782539
+      },
+      "mirror": {
+        "ap": 0.2532704640921476,
+        "auroc": 0.32652685149709937
+      },
+      "n": 6251,
+      "origin": [
+        4736,
+        5248
+      ],
+      "pair": {
+        "ap": 0.2585414485281047,
+        "auroc": 0.3455117533574967
+      },
+      "positives": 2166,
+      "reverse": {
+        "ap": 0.2910423242093407,
+        "auroc": 0.437681776108118
+      },
+      "rotations": {
+        "ap": 0.2530502420247041,
+        "auroc": 0.3295744514930307
+      },
+      "single": {
+        "ap": 0.3123205298749092,
+        "auroc": 0.48274365938036484
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.24822320935684988,
+        "auroc": 0.29982674266029696
+      }
+    },
+    {
+      "cycle": {
+        "ap": 0.9789493043218214,
+        "auroc": 0.9882958448003374
+      },
+      "delta_ap": {
+        "full_vs_mirror": 0.011661661613855845,
+        "weave_vs_mirror": 0.007663308663023227
+      },
+      "diagonal": {
+        "ap": 0.9861471639254584,
+        "auroc": 0.9920370498143148
+      },
+      "full": {
+        "ap": 0.9831224870695234,
+        "auroc": 0.9902002679178177
+      },
+      "mirror": {
+        "ap": 0.9714608254556676,
+        "auroc": 0.9829048340636632
+      },
+      "n": 8950,
+      "origin": [
+        4864,
+        4864
+      ],
+      "pair": {
+        "ap": 0.9840682210633238,
+        "auroc": 0.9901960369513088
+      },
+      "positives": 3214,
+      "reverse": {
+        "ap": 0.9863251063770904,
+        "auroc": 0.9922334100548593
+      },
+      "rotations": {
+        "ap": 0.9902372040959783,
+        "auroc": 0.9941343073669154
+      },
+      "single": {
+        "ap": 0.9814879433064387,
+        "auroc": 0.9898031808623187
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.9791241341186908,
+        "auroc": 0.9874544791398163
+      }
+    },
+    {
+      "cycle": {
+        "ap": 0.9473391357484104,
+        "auroc": 0.963027137108062
+      },
+      "delta_ap": {
+        "full_vs_mirror": 0.004866535136298644,
+        "weave_vs_mirror": -0.0012176044595005875
+      },
+      "diagonal": {
+        "ap": 0.9929411067952967,
+        "auroc": 0.9958247807337115
+      },
+      "full": {
+        "ap": 0.9954152448577223,
+        "auroc": 0.9975475404396954
+      },
+      "mirror": {
+        "ap": 0.9905487097214236,
+        "auroc": 0.9945623621384939
+      },
+      "n": 16384,
+      "origin": [
+        4864,
+        4992
+      ],
+      "pair": {
+        "ap": 0.980863787348288,
+        "auroc": 0.9893318731816927
+      },
+      "positives": 5497,
+      "reverse": {
+        "ap": 0.9957644375224639,
+        "auroc": 0.9978094884758821
+      },
+      "rotations": {
+        "ap": 0.9876604029450216,
+        "auroc": 0.9931425140518123
+      },
+      "single": {
+        "ap": 0.9627892659518831,
+        "auroc": 0.9809652514020232
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.989331105261923,
+        "auroc": 0.9935311542712267
+      }
+    },
+    {
+      "cycle": {
+        "ap": 0.9281094033401567,
+        "auroc": 0.904050885161644
+      },
+      "delta_ap": {
+        "full_vs_mirror": 0.011837377811290128,
+        "weave_vs_mirror": -0.014678679590678478
+      },
+      "diagonal": {
+        "ap": 0.9354182528163785,
+        "auroc": 0.9152304927346454
+      },
+      "full": {
+        "ap": 0.9461568888330041,
+        "auroc": 0.9284772454761913
+      },
+      "mirror": {
+        "ap": 0.934319511021714,
+        "auroc": 0.904212765562707
+      },
+      "n": 16384,
+      "origin": [
+        4864,
+        5120
+      ],
+      "pair": {
+        "ap": 0.9397117932076411,
+        "auroc": 0.9177470263949065
+      },
+      "positives": 8714,
+      "reverse": {
+        "ap": 0.9613920242015096,
+        "auroc": 0.9482884994669071
+      },
+      "rotations": {
+        "ap": 0.9461034947402235,
+        "auroc": 0.9277289105125083
+      },
+      "single": {
+        "ap": 0.8712304898503447,
+        "auroc": 0.8021711828198954
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.9196408314310355,
+        "auroc": 0.886844021175294
+      }
+    },
+    {
+      "cycle": {
+        "ap": 0.1494472757990653,
+        "auroc": 0.9295000652367652
+      },
+      "delta_ap": {
+        "full_vs_mirror": 0.5221076137436202,
+        "weave_vs_mirror": 0.6176271653678876
+      },
+      "diagonal": {
+        "ap": 0.5196303953220416,
+        "auroc": 0.9881379658070893
+      },
+      "full": {
+        "ap": 0.6515593412236329,
+        "auroc": 0.9945908770253804
+      },
+      "mirror": {
+        "ap": 0.12945172748001263,
+        "auroc": 0.9632352128155967
+      },
+      "n": 6440,
+      "origin": [
+        4864,
+        5248
+      ],
+      "pair": {
+        "ap": 0.036550665039675585,
+        "auroc": 0.8658665764409033
+      },
+      "positives": 71,
+      "reverse": {
+        "ap": 0.15443250138774808,
+        "auroc": 0.9586973876545504
+      },
+      "rotations": {
+        "ap": 0.01902471258558672,
+        "auroc": 0.7354859254443287
+      },
+      "single": {
+        "ap": 0.03472557718213509,
+        "auroc": 0.8578103887890066
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.7470788928479003,
+        "auroc": 0.9965435571507235
+      }
+    },
+    {
+      "cycle": {
+        "ap": null,
+        "auroc": null
+      },
+      "delta_ap": {
+        "full_vs_mirror": null,
+        "weave_vs_mirror": null
+      },
+      "diagonal": {
+        "ap": null,
+        "auroc": null
+      },
+      "full": {
+        "ap": null,
+        "auroc": null
+      },
+      "mirror": {
+        "ap": null,
+        "auroc": null
+      },
+      "n": 9224,
+      "origin": [
+        4992,
+        4864
+      ],
+      "pair": {
+        "ap": null,
+        "auroc": null
+      },
+      "positives": 0,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "rotations": {
+        "ap": null,
+        "auroc": null
+      },
+      "single": {
+        "ap": null,
+        "auroc": null
+      },
+      "status": "single_class",
+      "weave": {
+        "ap": null,
+        "auroc": null
+      }
+    },
+    {
+      "cycle": {
+        "ap": null,
+        "auroc": null
+      },
+      "delta_ap": {
+        "full_vs_mirror": null,
+        "weave_vs_mirror": null
+      },
+      "diagonal": {
+        "ap": null,
+        "auroc": null
+      },
+      "full": {
+        "ap": null,
+        "auroc": null
+      },
+      "mirror": {
+        "ap": null,
+        "auroc": null
+      },
+      "n": 16384,
+      "origin": [
+        4992,
+        4992
+      ],
+      "pair": {
+        "ap": null,
+        "auroc": null
+      },
+      "positives": 0,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "rotations": {
+        "ap": null,
+        "auroc": null
+      },
+      "single": {
+        "ap": null,
+        "auroc": null
+      },
+      "status": "single_class",
+      "weave": {
+        "ap": null,
+        "auroc": null
+      }
+    },
+    {
+      "cycle": {
+        "ap": null,
+        "auroc": null
+      },
+      "delta_ap": {
+        "full_vs_mirror": null,
+        "weave_vs_mirror": null
+      },
+      "diagonal": {
+        "ap": null,
+        "auroc": null
+      },
+      "full": {
+        "ap": null,
+        "auroc": null
+      },
+      "mirror": {
+        "ap": null,
+        "auroc": null
+      },
+      "n": 16359,
+      "origin": [
+        4992,
+        5120
+      ],
+      "pair": {
+        "ap": null,
+        "auroc": null
+      },
+      "positives": 0,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "rotations": {
+        "ap": null,
+        "auroc": null
+      },
+      "single": {
+        "ap": null,
+        "auroc": null
+      },
+      "status": "single_class",
+      "weave": {
+        "ap": null,
+        "auroc": null
+      }
+    },
+    {
+      "cycle": {
+        "ap": null,
+        "auroc": null
+      },
+      "delta_ap": {
+        "full_vs_mirror": null,
+        "weave_vs_mirror": null
+      },
+      "diagonal": {
+        "ap": null,
+        "auroc": null
+      },
+      "full": {
+        "ap": null,
+        "auroc": null
+      },
+      "mirror": {
+        "ap": null,
+        "auroc": null
+      },
+      "n": 3033,
+      "origin": [
+        4992,
+        5248
+      ],
+      "pair": {
+        "ap": null,
+        "auroc": null
+      },
+      "positives": 0,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "rotations": {
+        "ap": null,
+        "auroc": null
+      },
+      "single": {
+        "ap": null,
+        "auroc": null
+      },
+      "status": "single_class",
+      "weave": {
+        "ap": null,
+        "auroc": null
+      }
+    },
+    {
+      "cycle": {
+        "ap": null,
+        "auroc": null
+      },
+      "delta_ap": {
+        "full_vs_mirror": null,
+        "weave_vs_mirror": null
+      },
+      "diagonal": {
+        "ap": null,
+        "auroc": null
+      },
+      "full": {
+        "ap": null,
+        "auroc": null
+      },
+      "mirror": {
+        "ap": null,
+        "auroc": null
+      },
+      "n": 3748,
+      "origin": [
+        5120,
+        4864
+      ],
+      "pair": {
+        "ap": null,
+        "auroc": null
+      },
+      "positives": 0,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "rotations": {
+        "ap": null,
+        "auroc": null
+      },
+      "single": {
+        "ap": null,
+        "auroc": null
+      },
+      "status": "single_class",
+      "weave": {
+        "ap": null,
+        "auroc": null
+      }
+    },
+    {
+      "cycle": {
+        "ap": null,
+        "auroc": null
+      },
+      "delta_ap": {
+        "full_vs_mirror": null,
+        "weave_vs_mirror": null
+      },
+      "diagonal": {
+        "ap": null,
+        "auroc": null
+      },
+      "full": {
+        "ap": null,
+        "auroc": null
+      },
+      "mirror": {
+        "ap": null,
+        "auroc": null
+      },
+      "n": 4977,
+      "origin": [
+        5120,
+        4992
+      ],
+      "pair": {
+        "ap": null,
+        "auroc": null
+      },
+      "positives": 0,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "rotations": {
+        "ap": null,
+        "auroc": null
+      },
+      "single": {
+        "ap": null,
+        "auroc": null
+      },
+      "status": "single_class",
+      "weave": {
+        "ap": null,
+        "auroc": null
+      }
+    },
+    {
+      "cycle": {
+        "ap": null,
+        "auroc": null
+      },
+      "delta_ap": {
+        "full_vs_mirror": null,
+        "weave_vs_mirror": null
+      },
+      "diagonal": {
+        "ap": null,
+        "auroc": null
+      },
+      "full": {
+        "ap": null,
+        "auroc": null
+      },
+      "mirror": {
+        "ap": null,
+        "auroc": null
+      },
+      "n": 2507,
+      "origin": [
+        5120,
+        5120
+      ],
+      "pair": {
+        "ap": null,
+        "auroc": null
+      },
+      "positives": 0,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "rotations": {
+        "ap": null,
+        "auroc": null
+      },
+      "single": {
+        "ap": null,
+        "auroc": null
+      },
+      "status": "single_class",
+      "weave": {
+        "ap": null,
+        "auroc": null
+      }
+    }
+  ],
+  "pooled": {
+    "cycle": {
+      "ap": 0.7681508727896207,
+      "auroc": 0.8933603878893391
+    },
+    "delta_ap": {
+      "full_vs_mirror": 0.02331002269135629,
+      "weave_vs_mirror": 0.012346596114613972
+    },
+    "diagonal": {
+      "ap": 0.842922831851832,
+      "auroc": 0.9388301564852787
+    },
+    "full": {
+      "ap": 0.8420703160776813,
+      "auroc": 0.9363300169486088
+    },
+    "mirror": {
+      "ap": 0.818760293386325,
+      "auroc": 0.9220511056197963
+    },
+    "n": 380810,
+    "pair": {
+      "ap": 0.7866144085061162,
+      "auroc": 0.9047133748110412
+    },
+    "positives": 86674,
+    "reverse": {
+      "ap": 0.8327662407234425,
+      "auroc": 0.9345342405633081
+    },
+    "rotations": {
+      "ap": 0.7975579897081697,
+      "auroc": 0.9134806470285451
+    },
+    "single": {
+      "ap": 0.733471483224118,
+      "auroc": 0.870822939384997
+    },
+    "status": "ok",
+    "weave": {
+      "ap": 0.831106889500939,
+      "auroc": 0.9298276016422596
+    }
+  },
+  "primary": 0.012346596114613972,
+  "regions": [
+    {
+      "cycle": {
+        "ap": 0.9017278808192098,
+        "auroc": 0.9402570330075267
+      },
+      "delta_ap": {
+        "full_vs_mirror": 0.008621434648289794,
+        "weave_vs_mirror": 0.004772536736469157
+      },
+      "diagonal": {
+        "ap": 0.9184293926214618,
+        "auroc": 0.9607125097578303
+      },
+      "first_rc": [
+        3110,
+        7094
+      ],
+      "full": {
+        "ap": 0.9163013340603602,
+        "auroc": 0.9576821952360947
+      },
+      "id": 1,
+      "mirror": {
+        "ap": 0.9076798994120704,
+        "auroc": 0.9553452124947799
+      },
+      "n": 145834,
+      "pair": {
+        "ap": 0.9150971178109842,
+        "auroc": 0.9598884164635961
+      },
+      "positives": 41649,
+      "reverse": {
+        "ap": 0.9099550857975933,
+        "auroc": 0.9570017864567426
+      },
+      "rotations": {
+        "ap": 0.9158014363304007,
+        "auroc": 0.9545722417451518
+      },
+      "single": {
+        "ap": 0.8948839177606429,
+        "auroc": 0.9373661992314246
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.9124524361485395,
+        "auroc": 0.9538808591714798
+      }
+    },
+    {
+      "cycle": {
+        "ap": 0.5887367198371011,
+        "auroc": 0.8508372760711184
+      },
+      "delta_ap": {
+        "full_vs_mirror": 0.042526808828563745,
+        "weave_vs_mirror": 0.0290467603969079
+      },
+      "diagonal": {
+        "ap": 0.7614197827705057,
+        "auroc": 0.9196275451393408
+      },
+      "first_rc": [
+        4472,
+        4956
+      ],
+      "full": {
+        "ap": 0.7677051569850896,
+        "auroc": 0.9208071613173356
+      },
+      "id": 2,
+      "mirror": {
+        "ap": 0.7251783481565258,
+        "auroc": 0.8996139730369285
+      },
+      "n": 234976,
+      "pair": {
+        "ap": 0.6183288034475395,
+        "auroc": 0.8520761851347555
+      },
+      "positives": 45025,
+      "reverse": {
+        "ap": 0.7493980426928123,
+        "auroc": 0.9169843379725934
+      },
+      "rotations": {
+        "ap": 0.6532765997732677,
+        "auroc": 0.8761024639713113
+      },
+      "single": {
+        "ap": 0.5122162991900912,
+        "auroc": 0.8085595360194459
+      },
+      "status": "ok",
+      "weave": {
+        "ap": 0.7542251085534337,
+        "auroc": 0.9138571099567392
+      }
+    }
+  ],
+  "safe": {
+    "cycle": {
+      "ap": 0.782758205200615,
+      "auroc": 0.8780695801567768
+    },
+    "delta_ap": {
+      "full_vs_mirror": 0.023505647160061205,
+      "weave_vs_mirror": 0.0184409296255007
+    },
+    "diagonal": {
+      "ap": 0.8524495749606525,
+      "auroc": 0.9279614099144522
+    },
+    "full": {
+      "ap": 0.8446741542267924,
+      "auroc": 0.9221693437188108
+    },
+    "mirror": {
+      "ap": 0.8211685070667312,
+      "auroc": 0.9064118008623374
+    },
+    "n": 288414,
+    "pair": {
+      "ap": 0.8033111547153513,
+      "auroc": 0.8940996124360379
+    },
+    "positives": 81568,
+    "reverse": {
+      "ap": 0.8333603779956182,
+      "auroc": 0.9187702494432086
+    },
+    "rotations": {
+      "ap": 0.8097710008519835,
+      "auroc": 0.8995804438652982
+    },
+    "single": {
+      "ap": 0.7525980743949146,
+      "auroc": 0.8548652631292946
+    },
+    "status": "ok",
+    "weave": {
+      "ap": 0.8396094366922319,
+      "auroc": 0.9164185045502588
+    }
+  },
+  "seams": {
+    "cycle": {
+      "0": {
+        "edge": 25.01860223710537,
+        "flanks": 26.859448961913586,
+        "n": 5749,
+        "ratio": 0.9314637196236409
+      },
+      "32": {
+        "edge": 22.564728915691376,
+        "flanks": 22.862116277217865,
+        "n": 4901,
+        "ratio": 0.9869921332775813
+      },
+      "64": {
+        "edge": 21.83153787255287,
+        "flanks": 21.594585821032524,
+        "n": 4887,
+        "ratio": 1.0109727527762797
+      },
+      "96": {
+        "edge": 30.25923715531826,
+        "flanks": 27.955836832523346,
+        "n": 5948,
+        "ratio": 1.0823942540727371
+      }
+    },
+    "diagonal": {
+      "0": {
+        "edge": 17.892845392227173,
+        "flanks": 20.133722484111786,
+        "n": 5749,
+        "ratio": 0.8887003089640793
+      },
+      "32": {
+        "edge": 15.407500803470612,
+        "flanks": 16.22426424175501,
+        "n": 4901,
+        "ratio": 0.9496579058308011
+      },
+      "64": {
+        "edge": 14.63075439631939,
+        "flanks": 15.095951415598392,
+        "n": 4887,
+        "ratio": 0.9691839880460715
+      },
+      "96": {
+        "edge": 23.46522943675518,
+        "flanks": 20.79292916506529,
+        "n": 5948,
+        "ratio": 1.128519664087525
+      }
+    },
+    "full": {
+      "0": {
+        "edge": 14.625918298959732,
+        "flanks": 16.652833998203278,
+        "n": 5749,
+        "ratio": 0.8782840386529863
+      },
+      "32": {
+        "edge": 12.83447414636612,
+        "flanks": 13.031214214861393,
+        "n": 4901,
+        "ratio": 0.9849023993273857
+      },
+      "64": {
+        "edge": 10.970208182930946,
+        "flanks": 12.321510955691338,
+        "n": 4887,
+        "ratio": 0.890329783610165
+      },
+      "96": {
+        "edge": 20.04898999631405,
+        "flanks": 18.049120977520943,
+        "n": 5948,
+        "ratio": 1.1108014634775742
+      }
+    },
+    "mirror": {
+      "0": {
+        "edge": 17.18801248073578,
+        "flanks": 19.950333259999752,
+        "n": 5749,
+        "ratio": 0.8615401184900303
+      },
+      "32": {
+        "edge": 14.32534059882164,
+        "flanks": 16.265118345618248,
+        "n": 4901,
+        "ratio": 0.8807400164217571
+      },
+      "64": {
+        "edge": 13.619527384638786,
+        "flanks": 15.43878249078989,
+        "n": 4887,
+        "ratio": 0.8821633048307796
+      },
+      "96": {
+        "edge": 21.854712679982185,
+        "flanks": 21.930255562067032,
+        "n": 5948,
+        "ratio": 0.9965553122775499
+      }
+    },
+    "pair": {
+      "0": {
+        "edge": 20.65405087172985,
+        "flanks": 25.2813762947917,
+        "n": 5749,
+        "ratio": 0.8169670286496571
+      },
+      "32": {
+        "edge": 18.658797174692154,
+        "flanks": 20.69138477742672,
+        "n": 4901,
+        "ratio": 0.9017664779521176
+      },
+      "64": {
+        "edge": 17.529074981808662,
+        "flanks": 18.191570319235325,
+        "n": 4887,
+        "ratio": 0.9635822897198624
+      },
+      "96": {
+        "edge": 25.98187230527401,
+        "flanks": 25.314784951508045,
+        "n": 5948,
+        "ratio": 1.0263516895381024
+      }
+    },
+    "reverse": {
+      "0": {
+        "edge": 16.999081760644913,
+        "flanks": 18.596048712730408,
+        "n": 5749,
+        "ratio": 0.9141233185202269
+      },
+      "32": {
+        "edge": 13.66403141617775,
+        "flanks": 14.775057561695576,
+        "n": 4901,
+        "ratio": 0.924803937928596
+      },
+      "64": {
+        "edge": 12.899405851960182,
+        "flanks": 14.3758160546422,
+        "n": 4887,
+        "ratio": 0.8972990335247605
+      },
+      "96": {
+        "edge": 20.754833847284317,
+        "flanks": 20.372011125087738,
+        "n": 5948,
+        "ratio": 1.0187916018622796
+      }
+    },
+    "rotations": {
+      "0": {
+        "edge": 16.65731778740883,
+        "flanks": 19.81097523868084,
+        "n": 5749,
+        "ratio": 0.8408126095117968
+      },
+      "32": {
+        "edge": 15.744873836636543,
+        "flanks": 15.587338149547577,
+        "n": 4901,
+        "ratio": 1.0101066446097173
+      },
+      "64": {
+        "edge": 12.998473688960075,
+        "flanks": 13.85617108643055,
+        "n": 4887,
+        "ratio": 0.9380999706108981
+      },
+      "96": {
+        "edge": 22.0702815502882,
+        "flanks": 20.321529246866703,
+        "n": 5948,
+        "ratio": 1.0860541685705631
+      }
+    },
+    "single": {
+      "0": {
+        "edge": 25.78156967461109,
+        "flanks": 31.52758653461933,
+        "n": 5749,
+        "ratio": 0.8177463773289865
+      },
+      "32": {
+        "edge": 23.766341000795364,
+        "flanks": 26.587652407586575,
+        "n": 4901,
+        "ratio": 0.8938864039765252
+      },
+      "64": {
+        "edge": 23.50230035185814,
+        "flanks": 24.526070214807987,
+        "n": 4887,
+        "ratio": 0.9582578923576704
+      },
+      "96": {
+        "edge": 30.898088917136192,
+        "flanks": 31.656321667134762,
+        "n": 5948,
+        "ratio": 0.9760479831494208
+      }
+    },
+    "weave": {
+      "0": {
+        "edge": 17.147117421031,
+        "flanks": 18.47896359115839,
+        "n": 5749,
+        "ratio": 0.9279263599629235
+      },
+      "32": {
+        "edge": 14.397977590560913,
+        "flanks": 14.85975556075573,
+        "n": 4901,
+        "ratio": 0.9689242552943225
+      },
+      "64": {
+        "edge": 13.23058095574379,
+        "flanks": 13.898406855762005,
+        "n": 4887,
+        "ratio": 0.9519494639242521
+      },
+      "96": {
+        "edge": 22.639318764209747,
+        "flanks": 19.671048641204834,
+        "n": 5948,
+        "ratio": 1.1508953679666722
+      }
+    }
+  },
+  "within": {
+    "full_vs_mirror": {
+      "losses": 11,
+      "mean_delta_ap": 0.015443204130130278,
+      "mixed": 21,
+      "ties": 0,
+      "wins": 10
+    },
+    "weave_vs_mirror": {
+      "losses": 14,
+      "mean_delta_ap": 0.018340073666352978,
+      "mixed": 21,
+      "ties": 0,
+      "wins": 7
+    }
+  }
+}

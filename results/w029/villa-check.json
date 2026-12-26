@@ -1,0 +1,132 @@
+{
+  "adapters": [
+    "NumPy volume",
+    "normalize17",
+    "data-only CPU model",
+    "in-memory byte sink"
+  ],
+  "checkpoint_sha256": "e635558ae6a1a807a7e5ec1e83adfd45bc3c0ac53883ea43f1d4e085d62a9cab",
+  "max_allowed_abs_error": 2e-06,
+  "numpy": "2.5.5",
+  "patch_sha256": "f1e88c5e01587b6cab4d05394587d4fde1836f867f7c9744caf0db24de68ef54",
+  "patched_checkout_sha256": {
+    "ink_detection/inference/infer.py": "b3aa7ba3ef64377902e08dae34e75133fc74b38287e52d2d94c906cc8bf013f3",
+    "ink_detection/inference/inference_runtime.py": "930643650b3b35a30e239842366eab360d6d1c003fcf90fc8337e81421f01147",
+    "utils/cli.py": "950b29edf8b9eda4e841be10f8a13f50dfe2b3a73401e4bb00f5cda2da293e8f"
+  },
+  "study": {
+    "batch_size": 1,
+    "field_index": 7,
+    "modes": {
+      "diagonal": {
+        "different_bytes": 0,
+        "max_abs_error": 0.0,
+        "max_byte_error": 0,
+        "pixels": 16384,
+        "uint8_sha256": "9cf87b740681c6fc1b4b1b244634d2eb72a5a1c6c0e9b5e70257d1ef16037f4d"
+      },
+      "full": {
+        "different_bytes": 0,
+        "max_abs_error": 1.7881393432617188e-07,
+        "max_byte_error": 0,
+        "pixels": 16384,
+        "uint8_sha256": "eec63c14ccfb2b8915128eda28a08b30dbd9f1f159c43589b148c7663f9c70b4"
+      },
+      "mirror": {
+        "different_bytes": 0,
+        "max_abs_error": 0.0,
+        "max_byte_error": 0,
+        "pixels": 16384,
+        "uint8_sha256": "13abce6a7fb04797662eb3e0095d4eb9fb95d6e438ec7df067aab78773fb803d"
+      },
+      "single": {
+        "different_bytes": 0,
+        "max_abs_error": 0.0,
+        "max_byte_error": 0,
+        "pixels": 16384,
+        "uint8_sha256": "1bf7e2dd3f51130a086f23c1d6d35c67a5b3acb9d305ddd2fb75608097c54752"
+      },
+      "weave": {
+        "different_bytes": 0,
+        "max_abs_error": 1.7881393432617188e-07,
+        "max_byte_error": 0,
+        "pixels": 16384,
+        "uint8_sha256": "8f57d6b45de903c8053148429b932a93d09c8404b26c427f29c9e7123fc2f8ad"
+      }
+    },
+    "origin_rc": [
+      3328,
+      7040
+    ],
+    "parent_origin_rc": [
+      3200,
+      6912
+    ],
+    "roi": [
+      128,
+      256,
+      128,
+      256
+    ],
+    "shape_zyx": [
+      21,
+      384,
+      384
+    ],
+    "tta_batch_size": 1
+  },
+  "synthetic": {
+    "batch_size": 6,
+    "modes": {
+      "diagonal": {
+        "different_bytes": 0,
+        "max_abs_error": 2.802149433600576e-07,
+        "max_byte_error": 0,
+        "pixels": 56160,
+        "uint8_sha256": "1fac429e2e5b130434d1fccdcd3d0b9c4dfadaa696de664e4b8560e87da5f292"
+      },
+      "full": {
+        "different_bytes": 0,
+        "max_abs_error": 2.481422214373197e-07,
+        "max_byte_error": 0,
+        "pixels": 56160,
+        "uint8_sha256": "cef33bb7f2d266dd6712870616498874ee16b98d984ab9fcb534df891c67b7ec"
+      },
+      "mirror": {
+        "different_bytes": 2,
+        "max_abs_error": 2.5239566581181094e-07,
+        "max_byte_error": 1,
+        "pixels": 56160,
+        "uint8_sha256": "df3424f23752e21690a55c161fa6404b0928c36db537811f12525ff108d4063c"
+      },
+      "single": {
+        "different_bytes": 2,
+        "max_abs_error": 3.142148430335112e-07,
+        "max_byte_error": 1,
+        "pixels": 56160,
+        "uint8_sha256": "3f95fea699faabd60b7227694b07b76d853b61c6d29672ccfd417f46318e0871"
+      },
+      "weave": {
+        "different_bytes": 0,
+        "max_abs_error": 2.5867630126796826e-07,
+        "max_byte_error": 0,
+        "pixels": 56160,
+        "uint8_sha256": "93f04267533af737faaa893cac4195db2a5e1b5dd3df0c234cb738a1b133b6c5"
+      }
+    },
+    "roi": [
+      43,
+      251,
+      49,
+      319
+    ],
+    "shape_zyx": [
+      21,
+      257,
+      323
+    ],
+    "tta_batch_size": 3
+  },
+  "torch": "2.6.0+cpu",
+  "villa_base": "54e1f07ad8097953035351f4b1db834ee1d59c99"
+}

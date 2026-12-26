@@ -1,0 +1,256 @@
+{
+  "budgets": {
+    "10": {
+      "cycle": {
+        "marked": 34207,
+        "max_if_tied": 34207,
+        "min_if_tied": 34207,
+        "positions": 38081
+      },
+      "diagonal": {
+        "marked": 35802,
+        "max_if_tied": 35802,
+        "min_if_tied": 35802,
+        "positions": 38081
+      },
+      "full": {
+        "marked": 35977,
+        "max_if_tied": 35977,
+        "min_if_tied": 35977,
+        "positions": 38081
+      },
+      "mirror": {
+        "marked": 35830,
+        "max_if_tied": 35830,
+        "min_if_tied": 35830,
+        "positions": 38081
+      },
+      "pair": {
+        "marked": 35705,
+        "max_if_tied": 35705,
+        "min_if_tied": 35705,
+        "positions": 38081
+      },
+      "reverse": {
+        "marked": 35897,
+        "max_if_tied": 35897,
+        "min_if_tied": 35897,
+        "positions": 38081
+      },
+      "rotations": {
+        "marked": 35253,
+        "max_if_tied": 35253,
+        "min_if_tied": 35253,
+        "positions": 38081
+      },
+      "single": {
+        "marked": 33399,
+        "max_if_tied": 33399,
+        "min_if_tied": 33399,
+        "positions": 38081
+      },
+      "weave": {
+        "marked": 35690,
+        "max_if_tied": 35690,
+        "min_if_tied": 35690,
+        "positions": 38081
+      }
+    },
+    "25": {
+      "cycle": {
+        "marked": 62464,
+        "max_if_tied": 62464,
+        "min_if_tied": 62464,
+        "positions": 95202
+      },
+      "diagonal": {
+        "marked": 67676,
+        "max_if_tied": 67676,
+        "min_if_tied": 67676,
+        "positions": 95202
+      },
+      "full": {
+        "marked": 67969,
+        "max_if_tied": 67969,
+        "min_if_tied": 67969,
+        "positions": 95202
+      },
+      "mirror": {
+        "marked": 65033,
+        "max_if_tied": 65033,
+        "min_if_tied": 65033,
+        "positions": 95202
+      },
+      "pair": {
+        "marked": 61858,
+        "max_if_tied": 61858,
+        "min_if_tied": 61858,
+        "positions": 95202
+      },
+      "reverse": {
+        "marked": 66855,
+        "max_if_tied": 66855,
+        "min_if_tied": 66855,
+        "positions": 95202
+      },
+      "rotations": {
+        "marked": 63229,
+        "max_if_tied": 63229,
+        "min_if_tied": 63229,
+        "positions": 95202
+      },
+      "single": {
+        "marked": 58736,
+        "max_if_tied": 58736,
+        "min_if_tied": 58736,
+        "positions": 95202
+      },
+      "weave": {
+        "marked": 67000,
+        "max_if_tied": 67000,
+        "min_if_tied": 67000,
+        "positions": 95202
+      }
+    },
+    "5": {
+      "cycle": {
+        "marked": 18428,
+        "max_if_tied": 18428,
+        "min_if_tied": 18428,
+        "positions": 19040
+      },
+      "diagonal": {
+        "marked": 18288,
+        "max_if_tied": 18288,
+        "min_if_tied": 18288,
+        "positions": 19040
+      },
+      "full": {
+        "marked": 18682,
+        "max_if_tied": 18682,
+        "min_if_tied": 18682,
+        "positions": 19040
+      },
+      "mirror": {
+        "marked": 18553,
+        "max_if_tied": 18553,
+        "min_if_tied": 18553,
+        "positions": 19040
+      },
+      "pair": {
+        "marked": 18166,
+        "max_if_tied": 18166,
+        "min_if_tied": 18166,
+        "positions": 19040
+      },
+      "reverse": {
+        "marked": 18569,
+        "max_if_tied": 18569,
+        "min_if_tied": 18569,
+        "positions": 19040
+      },
+      "rotations": {
+        "marked": 18487,
+        "max_if_tied": 18487,
+        "min_if_tied": 18487,
+        "positions": 19040
+      },
+      "single": {
+        "marked": 18240,
+        "max_if_tied": 18240,
+        "min_if_tied": 18240,
+        "positions": 19040
+      },
+      "weave": {
+        "marked": 18437,
+        "max_if_tied": 18437,
+        "min_if_tied": 18437,
+        "positions": 19040
+      }
+    }
+  },
+  "fields": {
+    "diagonal": {
+      "best": {
+        "delta": 0.3901786678420289,
+        "mirror": 0.12945172748001263,
+        "n": 6440,
+        "origin": [
+          4864,
+          5248
+        ],
+        "positives": 71,
+        "score": 0.5196303953220416
+      },
+      "losses": 10,
+      "mixed": 21,
+      "wins": 11,
+      "worst": {
+        "delta": -0.13240276603682632,
+        "mirror": 0.9173392018228638,
+        "n": 8693,
+        "origin": [
+          4736,
+          4864
+        ],
+        "positives": 1892,
+        "score": 0.7849364357860374
+      }
+    },
+    "full": {
+      "best": {
+        "delta": 0.5221076137436202,
+        "mirror": 0.12945172748001263,
+        "n": 6440,
+        "origin": [
+          4864,
+          5248
+        ],
+        "positives": 71,
+        "score": 0.6515593412236329
+      },
+      "losses": 11,
+      "mixed": 21,
+      "wins": 10,
+      "worst": {
+        "delta": -0.33352658921124245,
+        "mirror": 0.7971080466920591,
+        "n": 16384,
+        "origin": [
+          4608,
+          4992
+        ],
+        "positives": 550,
+        "score": 0.4635814574808167
+      }
+    },
+    "weave": {
+      "best": {
+        "delta": 0.6176271653678876,
+        "mirror": 0.12945172748001263,
+        "n": 6440,
+        "origin": [
+          4864,
+          5248
+        ],
+        "positives": 71,
+        "score": 0.7470788928479003
+      },
+      "losses": 14,
+      "mixed": 21,
+      "wins": 7,
+      "worst": {
+        "delta": -0.2312979676116257,
+        "mirror": 0.9692939222405245,
+        "n": 9231,
+        "origin": [
+          3200,
+          6912
+        ],
+        "positives": 972,
+        "score": 0.7379959546288988
+      }
+    }
+  },
+  "selection": "After seeing the pooled results. Positions ordered by score within each method. Ties follow field, then row and column order."
+}

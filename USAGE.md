@@ -1,5 +1,11 @@
 # Transfer and inspect a surface
 
+## Compare local maps and keep the surrounding CT
+
+[Save the offline inspector](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.14.0/results/w029/inspect.html) and open it locally. Try **Largest loss**, then **Largest gain** and **Outline marks**. Switch to **Your TIFFs** to compare matching score outputs locally. Keep the input, rectangle and support fixed when changing detector settings.
+
+[Unzip the CPU or CUDA kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.14.0/results/w029/sweep.zip) and [run the example](SWEEP.md). To compare on an existing Villa installation, see [the optional patch and its checks](VILLA_XY.md). For the matched study, read [where each schedule helps or fails](W029.md).
+
 ## Check whether two orientations help
 
 [Save the PHerc0500P2 viewer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.13.0/results/p2/view.html) and open it locally. Choose **C**, turn on **Marks** and compare **0° score** with **Paired**. Click the same feature to track it through three scans. Compare the extremes in E and F. To repeat the operation on your own data, [unzip the kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.13.0/results/p2/pair.zip), follow the [TIFF instructions](PAIR.md) and run `python pair.py examples/fine.tif --plan`. [Full images and results](P2.md), [surface grids](P2_GRID.md) and [replay commands](P2_METHODS.md) are available separately.
