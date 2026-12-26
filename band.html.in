@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>CT band inspector</title>
+<style>
+:root{--paper:#f3f6f3;--line:#d0ddda;--blue:#142f38;--muted:#536970;--ocean:#02665f;--bright:#69ead0;--amber:#ffbb54;--mono:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.46 system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--blue);font-variant-numeric:tabular-nums;background:var(--paper)}
+main,header,footer,#progress{width:min(1260px,95%);margin:auto}
+header,.row,.between,.right,.titlebar,.heading,.actions{display:flex;flex-wrap:wrap;align-items:center;gap:9px}
+.between,.titlebar,.heading,header{justify-content:space-between}
+header{padding:16px 0}
+.brand{display:flex;gap:11px;align-items:center}
+.brand svg{width:42px;height:42px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(22px,2.2vw,30px);letter-spacing:-1px;line-height:1.2}
+h2{font-size:19px;line-height:1.3;letter-spacing:-.35px}
+h3{font-size:16px;line-height:1.3}
+small,.help{font-size:13px;line-height:1.48;color:var(--muted)}
+.tag{font-size:11px;letter-spacing:1.15px;text-transform:uppercase;font-weight:750;color:var(--ocean)}
+.code,code{font-family:var(--mono);font-size:.96em}
+button,input,select{font:inherit;color:inherit;border:1px solid #adbfbc;border-radius:7px;background:#fff;min-height:38px;min-width:0;max-width:100%;padding:7px 11px}
+input[type=number]{font-size:16px;font-family:var(--mono);font-weight:550}
+button,select,summary,input[type=checkbox],input[type=range]{cursor:pointer}
+button{font-size:14px;font-weight:620;line-height:1.2}
+button:disabled{opacity:.45;cursor:default}
+button:hover:not(:disabled),select:hover{border-color:var(--ocean);background:#e9f6f2}
+button.primary,button[aria-pressed=true]{background:var(--ocean);color:white;border-color:var(--ocean)}
+button.primary:hover:not(:disabled),button[aria-pressed=true]:hover{background:#004941}
+button:focus-visible,canvas:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #3586db;outline-offset:3px;z-index:2}
+input[type=checkbox]{min-height:0;width:18px;height:18px;accent-color:var(--ocean);margin:0}
+input[type=range]{padding:0;border:none;background:none;accent-color:var(--ocean);border-radius:0;width:100%;height:28px;min-height:28px;margin:0}
+.badge{border-radius:30px;display:inline-flex;align-items:center;font-size:13px;font-weight:650;padding:5px 12px;gap:7px;background:#e2eee9;color:#135950}
+.badge::before{width:7px;height:7px;background:currentColor;content:'';border-radius:50%;flex:none}
+.badge.sim{color:#814011;background:#ffead0}
+#progress{padding:22px 0}
+.source{background:white;border:1px solid var(--line);border-radius:12px;padding:14px 17px}
+.source .titlebar{gap:4px 12px}
+#name{overflow-wrap:anywhere}
+#info{margin-top:4px}
+#scope{font-size:14px;margin-top:8px}
+.controls{margin:12px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px;align-items:center}
+#trackbox{min-width:0}
+#track{position:relative;display:flex;align-items:center;height:25px;margin:5px 7px 4px;padding:0}
+#trackband{position:absolute;top:0;bottom:0;left:var(--start);width:var(--width);background:#ffe1ac;border-left:1px solid #b75d0c;border-right:1px solid #b75d0c;border-radius:2px;pointer-events:none}
+#depth{width:calc(100% + 14px);max-width:none;margin:0 -7px;position:relative;z-index:1;flex:none}
+#range{font-family:var(--mono);font-size:12px}
+#ztitle{font-size:16px;letter-spacing:-.2px}
+.mini{display:flex;gap:5px;flex-wrap:wrap;align-items:center}
+.mini button{min-height:34px;font-size:13px;padding:6px 10px}
+#coords{display:flex;align-items:end;gap:7px;flex-wrap:nowrap}
+#coords label{min-width:0;width:93px}
+#coords input{width:100%;padding:7px 5px;margin-top:4px}
+#coords small{font-weight:620}
+#coords button{min-height:40px}
+#where{margin-top:6px;display:flex;align-items:center;gap:8px;justify-content:space-between}
+#supportState{font-weight:680;font-size:14px}
+.filled{color:#8b480b}
+.original{color:var(--ocean)}
+.compare{display:grid;grid-template-columns:minmax(0,1fr) 295px;gap:14px;align-items:start}
+.renders{background:#102a32;border:1px solid #18363e;border-radius:13px;color:#f5fffd;min-width:0;padding:15px}
+.twocol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+figure{margin:0;min-width:0}
+figcaption{font-weight:650;display:flex;align-items:center;justify-content:space-between;gap:3px 6px;flex-wrap:wrap;font-size:16px;margin-bottom:8px}
+figcaption output{font:600 16px/1.3 var(--mono);color:var(--bright);letter-spacing:-.6px}
+.screen{min-width:0;display:flex;align-items:center;justify-content:center;background:#07191e;border:1px solid #3a5056;border-radius:7px;padding:5px;overflow:hidden}
+.plane{width:100%;max-width:clamp(268px,36vh,420px);position:relative;aspect-ratio:1}
+.frame{width:100%;position:relative;aspect-ratio:var(--depth) / 128;max-width:calc(var(--depth) * 2.7px)}
+canvas{display:block;image-rendering:pixelated;width:100%;height:100%;cursor:crosshair;touch-action:none;border-radius:1px}
+.overlay{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.overlay i{position:absolute;display:block;pointer-events:none}
+.overlay .line-x,.overlay .line-y{filter:drop-shadow(0 0 1px #041918)}
+.line-x{top:0;bottom:0;left:var(--x);border-left:1.3px solid var(--bright)}
+.line-y{left:0;right:0;top:var(--y);border-top:1.3px solid var(--bright)}
+.overlay .marker{width:11px;height:11px;top:var(--y);left:var(--x);transform:translate(-50%,-50%);outline:1px solid #042126;border:1.7px solid #fff;box-shadow:0 0 0 1px #102a32 inset;border-radius:50%}
+.overlay .bandline{top:0;bottom:0;left:var(--start);width:var(--width);border-left:2px dashed var(--amber);border-right:2px dashed var(--amber)}
+.no-probe .line-x,.no-probe .line-y,.no-probe .marker,.no-edge .bandline{display:none}
+.renders .help,.renders small{color:#bdd1d2}
+.slicefoot{display:flex;align-items:center;justify-content:space-between;gap:5px;padding:5px 1px 0;font-size:12px;color:#bdcecf;flex-wrap:wrap}
+.sectionhead{border-top:1px solid #3c555b;margin:12px 0 10px;padding-top:12px}
+.sectionhead .mini button{background:#143a43;color:#f7fcfb;border-color:#54777c}
+.sectionhead .mini button[aria-pressed=true]{background:#c2f5e9;color:#12373a;border-color:#c2f5e9}
+.sections figcaption{font-size:14px}
+#station{font-weight:500;font-size:12px;color:#a5cbc6}
+.renders .legend{display:flex;align-items:center;gap:6px 16px;padding:12px 0 0;flex-wrap:wrap;font-size:12px;color:#d1e2e1}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend i{height:0;width:16px;border-top:2px solid var(--bright)}
+.legend .amber{border-top:2px dashed var(--amber)}
+aside{display:grid;gap:12px;min-width:0}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px;min-width:0}
+.card h3{margin-bottom:9px}
+#summary{font-size:14px;font-weight:600;line-height:1.4;margin:5px 0}
+#num{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:10px 0}
+#num div{padding:9px 10px;border-radius:7px;background:#eff4f2}
+#num strong{display:block;font:600 24px/1.35 var(--mono);letter-spacing:-1px}
+#num small{font-size:12px}
+.checks{display:grid;gap:9px;margin-bottom:12px}
+.checks label{display:flex;align-items:center;gap:9px;cursor:pointer;font-size:14px}
+.window{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+.window label{min-width:0}
+.window input{width:100%;padding:4px 7px;min-height:34px;margin-top:3px}
+.window+div{margin-top:8px}
+.window+div button{flex:1}
+.export{display:grid;gap:9px}
+.export h3{margin:0}
+.export button{width:100%}
+#save,#clear{font-size:13px}
+#message{font-size:13px;color:#0b6158;overflow-wrap:anywhere}
+#message:empty{display:none}
+.savebar{display:flex;justify-content:space-between;align-items:center;margin:10px 0}
+.notes{margin-top:13px}
+#points{max-height:278px;overflow:auto;margin-top:9px}
+table{border-spacing:0;width:100%;text-align:right;font-size:14px}
+td,th{padding:6px 9px;border-bottom:1px solid var(--line);white-space:nowrap}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13px;color:var(--muted)}
+td button{padding:4px 8px;min-height:31px;font:600 13px var(--mono);color:var(--ocean)}
+details{padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+summary{font-weight:650}
+details p{margin-top:7px}
+footer{padding:18px 0 30px;color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+footer p+p{margin-top:6px}
+[hidden]{display:none!important}
+@media(max-width:1050px){
+ .compare{grid-template-columns:minmax(0,1fr) 255px;gap:11px}
+ .card{padding:12px}
+ .renders{padding:12px}
+ .twocol{gap:9px}
+ .controls{gap:14px}
+ #coords label{width:82px}
+}
+@media(max-width:880px){
+ .compare{grid-template-columns:minmax(0,1fr)}
+ aside{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+ .controls{grid-template-columns:minmax(0,1fr);gap:10px}
+ #cursorEntry{display:flex;align-items:end;justify-content:space-between;gap:12px}
+ #where{display:grid;gap:2px;text-align:right;margin-top:0}
+ #coords{flex-grow:1}
+ #coords label{width:96px}
+ .plane{max-width:none}
+}
+@media(max-width:680px){
+ body{font-size:14px}
+ main,header,footer,#progress{width:95%}
+ header{padding:12px 0;gap:7px}
+ .brand svg{width:33px;height:33px}
+ .brand{gap:8px}
+ .badge{font-size:12px;padding:4px 8px}
+ .source{padding:11px}
+ .source h2{font-size:16px}
+ #scope{font-size:13px}
+ #info{font-size:12px}
+ #cursorEntry{display:block}
+ #coords{gap:5px}
+ #coords label{width:auto;flex:1}
+ #coords input{font-size:15px;padding:6px 4px}
+ #where{display:flex;text-align:left;gap:6px;margin-top:5px}
+ .controls{margin:10px 0 8px}
+ #range{font-size:12px}
+ #ztitle{font-size:14px}
+ .renders{padding:9px}
+ .twocol{gap:7px}
+ .screen{padding:2px}
+ figcaption,figcaption output,.sections figcaption{font-size:13px}
+ .sectionhead{gap:6px}
+ .sectionhead .mini button,.mini button{font-size:12px;padding:7px 8px;min-height:36px}
+ .sectionhead h3{font-size:14px}
+ #station{font-size:12px}
+ .slicefoot,.renders .legend{font-size:11px}
+ aside{grid-template-columns:1fr 1fr;gap:9px}
+ .card{padding:11px}
+ .card h3{font-size:15px}
+ #num{gap:4px}
+ #num div{padding:6px}
+ #num strong{font-size:18px}
+ #num small{font-size:11px}
+ .export{grid-column:1/-1;grid-template-columns:1fr 1fr;align-items:start}
+ .export h3,.export p,.export #message{grid-column:1/-1}
+ .checks label,.card .help,#summary{font-size:13px}
+ #views{gap:11px}
+ #shortcuts{gap:5px}
+ #shortcuts button{padding:6px 9px}
+ #ztitle{font-size:14px}
+ .help{font-size:12px}
+ .expand .twocol{grid-template-columns:1fr}
+ .expand .frame{max-width:min(100%,calc(var(--depth) * 4px))}
+ .expand .slicefoot{font-size:12px}
+ .expand .screen{padding:4px}
+ .expand canvas{max-height:none}
+ #stacked{display:inline-flex!important}
+ .heading .actions{gap:5px}
+ .heading .actions button{padding:6px;font-size:13px}
+ #points table,#points tbody{display:block}
+ #points thead{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+ #points tr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:center;border-top:1px solid var(--line);padding:6px 0}
+ #points td{padding:3px;font-size:13px;text-align:left;border:none}
+ #points td:first-child{grid-column:1/4}
+ #points td:last-child{grid-row:1;grid-column:4;text-align:right}
+ #points td:nth-child(2)::before{content:'Published'}
+ #points td:nth-child(3)::before{content:'Restored'}
+ #points td:nth-child(4)::before{content:'Change'}
+ #points td:nth-child(5)::before{content:'Replaced'}
+ #points td::before{display:block;color:var(--muted);font-size:11px}
+ #points button[data-remove]{min-width:33px}
+}
+@media(max-width:385px){
+ .mini button,#shortcuts button{font-size:12px;padding:6px}
+ .controls .between{gap:5px}
+ .tag{font-size:10px}
+ .badge{font-size:11px}
+ .renders .legend{gap:6px 9px}
+ aside{grid-template-columns:1fr}
+ .card .checks{grid-template-columns:1fr 1fr}
+ .card .checks label{font-size:12px}
+ .window+div{display:flex}
+ #coords label small{font-size:12px}
+ #where{align-items:start}
+ #layerstat{font-size:12px}
+ #supportState{font-size:12px}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand">
+  <svg aria-hidden="true" viewBox="0 0 42 42" fill="none" stroke-linecap="round" stroke-linejoin="round">
+   <rect width="42" height="42" rx="11" fill="#123a42"/>
+   <path d="M8 14L21 8L34 14L21 20Z" stroke="#77e4ca" stroke-width="2"/>
+   <path d="M8 20L21 26L34 20" stroke="#ffbd59" stroke-width="2" stroke-dasharray="3 3"/>
+   <path d="M8 26L21 32L34 26" stroke="#77e4ca" stroke-width="2"/>
+  </svg>
+  <div><span class="tag">Volume review · Offline</span><h1>CT band inspector</h1></div>
+ </div>
+ <span class="badge" id="kind">Loading local data</span>
+</header>
+<div id="progress" role="status">Unpacking scan data in this browser…<noscript>Enable JavaScript to inspect the two volumes.</noscript></div>
+<main hidden id="app">
+ <section class="source" aria-label="Volume and scope">
+  <div class="titlebar"><h2 id="name"></h2><span class="help" id="span"></span></div>
+  <p class="help" id="info"></p><p id="scope"></p>
+ </section>
+ <section class="controls" aria-label="Select an absolute scan position">
+  <div id="trackbox">
+   <div class="between">
+    <h3 id="ztitle"></h3>
+    <div class="mini" id="shortcuts"><button id="before">Before</button><button id="mid">Middle</button><button id="after">After</button></div>
+   </div>
+   <div id="track"><span id="trackband"></span><input id="depth" type="range" aria-label="Absolute Z slice"></div>
+   <div class="between" id="range"><span id="zmin"></span><span id="zband"></span><span id="zmax"></span></div>
+  </div>
+  <div id="cursorEntry">
+   <form id="coords">
+    <label><small>Z · slice</small><input id="z" type="number" inputmode="numeric" required step="1"></label>
+    <label><small>Y · row</small><input id="y" type="number" inputmode="numeric" required step="1"></label>
+    <label><small>X · column</small><input id="x" type="number" inputmode="numeric" required step="1"></label>
+    <button type="submit" class="primary">Go</button>
+   </form>
+   <div id="where"><strong id="supportState"></strong><span class="help" id="layerstat"></span></div>
+  </div>
+ </section>
+ <div class="compare">
+  <section class="renders" id="views" aria-label="Linked XY slices and through-depth sections">
+   <div class="twocol">
+    <figure><figcaption>Published <output id="beforeByte"></output></figcaption>
+     <div class="screen"><div class="plane"><canvas id="left" width="128" height="128" aria-label="Published XY, drag to move the probe" tabindex="0"></canvas></div></div>
+     <div class="slicefoot"><span>Y ↓ &nbsp; X →</span><span>Original input</span></div>
+    </figure>
+    <figure><figcaption>Restored <output id="afterByte"></output></figcaption>
+     <div class="screen"><div class="plane"><canvas id="right" width="128" height="128" aria-label="Restored XY, drag to move the probe" tabindex="0"></canvas></div></div>
+     <div class="slicefoot"><span>Y ↓ &nbsp; X →</span><span id="tintlabel">Raw contrast</span></div>
+    </figure>
+   </div>
+   <div class="between sectionhead">
+    <div><h3>Through depth</h3><span id="station"></span></div>
+    <div class="mini" id="axes" role="group" aria-label="Section orientation"><button id="alongX" aria-pressed="true">Along X</button><button id="alongY" aria-pressed="false">Along Y</button><button id="zoom" aria-pressed="false">128 slices</button><button id="stacked" style="display:none" aria-pressed="false">Enlarge</button></div>
+   </div>
+   <div class="twocol sections">
+    <figure><figcaption>Published <small class="axis"></small></figcaption><div class="screen"><div class="frame"><canvas id="leftStrip" aria-label="Published depth section, drag to select slice and position" tabindex="0"></canvas></div></div></figure>
+    <figure><figcaption>Restored <small class="axis"></small></figcaption><div class="screen"><div class="frame"><canvas id="rightStrip" aria-label="Restored depth section, drag to select slice and position" tabindex="0"></canvas></div></div></figure>
+   </div>
+   <div class="legend"><span><i></i>Linked probe</span><span><i class="amber"></i>Target edges</span><span>Drag any image to inspect.</span></div>
+  </section>
+  <aside>
+   <section class="card" aria-label="Selected voxel">
+    <div class="between"><h3 style="margin:0">Voxel values</h3><button id="save">Save point</button></div>
+    <div id="num"><div><small>Published</small><strong id="pub"></strong></div><div><small>Restored</small><strong id="res"></strong></div></div>
+    <p id="summary" aria-live="polite"></p><p class="help" id="counts"></p>
+   </section>
+   <section class="card"><h3>Display</h3>
+    <div class="checks">
+     <label><input type="checkbox" id="tint">Tint replacements</label>
+     <label><input type="checkbox" id="probe" checked>Linked probe</label>
+     <label><input type="checkbox" id="edge" checked>Target edges</label>
+    </div>
+    <div class="window"><label><small>Black point</small><input type="number" id="lo" min="0" max="254" value="0" inputmode="numeric"></label><label><small>White point</small><input type="number" id="hi" min="1" max="255" value="255" inputmode="numeric"></label></div>
+    <div class="mini"><button id="auto">Auto</button><button id="raw">0–255</button></div>
+   </section>
+   <section class="card export">
+    <h3>Local export</h3>
+    <button class="primary" id="cuts">Slice + section ZIP</button><button id="volume">Full stacks ZIP</button>
+    <p class="help">Both CT inputs, replacement mask and coordinates. Display changes stay out of the TIFFs.</p>
+    <small role="status" id="message"></small>
+   </section>
+  </aside>
+ </div>
+ <section class="card notes" id="bookmarks">
+  <div class="heading"><h3 style="margin:0" id="count">Saved points · 0</h3><div class="actions"><button id="csv" disabled>Download CSV</button><button id="clear" disabled>Clear points</button></div></div>
+  <p class="help" style="margin-top:5px">Points stay in memory until you clear them, reload or close this page. Select an address to return to it.</p>
+  <div id="points" hidden><table><thead><tr><th>Z · Y · X</th><th>Published</th><th>Restored</th><th>Change</th><th>Replaced</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+ </section>
+ <details><summary>How to inspect a boundary</summary>
+  <p>Choose <b>Before</b> or <b>After</b> to visit the first neighboring slice outside the band. <b>Middle</b> returns to its center. These jumps keep the same row and column. The highlighted slider interval covers the target even where the source supplied only partial support.</p>
+  <p>The XY views face the same way. In both lower panels Z increases to the right. <b>Along X</b> displays columns down the page at a fixed row. <b>Along Y</b> displays rows down the page at a fixed column. The panels use equal pixel scales. For long sections, <b>128 slices</b> magnifies a depth window around the probe. Moving beyond this window recenters it. Section exports always cover the entire depth. On phones, select <b>Enlarge</b> to stack the images.</p>
+  <p>Arrow keys move one voxel in the focused image. The bracket keys [ and ] move one slice. Use the numeric inputs for exact absolute scan coordinates, in Z, Y, X order. The coordinate origin is zero.</p>
+ </details>
+ <details><summary>Replacement mask, contrast and exports</summary>
+  <p><b>Tint replacements</b> colors supported voxels amber only in the restored views. The mask is authoritative even if the two intensities agree. Unchanged bytes do not guarantee valid CT signal. Check both sides for changes in alignment, contrast and texture before using the result.</p>
+  <p>Both columns use the same display range. Auto maps the 1st and 99th percentile of nonzero restored intensities in this crop to black and white. The numeric readout and ZIPs always use original 8-bit values. Turn off the probe and edges for unobstructed comparison.</p>
+  <p>Each ZIP contains a report with coordinates, axis order, source credit and the original input hashes. Support is 1 for a replacement and 0 otherwise. This HTML contains the complete local volumes. Keep the file and its exports under the original data terms.</p>
+ </details>
+</main>
+<footer>
+ <p id="credit"></p>
+ <p>Offline research viewer built by OpenAI Codex agents. Software under the MIT license. No external service is contacted. The source providers have not endorsed these results.</p>
+ <details><summary>About the software and source data</summary>
+  <p id="dataset"></p>
+  <p>Copyright © 2026 the contributors to this registration project. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions.</p>
+  <p>The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.</p>
+  <p>THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</p>
+ </details>
+</footer>
+<script id="meta" type="application/json">@@META@@</script>
+<script id="payload" type="application/octet-stream">@@PACK@@</script>
+<script>@@APP@@</script>
+</body>
+</html>

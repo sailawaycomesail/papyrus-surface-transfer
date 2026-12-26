@@ -1,5 +1,11 @@
 # Release history
 
+## [2.18.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.18.0) · 26 December 2026
+
+- [Investigate five real CT outages](BANDS.md) on two PHerc1667 scans. Includes fixed comparisons, refusals, a separate deletion study and [optional replay](BAND_REPLAY.md).
+- [Create a separate inspection crop](BAND_KIT.md) from aligned inputs. Keep the original, a support volume and the conversion report. [Open the local Zarr volumes in VC3D](BAND_PROJECT.md).
+- [Inspect and export sections offline](BAND_VIEW.md). The portable demo uses a simulated gap on a CC BY-NC PHerc0841 crop.
+
 ## [2.17.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.17.0) · 26 December 2026
 
 - [Check distance in the original scan](CLEARANCE.md). Added an offline inspector, six-surface historical audit, 2,004 control comparisons and targeted examples on PHerc1667.

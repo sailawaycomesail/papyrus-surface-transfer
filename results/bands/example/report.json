@@ -1,0 +1,73 @@
+{
+  "credit": "Vesuvius Challenge and contributors, PHerc0841, CC BY-NC 4.0. Cropped CT with simulated loss. See DATA.md.",
+  "flanks": [
+    {
+      "aligned": {
+        "absolute_sum": 0,
+        "different": 0,
+        "maximum": 0
+      },
+      "next": {
+        "absolute_sum": 11174724,
+        "different": 913431,
+        "maximum": 144
+      },
+      "planes": 60,
+      "previous": {
+        "absolute_sum": 11201138,
+        "different": 913575,
+        "maximum": 144
+      },
+      "shift_test_voxels": 950272,
+      "voxels": 983040
+    },
+    {
+      "aligned": {
+        "absolute_sum": 0,
+        "different": 0,
+        "maximum": 0
+      },
+      "next": {
+        "absolute_sum": 8405961,
+        "different": 898213,
+        "maximum": 168
+      },
+      "planes": 60,
+      "previous": {
+        "absolute_sum": 8423371,
+        "different": 898196,
+        "maximum": 168
+      },
+      "shift_test_voxels": 950272,
+      "voxels": 983040
+    }
+  ],
+  "format": "ct-band-1",
+  "mapping": null,
+  "minimum_nonzero_per_replaced_plane": 16377,
+  "name": "PHerc0841 · 20250821151531",
+  "nonzero_from_source": 1572756,
+  "origin_zyx": [
+    12789,
+    3088,
+    3833
+  ],
+  "pitch_um": 9.366,
+  "positions_from_source": 1572864,
+  "sha256": {
+    "published": "1bd0f799cc12603ec921422b174654d3988d550ebaf2eeef1c20cbb9b3850c40",
+    "restored": "8c5a16913d587d9c63fc3345bf92563626f8dcf25cc35955cb4979628ee389c0",
+    "source": "8c5a16913d587d9c63fc3345bf92563626f8dcf25cc35955cb4979628ee389c0",
+    "support": "1b56965b4572b29e37805d74dcdb53302f49fcba7ad6c9c4fd0092af6e3072cd"
+  },
+  "shape_zyx": [
+    216,
+    128,
+    128
+  ],
+  "simulated": true,
+  "span": [
+    12849,
+    12945
+  ]
+}

@@ -1,0 +1,3847 @@
+{
+  "calibration": {
+    "3": [
+      12460,
+      48800
+    ],
+    "7": [
+      12240,
+      47200
+    ]
+  },
+  "error_fields": [
+    "different_bytes",
+    "sum_absolute_error",
+    "max_absolute_error"
+  ],
+  "format": "ct-band-study-1",
+  "rows": [
+    {
+      "band": "A",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2094704,
+          67545074,
+          48
+        ],
+        "zero": [
+          2092211,
+          117458162,
+          255
+        ]
+      },
+      "flank_nonzero": 2092211,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        33,
+        34
+      ],
+      "minimum_nonzero_on_plane": 15579,
+      "nonzero_from_source": 6256519,
+      "positions": 6291456,
+      "shift_errors": {
+        "-1": [
+          1918953,
+          15940321,
+          203
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1919067,
+          15989358,
+          203
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        4222,
+        4606
+      ],
+      "test": "center",
+      "tile_yx": [
+        13,
+        13
+      ]
+    },
+    {
+      "band": "B",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2095277,
+          73774062,
+          49
+        ],
+        "zero": [
+          2053503,
+          109785173,
+          255
+        ]
+      },
+      "flank_nonzero": 2053503,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        14,
+        15,
+        16
+      ],
+      "minimum_nonzero_on_plane": 15024,
+      "nonzero_from_source": 8112209,
+      "positions": 8388608,
+      "shift_errors": {
+        "-1": [
+          1970748,
+          32189601,
+          232
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1970634,
+          32267634,
+          232
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        1788,
+        2300
+      ],
+      "test": "center",
+      "tile_yx": [
+        31,
+        31
+      ]
+    },
+    {
+      "band": "C",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2094444,
+          71648948,
+          49
+        ],
+        "zero": [
+          2011909,
+          116934185,
+          255
+        ]
+      },
+      "flank_nonzero": 2011909,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        19,
+        20
+      ],
+      "minimum_nonzero_on_plane": 15421,
+      "nonzero_from_source": 6169571,
+      "positions": 6291456,
+      "shift_errors": {
+        "-1": [
+          1953740,
+          34260108,
+          255
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1953948,
+          34206401,
+          255
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        2428,
+        2812
+      ],
+      "test": "center",
+      "tile_yx": [
+        31,
+        31
+      ]
+    },
+    {
+      "band": "D",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2096463,
+          75276303,
+          49
+        ],
+        "zero": [
+          2064441,
+          103985323,
+          255
+        ]
+      },
+      "flank_nonzero": 2064441,
+      "flank_positions": 2097152,
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 15515,
+      "nonzero_from_source": 2065015,
+      "positions": 2097152,
+      "shift_errors": {
+        "-1": [
+          1974185,
+          30610561,
+          189
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1974085,
+          30589984,
+          189
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        11132,
+        11260
+      ],
+      "test": "center",
+      "tile_yx": [
+        31,
+        31
+      ]
+    },
+    {
+      "band": "E",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2096705,
+          74756322,
+          49
+        ],
+        "zero": [
+          2068830,
+          106386385,
+          255
+        ]
+      },
+      "flank_nonzero": 2068830,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        151
+      ],
+      "minimum_nonzero_on_plane": 16003,
+      "nonzero_from_source": 4171424,
+      "positions": 4194304,
+      "shift_errors": {
+        "-1": [
+          1977714,
+          30604075,
+          211
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1977660,
+          30617830,
+          211
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        19324,
+        19580
+      ],
+      "test": "center",
+      "tile_yx": [
+        31,
+        31
+      ]
+    },
+    {
+      "band": "A",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2093921,
+          65894633,
+          48
+        ],
+        "zero": [
+          2089306,
+          123441854,
+          255
+        ]
+      },
+      "flank_nonzero": 2089306,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        33,
+        34
+      ],
+      "minimum_nonzero_on_plane": 15985,
+      "nonzero_from_source": 6243134,
+      "positions": 6291456,
+      "shift_errors": {
+        "-1": [
+          1939158,
+          19060661,
+          186
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1939250,
+          19027068,
+          186
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        4222,
+        4606
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        10,
+        10
+      ]
+    },
+    {
+      "band": "A",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2093218,
+          59212737,
+          48
+        ],
+        "zero": [
+          2096142,
+          147684269,
+          255
+        ]
+      },
+      "flank_nonzero": 2096142,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        33,
+        34
+      ],
+      "minimum_nonzero_on_plane": 16276,
+      "nonzero_from_source": 6286479,
+      "positions": 6291456,
+      "shift_errors": {
+        "-1": [
+          1954384,
+          20799734,
+          192
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1954489,
+          20813186,
+          192
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        4222,
+        4606
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        10,
+        13
+      ]
+    },
+    {
+      "band": "A",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2088862,
+          52201250,
+          48
+        ],
+        "zero": [
+          2096872,
+          173626821,
+          255
+        ]
+      },
+      "flank_nonzero": 2096872,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        33,
+        34
+      ],
+      "minimum_nonzero_on_plane": 16343,
+      "nonzero_from_source": 6291085,
+      "positions": 6291456,
+      "shift_errors": {
+        "-1": [
+          1959959,
+          21735613,
+          175
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1960274,
+          21831844,
+          175
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        4222,
+        4606
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        10,
+        16
+      ]
+    },
+    {
+      "band": "A",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2095886,
+          69915456,
+          48
+        ],
+        "zero": [
+          2091629,
+          108669660,
+          255
+        ]
+      },
+      "flank_nonzero": 2091629,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        33,
+        34
+      ],
+      "minimum_nonzero_on_plane": 15903,
+      "nonzero_from_source": 6253711,
+      "positions": 6291456,
+      "shift_errors": {
+        "-1": [
+          1920790,
+          14996811,
+          203
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1920862,
+          15009154,
+          203
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        4222,
+        4606
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        13,
+        10
+      ]
+    },
+    {
+      "band": "A",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2094736,
+          62168385,
+          48
+        ],
+        "zero": [
+          2094679,
+          136867502,
+          255
+        ]
+      },
+      "flank_nonzero": 2094679,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        33,
+        34
+      ],
+      "minimum_nonzero_on_plane": 16200,
+      "nonzero_from_source": 6269401,
+      "positions": 6291456,
+      "shift_errors": {
+        "-1": [
+          1945036,
+          19495872,
+          202
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1945024,
+          19462225,
+          202
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        4222,
+        4606
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        13,
+        16
+      ]
+    },
+    {
+      "band": "A",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2094348,
+          69912618,
+          48
+        ],
+        "zero": [
+          2079663,
+          108677156,
+          255
+        ]
+      },
+      "flank_nonzero": 2079663,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        33,
+        34
+      ],
+      "minimum_nonzero_on_plane": 15158,
+      "nonzero_from_source": 6154804,
+      "positions": 6291456,
+      "shift_errors": {
+        "-1": [
+          1933294,
+          17839918,
+          234
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1933255,
+          17801208,
+          234
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        4222,
+        4606
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        16,
+        10
+      ]
+    },
+    {
+      "band": "A",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2095607,
+          69932307,
+          48
+        ],
+        "zero": [
+          2093969,
+          108729930,
+          255
+        ]
+      },
+      "flank_nonzero": 2093969,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        33,
+        34
+      ],
+      "minimum_nonzero_on_plane": 15087,
+      "nonzero_from_source": 6218790,
+      "positions": 6291456,
+      "shift_errors": {
+        "-1": [
+          1917734,
+          13808395,
+          199
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1917709,
+          13792977,
+          199
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        4222,
+        4606
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        16,
+        13
+      ]
+    },
+    {
+      "band": "A",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2093966,
+          60707338,
+          48
+        ],
+        "zero": [
+          2071022,
+          141745789,
+          255
+        ]
+      },
+      "flank_nonzero": 2071022,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        33,
+        34
+      ],
+      "minimum_nonzero_on_plane": 15772,
+      "nonzero_from_source": 6187002,
+      "positions": 6291456,
+      "shift_errors": {
+        "-1": [
+          1952109,
+          23968695,
+          201
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1952076,
+          23954944,
+          201
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        4222,
+        4606
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        16,
+        16
+      ]
+    },
+    {
+      "band": "B",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2086199,
+          69081514,
+          49
+        ],
+        "zero": [
+          1930920,
+          123750645,
+          255
+        ]
+      },
+      "flank_nonzero": 1930920,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        14,
+        15,
+        16
+      ],
+      "minimum_nonzero_on_plane": 15256,
+      "nonzero_from_source": 8268342,
+      "positions": 8388608,
+      "shift_errors": {
+        "-1": [
+          1917065,
+          41565511,
+          255
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1917468,
+          41513784,
+          255
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        1788,
+        2300
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        24,
+        24
+      ]
+    },
+    {
+      "band": "B",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "decline",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          875362,
+          41840195,
+          115
+        ],
+        "high_byte": [
+          2097152,
+          118523873,
+          134
+        ],
+        "zero": [
+          1221584,
+          57692756,
+          107
+        ]
+      },
+      "flank_nonzero": 1221584,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        14,
+        15,
+        16
+      ],
+      "positions": 8388608,
+      "reason": "Different flanking bytes. Check the registration, masking and intensity law.",
+      "shift_errors": {
+        "-1": [
+          2002456,
+          55996689,
+          115
+        ],
+        "0": [
+          853028,
+          40775195,
+          115
+        ],
+        "1": [
+          2002429,
+          55991568,
+          115
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        1788,
+        2300
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        24,
+        31
+      ]
+    },
+    {
+      "band": "B",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": false,
+      "decision": "decline",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          2096845,
+          96624527,
+          112
+        ],
+        "high_byte": [
+          2097152,
+          174042292,
+          133
+        ],
+        "zero": [
+          0,
+          0,
+          0
+        ]
+      },
+      "flank_nonzero": 0,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "positions": 8388608,
+      "reason": "Different flanking bytes. Check the registration, masking and intensity law.",
+      "shift_errors": {
+        "-1": [
+          2031318,
+          93605769,
+          112
+        ],
+        "0": [
+          2031322,
+          93598663,
+          112
+        ],
+        "1": [
+          2031325,
+          93601695,
+          112
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        1788,
+        2300
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        24,
+        38
+      ]
+    },
+    {
+      "band": "B",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2094861,
+          73166640,
+          49
+        ],
+        "zero": [
+          2041081,
+          111954187,
+          255
+        ]
+      },
+      "flank_nonzero": 2041081,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        14,
+        15,
+        16
+      ],
+      "minimum_nonzero_on_plane": 15139,
+      "nonzero_from_source": 8065364,
+      "positions": 8388608,
+      "shift_errors": {
+        "-1": [
+          1971603,
+          34059244,
+          242
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1971315,
+          34067791,
+          242
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        1788,
+        2300
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        31,
+        24
+      ]
+    },
+    {
+      "band": "B",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "decline",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          9723,
+          439894,
+          91
+        ],
+        "high_byte": [
+          2095449,
+          74686465,
+          117
+        ],
+        "zero": [
+          2020603,
+          106092588,
+          255
+        ]
+      },
+      "flank_nonzero": 2020603,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        14,
+        15,
+        16
+      ],
+      "positions": 8388608,
+      "reason": "Different flanking bytes. Check the registration, masking and intensity law.",
+      "shift_errors": {
+        "-1": [
+          1954281,
+          31065337,
+          229
+        ],
+        "0": [
+          8891,
+          403477,
+          91
+        ],
+        "1": [
+          1954427,
+          31089168,
+          229
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        1788,
+        2300
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        31,
+        38
+      ]
+    },
+    {
+      "band": "B",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2094866,
+          72662484,
+          49
+        ],
+        "zero": [
+          2019716,
+          112997374,
+          255
+        ]
+      },
+      "flank_nonzero": 2019716,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        14,
+        15,
+        16
+      ],
+      "minimum_nonzero_on_plane": 15467,
+      "nonzero_from_source": 8172365,
+      "positions": 8388608,
+      "shift_errors": {
+        "-1": [
+          1964348,
+          35833154,
+          255
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1964002,
+          35788911,
+          255
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        1788,
+        2300
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        38,
+        24
+      ]
+    },
+    {
+      "band": "B",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2095805,
+          73364210,
+          49
+        ],
+        "zero": [
+          2045834,
+          111297996,
+          255
+        ]
+      },
+      "flank_nonzero": 2045834,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        14,
+        15,
+        16
+      ],
+      "minimum_nonzero_on_plane": 14958,
+      "nonzero_from_source": 8131925,
+      "positions": 8388608,
+      "shift_errors": {
+        "-1": [
+          1973213,
+          33237859,
+          233
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1973299,
+          33205701,
+          233
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        1788,
+        2300
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        38,
+        31
+      ]
+    },
+    {
+      "band": "B",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2094326,
+          72397520,
+          49
+        ],
+        "zero": [
+          2019061,
+          113800703,
+          255
+        ]
+      },
+      "flank_nonzero": 2019061,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        14,
+        15,
+        16
+      ],
+      "minimum_nonzero_on_plane": 15510,
+      "nonzero_from_source": 8213484,
+      "positions": 8388608,
+      "shift_errors": {
+        "-1": [
+          1957995,
+          35114667,
+          225
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1957987,
+          35121418,
+          225
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        1788,
+        2300
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        38,
+        38
+      ]
+    },
+    {
+      "band": "C",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2093946,
+          68199820,
+          49
+        ],
+        "zero": [
+          1973882,
+          128536358,
+          255
+        ]
+      },
+      "flank_nonzero": 1973882,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        19,
+        20
+      ],
+      "minimum_nonzero_on_plane": 14831,
+      "nonzero_from_source": 5907488,
+      "positions": 6291456,
+      "shift_errors": {
+        "-1": [
+          1932361,
+          35807966,
+          234
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1932453,
+          35838410,
+          234
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        2428,
+        2812
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        24,
+        24
+      ]
+    },
+    {
+      "band": "C",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2097152,
+          76814324,
+          49
+        ],
+        "zero": [
+          2097091,
+          99017217,
+          100
+        ]
+      },
+      "flank_nonzero": 2097091,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        19,
+        20
+      ],
+      "minimum_nonzero_on_plane": 16379,
+      "nonzero_from_source": 6291302,
+      "positions": 6291456,
+      "shift_errors": {
+        "-1": [
+          1980767,
+          25766338,
+          81
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1980734,
+          25771813,
+          81
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        2428,
+        2812
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        24,
+        31
+      ]
+    },
+    {
+      "band": "C",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": false,
+      "decision": "decline",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          1048532,
+          48336905,
+          97
+        ],
+        "high_byte": [
+          2097152,
+          125686888,
+          121
+        ],
+        "zero": [
+          1048519,
+          48558244,
+          103
+        ]
+      },
+      "flank_nonzero": 1048519,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        18,
+        19,
+        20
+      ],
+      "positions": 6291456,
+      "reason": "Different flanking bytes. Check the registration, masking and intensity law.",
+      "shift_errors": {
+        "-1": [
+          2006051,
+          59800981,
+          97
+        ],
+        "0": [
+          1015768,
+          46828064,
+          97
+        ],
+        "1": [
+          2006055,
+          59803653,
+          97
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        2428,
+        2812
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        24,
+        38
+      ]
+    },
+    {
+      "band": "C",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2095271,
+          71879764,
+          49
+        ],
+        "zero": [
+          2031669,
+          116689371,
+          255
+        ]
+      },
+      "flank_nonzero": 2031669,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        19,
+        20
+      ],
+      "minimum_nonzero_on_plane": 15701,
+      "nonzero_from_source": 6146577,
+      "positions": 6291456,
+      "shift_errors": {
+        "-1": [
+          1966142,
+          34011708,
+          219
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1966127,
+          33985616,
+          219
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        2428,
+        2812
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        31,
+        24
+      ]
+    },
+    {
+      "band": "C",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2095060,
+          71621483,
+          49
+        ],
+        "zero": [
+          2006934,
+          115521709,
+          255
+        ]
+      },
+      "flank_nonzero": 2006934,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        19,
+        20
+      ],
+      "minimum_nonzero_on_plane": 15137,
+      "nonzero_from_source": 6011988,
+      "positions": 6291456,
+      "shift_errors": {
+        "-1": [
+          1940509,
+          31517051,
+          234
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1940651,
+          31476596,
+          234
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        2428,
+        2812
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        31,
+        38
+      ]
+    },
+    {
+      "band": "C",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2093442,
+          71982675,
+          49
+        ],
+        "zero": [
+          2016042,
+          115502874,
+          255
+        ]
+      },
+      "flank_nonzero": 2016042,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        19,
+        20
+      ],
+      "minimum_nonzero_on_plane": 15182,
+      "nonzero_from_source": 6033123,
+      "positions": 6291456,
+      "shift_errors": {
+        "-1": [
+          1956396,
+          33698326,
+          255
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1956662,
+          33709552,
+          255
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        2428,
+        2812
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        38,
+        24
+      ]
+    },
+    {
+      "band": "C",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2094978,
+          70919078,
+          49
+        ],
+        "zero": [
+          2006424,
+          119764452,
+          255
+        ]
+      },
+      "flank_nonzero": 2006424,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        19,
+        20
+      ],
+      "minimum_nonzero_on_plane": 15227,
+      "nonzero_from_source": 6078934,
+      "positions": 6291456,
+      "shift_errors": {
+        "-1": [
+          1954568,
+          34019936,
+          243
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1954367,
+          33992296,
+          243
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        2428,
+        2812
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        38,
+        31
+      ]
+    },
+    {
+      "band": "C",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2096496,
+          74435820,
+          49
+        ],
+        "zero": [
+          2059884,
+          107434001,
+          255
+        ]
+      },
+      "flank_nonzero": 2059884,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        19,
+        20
+      ],
+      "minimum_nonzero_on_plane": 16121,
+      "nonzero_from_source": 6260880,
+      "positions": 6291456,
+      "shift_errors": {
+        "-1": [
+          1974234,
+          31094544,
+          199
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1974159,
+          31099384,
+          199
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        2428,
+        2812
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        38,
+        38
+      ]
+    },
+    {
+      "band": "D",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2095830,
+          72303227,
+          49
+        ],
+        "zero": [
+          2037774,
+          115304895,
+          255
+        ]
+      },
+      "flank_nonzero": 2037774,
+      "flank_positions": 2097152,
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 15624,
+      "nonzero_from_source": 2038950,
+      "positions": 2097152,
+      "shift_errors": {
+        "-1": [
+          1970017,
+          33802923,
+          222
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1970165,
+          33780812,
+          222
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        11132,
+        11260
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        24,
+        24
+      ]
+    },
+    {
+      "band": "D",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2095756,
+          70769997,
+          49
+        ],
+        "zero": [
+          2014978,
+          120209424,
+          255
+        ]
+      },
+      "flank_nonzero": 2014978,
+      "flank_positions": 2097152,
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 15440,
+      "nonzero_from_source": 2027193,
+      "positions": 2097152,
+      "shift_errors": {
+        "-1": [
+          1956884,
+          34403526,
+          255
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1956986,
+          34409020,
+          255
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        11132,
+        11260
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        24,
+        31
+      ]
+    },
+    {
+      "band": "D",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2095362,
+          71939951,
+          49
+        ],
+        "zero": [
+          2020771,
+          115654670,
+          255
+        ]
+      },
+      "flank_nonzero": 2020771,
+      "flank_positions": 2097152,
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 15422,
+      "nonzero_from_source": 2043543,
+      "positions": 2097152,
+      "shift_errors": {
+        "-1": [
+          1956821,
+          33636237,
+          226
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1956703,
+          33639311,
+          226
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        11132,
+        11260
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        24,
+        38
+      ]
+    },
+    {
+      "band": "D",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2096367,
+          72511073,
+          49
+        ],
+        "zero": [
+          2045812,
+          114284076,
+          255
+        ]
+      },
+      "flank_nonzero": 2045812,
+      "flank_positions": 2097152,
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 15288,
+      "nonzero_from_source": 2013312,
+      "positions": 2097152,
+      "shift_errors": {
+        "-1": [
+          1968080,
+          32474172,
+          205
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1968202,
+          32451078,
+          205
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        11132,
+        11260
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        31,
+        24
+      ]
+    },
+    {
+      "band": "D",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2096034,
+          73307012,
+          49
+        ],
+        "zero": [
+          2042414,
+          111354635,
+          255
+        ]
+      },
+      "flank_nonzero": 2042414,
+      "flank_positions": 2097152,
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 15708,
+      "nonzero_from_source": 2042061,
+      "positions": 2097152,
+      "shift_errors": {
+        "-1": [
+          1970117,
+          32888655,
+          255
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1970094,
+          32824854,
+          255
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        11132,
+        11260
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        31,
+        38
+      ]
+    },
+    {
+      "band": "D",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2094509,
+          72601550,
+          49
+        ],
+        "zero": [
+          2037076,
+          113977402,
+          255
+        ]
+      },
+      "flank_nonzero": 2037076,
+      "flank_positions": 2097152,
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 15475,
+      "nonzero_from_source": 2032482,
+      "positions": 2097152,
+      "shift_errors": {
+        "-1": [
+          1968484,
+          33450724,
+          255
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1968338,
+          33468120,
+          255
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        11132,
+        11260
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        38,
+        24
+      ]
+    },
+    {
+      "band": "D",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2096116,
+          73641600,
+          49
+        ],
+        "zero": [
+          2053593,
+          110130535,
+          255
+        ]
+      },
+      "flank_nonzero": 2053593,
+      "flank_positions": 2097152,
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 15655,
+      "nonzero_from_source": 2048513,
+      "positions": 2097152,
+      "shift_errors": {
+        "-1": [
+          1969427,
+          30524526,
+          248
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1969246,
+          30539802,
+          248
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        11132,
+        11260
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        38,
+        31
+      ]
+    },
+    {
+      "band": "D",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2096188,
+          73723624,
+          49
+        ],
+        "zero": [
+          2063756,
+          110369677,
+          255
+        ]
+      },
+      "flank_nonzero": 2063756,
+      "flank_positions": 2097152,
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 15415,
+      "nonzero_from_source": 2042111,
+      "positions": 2097152,
+      "shift_errors": {
+        "-1": [
+          1977150,
+          31286474,
+          224
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1977144,
+          31291634,
+          224
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        11132,
+        11260
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        38,
+        38
+      ]
+    },
+    {
+      "band": "E",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2096785,
+          75789639,
+          49
+        ],
+        "zero": [
+          2080952,
+          102679544,
+          255
+        ]
+      },
+      "flank_nonzero": 2080952,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        151
+      ],
+      "minimum_nonzero_on_plane": 16031,
+      "nonzero_from_source": 4157906,
+      "positions": 4194304,
+      "shift_errors": {
+        "-1": [
+          1978766,
+          28471386,
+          171
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1978763,
+          28464535,
+          171
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        19324,
+        19580
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        24,
+        24
+      ]
+    },
+    {
+      "band": "E",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2096578,
+          73211184,
+          49
+        ],
+        "zero": [
+          2058979,
+          112267834,
+          255
+        ]
+      },
+      "flank_nonzero": 2058979,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        151
+      ],
+      "minimum_nonzero_on_plane": 15429,
+      "nonzero_from_source": 4072905,
+      "positions": 4194304,
+      "shift_errors": {
+        "-1": [
+          1975698,
+          31911407,
+          217
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1975741,
+          31862938,
+          217
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        19324,
+        19580
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        24,
+        31
+      ]
+    },
+    {
+      "band": "E",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2097086,
+          76202934,
+          49
+        ],
+        "zero": [
+          2091890,
+          101309121,
+          255
+        ]
+      },
+      "flank_nonzero": 2091890,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        151
+      ],
+      "minimum_nonzero_on_plane": 15175,
+      "nonzero_from_source": 4106413,
+      "positions": 4194304,
+      "shift_errors": {
+        "-1": [
+          1981560,
+          27246522,
+          186
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1981574,
+          27293173,
+          194
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        19324,
+        19580
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        24,
+        38
+      ]
+    },
+    {
+      "band": "E",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2096985,
+          75579011,
+          49
+        ],
+        "zero": [
+          2080427,
+          103497098,
+          255
+        ]
+      },
+      "flank_nonzero": 2080427,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        151
+      ],
+      "minimum_nonzero_on_plane": 15732,
+      "nonzero_from_source": 4148209,
+      "positions": 4194304,
+      "shift_errors": {
+        "-1": [
+          1978660,
+          27950734,
+          155
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1978655,
+          28013583,
+          155
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        19324,
+        19580
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        31,
+        24
+      ]
+    },
+    {
+      "band": "E",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2095954,
+          75506018,
+          49
+        ],
+        "zero": [
+          2076424,
+          103721473,
+          255
+        ]
+      },
+      "flank_nonzero": 2076424,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        151
+      ],
+      "minimum_nonzero_on_plane": 15969,
+      "nonzero_from_source": 4157555,
+      "positions": 4194304,
+      "shift_errors": {
+        "-1": [
+          1973583,
+          27897110,
+          223
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1973549,
+          27910963,
+          223
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        19324,
+        19580
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        31,
+        38
+      ]
+    },
+    {
+      "band": "E",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2096826,
+          75894633,
+          49
+        ],
+        "zero": [
+          2079860,
+          102273362,
+          255
+        ]
+      },
+      "flank_nonzero": 2079860,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        151
+      ],
+      "minimum_nonzero_on_plane": 15013,
+      "nonzero_from_source": 4092066,
+      "positions": 4194304,
+      "shift_errors": {
+        "-1": [
+          1980909,
+          29416306,
+          241
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1981065,
+          29446765,
+          241
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        19324,
+        19580
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        38,
+        24
+      ]
+    },
+    {
+      "band": "E",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2096630,
+          75470176,
+          49
+        ],
+        "zero": [
+          2072345,
+          103769366,
+          255
+        ]
+      },
+      "flank_nonzero": 2072345,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        151
+      ],
+      "minimum_nonzero_on_plane": 15301,
+      "nonzero_from_source": 4061346,
+      "positions": 4194304,
+      "shift_errors": {
+        "-1": [
+          1977616,
+          28971721,
+          202
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1977388,
+          29079403,
+          202
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        19324,
+        19580
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        38,
+        31
+      ]
+    },
+    {
+      "band": "E",
+      "band_nonzero_observed": 0,
+      "both_boundaries_visible": true,
+      "decision": "emit",
+      "errors_on_positive_flank": 0,
+      "flank_errors": {
+        "converted": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          2096546,
+          75512865,
+          49
+        ],
+        "zero": [
+          2076907,
+          103670051,
+          255
+        ]
+      },
+      "flank_nonzero": 2076907,
+      "flank_positions": 2097152,
+      "masked_absent": [
+        151
+      ],
+      "minimum_nonzero_on_plane": 15697,
+      "nonzero_from_source": 4146663,
+      "positions": 4194304,
+      "shift_errors": {
+        "-1": [
+          1976771,
+          28216102,
+          226
+        ],
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1976818,
+          28203196,
+          226
+        ]
+      },
+      "shift_positions": 2031616,
+      "span": [
+        19324,
+        19580
+      ],
+      "test": "perimeter",
+      "tile_yx": [
+        38,
+        38
+      ]
+    },
+    {
+      "band": "A",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1045699,
+          30653957,
+          48
+        ],
+        "linear": [
+          1028521,
+          27931974,
+          246
+        ],
+        "zero": [
+          1043024,
+          70132806,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 16209,
+      "nonzero_from_source": 1043024,
+      "positions": 1048576,
+      "span": [
+        4124,
+        4188
+      ],
+      "test": "known",
+      "tile_yx": [
+        11,
+        11
+      ]
+    },
+    {
+      "band": "A",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1048012,
+          33129214,
+          48
+        ],
+        "linear": [
+          1008728,
+          13191446,
+          173
+        ],
+        "zero": [
+          1048130,
+          60931968,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 16355,
+      "nonzero_from_source": 1048130,
+      "positions": 1048576,
+      "span": [
+        4124,
+        4188
+      ],
+      "test": "known",
+      "tile_yx": [
+        11,
+        13
+      ]
+    },
+    {
+      "band": "A",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1046618,
+          28222862,
+          48
+        ],
+        "linear": [
+          1022531,
+          20459536,
+          218
+        ],
+        "zero": [
+          1048566,
+          78818648,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 16381,
+      "nonzero_from_source": 1048566,
+      "positions": 1048576,
+      "span": [
+        4124,
+        4188
+      ],
+      "test": "known",
+      "tile_yx": [
+        11,
+        15
+      ]
+    },
+    {
+      "band": "A",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1046273,
+          33370675,
+          48
+        ],
+        "linear": [
+          1014409,
+          21309077,
+          250
+        ],
+        "zero": [
+          1044162,
+          60463041,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 16237,
+      "nonzero_from_source": 1044162,
+      "positions": 1048576,
+      "span": [
+        4124,
+        4188
+      ],
+      "test": "known",
+      "tile_yx": [
+        15,
+        11
+      ]
+    },
+    {
+      "band": "A",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1047394,
+          32272101,
+          48
+        ],
+        "linear": [
+          1021332,
+          22997919,
+          248
+        ],
+        "zero": [
+          1044096,
+          64082961,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 16260,
+      "nonzero_from_source": 1044096,
+      "positions": 1048576,
+      "span": [
+        4124,
+        4188
+      ],
+      "test": "known",
+      "tile_yx": [
+        15,
+        13
+      ]
+    },
+    {
+      "band": "A",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1046772,
+          32593126,
+          48
+        ],
+        "linear": [
+          1028394,
+          31169061,
+          237
+        ],
+        "zero": [
+          1035847,
+          62851779,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 15899,
+      "nonzero_from_source": 1035847,
+      "positions": 1048576,
+      "span": [
+        4124,
+        4188
+      ],
+      "test": "known",
+      "tile_yx": [
+        15,
+        15
+      ]
+    },
+    {
+      "band": "B",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1047680,
+          36612419,
+          49
+        ],
+        "linear": [
+          1034843,
+          31840118,
+          254
+        ],
+        "zero": [
+          1014884,
+          55344822,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 14569,
+      "nonzero_from_source": 1014884,
+      "positions": 1048576,
+      "span": [
+        1692,
+        1756
+      ],
+      "test": "known",
+      "tile_yx": [
+        27,
+        27
+      ]
+    },
+    {
+      "band": "B",
+      "decision": "decline",
+      "hidden_errors": {
+        "high_byte": [
+          1048576,
+          44587466,
+          130
+        ],
+        "linear": [
+          936568,
+          15484314,
+          105
+        ],
+        "zero": [
+          915303,
+          43871612,
+          111
+        ]
+      },
+      "masked_absent": [],
+      "positions": 1048576,
+      "reason": "Different flanking bytes. Check the registration, masking and intensity law.",
+      "span": [
+        1692,
+        1756
+      ],
+      "test": "known",
+      "tile_yx": [
+        27,
+        31
+      ]
+    },
+    {
+      "band": "B",
+      "decision": "decline",
+      "hidden_errors": {
+        "high_byte": [
+          1048576,
+          89609819,
+          129
+        ],
+        "linear": [
+          0,
+          0,
+          0
+        ],
+        "zero": [
+          0,
+          0,
+          0
+        ]
+      },
+      "masked_absent": [
+        13
+      ],
+      "positions": 1048576,
+      "reason": "Different flanking bytes. Check the registration, masking and intensity law.",
+      "span": [
+        1692,
+        1756
+      ],
+      "test": "known",
+      "tile_yx": [
+        27,
+        35
+      ]
+    },
+    {
+      "band": "B",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1045328,
+          36010551,
+          49
+        ],
+        "linear": [
+          1035645,
+          33084109,
+          254
+        ],
+        "zero": [
+          1014056,
+          58009305,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 15677,
+      "nonzero_from_source": 1014056,
+      "positions": 1048576,
+      "span": [
+        1692,
+        1756
+      ],
+      "test": "known",
+      "tile_yx": [
+        35,
+        27
+      ]
+    },
+    {
+      "band": "B",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1048218,
+          37892240,
+          49
+        ],
+        "linear": [
+          1034211,
+          30989376,
+          249
+        ],
+        "zero": [
+          1034944,
+          51140880,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 15323,
+      "nonzero_from_source": 1034944,
+      "positions": 1048576,
+      "span": [
+        1692,
+        1756
+      ],
+      "test": "known",
+      "tile_yx": [
+        35,
+        31
+      ]
+    },
+    {
+      "band": "B",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1046990,
+          34560219,
+          49
+        ],
+        "linear": [
+          1036382,
+          37668852,
+          254
+        ],
+        "zero": [
+          985743,
+          62273852,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 14888,
+      "nonzero_from_source": 985743,
+      "positions": 1048576,
+      "span": [
+        1692,
+        1756
+      ],
+      "test": "known",
+      "tile_yx": [
+        35,
+        35
+      ]
+    },
+    {
+      "band": "C",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1048179,
+          38177151,
+          49
+        ],
+        "linear": [
+          1023032,
+          15705757,
+          253
+        ],
+        "zero": [
+          1044322,
+          50371583,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 16172,
+      "nonzero_from_source": 1044322,
+      "positions": 1048576,
+      "span": [
+        2332,
+        2396
+      ],
+      "test": "known",
+      "tile_yx": [
+        27,
+        27
+      ]
+    },
+    {
+      "band": "C",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1048576,
+          38404944,
+          49
+        ],
+        "linear": [
+          1020253,
+          12411392,
+          73
+        ],
+        "zero": [
+          1048547,
+          49517656,
+          101
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 16381,
+      "nonzero_from_source": 1048547,
+      "positions": 1048576,
+      "span": [
+        2332,
+        2396
+      ],
+      "test": "known",
+      "tile_yx": [
+        27,
+        31
+      ]
+    },
+    {
+      "band": "C",
+      "decision": "decline",
+      "hidden_errors": {
+        "high_byte": [
+          1048576,
+          44338915,
+          121
+        ],
+        "linear": [
+          1028059,
+          15768979,
+          84
+        ],
+        "zero": [
+          916475,
+          45625823,
+          102
+        ]
+      },
+      "masked_absent": [],
+      "positions": 1048576,
+      "reason": "Different flanking bytes. Check the registration, masking and intensity law.",
+      "span": [
+        2332,
+        2396
+      ],
+      "test": "known",
+      "tile_yx": [
+        27,
+        35
+      ]
+    },
+    {
+      "band": "C",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1048425,
+          38217720,
+          49
+        ],
+        "linear": [
+          1023483,
+          15738712,
+          238
+        ],
+        "zero": [
+          1044181,
+          50154518,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 16156,
+      "nonzero_from_source": 1044181,
+      "positions": 1048576,
+      "span": [
+        2332,
+        2396
+      ],
+      "test": "known",
+      "tile_yx": [
+        35,
+        27
+      ]
+    },
+    {
+      "band": "C",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1047455,
+          35858533,
+          49
+        ],
+        "linear": [
+          1033980,
+          34031157,
+          254
+        ],
+        "zero": [
+          1002085,
+          58052907,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 15468,
+      "nonzero_from_source": 1002085,
+      "positions": 1048576,
+      "span": [
+        2332,
+        2396
+      ],
+      "test": "known",
+      "tile_yx": [
+        35,
+        31
+      ]
+    },
+    {
+      "band": "C",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1047887,
+          35886725,
+          49
+        ],
+        "linear": [
+          1031943,
+          29574013,
+          254
+        ],
+        "zero": [
+          1010633,
+          58301389,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 15423,
+      "nonzero_from_source": 1010633,
+      "positions": 1048576,
+      "span": [
+        2332,
+        2396
+      ],
+      "test": "known",
+      "tile_yx": [
+        35,
+        35
+      ]
+    },
+    {
+      "band": "D",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1048483,
+          36404854,
+          49
+        ],
+        "linear": [
+          1030925,
+          24760686,
+          242
+        ],
+        "zero": [
+          1027494,
+          56809802,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 15792,
+      "nonzero_from_source": 1027494,
+      "positions": 1048576,
+      "span": [
+        11036,
+        11100
+      ],
+      "test": "known",
+      "tile_yx": [
+        27,
+        27
+      ]
+    },
+    {
+      "band": "D",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1047605,
+          36509307,
+          49
+        ],
+        "linear": [
+          1032452,
+          30058107,
+          252
+        ],
+        "zero": [
+          1018103,
+          55826851,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 15626,
+      "nonzero_from_source": 1018103,
+      "positions": 1048576,
+      "span": [
+        11036,
+        11100
+      ],
+      "test": "known",
+      "tile_yx": [
+        27,
+        31
+      ]
+    },
+    {
+      "band": "D",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1048248,
+          37922370,
+          49
+        ],
+        "linear": [
+          1024450,
+          17625037,
+          251
+        ],
+        "zero": [
+          1040579,
+          51231123,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 16097,
+      "nonzero_from_source": 1040579,
+      "positions": 1048576,
+      "span": [
+        11036,
+        11100
+      ],
+      "test": "known",
+      "tile_yx": [
+        27,
+        35
+      ]
+    },
+    {
+      "band": "D",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1048409,
+          37164725,
+          49
+        ],
+        "linear": [
+          1029412,
+          23319587,
+          246
+        ],
+        "zero": [
+          1029979,
+          53835543,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 15901,
+      "nonzero_from_source": 1029979,
+      "positions": 1048576,
+      "span": [
+        11036,
+        11100
+      ],
+      "test": "known",
+      "tile_yx": [
+        35,
+        27
+      ]
+    },
+    {
+      "band": "D",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1047936,
+          37342102,
+          49
+        ],
+        "linear": [
+          1027498,
+          20898371,
+          252
+        ],
+        "zero": [
+          1035490,
+          53434661,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 16001,
+      "nonzero_from_source": 1035490,
+      "positions": 1048576,
+      "span": [
+        11036,
+        11100
+      ],
+      "test": "known",
+      "tile_yx": [
+        35,
+        31
+      ]
+    },
+    {
+      "band": "D",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1047833,
+          37534675,
+          49
+        ],
+        "linear": [
+          1029740,
+          24195864,
+          255
+        ],
+        "zero": [
+          1033849,
+          52649234,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 15978,
+      "nonzero_from_source": 1033849,
+      "positions": 1048576,
+      "span": [
+        11036,
+        11100
+      ],
+      "test": "known",
+      "tile_yx": [
+        35,
+        35
+      ]
+    },
+    {
+      "band": "E",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1048518,
+          37819507,
+          49
+        ],
+        "linear": [
+          1024378,
+          18959892,
+          248
+        ],
+        "zero": [
+          1032339,
+          51363406,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 15969,
+      "nonzero_from_source": 1032339,
+      "positions": 1048576,
+      "span": [
+        19228,
+        19292
+      ],
+      "test": "known",
+      "tile_yx": [
+        27,
+        27
+      ]
+    },
+    {
+      "band": "E",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1048576,
+          38485003,
+          49
+        ],
+        "linear": [
+          1020177,
+          12238181,
+          70
+        ],
+        "zero": [
+          1048557,
+          49200599,
+          99
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 16381,
+      "nonzero_from_source": 1048557,
+      "positions": 1048576,
+      "span": [
+        19228,
+        19292
+      ],
+      "test": "known",
+      "tile_yx": [
+        27,
+        31
+      ]
+    },
+    {
+      "band": "E",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1048539,
+          37549071,
+          49
+        ],
+        "linear": [
+          1022698,
+          16833204,
+          237
+        ],
+        "zero": [
+          1042526,
+          52779786,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 16245,
+      "nonzero_from_source": 1042526,
+      "positions": 1048576,
+      "span": [
+        19228,
+        19292
+      ],
+      "test": "known",
+      "tile_yx": [
+        27,
+        35
+      ]
+    },
+    {
+      "band": "E",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1047352,
+          37193765,
+          49
+        ],
+        "linear": [
+          1031082,
+          27422446,
+          251
+        ],
+        "zero": [
+          1015421,
+          53245496,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 15169,
+      "nonzero_from_source": 1015421,
+      "positions": 1048576,
+      "span": [
+        19228,
+        19292
+      ],
+      "test": "known",
+      "tile_yx": [
+        35,
+        27
+      ]
+    },
+    {
+      "band": "E",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1048576,
+          38596491,
+          49
+        ],
+        "linear": [
+          1019267,
+          11974060,
+          69
+        ],
+        "zero": [
+          1048564,
+          48758112,
+          101
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 16381,
+      "nonzero_from_source": 1048564,
+      "positions": 1048576,
+      "span": [
+        19228,
+        19292
+      ],
+      "test": "known",
+      "tile_yx": [
+        35,
+        31
+      ]
+    },
+    {
+      "band": "E",
+      "decision": "emit",
+      "hidden_errors": {
+        "guarded": [
+          0,
+          0,
+          0
+        ],
+        "high_byte": [
+          1047307,
+          36018550,
+          49
+        ],
+        "linear": [
+          1031274,
+          27625850,
+          255
+        ],
+        "zero": [
+          1016795,
+          57943070,
+          255
+        ]
+      },
+      "masked_absent": [],
+      "minimum_nonzero_on_plane": 15749,
+      "nonzero_from_source": 1016795,
+      "positions": 1048576,
+      "span": [
+        19228,
+        19292
+      ],
+      "test": "known",
+      "tile_yx": [
+        35,
+        35
+      ]
+    }
+  ]
+}

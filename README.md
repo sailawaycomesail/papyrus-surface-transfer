@@ -4,6 +4,18 @@ A surface traced in one reconstruction can miss its sheet by tens of voxels in a
 
 [Try PHerc0814](REPLICA.md) · [Match w016](CROSS.md) · [Get the grids](USAGE.md#download-a-scroll) · [Find a complete patch](INSPECTION.md) · [Render a TIFF](RENDER.md) · [Inspect 2,873 CT sites](PROSPECTIVE.md) · [Test an ink detector](INK_TRANSFER.md)
 
+## Inspect a blank band in the CT
+
+[Try the CPU kit · 3.27 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.18.0/results/bands/band-kit.zip) · [Save the offline viewer · 4.27 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.18.0/results/bands/review.html) · [Use your own data](BAND_KIT.md) · [Open in VC3D](BAND_PROJECT.md) · [See the results](BANDS.md)
+
+**A scan can be missing slices even when the files are there.** Following [Villa #3146](https://github.com/ScrollPrize/villa/issues/3146), we identified the exact boundaries of five blank bands in two PHerc1667 volumes from EduceLab-Scrolls. In the crops that passed our checks, 40.4% of blank positions were in existing files.
+
+The tool compares both sides of the gap with the original 16-bit data. It created separate inspection copies for **36 of 40 crops** and refused four. The true masked values inside the gaps remain unknown. In a separate test with deliberately hidden data, it matched all 27 accepted crops byte for byte. Two other crops failed the checks and one planned control lacked a reference. [Reproduce both tests](BAND_REPLAY.md).
+
+![Simulated outage on PHerc0841 and the same section filled from an intact copy, followed by outcomes on PHerc1667](results/bands/comparison.png)
+
+The demonstration uses a different crop from PHerc0841 with a simulated gap. The original files stay intact. [Export a section, stack or bookmark](BAND_VIEW.md) and keep the support image to identify every replacement.
+
 ## Check whether training patches approach a validation surface
 
 [Try the CPU example · 1.08 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.17.0/results/clearance/mask-kit.zip) · [Download the spatial inspector](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.17.0/results/clearance/explore.html) · [Get the masks](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.17.0/results/clearance/w023-mask.zip) · [Read the study](CLEARANCE.md)
@@ -232,4 +244,4 @@ For ink work, use the [historical UV package](LABELS.md). It preserves all 5,023
 
 [campbelltron1's report of axial stretch](https://github.com/ScrollPrize/villa/issues/3139) and [published transforms](https://github.com/campbelltron1/villa/tree/2c0d964e8919718f4cad0d76d32ce554c2900ac2/transforms-20261223) motivated this work. We independently measured CT correspondences, added three scan pairs, compared new fits on the ten previously covered pairs and transferred the grids. Credit for the CT, original segmentation and ink annotations belongs to the **Vesuvius Challenge contributors**.
 
-OpenAI Codex agents conducted the research, implementation, computation and automated checks. There has been no independent human verification or endorsement. Original software and explanatory text use the [MIT license](LICENSE). The scan data and derived research artifacts are [CC BY-NC 4.0](DATA.md).
+OpenAI Codex agents conducted the research, implementation, computation and automated checks. There has been no independent human verification or endorsement. Original software and explanatory text use the [MIT license](LICENSE). The supplied scan derivatives use [CC BY-NC 4.0](DATA.md). Our 2023 PHerc1667 checks used [EduceLab-Scrolls under separate terms](BANDS.md#sources-and-terms). No 2023 scan data are included.

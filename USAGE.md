@@ -1,5 +1,12 @@
 # Transfer and inspect a surface
 
+## Check a blank CT band
+
+1. [Save the PHerc0841 viewer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.18.0/results/bands/review.html), open it locally and choose **Before**. Advance to Z 12849, the first deliberately hidden slice. [Compare a section and export a stack](BAND_VIEW.md).
+2. [Download the CPU kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.18.0/results/bands/band-kit.zip) and follow [the offline demonstration](BAND_KIT.md). Verify all three volumes before [adding them to a local VC3D project](BAND_PROJECT.md).
+3. For aligned local data, [calibrate the intensity conversion](BAND_CALIBRATION.md) on separate intact samples. Check the [limitations of a matching boundary](BANDS.md). Keep the original and preserve the provenance mask.
+4. [Replay the checks on PHerc1667](BAND_REPLAY.md) only if authorized under the separate EduceLab-Scrolls terms.
+
 ## Compare two masks in a common CT volume
 
 1. [Save the spatial inspector](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.17.0/results/clearance/explore.html) and open it locally. Use **XY**, **XZ** and **YZ** to check the 56.95 µm pair. [Follow the coordinates](CLEARANCE_VIEW.md) or [reconstruct the historical comparison](GEO_REPLAY.md).
