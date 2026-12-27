@@ -2,6 +2,10 @@
 
 A point on a flattened image can fall on another sheet if you copy it to a different grid. Here you can find a documented patch, compare it with the original CT, edit it in VC3D and take the change back to the other grids.
 
+**[Restore layer order before ink detection](DEPTHINK.md)** · [Save the offline viewer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.41.0/results/depthink/order.html) · [Get the 5.31 MB repair kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.41.0/results/depthink/order-kit.zip)
+
+Reversing the same CT pages lowered average precision from **0.4803 to 0.2504** on 2,811,313 labeled positions in PHerc0500P2. One region improved. [See the region results](DEPTHINK_METHODS.md) and compare four patches, then use a trusted reference to put a NumPy or TIFF stack back in order. Try **Show marks** on field C and check **D** for a strong detector response without any positive labels.
+
 **[Recover the depth of a layer](PHYSICAL.md)** · [Save the 0.76 MB viewer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.40.0/results/physical/depth.html) · [Get the 10.3 MB kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.40.0/results/physical/layer-kit.zip)
 
 When a papyrus stack looks reversed, check where its middle plane falls. In this CT example, reversing the array keeps the center at +1.1995 µm. Flipping the normals moves it to −1.1995 µm. Select **Match depths** to see why the same pixel reads 76 instead of 63. [Check your own arrays](PHYSICAL.md#use-your-own-ct-and-surface) or [inspect the three additional regions and four unfilled grids](PHYSICAL_REPLAY.md#additional-regions-and-native-villa-controls).

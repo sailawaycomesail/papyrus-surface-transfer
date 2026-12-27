@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="format-detection" content="telephone=no">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'; img-src data: blob:">
+<meta name="referrer" content="no-referrer">
+<title>Restore the order of CT layers · PHerc0500P2</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5ed;color:#163e3c;font:16px/1.5 system-ui,sans-serif}main{width:min(100%,920px);margin:auto;padding:20px clamp(12px,3.4vw,32px)}header{border-top:3px solid #235450;padding-top:12px;display:flex;justify-content:space-between;align-items:center;gap:8px}header span,small,.tag{text-transform:uppercase;letter-spacing:.08em;font-weight:720;font-size:.75rem}header span:last-child{border:1px solid #aec3b9;border-radius:20px;padding:4px 9px;font-size:.7rem}
+h1,h2{font:normal clamp(1.92rem,5vw,3rem)/1.09 Georgia,serif;letter-spacing:-.035em;margin:.48em 0 .26em}h2{font-size:clamp(1.45rem,4vw,2rem);margin-top:1em}p{margin:.38em 0 .84em;max-width:74ch}.muted,footer,.hint{color:#466661}.hint,footer{font-size:.88rem}a{color:#066356}button,select,input{font:inherit;max-width:100%;accent-color:#00665a}button,select,.upload{border:1px solid #acc0b6;border-radius:8px;min-height:44px;padding:9px 13px;background:#fff;color:#184844;font-weight:670;cursor:pointer}button:hover,.upload:hover{border-color:#00665a}button[aria-pressed=true],.primary{background:#09554c;border-color:#09554c;color:white}button:disabled{color:#687c78;background:#ecf0ed;cursor:default;border-color:#d4dbd6}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible,canvas:focus-visible{outline:3px solid #b96723;outline-offset:2px}button,input,canvas,summary{touch-action:manipulation}
+.line,.tabs{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.tabs{border-bottom:1px solid #97b2aa;padding-bottom:12px;margin-bottom:14px}.tabs button{flex:1;padding:10px 6px}#fields button{min-width:44px}.space{justify-content:space-between}.panel{background:white;border:1px solid #ccd8d0;border-radius:12px;padding:clamp(11px,2vw,19px);margin-top:10px}.viz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:8px 0 0}.viz figure{margin:0;min-width:0}figcaption{font-weight:660;font-size:.96rem}canvas{width:100%;aspect-ratio:1;display:block;background:#152b32;border-radius:5px;cursor:crosshair;image-rendering:pixelated}figcaption span{display:block;font-weight:480;font-variant-numeric:tabular-nums;font-size:.87rem}.legend{height:8px;background:linear-gradient(90deg,#0e2530,#166e73,#42b19a,#f1d477,#fff3d7);width:112px;display:inline-block;border-radius:4px;margin:0 .3em}.bar{display:grid;grid-template-columns:auto minmax(45px,1fr) auto;align-items:center;gap:12px;padding:.4em 0}.bar input{width:100%;height:40px;margin:0}.bar button{padding:6px;min-width:44px}output,#direction,.num{font-variant-numeric:tabular-nums}.muted{margin-bottom:0}.teal{background:#e2f0e9;color:#184943;border-left:4px solid #168070;border-radius:4px;padding:11px 14px;margin:13px 0;overflow-wrap:anywhere}.error{background:#fbe9db;border-left-color:#a44714;color:#812e0f}.tray{display:flex;gap:2px;margin:.7em 0 .4em}.tray i{flex:1;height:19px;border-radius:2px;min-width:0}.tray i.on{outline:2px solid #9d4617;outline-offset:1px}input[type=file]{display:block;margin:8px 0 16px;font-size:.9rem;width:100%;padding:5px 0;overflow:hidden}input::file-selector-button{min-height:42px;border-radius:8px;border:1px solid #90a89f;color:#143d39;background:#fff;padding:6px 12px;font:inherit;font-weight:bold}label{font-weight:650}details{margin:14px 0 0;border-top:1px solid #ccd8d0;padding:8px 0}summary{font-weight:650;cursor:pointer;padding:10px 0}footer{border-top:1px solid #a4bbb2;margin-top:1.4em;padding:14px 0}code{font-size:.93em;overflow-wrap:anywhere}[hidden]{display:none!important}
+@media(max-width:610px){.viz{grid-template-columns:1fr 1fr;gap:10px}.viz figure:last-child{grid-column:1/-1;display:grid;grid-template-columns:calc(50% - 5px) 1fr;gap:10px;align-items:center}.tabs{gap:6px}.tabs button{font-size:.92rem}.line{gap:6px}figcaption{font-size:.87rem}figcaption span{font-size:.82rem}button{padding:9px 10px}.legend{width:78px}header span{font-size:.68rem}h1{font-size:2rem}}
+</style></head>
+<body>
+<main>
+<header><span>Papyrus · Layer order</span><span>Offline</span></header>
+<h1>Which layer comes first?</h1>
+<p>Moving the same CT pages into a different order can change an ink detector’s answer. Compare four patches or restore your own stack from a trusted reference.</p>
+<div class="tabs">
+<button id="study" aria-pressed="true">See the effect</button>
+<button id="local" aria-pressed="false">Check my file</button>
+</div>
+<noscript>This offline page needs JavaScript. Use depthink.py for the command line.</noscript>
+<section id="research">
+<div class="line space"><div class="line" id="fields"><span class="tag">Field</span><button>A</button><button>B</button><button aria-pressed="true">C</button><button>D</button></div><span class="hint" id="origin"></span></div>
+<div class="panel">
+<div class="line space"><strong>Ink detector response</strong><button id="marks" aria-pressed="false">Show marks</button></div>
+<div class="viz">
+<figure><canvas id="rev" width="128" height="128" aria-label="Detector response with reversed pages"></canvas><figcaption>Reversed pages<span id="rAP"></span></figcaption></figure>
+<figure><canvas id="fwd" width="128" height="128" aria-label="Detector response with reference pages"></canvas><figcaption>Reference order<span id="fAP"></span></figcaption></figure>
+<figure><canvas id="scan" width="128" height="128" aria-label="CT intensity at the selected depth"></canvas><figcaption id="ctcap">CT slice<span id="ctinfo"></span><span id="coords"></span></figcaption></figure>
+</div>
+<div class="line space hint"><span>0 <i class="legend"></i> 1</span><span>Violet = missing CT support</span></div>
+<div class="hint" id="support"></div>
+<p class="hint" id="point"></p>
+<label for="depth" id="depthLabel">CT page</label>
+<div class="bar"><button id="minus" aria-label="Previous page">−</button><input id="depth" type="range" min="0" max="20" value="6"><button id="plus" aria-label="Next page">+</button></div>
+<p class="hint">Tap any image to follow one point. Both maps use the same 0–1 scale. White outlines show the edges of the supplied positive marks when enabled.</p>
+</div>
+<h2>Put the pages back</h2>
+<p>Try an ordering error. Each page must match one full page in a reference calculated from the CT. The last check compares the complete stack.</p>
+<div class="line"><select aria-label="Input order" id="mode"><option value="reverse">Reversed</option><option value="name">Sorted by filename</option><option value="swap">Even indices first</option><option value="changed">One changed byte</option><option value="copy">Duplicate page</option></select><button class="primary" id="restore">Restore order</button></div>
+<div class="tray" id="pages" aria-hidden="true"></div>
+<div class="hint" id="direction"></div>
+<div class="teal" id="verdict" role="status"></div>
+<div class="line"><button id="received">Save input .npy</button><button id="fixed" disabled>Save restored .npy</button><button id="card">Save order card</button><button id="mask">Save mask .npy</button></div>
+<details><summary>What does the score tell me?</summary>
+<p>Average precision (AP) measures how well higher scores rank the supplied marks across supervised pixels. It depends on how much is marked. Fields B and D have no positive labels. No AP is reported there.</p>
+<p>The two maps were computed in advance using the same 9 µm detector on a single 128 × 128 window. Reversing depth was the only change. Contrast this with the full overlapping-window study in the guide. These maps stay fixed during the exercise. No model runs in this page.</p>
+<p>The four sites were selected on geometry before the earlier study. All come from one previously studied fragment. A strong response is no proof of ink. Never pick direction by maximizing a detector score.</p></details>
+</section>
+<section id="files" hidden>
+<h2>Restore a local NumPy stack</h2>
+<p>Use a trusted order card saved before a transfer. The demonstration’s input and order card also work here. If all you have is a registered CT block and a grid, see the Python kit.</p>
+<div class="panel">
+<label for="reference">1. Order card (.json)</label><input type="file" id="reference" accept=".json">
+<label for="observed">2. Received stack (.npy)</label><input type="file" id="observed" accept=".npy">
+<button class="primary" id="check">Check and restore</button>
+<div role="status" id="result" class="teal">No files opened yet.</div>
+<div class="line"><button id="save" disabled>Save restored .npy</button><button id="saveValid" disabled>Save mask .npy</button></div>
+</div>
+<h2>Before the next transfer</h2>
+<p>Make a card from a trusted stack in the intended order. It records page hashes and shape. It can’t establish the right direction on its own. Cards made here omit signed distances and support. Keep your mask separately.</p>
+<label for="trusted">Trusted stack (.npy)</label><input type="file" id="trusted" accept=".npy"><button id="make">Make order card</button>
+<p class="hint" role="status" id="made"></p>
+<p class="hint">Everything stays in your browser. Use standard NumPy v1 or v2 C-order uint8 arrays, 2–256 distinct planes in depth, row, column order, up to 32 MiB of pixels here. Use a desktop for large arrays. The Python kit also handles grayscale TIFF. Files with identical or changed pages are refused. Keep the trusted card separate from the received file.</p>
+</section>
+<footer>PHerc0500P2 · 20250825181859--1 · 9.362 µm CT. Vesuvius Challenge and contributors, CC BY-NC 4.0. Data processing and software by OpenAI Codex. <a href="https://github.com/sailawaycomesail/papyrus-surface-transfer/blob/v2.41.0/DEPTHINK.md" target="_blank" rel="noopener noreferrer">Guide</a> · <a href="https://github.com/sailawaycomesail/papyrus-surface-transfer/issues/new?template=field-report.md" target="_blank" rel="noopener noreferrer">Report a result</a></footer>
+</main>
+<script>
+"use strict";
+const records=@@DATA@@;
+
+const $=id=>document.getElementById(id);
+const need=(v,m)=>{if(!v)throw new Error(m)};
+const bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const num=x=>x.toLocaleString("en-US");
+const range=n=>Array.from({length:n},(_,i)=>i);
+const fmt=x=>x.toFixed(3);
+const limit=32*1024*1024;
+function show(el,s,bad=false){$(el).textContent=s;$(el).classList.toggle("error",bad)}
+function download(name,data,type="application/octet-stream"){
+ const a=document.createElement("a");
+ a.href=URL.createObjectURL(new Blob([data],{type}));a.download=name;document.body.append(a);
+ a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+}
+function saveCard(name,c){download(name,JSON.stringify(c,null,2)+"\n","application/json")}
+function npy(data,shape){
+ const s="{'descr': '|u1', 'fortran_order': False, 'shape': ("+shape.join(", ")+"), }";
+ const head=new TextEncoder().encode(s.padEnd(117," ")+"\n");
+ const out=new Uint8Array(data.length+128);
+ out.set([147,78,85,77,80,89,1,0,118,0]);out.set(head,10);out.set(data,128);return out
+}
+function checkShape(s){
+ need(Array.isArray(s)&&s.length===3&&s.every(n=>Number.isSafeInteger(n)&&n>0)&&s[0]>=2&&s[0]<=256&&s[0]*s[1]*s[2]<=limit,"Use 2–256 pages and at most 32 MiB of uint8 pixels.")
+}
+async function openStack(file){
+ need(file&&file.size>=12&&file.size<=limit+10012,"Choose a .npy file up to 32 MiB of pixels.");
+ const a=new Uint8Array(await file.arrayBuffer());
+ need([147,78,85,77,80,89].every((v,i)=>a[i]===v)&&(a[6]===1||a[6]===2)&&!a[7],"Use NumPy v1 or v2.");
+ let start=a[6]===1?10:12,v=new DataView(a.buffer),n=start===10?v.getUint16(8,true):v.getUint32(8,true);
+ need(n>0&&n<=10000&&start+n<a.length&&a[start+n-1]===10,"Invalid NumPy header length.");
+ const s=new TextDecoder().decode(a.subarray(start,start+n)),m=s.match(/^\s*\{\s*'descr'\s*:\s*'\|u1'\s*,\s*'fortran_order'\s*:\s*False\s*,\s*'shape'\s*:\s*\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)\s*,?\s*\)\s*,?\s*\}\s*$/);
+ need(m,"Use an ordinary C-order uint8 NumPy stack saved by np.save.");
+ const shape=m.slice(1).map(Number);checkShape(shape);
+ const data=a.subarray(start+n);
+ need(shape[0]*shape[1]*shape[2]===data.length,"Unexpected length. Keep one array per file.");
+ return {data,shape};
+}
+async function hash(data){
+ need(globalThis.crypto?.subtle,"Save the page locally and open it in a browser with Web Crypto, or use the Python kit.");
+ const v=await crypto.subtle.digest("SHA-256",data);
+ return Array.from(new Uint8Array(v),b=>b.toString(16).padStart(2,"0")).join("")
+}
+async function hashes(a,shape){
+ const s=shape[1]*shape[2],out=[];
+ for(let i=0;i<shape[0];i++)out.push(await hash(a.subarray(i*s,(i+1)*s)));
+ need(new Set(out).size===out.length,"Duplicate pages. A unique mapping is impossible.");
+ return out;
+}
+async function record(a,shape){
+ checkShape(shape);return {format:"papyrus-pages-1",shape,planes:await hashes(a,shape),stack_sha256:await hash(a),valid_bits:null,valid_sha256:null,depth_um:null}
+}
+async function readMask(c){
+ if(c.valid_bits===null){need(c.valid_sha256===null,"Mask missing.");return null}
+ const n=c.shape[1]*c.shape[2];
+ need(typeof c.valid_bits==="string"&&c.valid_bits.length===4*Math.ceil(n/24),"Wrong mask size.");
+ const packed=bytes(c.valid_bits);
+ need(packed.length===Math.ceil(n/8)&&btoa(atob(c.valid_bits))===c.valid_bits,"Invalid mask.");
+ const v=Uint8Array.from({length:n},(_,i)=>packed[i>>3]>>(7-(i&7))&1);
+ need((n%8===0||!(packed.at(-1)&((1<<(8-n%8))-1)))&&v.some(x=>x)&&(await hash(v))===c.valid_sha256,"Mask mismatch.");
+ return v;
+}
+async function repair(a,shape,c){
+ checkShape(shape);
+ need(c&&typeof c==="object"&&Object.keys(c).sort().join()==="depth_um,format,planes,shape,stack_sha256,valid_bits,valid_sha256"&&c.format==="papyrus-pages-1","Use a matching order card.");
+ checkShape(c.shape);need(shape.every((x,i)=>c.shape[i]===x),"The card and stack have different shapes.");
+ need(Array.isArray(c.planes)&&c.planes.length===shape[0]&&new Set(c.planes).size===shape[0]&&c.planes.concat([c.stack_sha256]).every(s=>typeof s==="string"&&/^[a-f0-9]{64}$/.test(s)),"Card has invalid or repeated page hashes.");
+ const d=c.depth_um;need(d===null||(Array.isArray(d)&&d.length===shape[0]&&d.every(x=>Number.isFinite(x)&&Math.abs(x)<=1e12)&&new Set(d).size===d.length),"Invalid signed depths.");
+ const mask=await readMask(c);
+ const h=await hashes(a,shape),take=c.planes.map(x=>h.indexOf(x));
+ need(take.every(i=>i>=0),"A page is missing or its pixels changed. No output.");
+ const s=shape[1]*shape[2],out=new Uint8Array(a.length);
+ take.forEach((k,i)=>out.set(a.subarray(s*k,s*(k+1)),s*i));
+ need((await hash(out))===c.stack_sha256,"Stack digest mismatch. No output.");
+ return {out,take,mask,shape}
+}
+const w=128,b=16384;
+let field="C",x=64,y=64,mark=false,site,ct,valid,marks,scores,obs,permutation,done=null,serial=0;
+function palette(v){
+ const stops=[[14,37,48],[22,110,115],[66,177,154],[241,212,119],[255,243,215]];
+ const j=Math.max(0,Math.min(4,v*4)),i=Math.min(3,Math.floor(j));
+ return stops[i].map((a,k)=>Math.round(a+(stops[i+1][k]-a)*(j-i)))
+}
+const colors=range(1025).map(i=>palette(i/1024));
+function paint(canvas,data,gray=false){
+ const ctx=canvas.getContext("2d"),img=ctx.createImageData(w,w);
+ for(let i=0;i<b;i++){
+  const v=data[i],k=i%w,r=i>>7,edge=mark&&marks[i]===1&&((k&&marks[i-1]===0)||(k<127&&marks[i+1]===0)||(r&&marks[i-w]===0)||(r<127&&marks[i+w]===0));
+  let color=gray?[v,v,v]:colors[Math.round(v*1024)];
+  if(!valid[i])color=[165,126,221];else if(edge)color=[255,255,255];
+  if(((r===y&&Math.abs(k-x)<=7&&Math.abs(k-x)>=2)||(k===x&&Math.abs(r-y)<=7&&Math.abs(r-y)>=2)))color=[247,98,52];
+  img.data.set(color,4*i);img.data[4*i+3]=255
+ }
+ ctx.putImageData(img,0,0)
+}
+function inspect(){
+ const j=Number($("depth").value),p=y*w+x;
+ paint($("rev"),scores[0]);paint($("fwd"),scores[1]);paint($("scan"),ct.subarray(j*b,(j+1)*b),true);
+ $("ctinfo").textContent="Page "+j+" · "+site.card.depth_um[j].toFixed(2)+" µm";
+ $("coords").textContent="Row "+y+", col "+x;
+ $("point").textContent=valid[p]?"At the cursor · "+fmt(scores[0][p])+" reversed, "+fmt(scores[1][p])+" reference. CT "+ct[j*b+p]+". "+["Unmarked","Marked","Unsupervised"][marks[p]]+".":"No supported CT at the cursor.";
+ $("depthLabel").textContent="Reference page "+j+" of 0–20 · input slot "+(permutation.indexOf(j)<0?"missing":permutation.indexOf(j));
+ $("minus").disabled=!j;$("plus").disabled=j===20;
+ document.querySelectorAll("#pages i").forEach((v,i)=>v.classList.toggle("on",Number(v.dataset.p)===j));
+}
+function strip(order){
+ $("pages").replaceChildren(...order.map(j=>{const e=document.createElement("i");e.dataset.p=j;e.style.background="hsl("+(175+1.3*j)+"deg 42% "+(24+2.4*j)+"%)";return e}));
+ $("direction").textContent="Reference page indices · "+order.slice(0,5).join(", ")+" … "+order.slice(-3).join(", ");
+ inspect()
+}
+function prepare(){
+ serial++;done=null;$("fixed").disabled=true;$("restore").disabled=false;
+ const mode=$("mode").value,idx=range(21);
+ permutation=mode==="name"?idx.sort((a,b)=>String(a+1)<String(b+1)?-1:1):mode==="swap"?idx.sort((a,b)=>a%2-b%2):idx.reverse();
+ obs=new Uint8Array(ct.length);permutation.forEach((k,i)=>obs.set(ct.subarray(k*b,(k+1)*b),i*b));
+ if(mode==="changed")obs[12*b+18]^=1;
+ if(mode==="copy"){obs.copyWithin(b,0,b);permutation[1]=permutation[0]}
+ strip(permutation);
+ show("verdict","Input prepared. Check all 21 pages against the CT reference. The maps above always compare reversal with the reference.");
+}
+function select(key){
+ field=key;site=records[key];ct=bytes(site.ct);scores=site.scores.map(s=>new Float32Array(bytes(s).buffer));
+ valid=bytes(site.valid);marks=bytes(site.marks);
+ for(const q of $("fields").querySelectorAll("button"))q.setAttribute("aria-pressed",q.textContent===key?"true":"false");
+ $("origin").textContent="Row "+site.origin[0]+", col "+site.origin[1];
+ ["rAP","fAP"].forEach((name,i)=>$(name).textContent=site.ap[i]===null?"No positive marks":"AP "+fmt(site.ap[i]));
+ $("support").textContent=num(site.positives)+" marked of "+num(site.supports)+" scored. "+num(b-site.supports)+" excluded.";
+ prepare()
+}
+for(const q of $("fields").querySelectorAll("button"))q.onclick=()=>select(q.textContent);
+$("marks").onclick=()=>{mark=!mark;$("marks").setAttribute("aria-pressed",String(mark));$("marks").textContent=mark?"Hide marks":"Show marks";inspect()};
+$("depth").oninput=inspect;
+$("minus").onclick=()=>{$("depth").stepDown();inspect()};
+$("plus").onclick=()=>{$("depth").stepUp();inspect()};
+for(const k of ["rev","fwd","scan"])$(k).onclick=e=>{
+ const r=e.currentTarget.getBoundingClientRect();x=Math.max(0,Math.min(127,Math.floor(w*(e.clientX-r.left)/r.width)));y=Math.max(0,Math.min(127,Math.floor(w*(e.clientY-r.top)/r.height)));inspect()
+};
+$("mode").onchange=prepare;
+$("restore").onclick=async()=>{
+ const token=++serial;$("restore").disabled=true;
+ try{
+  const r=await repair(obs,site.card.shape,site.card);if(token!==serial)return;
+  done=r;$("fixed").disabled=false;strip(range(21));
+  show("verdict","21 pages restored. All "+num(r.out.length)+" bytes match the CT reference, including "+num((b-site.supports)*21)+" zero-fill positions. No intensities changed.")
+ }catch(e){if(token===serial)show("verdict",e.message,true)}
+};
+$("received").onclick=()=>download(field+"-received.npy",npy(obs,site.card.shape));
+$("card").onclick=()=>saveCard(field+"-order.json",site.card);
+$("mask").onclick=()=>download(field+"-valid.npy",npy(valid,[w,w]));
+$("fixed").onclick=()=>{if(done)download(field+"-ordered.npy",npy(done.out,done.shape))};
+for(const id of ["study","local"])$(id).onclick=()=>{
+ $("study").setAttribute("aria-pressed",String(id==="study"));$("local").setAttribute("aria-pressed",String(id==="local"));
+ $("research").hidden=id!=="study";$("files").hidden=id!=="local"
+};
+let run=0,answer=null;
+function reset(){
+ run++;answer=null;$("save").disabled=true;$("saveValid").disabled=true;$("check").disabled=false;
+ show("result","Choose both files, then check their order.")
+}
+$("reference").onchange=reset;$("observed").onchange=reset;
+$("check").onclick=async()=>{
+ reset();const t=run;$("check").disabled=true;
+ try{
+  const ref=$("reference").files[0];need(ref&&ref.size<4*1024*1024,"Choose a matching JSON card under 4 MiB.");
+  const text=await ref.text(),c=JSON.parse(text);
+  need((text.match(/:/g)||[]).length===7,"Use a plain card with seven fields and no repeated keys.");
+  const a=await openStack($("observed").files[0]),r=await repair(a.data,a.shape,c);
+  if(run!==t)return;
+  answer=r;$("save").disabled=false;$("saveValid").disabled=!r.mask;
+  show("result",(r.take.every((k,i)=>k===i)?"Already in reference order.":"Corrected page order.")+" All "+num(r.out.length)+" bytes verified. "+(r.mask?"Keep the support mask with your export.":"This card has no mask."))
+ }catch(e){if(run===t)show("result",e.message,true)}
+ finally{if(run===t)$("check").disabled=false}
+};
+$("save").onclick=()=>{if(answer)download("ordered.npy",npy(answer.out,answer.shape))};
+$("saveValid").onclick=()=>{if(answer?.mask)download("valid.npy",npy(answer.mask,answer.shape.slice(1)))};
+$("trusted").onchange=()=>show("made","");
+$("make").onclick=async()=>{
+ const file=$("trusted").files[0];$("make").disabled=true;
+ try{
+  const {data,shape}=await openStack(file);
+  const c=await record(data,shape);if(file!==$("trusted").files[0])return;
+  saveCard("order.json",c);show("made","Card prepared for "+shape[0]+" unique planes. Store it separately.")
+ }catch(e){show("made",e.message,true)}finally{$("make").disabled=false}
+};
+select("C")
+</script></body></html>

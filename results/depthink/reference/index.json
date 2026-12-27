@@ -1,0 +1,241 @@
+{
+  "credit": "Vesuvius Challenge and contributors, CC BY-NC 4.0. Cropped CT and signed geometry prepared with OpenAI Codex. See DATA.md.",
+  "depth_um": [
+    -88.6,
+    -79.74,
+    -70.88,
+    -62.019999999999996,
+    -53.16,
+    -44.3,
+    -35.44,
+    -26.58,
+    -17.72,
+    -8.86,
+    0.0,
+    8.86,
+    17.72,
+    26.58,
+    35.44,
+    44.3,
+    53.16,
+    62.019999999999996,
+    70.88,
+    79.74,
+    88.6
+  ],
+  "examples": {
+    "A": {
+      "arrays": {
+        "ct": "3c1a21a45421020c83e017baf2e4b5ee4322eaa9cc3546d7d74b258fd044ac16",
+        "ct_valid": "7a9d58d23af754f6af98d132242b4cd9dca1604c57d76e1ecb0820687f8387da",
+        "normals": "b724b42a441c6716aafd8c6769e548ba57c5e8b2693893541c0d86e7ba49c11b",
+        "origin_zyx": "9a6ac9cc5680fbe4fcc1c8e77c52e1413972e08d0252e40a96ee4a22a9043e6c",
+        "xyz": "1553e86c6e3998d2fba87d6758cbff67e76d9c63b1a54cc17a96c3c48da0e5c0"
+      },
+      "ct_shape_zyx": [
+        125,
+        77,
+        127
+      ],
+      "decoded_chunks_zyx": {
+        "48,26,24": "d3d47788d0b96aacb2c01591861137e7f24df0099356195d112ae74498e28d4f",
+        "48,26,25": "2cb8cef09de6a2d38af997d08d73ca3c82e2e5dc66bc4659cadb2ca47d319398",
+        "48,26,26": "f26d4b7385bbb068d0c4e707d94b4f865cada4426976fc1a35a41d83fffaa8d3",
+        "48,27,25": "055704ad43994e0670893e6dcaed1ea6186aae8d40b86253856105dfbeda05c5",
+        "48,27,26": "d0b7f3ff46ed09f1947f0bbb8f7c116d2d1f77042f2dce72a941f056e8902923",
+        "49,26,24": "1f44b90a0d9a4f7e3c294f386c433ceabe7555303123e565b92cdcaf99819cda",
+        "49,26,25": "6b357019c133fac458668e8a5f1bdd6f0a0c6714c2c3716dbfaf9e32ca4060bb",
+        "49,26,26": "86d33b23cf972ad8b2be57b374e7ef635a295e7a3fd2c98b84ee7443aa9a2e97",
+        "49,27,24": "f50a20053b1cf5fb697e8169bd6b3d1d638d1406b0d094d895d910a677848283",
+        "49,27,25": "2911962fd410289d5760313de53845fb820766e06a4005b0e4362da696a06e0e",
+        "49,27,26": "38c72c3a43bea21d63b4189eeae2bc9d77e5cec890cc65c39134fa6788347558",
+        "50,26,24": "5280e5d7cc0b71089caf1587f4aa80fe05c6447f85dd4d55c398bc6d99909eff",
+        "50,26,25": "68b5307cb13d32f009e54c12ba997623d0cb1ab92daecb95a9485c98dfa922b4",
+        "50,27,24": "f13298eab8b2e93a2d22712a672178b5c44612bc3e38502151b91da51013a47e",
+        "50,27,25": "0f72cd35283982f037f9f8a473945aaad7856140e390d554d20f1d60cecdb792",
+        "50,27,26": "07644a4e5100183f59068506fb83174e427868cc204f32d8592b5ec97dc31fdc"
+      },
+      "file": "A.npz",
+      "layers_sha256": "da7415dbda5237e13e80283d1f446fec01976eae62f62af01c814e58135971f3",
+      "origin_rc": [
+        2176,
+        1280
+      ],
+      "origin_zyx": [
+        3110,
+        1684,
+        1561
+      ],
+      "published_example_sha256": "ecfc48d3e8d5e051979cd418417868f0a3e082295b553a53bf2bbec6ff7c63c2",
+      "sha256": "c2e6a900e1ca501dae81987aeb6fa3dce663c8fb863b5e616b1c31be8599f3a2",
+      "stored_voxels": 321550,
+      "supported_samples": 344064,
+      "valid_rays": 16384,
+      "valid_sha256": "111ce3c2a38d83a2e4706bde4abddd509d7f8248116c6832b06745bdc349e09f"
+    },
+    "B": {
+      "arrays": {
+        "ct": "e7e48452fb6e6de54190451e01eb3b459b0ca4083a7684b9776945ee6436901d",
+        "ct_valid": "fbb53589e3ae6a87429d276ed253c699dbd298ce97066923671af36daa7b8e3e",
+        "normals": "898a9b3300a80c331131c7361018b26c220f98ef3f8b0e3d701ec36032af7984",
+        "origin_zyx": "d85130be0a6050316e402614b245c86ade4b45c781eb47df08a3273e16b85d98",
+        "xyz": "98e99c2b7d8f164767758d6182713fecdd740ea8f55b54cd295170d51f83b061"
+      },
+      "ct_shape_zyx": [
+        129,
+        51,
+        130
+      ],
+      "decoded_chunks_zyx": {
+        "62,30,38": "55971f148aa718e163c8b20a9a8794b4b3736948f8e46c2398814eac453a2f4d",
+        "62,30,39": "f3a5f43fcc2fe2f32786935e5cfc9e413a5030e2c98f054305dee4a41855c4bd",
+        "62,30,40": "8eb8e60cb82db2a3eb81fded6d72326c05d6c8e2799afe81eb2cf943b8736d95",
+        "62,31,38": "96eccaa502fe5be68e8def89c0cef1c2d3e67c197f41f1fa7c69cf83680cc50b",
+        "62,31,39": "79559cd6c72656a739c413a548c8ea00d9dcb73dfa982d3c2b4c25a814df6828",
+        "62,31,40": "444f882fac3a2a75cd912f983dfa767fbbd446c6cfba38450ec3c78558d5c664",
+        "63,30,38": "0f9bf458375754e718f6c7e13b080e4b120ca3b09a456640ac190f46fbe0ef82",
+        "63,30,39": "2132f28b07f7d94112f7a249f276935c8fbe962704d2e6ad02d47c7dd40889aa",
+        "63,30,40": "efe5e0bf49d7e2efb607da3d2dc1565c09ad5cf6efd43bc648cc9533387edff7",
+        "63,31,38": "0a0163dad05b3a673897aa781f011dead89083a7f2dd7051e4e8c446f18a725f",
+        "63,31,39": "0a3009680d8e056ce0388a62b43a1c3b904b636af9d781c47332eadff2e32d29",
+        "63,31,40": "143beace7560991b15cedd51a78948f93175f32a4214c46b8eec92736b13cba4",
+        "64,30,38": "c88bfdcd05efe2992410edd39d8d4ad6abd7d805b432574817654fbb1b095376",
+        "64,30,39": "7ebcdd210d5e0da23c48b53aa32f514d661293de3139c7d12459c3faffa69ba0",
+        "64,30,40": "ab8e2825bcee5cf2d1371a1e58031a500cc8804c243297cd018fa85ed8b5db6f",
+        "64,31,38": "f090fff06c03bc0725101d9539872f40ca9dda7eeac243d92e35296e7be4ec62",
+        "64,31,39": "aeabcc4e40ac3bb4bf4a1b3ec6a8bff35b28c891e97f28f02b6a598392606e4e",
+        "64,31,40": "8b4192f1a8a5c1a9a2be91984fe50e6c1183b0026716ba786c8c04a1a7fe9489"
+      },
+      "file": "B.npz",
+      "layers_sha256": "ded8cb40c8b001923d85312e6b40d22b3eee0d0a6c242cae33926f4a47502af8",
+      "origin_rc": [
+        3072,
+        2304
+      ],
+      "origin_zyx": [
+        3986,
+        1956,
+        2469
+      ],
+      "published_example_sha256": "1468af7ca4eb1cd53eff8fea4043fcf24c787b68775fac39f0a284d2aef42e0f",
+      "sha256": "f2b73b387f6c59cdbd497a6d85f44dc6e9f43f6bf2a1cbd6d05ec2e69afe7725",
+      "stored_voxels": 319428,
+      "supported_samples": 344064,
+      "valid_rays": 16384,
+      "valid_sha256": "111ce3c2a38d83a2e4706bde4abddd509d7f8248116c6832b06745bdc349e09f"
+    },
+    "C": {
+      "arrays": {
+        "ct": "53c96274bcacf8a2a6c1acdce297f2c48a455e63464286ee271eb35ee9a64408",
+        "ct_valid": "a461d2ffdd994b6a630c1bf49f5f6dfd13c432efdcb0c94c5d1f9a2542dd8c5a",
+        "normals": "137b9c9b42e60efb1d6e556bfb5ab79203ad52294605cf0a8b50d400c53442dd",
+        "origin_zyx": "2782c0bf7979ae8e25c3d0ec3769891d09b71333d993dc30393b66f2048ba5d8",
+        "xyz": "df201dac80ff984e66bd77b857ed85638dece46e19044c2ed173230f7b2d0d96"
+      },
+      "ct_shape_zyx": [
+        125,
+        65,
+        131
+      ],
+      "decoded_chunks_zyx": {
+        "80,28,20": "8fdae16d5968aa77b96ac15fe95db4a5d2858c8f6006597362d6e5861b94cc05",
+        "80,28,21": "8cbba99f6caa225300cc83361619e57ee935d0dfe4298cfd354f2b57601de9da",
+        "80,29,19": "dc94306032afd9ffc0b5c7f1e86bf57391b385f6b44503841cccb7bc54818f34",
+        "80,29,20": "6da771819674fd05389e133298e35dd06fc6576870b97d2475dd357abd077467",
+        "80,29,21": "1188e0f6d7de261bc998b15584925f06ec3aba5196b785eb85d46cc17f241390",
+        "81,28,19": "020ca89e1514861188de07f1e28e6863f06b86b8e778c56c39e0399669986bc6",
+        "81,28,20": "37cdf94a615e2df24baf647d1d65a2ee047cc0b458a9767003e30ab1c06890b1",
+        "81,28,21": "bf5ed441bceaf17a10e9043a2f70c66a0599c928dd6fdb8e3b5e1847c90a0926",
+        "81,29,19": "6241510a13473915ac471a7beaad7f090db45d5f979e54b2121c055d781f9a65",
+        "81,29,20": "fe9f3473fcf2adfa7e7342963beb2b14e48c37af2cc944aa7ecc5ced343ac201",
+        "81,29,21": "7dce8a0b34a1205cbdcefdf86371d584a8587755db9058e1835fd4dd53f988ea",
+        "82,28,19": "77fc784731226fd787f87e95a8a763e41de9aeeb094445f8ca6784abc8d78595",
+        "82,28,20": "01f5383b9c88f19724ea1a102b3e994be324a759eb46fda69170311b10ff1bd7",
+        "82,28,21": "05a49527c36fa231abada361ed77f8371ba5ca93e7d2582af542a352d12ea10c",
+        "82,29,19": "60bee29bc184173f8404d901ea5c8b5b162165c26970203ee9fba83988e87731"
+      },
+      "file": "C.npz",
+      "layers_sha256": "a8840dfb6d79c926a9824348141b55e3623a66879e95739d3d579e7dd59bc65a",
+      "origin_rc": [
+        4352,
+        1024
+      ],
+      "origin_zyx": [
+        5145,
+        1820,
+        1222
+      ],
+      "published_example_sha256": "544fc6556c9c561aada68d0552f563919ba1bb30477634fe13037e0a3b12859e",
+      "sha256": "b6e9bad735ec04671f732dcbc60430302cbc8a3656273373c5f5bcdb0bc87151",
+      "stored_voxels": 324524,
+      "supported_samples": 344064,
+      "valid_rays": 16384,
+      "valid_sha256": "111ce3c2a38d83a2e4706bde4abddd509d7f8248116c6832b06745bdc349e09f"
+    },
+    "D": {
+      "arrays": {
+        "ct": "cb584c4b714fdf9b4bddf19fd307e8224eb68076e6b48fa4ee4909c1ca863fab",
+        "ct_valid": "2f796de983ee1543b0eb5672656149804e4f80705b3dfb1faa1fa8f2f1bccafd",
+        "normals": "bbff359a65ba90bf08b058377af9aaadd36dafcbaca26f692a24d457d0a2787a",
+        "origin_zyx": "6e5f7c3c77bc8b5046fd4772c56ec9c73edaa32d3ec9b0edb3e91efcc411ca04",
+        "xyz": "b7235f3d16eba7a92cf03c8d7feee6e455a18a4d344fb7e10dd91570900155e6"
+      },
+      "ct_shape_zyx": [
+        118,
+        96,
+        136
+      ],
+      "decoded_chunks_zyx": {
+        "85,26,7": "6f242d0f979f03dbebb9f4df8f2f34dc8cdf6e0653d7e306dffff8a551e8c313",
+        "85,26,8": "68ac0fddf8180f182dd0be7d9d8054aac13b801b94f7330008610704ac594689",
+        "85,26,9": "9759c95ddd0afb284f11c9ce754293a32781d155a7cd5c00be49c74db9ea37a1",
+        "85,27,8": "ede28c35909ec271e18a1ced7f157912e9f18354048d0750e20c69ec74795c6b",
+        "85,27,9": "11176633af071451a1b79f2a4d8c50d540e6f6a39a6288516ac04a19a9b8f30b",
+        "86,25,7": "01b6cee935b7a7702db11c18f69081e17f68e740a6db0e93aa0f3824ff230b64",
+        "86,25,8": "1a05e772ddaea48f514c417cb4e1d11b3d809dde09299c01dcd753a638f04115",
+        "86,25,9": "63b93162d0eb53a1fb4aeea4c3eae13bffeadadcb0e60044b36cfc74b9451ca4",
+        "86,26,7": "5b46cba7cde5c22fef682d47d1f2c2c60ae6b203341c16c97eb2b8199d9ea6c5",
+        "86,26,8": "4f85ad52b66da9b58f8148d65b2253f6ab9b03b64eaf96ea90e87f88b45ab615",
+        "86,26,9": "d547572c980df76fb5143c1057f2ccd1b2b186a463a757391a67ce9b184dc856",
+        "86,27,9": "1d1510b451b96f74b63a8d2efdef19c62d58434194779ac3dee8e6c4a6eabcb2",
+        "87,25,7": "2aa5dc12619f82d1ed116237a6c6205b19163be0a9b1ef08b68fd3d3bca6c46f",
+        "87,25,8": "3b363c4d4ae86c52eb74899447eb74a86716faf71e7766da491e98b6538ebf02",
+        "87,25,9": "bd2152d230e325249a6221102457b59b25523500c74813eba929cdde0712ba9f",
+        "87,26,7": "27c501f4b4e1ed34a5f9f46a0d2a9c4003ff5c645d72f20930ab90bce5bbfa2c",
+        "87,26,8": "2d14ca0c71a091b3092124921a9a719c0dee08169aa6bd79b3ec5c6a47ec54e2",
+        "87,26,9": "1846d29d2569a8d4be9c7a76a6134097d17bc442305e972cd88a32c38a07f7ed"
+      },
+      "file": "D.npz",
+      "layers_sha256": "826e3eb3a90987d2e8235faa30b9ca5f456c5acc74765d3315cd6f0e16544f33",
+      "origin_rc": [
+        4736,
+        256
+      ],
+      "origin_zyx": [
+        5477,
+        1647,
+        488
+      ],
+      "published_example_sha256": "4c09eb3e0e8cc7f5baaaaad5c970aa035b962afee7f4b6103bf726908ce7a197",
+      "sha256": "4ea84a884343582bd68caa771e137fe458eed8f17b41f0a99f32728da5072067",
+      "stored_voxels": 327219,
+      "supported_samples": 342762,
+      "valid_rays": 16322,
+      "valid_sha256": "952b64397c7cf83bce2397ba18c7c70253a5985464f174d873cc201643a773fc"
+    }
+  },
+  "geometry": "Evaluate controls at (origin_rc + pixel_rc + 0.5) / 5. Cross row and column tangents with the original halo and normalize in XYZ. Retain the original P2 geometry mask.",
+  "grid_xyz_sha256": "71d97e17e3e8cdf352d21dfc9af3a875b1b4a7ad29e7b0ec6a3607dc32206369",
+  "hashes": "SHA-256 of the NPZ file and the raw C-order little-endian arrays. The latter can also be compared across ZIP compression versions.",
+  "header_sha256": "250a364cf2595d9aa79b0f0d21b5646cbfda0b010a336eaf847aa704a51c8925",
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "plan_sha256": "3bb703c8092bf17fd6d3c17ac8810f06fd41338428c742237665b6543bd83133",
+  "sample": "PHerc0500P2",
+  "sampling": "Plane k at (k - 10) * 8.86 micrometers. Trilinear interpolation in native 9.362 micrometer voxels, float32 to nearest uint8 with ties to even.",
+  "segment": "20250825181859--1",
+  "source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0500P2/volumes/20250820143440-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/",
+  "study_sha256": "81d5eb67c260e72cd4d507fff24f15a56b932c1dd74d8dd9e08eac2eb5bd8824",
+  "support": "ct_valid marks exactly the required interpolation taps. Entries outside it are placeholders. Use only these 21 depths and their permutations. The archived 2D valid mask identifies supported rays.",
+  "volume": "20250820143440",
+  "voxel_um": 9.362
+}

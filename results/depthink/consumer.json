@@ -1,0 +1,178 @@
+{
+  "checkpoint_sha256": "e635558ae6a1a807a7e5ec1e83adfd45bc3c0ac53883ea43f1d4e085d62a9cab",
+  "credit": "Vesuvius Challenge and contributors, CC BY-NC 4.0. CT, marks and scores prepared with OpenAI Codex. See DATA.md.",
+  "fields": {
+    "A": {
+      "arrays": {
+        "ct": "da7415dbda5237e13e80283d1f446fec01976eae62f62af01c814e58135971f3",
+        "forward": "4c787240ab3f5a673979aebf7e747ef306b8e3a6077d247b58b7aa67f5058a29",
+        "known": "111ce3c2a38d83a2e4706bde4abddd509d7f8248116c6832b06745bdc349e09f",
+        "labels": "aab58a518e1ef7a65ba35650c9a383df89124fb1c26ba00b53e6084a52dda4b9",
+        "origin": "03684cf82360af1a71a1e838ca3111c9d2ec0cbd46d3852ba0bd8bda8f573e87",
+        "reverse": "527ecadcd970462bf3bf09b9c401a8994e3cee87dd0fe600867d1df5fe94f6d4",
+        "valid": "111ce3c2a38d83a2e4706bde4abddd509d7f8248116c6832b06745bdc349e09f"
+      },
+      "field_index": 7,
+      "forward": {
+        "ap": 0.924386984848,
+        "auroc": 0.534142725198
+      },
+      "known": 16384,
+      "origin_rc": [
+        2176,
+        1280
+      ],
+      "positives": 14561,
+      "region": 1,
+      "reverse": {
+        "ap": 0.839946775908,
+        "auroc": 0.428806907352
+      },
+      "sha256": "9c0992b7d0b4a21ca5ee87e98dad801a1ea68362de487d98eb430402c5ee7d1a",
+      "source_sha256": "ecfc48d3e8d5e051979cd418417868f0a3e082295b553a53bf2bbec6ff7c63c2",
+      "supervised": 16384,
+      "valid": 16384
+    },
+    "B": {
+      "arrays": {
+        "ct": "ded8cb40c8b001923d85312e6b40d22b3eee0d0a6c242cae33926f4a47502af8",
+        "forward": "3e071ba8816e6334f56ec192b2e496ebbdb68ef56e9aa9edfa334f9be2184546",
+        "known": "111ce3c2a38d83a2e4706bde4abddd509d7f8248116c6832b06745bdc349e09f",
+        "labels": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "origin": "0d252810be36454a49020ebad72bfb5f48ad81f7b331a49b2732b9264e5da71b",
+        "reverse": "b3659b018b16a9616b2fa1e4a6693438892b4c341285d818b6779e762ae89f63",
+        "valid": "111ce3c2a38d83a2e4706bde4abddd509d7f8248116c6832b06745bdc349e09f"
+      },
+      "field_index": 66,
+      "forward": {
+        "ap": null,
+        "auroc": null
+      },
+      "known": 16384,
+      "origin_rc": [
+        3072,
+        2304
+      ],
+      "positives": 0,
+      "region": 2,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "sha256": "ea9118b455a21d8aaef1d756f9de824d2da89e54c6fbd412b40cb85a45b01e9b",
+      "source_sha256": "1468af7ca4eb1cd53eff8fea4043fcf24c787b68775fac39f0a284d2aef42e0f",
+      "supervised": 16384,
+      "valid": 16384
+    },
+    "C": {
+      "arrays": {
+        "ct": "a8840dfb6d79c926a9824348141b55e3623a66879e95739d3d579e7dd59bc65a",
+        "forward": "234a788eb9a47dec9e0621a7f838b118aecb3d5ee0727b8ec29d3a9189803fa5",
+        "known": "111ce3c2a38d83a2e4706bde4abddd509d7f8248116c6832b06745bdc349e09f",
+        "labels": "27e3b7d7f2c4c9707aa47fca10828b5a22946e3180ad65c5dffe6cc51bb78d57",
+        "origin": "7dfc2c4c0db7814e386512086e36b2af009328fd4cb0dc3a25d9e9e9edf8b28d",
+        "reverse": "c4e4b42f9b91aea81e3507ac81750829bf8d47e4a8218e1bd1253bda98072e8d",
+        "valid": "111ce3c2a38d83a2e4706bde4abddd509d7f8248116c6832b06745bdc349e09f"
+      },
+      "field_index": 160,
+      "forward": {
+        "ap": 0.875423223427,
+        "auroc": 0.850845679007
+      },
+      "known": 16384,
+      "origin_rc": [
+        4352,
+        1024
+      ],
+      "positives": 9921,
+      "region": 3,
+      "reverse": {
+        "ap": 0.488376873437,
+        "auroc": 0.357993427358
+      },
+      "sha256": "ce7c726b1a919cd88c2d63b48984e0a26b48aa65d3a4ccb360b709c14e7e1916",
+      "source_sha256": "544fc6556c9c561aada68d0552f563919ba1bb30477634fe13037e0a3b12859e",
+      "supervised": 16384,
+      "valid": 16384
+    },
+    "D": {
+      "arrays": {
+        "ct": "826e3eb3a90987d2e8235faa30b9ca5f456c5acc74765d3315cd6f0e16544f33",
+        "forward": "b557b36bd40f01dfefa8e326e519f368967a9c600c6e05865a09ca672c07716d",
+        "known": "111ce3c2a38d83a2e4706bde4abddd509d7f8248116c6832b06745bdc349e09f",
+        "labels": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "origin": "7ee8e6bf643443f86fbb478f90db0253fc79e27f9c29e16e71941600ff1825c6",
+        "reverse": "07d82a5eb0135c2e91c50651e973f54ad9bdb8d7aaa68c63638ecf0f4ba040e4",
+        "valid": "952b64397c7cf83bce2397ba18c7c70253a5985464f174d873cc201643a773fc"
+      },
+      "field_index": 186,
+      "forward": {
+        "ap": null,
+        "auroc": null
+      },
+      "known": 16384,
+      "origin_rc": [
+        4736,
+        256
+      ],
+      "positives": 0,
+      "region": 4,
+      "reverse": {
+        "ap": null,
+        "auroc": null
+      },
+      "sha256": "e41ac43c12a996f0827b0ef1071e9d092699373222dbb031a7be3e694063cb85",
+      "source_sha256": "4c09eb3e0e8cc7f5baaaaad5c970aa035b962afee7f4b6103bf726908ce7a197",
+      "supervised": 16322,
+      "valid": 16322
+    }
+  },
+  "model": "ScrollPrize ink_9um hybrid, seed 42, step 75000. See CROSS_MODEL.md.",
+  "nominal_depth_um": [
+    -88.6,
+    -79.74,
+    -70.88,
+    -62.02,
+    -53.16,
+    -44.3,
+    -35.44,
+    -26.58,
+    -17.72,
+    -8.86,
+    0.0,
+    8.86,
+    17.72,
+    26.58,
+    35.44,
+    44.3,
+    53.16,
+    62.02,
+    70.88,
+    79.74,
+    88.6
+  ],
+  "p2_json_sha256": {
+    "metrics": "b01e4ab79640eb41af7b5b0e4df32ea1a2de83539fc32f8fa1813bacc0372aa5",
+    "plan": "3bb703c8092bf17fd6d3c17ac8810f06fd41338428c742237665b6543bd83133",
+    "view": "25be4922a68e621bfb1bed77b731851771c40f61f0ce1a2d14df4805cf31cabc"
+  },
+  "pooled": {
+    "forward": {
+      "ap": 0.532544979121,
+      "auroc": 0.662339657903
+    },
+    "positives": 24482,
+    "reverse": {
+      "ap": 0.287916856029,
+      "auroc": 0.368991235121
+    },
+    "supervised": 65474
+  },
+  "sample": "PHerc0500P2",
+  "scope": "Repeated measurements on one fragment. Score differences cannot establish the correct anatomical direction or the presence of ink. AP and AUROC are undefined on single-class fields.",
+  "scores": "Isolated 128-square windows. Unrotated sigmoid response on planes 2 through 18 inclusive after preserving or reversing all 21 pages. No spatial averaging.",
+  "segment": "20250825181859--1",
+  "source": "Coarse CT in results/p2/examples/A through D, chosen by geometry before scoring.",
+  "support": "Use known AND valid. Known marks come from the supervised validation mask. Valid means at least one nonzero ray value on planes 2 through 18. Ignore all scores outside support.",
+  "voxel_um": 9.362
+}

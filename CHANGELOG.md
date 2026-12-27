@@ -1,5 +1,11 @@
 # Release history
 
+## [2.41.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.41.0) · 26 December 2026
+
+- [Restore shuffled layers](DEPTHINK.md) by matching complete pages to an original or a registered CT reconstruction. The viewer works offline, and the Python kit exports TIFFs for the existing detector.
+- [Measure the effect of reversing depth](DEPTHINK_METHODS.md) with identical windows and masks. Keep the region where average precision increased. Verify four CT reconstructions and replay both orders through the TIFF workflow.
+- Test four additional 118-page surface tiles on PHerc0343P. All 20 ordering checks matched and all 20 invalid cases were refused.
+
 ## [2.40.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.40.0) · 26 December 2026
 
 - [Check depth order](PHYSICAL.md) with a standalone CT viewer and a portable Python kit. Reproduce 21 PHerc0814 patches, compare a local TIFF or matched export and resample other surfaces at signed physical depths.

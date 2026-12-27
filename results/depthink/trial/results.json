@@ -1,0 +1,362 @@
+{
+  "credits": "Vesuvius Challenge and contributors, CC BY-NC 4.0. Prepared with OpenAI Codex.",
+  "plan_sha256": "d97ab0d2bddb42381179173ffd381e28f68f568f9162933372314408cae212ec",
+  "primary": {
+    "controls_refused": 20,
+    "exact_orders": 20,
+    "planned_per_type": 20,
+    "sites": [
+      {
+        "distinct_pages": 118,
+        "orders": {
+          "as_saved": {
+            "exact": true,
+            "input_sha256": "6adbc2dba1699e01d46a861df12e52b560adec92945ece662b7d75b64de1b869",
+            "positions": true
+          },
+          "decimal_names": {
+            "exact": true,
+            "input_sha256": "3c8db53130d12f68d74acaf52441b454a65eee4509be4473ef0a9ed492c1afee",
+            "positions": true
+          },
+          "even_odd": {
+            "exact": true,
+            "input_sha256": "e807695747f3d357c14654c67bd43382b3dcc01c2da5241b5f3f70277831f4a8",
+            "positions": true
+          },
+          "pcg64": {
+            "exact": true,
+            "input_sha256": "753b44f28fd5abf84024b15468d93cbecb0a1beef81ac123e4082e0c91c20d06",
+            "positions": true
+          },
+          "reverse": {
+            "exact": true,
+            "input_sha256": "de49121b3b9b4702db19397daae3992eb3342f229c304bb154ba8d66af262f02",
+            "positions": true
+          }
+        },
+        "refusals": {
+          "duplicate": "Duplicate input page at index 1.",
+          "missing": "Stack shape differs from the card.",
+          "one_bit": "Reference page 0 is missing or has changed pixels.",
+          "width": "Stack shape differs from the card.",
+          "wrong_card_digest": "Reassembled stack digest mismatch."
+        },
+        "sha256": "6adbc2dba1699e01d46a861df12e52b560adec92945ece662b7d75b64de1b869",
+        "shape": [
+          118,
+          128,
+          128
+        ]
+      },
+      {
+        "distinct_pages": 118,
+        "orders": {
+          "as_saved": {
+            "exact": true,
+            "input_sha256": "5f2ce60d48547e92a7d3235a91d887ac3730104becbc89ace547c159cd5a5d69",
+            "positions": true
+          },
+          "decimal_names": {
+            "exact": true,
+            "input_sha256": "d2d98cabf20f3efb4d503cdb8c3b4234fe23ec7220d6f102c3b60e84529daa27",
+            "positions": true
+          },
+          "even_odd": {
+            "exact": true,
+            "input_sha256": "e2bc3dfea06843a7be3a3165ad06992eaf1133526d7e2504948faa8eb47750a9",
+            "positions": true
+          },
+          "pcg64": {
+            "exact": true,
+            "input_sha256": "1bf2c26fae6ca4990ec8115c36a345835ded3f4540155b4bce93b1eedc6c5fd5",
+            "positions": true
+          },
+          "reverse": {
+            "exact": true,
+            "input_sha256": "efe69578c49daf0b7941efde27c34dcc6c467df4a41fa80d04db93b5b7f5e92d",
+            "positions": true
+          }
+        },
+        "refusals": {
+          "duplicate": "Duplicate input page at index 1.",
+          "missing": "Stack shape differs from the card.",
+          "one_bit": "Reference page 0 is missing or has changed pixels.",
+          "width": "Stack shape differs from the card.",
+          "wrong_card_digest": "Reassembled stack digest mismatch."
+        },
+        "sha256": "5f2ce60d48547e92a7d3235a91d887ac3730104becbc89ace547c159cd5a5d69",
+        "shape": [
+          118,
+          128,
+          128
+        ]
+      },
+      {
+        "distinct_pages": 118,
+        "orders": {
+          "as_saved": {
+            "exact": true,
+            "input_sha256": "7615dbc4979fce70cb7601b0a817773b714c7c4d12611f97b389078eca642755",
+            "positions": true
+          },
+          "decimal_names": {
+            "exact": true,
+            "input_sha256": "08da5e580056d54efd6611abd0dbf3e53de6f447e5d3a29681b896498c3a60c8",
+            "positions": true
+          },
+          "even_odd": {
+            "exact": true,
+            "input_sha256": "83f90f483253921644abcd2c6e22185bc88afd84e8b4d62679483515203b0ef0",
+            "positions": true
+          },
+          "pcg64": {
+            "exact": true,
+            "input_sha256": "97a9ee13452497f09a6f1976697ca62f876c9ef6c4756f42ab5c622db59563fb",
+            "positions": true
+          },
+          "reverse": {
+            "exact": true,
+            "input_sha256": "7ed99ff5116735edf70266df5473c587038a30488bc260b1a1b7865a46c0a443",
+            "positions": true
+          }
+        },
+        "refusals": {
+          "duplicate": "Duplicate input page at index 1.",
+          "missing": "Stack shape differs from the card.",
+          "one_bit": "Reference page 0 is missing or has changed pixels.",
+          "width": "Stack shape differs from the card.",
+          "wrong_card_digest": "Reassembled stack digest mismatch."
+        },
+        "sha256": "7615dbc4979fce70cb7601b0a817773b714c7c4d12611f97b389078eca642755",
+        "shape": [
+          118,
+          128,
+          128
+        ]
+      },
+      {
+        "distinct_pages": 118,
+        "orders": {
+          "as_saved": {
+            "exact": true,
+            "input_sha256": "a918a1aa4dfaa8b75072b189d11f43310e0a2f121cfe739775653533d332ec17",
+            "positions": true
+          },
+          "decimal_names": {
+            "exact": true,
+            "input_sha256": "6e7070e994738bb954b9da5d859e556fb3385575063721ef5216bb2e45ef106e",
+            "positions": true
+          },
+          "even_odd": {
+            "exact": true,
+            "input_sha256": "29fb37c70ed6aa299e06bfd64e0046e079b942f99801b62a79062902a636aef3",
+            "positions": true
+          },
+          "pcg64": {
+            "exact": true,
+            "input_sha256": "10987d265f21fb0e1a114a6e1b46a75fa776744b4c6cc9675f9f6f9d259e7c80",
+            "positions": true
+          },
+          "reverse": {
+            "exact": true,
+            "input_sha256": "fd4b3bff186530b390218470a5a10848a86b7ffda696c7d54ad9029d2b9388fc",
+            "positions": true
+          }
+        },
+        "refusals": {
+          "duplicate": "Duplicate input page at index 1.",
+          "missing": "Stack shape differs from the card.",
+          "one_bit": "Reference page 0 is missing or has changed pixels.",
+          "width": "Stack shape differs from the card.",
+          "wrong_card_digest": "Reassembled stack digest mismatch."
+        },
+        "sha256": "a918a1aa4dfaa8b75072b189d11f43310e0a2f121cfe739775653533d332ec17",
+        "shape": [
+          118,
+          128,
+          128
+        ]
+      }
+    ]
+  },
+  "subset": {
+    "controls_refused": 20,
+    "exact_orders": 20,
+    "planned_per_type": 20,
+    "sites": [
+      {
+        "distinct_pages": 62,
+        "orders": {
+          "as_saved": {
+            "exact": true,
+            "input_sha256": "1c8e301e1f9ead393d2fe5fbe49adc6649fc21c19b7ab2cc167f683d7f65aa58",
+            "positions": true
+          },
+          "decimal_names": {
+            "exact": true,
+            "input_sha256": "eb7a619f1fab13e1c4683038af61f8c3954393b13fbc6b6a056592cb545edd9e",
+            "positions": true
+          },
+          "even_odd": {
+            "exact": true,
+            "input_sha256": "f016e21ea177549531581d333543db59e212862688abd29d2921afc0afd947d3",
+            "positions": true
+          },
+          "pcg64": {
+            "exact": true,
+            "input_sha256": "dfb924d1fd0cf02ddfbe27160151dd1f8e3a39ead26ffe76bc4ac7c55660a18e",
+            "positions": true
+          },
+          "reverse": {
+            "exact": true,
+            "input_sha256": "f2f4f14a17d3747e48872926e349b311fa85f4845b927a1021305aa6c717cee5",
+            "positions": true
+          }
+        },
+        "refusals": {
+          "duplicate": "Duplicate input page at index 1.",
+          "missing": "Stack shape differs from the card.",
+          "one_bit": "Reference page 0 is missing or has changed pixels.",
+          "width": "Stack shape differs from the card.",
+          "wrong_card_digest": "Reassembled stack digest mismatch."
+        },
+        "sha256": "1c8e301e1f9ead393d2fe5fbe49adc6649fc21c19b7ab2cc167f683d7f65aa58",
+        "shape": [
+          62,
+          128,
+          128
+        ]
+      },
+      {
+        "distinct_pages": 62,
+        "orders": {
+          "as_saved": {
+            "exact": true,
+            "input_sha256": "e712ede60e995c3fc58686d9a54226bd7876a189b44194cd03b637c477a9646a",
+            "positions": true
+          },
+          "decimal_names": {
+            "exact": true,
+            "input_sha256": "60b539d4aed03e82992a154b4ca5aa8db40159d62bb87536d6831860ed0449af",
+            "positions": true
+          },
+          "even_odd": {
+            "exact": true,
+            "input_sha256": "f84667acfbdf4c3ddda96cec8635523d5ccded71be6c161c020b448f32a1fd1a",
+            "positions": true
+          },
+          "pcg64": {
+            "exact": true,
+            "input_sha256": "971b84bf5eacdd1b71ff3bc1408c003514f2ca77b853cfb8a519f510b2ce5e55",
+            "positions": true
+          },
+          "reverse": {
+            "exact": true,
+            "input_sha256": "56938eacd643605efd2fac2be518d99a2eb039e0fc2910fa5c112dcf2b5c9ad4",
+            "positions": true
+          }
+        },
+        "refusals": {
+          "duplicate": "Duplicate input page at index 1.",
+          "missing": "Stack shape differs from the card.",
+          "one_bit": "Reference page 0 is missing or has changed pixels.",
+          "width": "Stack shape differs from the card.",
+          "wrong_card_digest": "Reassembled stack digest mismatch."
+        },
+        "sha256": "e712ede60e995c3fc58686d9a54226bd7876a189b44194cd03b637c477a9646a",
+        "shape": [
+          62,
+          128,
+          128
+        ]
+      },
+      {
+        "distinct_pages": 62,
+        "orders": {
+          "as_saved": {
+            "exact": true,
+            "input_sha256": "f61adcc4e745e5d54309640d015b24bb7eaabe060f9d1a5a355df566f9fc4551",
+            "positions": true
+          },
+          "decimal_names": {
+            "exact": true,
+            "input_sha256": "b04a738d6fec7ab060a3113461148d7e2530cfc52bb6038f32231b2c9242c1a8",
+            "positions": true
+          },
+          "even_odd": {
+            "exact": true,
+            "input_sha256": "3089596bb5aac265a36bdc1512cbf0bf6556fa7537dd5daba413cd963a9ea392",
+            "positions": true
+          },
+          "pcg64": {
+            "exact": true,
+            "input_sha256": "68a600eb4c6ef7a0eaa5964dc91a81c78bf5c3ddb57ae9af892ab6a105561e50",
+            "positions": true
+          },
+          "reverse": {
+            "exact": true,
+            "input_sha256": "eead7e419342201df72dd357e5857a8f9d0bc69664450c872d07af985663148e",
+            "positions": true
+          }
+        },
+        "refusals": {
+          "duplicate": "Duplicate input page at index 1.",
+          "missing": "Stack shape differs from the card.",
+          "one_bit": "Reference page 0 is missing or has changed pixels.",
+          "width": "Stack shape differs from the card.",
+          "wrong_card_digest": "Reassembled stack digest mismatch."
+        },
+        "sha256": "f61adcc4e745e5d54309640d015b24bb7eaabe060f9d1a5a355df566f9fc4551",
+        "shape": [
+          62,
+          128,
+          128
+        ]
+      },
+      {
+        "distinct_pages": 62,
+        "orders": {
+          "as_saved": {
+            "exact": true,
+            "input_sha256": "4e716d465ec92ce31d7e8093b70aa9fa97030feb77fba0ce28cdc8658d2ed499",
+            "positions": true
+          },
+          "decimal_names": {
+            "exact": true,
+            "input_sha256": "29c8cb22761a4f368aad8e3bfba71436fe4ff3f4cd70719051d47f7596569195",
+            "positions": true
+          },
+          "even_odd": {
+            "exact": true,
+            "input_sha256": "76008adb7a2b155f3f3b49397a984aaa3e44d9d54751bad77212bcc3c161aaba",
+            "positions": true
+          },
+          "pcg64": {
+            "exact": true,
+            "input_sha256": "49907f9d38109db02d3e179c5e5eaf76b219c8450a56c1e1e8ce35d0bf22bb2e",
+            "positions": true
+          },
+          "reverse": {
+            "exact": true,
+            "input_sha256": "68972e9eb40a5bcaf61bafbc7889469a2cbc70d5d48e9d0f4c9508cbb1dd10db",
+            "positions": true
+          }
+        },
+        "refusals": {
+          "duplicate": "Duplicate input page at index 1.",
+          "missing": "Stack shape differs from the card.",
+          "one_bit": "Reference page 0 is missing or has changed pixels.",
+          "width": "Stack shape differs from the card.",
+          "wrong_card_digest": "Reassembled stack digest mismatch."
+        },
+        "sha256": "4e716d465ec92ce31d7e8093b70aa9fa97030feb77fba0ce28cdc8658d2ed499",
+        "shape": [
+          62,
+          128,
+          128
+        ]
+      }
+    ]
+  }
+}

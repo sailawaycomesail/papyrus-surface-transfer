@@ -1,0 +1,84 @@
+{
+  "base": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/",
+  "chunks": [
+    118,
+    128,
+    128
+  ],
+  "credits": "Vesuvius Challenge and contributors, CC BY-NC 4.0. Prepared with OpenAI Codex.",
+  "geometry": "First four PHerc0343P segment prefixes in lexical order, level-zero 2.215 µm Zarr tile containing the center pixel. Native ZYX, C order, uint8, uncompressed.",
+  "limits": "A software challenge with controlled shuffles. Four addresses on one scroll. The central subsets reuse the primary pixels. No acquisition, anatomy, detector performance or frequency claim.",
+  "selection": "Fixed using paths, dimensions and object listings before tile retrieval. No content filters or replacements. Local records checked for these exact tile keys. The scroll and contributing CT were studied previously.",
+  "sites": [
+    {
+      "etag": "c5b125507741866aa6465a0cf04aa88f",
+      "key": "PHerc0343P/segments/20250511003658-tifxyz/surface-volumes/2.215um-0.4m-111keV-volume-20260304131111.zarr/0/0/52/31",
+      "origin_rc": [
+        6656,
+        3968
+      ],
+      "shape": [
+        118,
+        13420,
+        8020
+      ],
+      "zarray_sha256": "9c9386429cf3fd3fd4fd942cd64fc549bcb14351d2e401ef5edf6fb824066dcd",
+      "zattrs_sha256": "e1dd3713fb7db30e5f0790749e31cf31fb48098eaddaad10575eed553e75adba"
+    },
+    {
+      "etag": "06e0e3c5ce57691da53fa11c865fa100",
+      "key": "PHerc0343P/segments/20250902170435--5_b2/surface-volumes/2.215um-0.4m-111keV-volume-20260304131111.zarr/0/0/50/36",
+      "origin_rc": [
+        6400,
+        4608
+      ],
+      "shape": [
+        118,
+        12800,
+        9440
+      ],
+      "zarray_sha256": "59b0e94b6751cee9f3157c1038095baa5465e2775a634290454f031c25f1cb60",
+      "zattrs_sha256": "a2a67f57adf2a6aef3fdd1775ffe3c7151fccb4bbf3dd12cf63e5f64caecb492"
+    },
+    {
+      "etag": "b3c915c72a8568b017d1be06b05741dc",
+      "key": "PHerc0343P/segments/20250902170441--4_b2/surface-volumes/2.215um-0.4m-111keV-volume-20260304131111.zarr/0/0/50/38",
+      "origin_rc": [
+        6400,
+        4864
+      ],
+      "shape": [
+        118,
+        12880,
+        9820
+      ],
+      "zarray_sha256": "49b7eebc20f04a14604b05ebfac0126577dcffc0072111a1fa4b3038aa3ad909",
+      "zattrs_sha256": "4fdfa23a2e36c1ebe6da40186be27ec258de4072808372296c496c43b0c31361"
+    },
+    {
+      "etag": "4facbf9a96f1f16aa2202933c6402995",
+      "key": "PHerc0343P/segments/20250902170447--3_b2/surface-volumes/2.215um-0.4m-111keV-volume-20260304131111.zarr/0/0/54/39",
+      "origin_rc": [
+        6912,
+        4992
+      ],
+      "shape": [
+        118,
+        13880,
+        10140
+      ],
+      "zarray_sha256": "3826bee8d572e2af2b26fc5d419d3c8f7765f2b5f6fe63cbd052fe26202d4cc2",
+      "zattrs_sha256": "a15f43561963f33919a0493012b56cbd8c2331e9c182053dd8bbe5bc5ee45c0f"
+    }
+  ],
+  "windows": {
+    "primary": [
+      0,
+      118
+    ],
+    "subset": [
+      28,
+      90
+    ]
+  }
+}
