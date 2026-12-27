@@ -2,6 +2,12 @@
 
 A point on a flattened image can fall on another sheet if you copy it to a different grid. Here you can find a documented patch, compare it with the original CT, edit it in VC3D and take the change back to the other grids.
 
+**[Move a patch of papyrus through the CT](BOUNDED.md)** · [Save the offline viewer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.39.0/results/bounded/inspect.html) · [Download the 3.74 MB Python kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.39.0/results/bounded/cube-kit.zip)
+
+Open the saved HTML and press **Move a patch of the surface → Try +1 voxel**. Watch the reading change from 66.8495 to 21.0543 while the same point moves in three CT sections. [Replay the edit or open your own data](BOUNDED.md#use-your-own-ct-and-surface). No account, clone or scan download is needed for the examples.
+
+[![A small surface edit, its difference image and two sections through the original CT](results/bounded/preview.png)](BOUNDED.md)
+
 **[Start here · See two real edits without installing anything](TRY.md)**
 
 A gray edge pixel read **102** where two checks found **133**. [Run the 16 MB example](TRY.md#try-the-repair-on-your-computer), [check your own edit](TRY.md#use-your-own-edit) or [report a result or a problem](https://github.com/sailawaycomesail/papyrus-surface-transfer/issues/new?template=field-report.md).

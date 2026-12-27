@@ -1,5 +1,11 @@
 # Release history
 
+## [2.39.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.39.0) · 26 December 2026
+
+- [Move a patch through CT](BOUNDED.md) in an offline viewer. Inspect three linked sections, compare a local block, export a TIFF for Villa and replay an edit as a native XYZ grid or a small recipe.
+- Render nine layers of a user-supplied CT cube and surface. Preserve missing support separately from intensity. Keep unverified inputs separate from the 13 authenticated examples.
+- Reproduce 52 controlled edits on six real meshes with the CPU Villa reader. Six additional 64³ regions passed even though no full alternate block matched there. Ten other regions remain unavailable from those ranges.
+
 ## [2.38.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.38.0) · 26 December 2026
 
 - [Plan, verify and repair a historical crop](PATCH.md) on 16 segment layouts. The offline picker counts listed bytes. The example reuses 31 of 33 files, restores a missing tile and a damaged annotation shard, then checks the arrays with Villa and a second decoder.

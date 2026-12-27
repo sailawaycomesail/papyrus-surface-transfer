@@ -1,0 +1,768 @@
+{
+  "cases": {
+    "11/16/26": {
+      "available": true,
+      "exact_value": 124.71794907731237,
+      "origin_zyx": [
+        1408,
+        2048,
+        3328
+      ],
+      "rc": [
+        42,
+        93
+      ],
+      "segment": "20250904233748",
+      "sha256": "1ab0b92da2976dde4badea4b1044a0a221838d578480410c9ca14cad219b6014",
+      "sources": [
+        {
+          "candidate_sha256": "1ab0b92da2976dde4badea4b1044a0a221838d578480410c9ca14cad219b6014",
+          "edge": 256,
+          "exact": true,
+          "range": "5-8-13-8388608.raw",
+          "whole": true
+        }
+      ],
+      "train_index": 94,
+      "whole": true,
+      "xyz": [
+        3352.2099609375,
+        2082.86376953125,
+        1453.4278564453125
+      ]
+    },
+    "11/16/27": {
+      "available": false,
+      "exact_value": 61.68139648003853,
+      "origin_zyx": [
+        1408,
+        2048,
+        3520
+      ],
+      "rc": [
+        33,
+        101
+      ],
+      "segment": "20250902171204",
+      "sha256": "54b43c858293ba8f4bbbe4134aa5d53dafdd94859ee3b3fe3b94e3bb343ffb63",
+      "sources": [
+        {
+          "candidate_sha256": "3b8f998248d6fbc8cf5ceb51e81bcbf8277b9516feb04a09cd00489682fbae83",
+          "edge": 256,
+          "exact": false,
+          "range": "5-8-13-8388608.raw",
+          "whole": false
+        }
+      ],
+      "train_index": 93,
+      "whole": false,
+      "xyz": [
+        3546.076904296875,
+        2072.51123046875,
+        1438.2230224609375
+      ]
+    },
+    "13/16/14": {
+      "available": true,
+      "exact_value": 101.03230847552186,
+      "origin_zyx": [
+        1728,
+        2048,
+        1856
+      ],
+      "rc": [
+        60,
+        5
+      ],
+      "segment": "20250904233748",
+      "sha256": "490bfa9881f3d27b4d094219c0f1d65dd554f507043f8426a783ec8eda5f7e04",
+      "sources": [
+        {
+          "candidate_sha256": "490bfa9881f3d27b4d094219c0f1d65dd554f507043f8426a783ec8eda5f7e04",
+          "edge": 256,
+          "exact": true,
+          "range": "6-8-7-8388608.raw",
+          "whole": false
+        }
+      ],
+      "train_index": 22,
+      "whole": false,
+      "xyz": [
+        1883.5838623046875,
+        2081.54345703125,
+        1761.140380859375
+      ]
+    },
+    "13/16/15": {
+      "available": true,
+      "exact_value": 98.24083301611245,
+      "origin_zyx": [
+        1728,
+        2048,
+        1920
+      ],
+      "rc": [
+        45,
+        12
+      ],
+      "segment": "20250902170435",
+      "sha256": "4a7d468a2b45c36b6392b4c883d91bd46fc5e38ebdf1c4127107b7af180c0f94",
+      "sources": [
+        {
+          "candidate_sha256": "4a7d468a2b45c36b6392b4c883d91bd46fc5e38ebdf1c4127107b7af180c0f94",
+          "edge": 256,
+          "exact": true,
+          "range": "6-8-7-8388608.raw",
+          "whole": true
+        }
+      ],
+      "train_index": 33,
+      "whole": true,
+      "xyz": [
+        1959.892822265625,
+        2070.537109375,
+        1767.3271484375
+      ]
+    },
+    "13/17/15": {
+      "available": true,
+      "exact_value": 139.558051092994,
+      "origin_zyx": [
+        1728,
+        2176,
+        1984
+      ],
+      "rc": [
+        62,
+        24
+      ],
+      "segment": "20250902170447",
+      "sha256": "375ba247d5238b727c4321701a323495d11cc2f1ffe7f035f1ea498de10e5076",
+      "sources": [
+        {
+          "candidate_sha256": "375ba247d5238b727c4321701a323495d11cc2f1ffe7f035f1ea498de10e5076",
+          "edge": 256,
+          "exact": true,
+          "range": "6-8-7-8388608.raw",
+          "whole": true
+        }
+      ],
+      "train_index": 59,
+      "whole": true,
+      "xyz": [
+        2010.9119873046875,
+        2212.30224609375,
+        1760.0758056640625
+      ]
+    },
+    "18/16/14": {
+      "available": true,
+      "exact_value": 104.09243344631977,
+      "origin_zyx": [
+        2304,
+        2112,
+        1856
+      ],
+      "rc": [
+        82,
+        19
+      ],
+      "segment": "20250902170441",
+      "sha256": "527c90ef5cef2155ba1ffb27c893c53b539d9e6f7a69705ae83dc587747d3822",
+      "sources": [
+        {
+          "candidate_sha256": "527c90ef5cef2155ba1ffb27c893c53b539d9e6f7a69705ae83dc587747d3822",
+          "edge": 256,
+          "exact": true,
+          "range": "9-8-7-0.raw",
+          "whole": true
+        }
+      ],
+      "train_index": 26,
+      "whole": true,
+      "xyz": [
+        1875.51123046875,
+        2139.646728515625,
+        2330.947265625
+      ]
+    },
+    "18/17/15": {
+      "available": true,
+      "exact_value": 138.11989172757603,
+      "origin_zyx": [
+        2304,
+        2176,
+        1920
+      ],
+      "rc": [
+        91,
+        23
+      ],
+      "segment": "20250904233748",
+      "sha256": "462b7e3d933e3c068dd622fea516dbd3cc29f3713b2643314c4c133a9238166b",
+      "sources": [
+        {
+          "candidate_sha256": "462b7e3d933e3c068dd622fea516dbd3cc29f3713b2643314c4c133a9238166b",
+          "edge": 256,
+          "exact": true,
+          "range": "9-8-7-0.raw",
+          "whole": true
+        }
+      ],
+      "train_index": 86,
+      "whole": true,
+      "xyz": [
+        1960.1708984375,
+        2201.6845703125,
+        2330.911865234375
+      ]
+    },
+    "26/16/25": {
+      "available": true,
+      "exact_value": 109.07419076794758,
+      "origin_zyx": [
+        3392,
+        2112,
+        3200
+      ],
+      "rc": [
+        145,
+        101
+      ],
+      "segment": "20250902170447",
+      "sha256": "2e7283ce38ac3c67dc707a4f4c6fc2b79d236f69054b3588f7d5016569a85d9d",
+      "sources": [
+        {
+          "candidate_sha256": "2e7283ce38ac3c67dc707a4f4c6fc2b79d236f69054b3588f7d5016569a85d9d",
+          "edge": 512,
+          "exact": true,
+          "range": "6-4-6-67108864.raw",
+          "whole": false
+        }
+      ],
+      "train_index": 67,
+      "whole": false,
+      "xyz": [
+        3231.916748046875,
+        2147.30615234375,
+        3414.896484375
+      ]
+    },
+    "26/16/26": {
+      "available": true,
+      "exact_value": 66.84953262988711,
+      "origin_zyx": [
+        3328,
+        2112,
+        3392
+      ],
+      "rc": [
+        132,
+        105
+      ],
+      "segment": "20250902170441",
+      "sha256": "735f20a277185278556773a2ef7b648bd69b85870cccca577126a6af614fe45d",
+      "sources": [
+        {
+          "candidate_sha256": "735f20a277185278556773a2ef7b648bd69b85870cccca577126a6af614fe45d",
+          "edge": 256,
+          "exact": true,
+          "range": "13-8-13-0.raw",
+          "whole": false
+        },
+        {
+          "candidate_sha256": "735f20a277185278556773a2ef7b648bd69b85870cccca577126a6af614fe45d",
+          "edge": 512,
+          "exact": true,
+          "range": "6-4-6-67108864.raw",
+          "whole": false
+        }
+      ],
+      "train_index": 66,
+      "whole": false,
+      "xyz": [
+        3423.122314453125,
+        2138.915771484375,
+        3357.485107421875
+      ]
+    },
+    "26/17/26": {
+      "available": true,
+      "exact_value": 94.16559147834778,
+      "origin_zyx": [
+        3392,
+        2176,
+        3328
+      ],
+      "rc": [
+        132,
+        99
+      ],
+      "segment": "20250905172054",
+      "sha256": "83a5dbe42a945c3901a38b56b4521f3a109ef78925965cc7fff7e27279ded658",
+      "sources": [
+        {
+          "candidate_sha256": "83a5dbe42a945c3901a38b56b4521f3a109ef78925965cc7fff7e27279ded658",
+          "edge": 256,
+          "exact": true,
+          "range": "13-8-13-0.raw",
+          "whole": true
+        },
+        {
+          "candidate_sha256": "83a5dbe42a945c3901a38b56b4521f3a109ef78925965cc7fff7e27279ded658",
+          "edge": 512,
+          "exact": true,
+          "range": "6-4-6-67108864.raw",
+          "whole": true
+        }
+      ],
+      "train_index": 119,
+      "whole": true,
+      "xyz": [
+        3357.225341796875,
+        2207.35595703125,
+        3418.305908203125
+      ]
+    },
+    "27/16/26": {
+      "available": true,
+      "exact_value": 22.719097283639712,
+      "origin_zyx": [
+        3456,
+        2112,
+        3328
+      ],
+      "rc": [
+        138,
+        102
+      ],
+      "segment": "20250902170441",
+      "sha256": "d87957562a76cdd5cd8607288b7c64dad15710a1566a09a2ecb8f96f936c5019",
+      "sources": [
+        {
+          "candidate_sha256": "d87957562a76cdd5cd8607288b7c64dad15710a1566a09a2ecb8f96f936c5019",
+          "edge": 256,
+          "exact": true,
+          "range": "13-8-13-8388608.raw",
+          "whole": false
+        }
+      ],
+      "train_index": 106,
+      "whole": false,
+      "xyz": [
+        3361.626708984375,
+        2143.445556640625,
+        3474.779052734375
+      ]
+    },
+    "27/17/27": {
+      "available": true,
+      "exact_value": 147.78384124767035,
+      "origin_zyx": [
+        3520,
+        2240,
+        3456
+      ],
+      "rc": [
+        141,
+        106
+      ],
+      "segment": "20250902171204",
+      "sha256": "696156af2dfed7d3984371d781e25749b05dd36dd4859d4b507b758037de4000",
+      "sources": [
+        {
+          "candidate_sha256": "696156af2dfed7d3984371d781e25749b05dd36dd4859d4b507b758037de4000",
+          "edge": 256,
+          "exact": true,
+          "range": "13-8-13-8388608.raw",
+          "whole": false
+        }
+      ],
+      "train_index": 5,
+      "whole": false,
+      "xyz": [
+        3476.2265625,
+        2280.95166015625,
+        3557.532470703125
+      ]
+    },
+    "28/16/24": {
+      "available": true,
+      "exact_value": 132.12479125359096,
+      "origin_zyx": [
+        3648,
+        2112,
+        3072
+      ],
+      "rc": [
+        142,
+        86
+      ],
+      "segment": "20250902170435",
+      "sha256": "4171d52a5373f2a359c11914f3335872f872ff566360d88e8c49e1033de4e6f7",
+      "sources": [
+        {
+          "candidate_sha256": "4171d52a5373f2a359c11914f3335872f872ff566360d88e8c49e1033de4e6f7",
+          "edge": 256,
+          "exact": true,
+          "range": "14-8-12-0.raw",
+          "whole": false
+        },
+        {
+          "candidate_sha256": "4171d52a5373f2a359c11914f3335872f872ff566360d88e8c49e1033de4e6f7",
+          "edge": 512,
+          "exact": true,
+          "range": "7-4-6-0.raw",
+          "whole": false
+        }
+      ],
+      "train_index": 57,
+      "whole": false,
+      "xyz": [
+        3089.780517578125,
+        2142.07080078125,
+        3675.541015625
+      ]
+    },
+    "28/17/24": {
+      "available": true,
+      "exact_value": 77.70773644372821,
+      "origin_zyx": [
+        3648,
+        2176,
+        3072
+      ],
+      "rc": [
+        156,
+        90
+      ],
+      "segment": "20250904233748",
+      "sha256": "ff0572882ccc862b31ac30825724f4341d1a42c74adaaa078e74c44b67efc168",
+      "sources": [
+        {
+          "candidate_sha256": "ff0572882ccc862b31ac30825724f4341d1a42c74adaaa078e74c44b67efc168",
+          "edge": 256,
+          "exact": true,
+          "range": "14-8-12-0.raw",
+          "whole": true
+        },
+        {
+          "candidate_sha256": "ff0572882ccc862b31ac30825724f4341d1a42c74adaaa078e74c44b67efc168",
+          "edge": 512,
+          "exact": true,
+          "range": "7-4-6-0.raw",
+          "whole": true
+        }
+      ],
+      "train_index": 46,
+      "whole": true,
+      "xyz": [
+        3093.8349609375,
+        2220.86328125,
+        3691.8662109375
+      ]
+    },
+    "28/18/24": {
+      "available": false,
+      "exact_value": 41.114279479312245,
+      "origin_zyx": [
+        3584,
+        2368,
+        3072
+      ],
+      "rc": [
+        155,
+        89
+      ],
+      "segment": "20250511003658",
+      "sha256": "b6b4ccdf28e25d2c8930317dd8deaf6487e63d3693a29a99894ba34f77c93569",
+      "sources": [
+        {
+          "candidate_sha256": "215e6d400f44d2bf6342132a0f88800548b253a74b0f53841b5c219fea8ce39c",
+          "edge": 512,
+          "exact": false,
+          "range": "7-4-6-0.raw",
+          "whole": false
+        }
+      ],
+      "train_index": 80,
+      "whole": false,
+      "xyz": [
+        3089.580810546875,
+        2387.481201171875,
+        3627.306396484375
+      ]
+    },
+    "31/17/24": {
+      "available": false,
+      "exact_value": 45.99817552464083,
+      "origin_zyx": [
+        3968,
+        2176,
+        3136
+      ],
+      "rc": [
+        158,
+        91
+      ],
+      "segment": "20250902170435",
+      "sha256": "62c5f2affdf874b49f736f9b5e6e17ecfa2bfff3b89fa48642b1b5bdda0f2258",
+      "sources": [
+        {
+          "candidate_sha256": "2daed8cb1165aa04925376055deba8ad7513563a953a8477b7ebb4b66a3592d0",
+          "edge": 256,
+          "exact": false,
+          "range": "15-8-12-8388608.raw",
+          "whole": false
+        }
+      ],
+      "train_index": 97,
+      "whole": false,
+      "xyz": [
+        3173.527099609375,
+        2217.9130859375,
+        3989.8662109375
+      ]
+    },
+    "31/17/25": {
+      "available": false,
+      "exact_value": 116.12562971399166,
+      "origin_zyx": [
+        3968,
+        2240,
+        3200
+      ],
+      "rc": [
+        164,
+        93
+      ],
+      "segment": "20250902171204",
+      "sha256": "5be9c31f2f236a1da6501f6865fbc169bdffae1aae12cc64813c6a4d7f10eea9",
+      "sources": [
+        {
+          "candidate_sha256": "5879de6598eaa4e11bf6695ba6b879bbec731060e1f2bfc0a2d416e7a4edb350",
+          "edge": 256,
+          "exact": false,
+          "range": "15-8-12-8388608.raw",
+          "whole": false
+        }
+      ],
+      "train_index": 125,
+      "whole": false,
+      "xyz": [
+        3234.90087890625,
+        2279.195068359375,
+        4002.6982421875
+      ]
+    },
+    "7/16/23": {
+      "available": false,
+      "exact_value": 120.9403749499761,
+      "origin_zyx": [
+        896,
+        2112,
+        2944
+      ],
+      "rc": [
+        10,
+        73
+      ],
+      "segment": "20250902170441",
+      "sha256": "d3216ef80e105a68bc5f427aef829e4a0c57b43864d839a3f321a660d616b22a",
+      "sources": [
+        {
+          "candidate_sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+          "edge": 256,
+          "exact": false,
+          "range": "3-8-11-8388608.raw",
+          "whole": false
+        },
+        {
+          "candidate_sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+          "edge": 512,
+          "exact": false,
+          "range": "1-4-5-100663296.raw",
+          "whole": false
+        }
+      ],
+      "train_index": 58,
+      "whole": false,
+      "xyz": [
+        2969.32470703125,
+        2141.15673828125,
+        935.9009399414062
+      ]
+    },
+    "7/16/24": {
+      "available": false,
+      "exact_value": 134.77090799808502,
+      "origin_zyx": [
+        896,
+        2048,
+        3136
+      ],
+      "rc": [
+        16,
+        72
+      ],
+      "segment": "20250902171202",
+      "sha256": "fa3499cc872ad0cd765b301adf4f16a9859ae81c70d5dfe8e816cc17ececf1fc",
+      "sources": [
+        {
+          "candidate_sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+          "edge": 256,
+          "exact": false,
+          "range": "3-8-12-8388608.raw",
+          "whole": false
+        }
+      ],
+      "train_index": 116,
+      "whole": false,
+      "xyz": [
+        3173.807373046875,
+        2075.791259765625,
+        933.5400390625
+      ]
+    },
+    "7/16/25": {
+      "available": false,
+      "exact_value": 114.99787391352584,
+      "origin_zyx": [
+        896,
+        2048,
+        3264
+      ],
+      "rc": [
+        15,
+        78
+      ],
+      "segment": "20250902171202",
+      "sha256": "85af1c1e31afebb79541609eb6be2e23b029e54c7b41c36a3b7e85357734eec7",
+      "sources": [
+        {
+          "candidate_sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+          "edge": 256,
+          "exact": false,
+          "range": "3-8-12-8388608.raw",
+          "whole": false
+        }
+      ],
+      "train_index": 92,
+      "whole": false,
+      "xyz": [
+        3295.221923828125,
+        2069.6083984375,
+        927.5319213867188
+      ]
+    },
+    "7/17/22": {
+      "available": false,
+      "exact_value": 98.96920200888417,
+      "origin_zyx": [
+        896,
+        2176,
+        2880
+      ],
+      "rc": [
+        9,
+        69
+      ],
+      "segment": "20250902170441",
+      "sha256": "302277d65735e6bf69c59fa28ffff087aac7760a63f7d2200db5a44202f2e08b",
+      "sources": [
+        {
+          "candidate_sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+          "edge": 256,
+          "exact": false,
+          "range": "3-8-11-8388608.raw",
+          "whole": false
+        },
+        {
+          "candidate_sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+          "edge": 512,
+          "exact": false,
+          "range": "1-4-5-100663296.raw",
+          "whole": false
+        }
+      ],
+      "train_index": 2,
+      "whole": false,
+      "xyz": [
+        2917.751220703125,
+        2205.534423828125,
+        934.0100708007812
+      ]
+    },
+    "7/18/22": {
+      "available": false,
+      "exact_value": 106.82097804546356,
+      "origin_zyx": [
+        896,
+        2304,
+        2880
+      ],
+      "rc": [
+        6,
+        59
+      ],
+      "segment": "20250905172054",
+      "sha256": "d32b0e8438bb79d96604f46f708d2126cafe49702a92bdce167bb27c75ae1a82",
+      "sources": [
+        {
+          "candidate_sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+          "edge": 512,
+          "exact": false,
+          "range": "1-4-5-100663296.raw",
+          "whole": false
+        }
+      ],
+      "train_index": 39,
+      "whole": false,
+      "xyz": [
+        2923.559326171875,
+        2341.8828125,
+        923.623291015625
+      ]
+    },
+    "7/19/20": {
+      "available": false,
+      "exact_value": 46.0987935197918,
+      "origin_zyx": [
+        896,
+        2432,
+        2624
+      ],
+      "rc": [
+        15,
+        48
+      ],
+      "segment": "20250904233748",
+      "sha256": "efc0e0149f5eb0e1aeda0a5190cef03ee4e746e2437d81df3ac6890bb9f9192d",
+      "sources": [
+        {
+          "candidate_sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+          "edge": 512,
+          "exact": false,
+          "range": "1-4-5-100663296.raw",
+          "whole": false
+        }
+      ],
+      "train_index": 62,
+      "whole": false,
+      "xyz": [
+        2654.037841796875,
+        2473.932373046875,
+        933.4804077148438
+      ]
+    }
+  },
+  "credit": "Vesuvius Challenge and contributors. CC BY-NC 4.0. Cropped and verified with OpenAI Codex.",
+  "format": "64 x 64 x 64 uint8 C-order ZYX",
+  "inputs": {
+    "results/local/training.json": "d2628eb8a67d64ff1484418275a1cb0d83b478ceb17a2c5e0aa183a95470a883",
+    "results/range/recovery.json": "30e220c1ad6e2730b7acf06344d9a5a3f07f745c4d6346f9ec2ccc8e4e334598",
+    "results/range/vertices.json": "26daac8bd3cdf7177aba1c5f831b368240d547159c25ed7e2834c4cf5780a4e0"
+  },
+  "level_zero": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0343P/volumes/20250521134555-8.640um-1.2m-116keV-masked.zarr/0/",
+  "scope": "One previously sampled training cube per native key. exact compares the crop to its prior SHA-256. whole compares all 128 cubed bytes. No native object is written."
+}

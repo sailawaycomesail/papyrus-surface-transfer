@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>PHerc0343P · Follow a surface through CT</title>
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+#replay{font-size:13px}
+body{margin:0;color:#172b33;background:#f3f5f2;font:16px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1112px;margin:auto;padding:24px clamp(12px,3vw,32px) 48px}
+header,section,.tools,.controls,footer,.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+header{border-bottom:1px solid #b7c7c7;padding-bottom:15px}
+h1{font-size:clamp(23px,3.2vw,32px);line-height:1.1;letter-spacing:-.035em;margin:6px 0}
+h2{font-size:18px;line-height:1.25;margin:0}
+p{margin:5px 0}small,footer,.sub{font-size:14px;color:#465e64}
+.kicker{font-size:12px;letter-spacing:.12em;font-weight:750;color:#16635d}
+a{color:#12605c;text-underline-offset:3px}
+button,select,.save,input[type=file]::file-selector-button{font:inherit;border-radius:6px;min-height:44px;padding:8px 12px;background:white;border:1px solid #91a8a8;color:inherit;cursor:pointer;max-width:100%}
+button:hover,.save:hover{background:#e6f6ef}
+select{display:block;font-weight:650}
+input[type=file]{width:100%;font:inherit}
+input[type=file]::file-selector-button{margin-right:8px}
+:focus-visible{outline:3px solid #ba5c16;outline-offset:2px}
+label{display:block;font-weight:630;font-size:14px}
+input[type=range]{display:block;width:100%;min-height:38px;accent-color:#106a60;cursor:pointer;margin:0}
+section{margin-top:14px}.controls{margin:14px 0;gap:10px 18px}.controls label{flex:1 1 156px}
+#state{border-left:4px solid #b66021;padding-left:10px;max-width:550px;font-size:14px}
+.grid,.info{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+figure{margin:0;background:#0e2026;border-radius:8px;overflow:hidden;color:#fff}
+figcaption{display:flex;align-items:center;justify-content:space-between;gap:2px;padding:8px 10px;font-size:14px;font-weight:600}
+figcaption span{color:#a1e6d3;font:13px ui-monospace,monospace}
+.plot{position:relative;aspect-ratio:1}
+canvas{display:block;image-rendering:pixelated;width:100%;height:100%;cursor:crosshair;touch-action:manipulation}
+canvas:focus-visible{outline-offset:-3px}
+.dot{pointer-events:none;position:absolute;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:100%;border:2px solid #8dffe6;box-shadow:0 0 0 1px #0c2929,inset 0 0 0 1px #0c2929}
+#markS{border-color:#ffd178}
+.info{grid-template-columns:1fr 1fr;background:white;padding:15px 16px;border-bottom:1px solid #d2dede;border-radius:8px;margin:12px 0}
+.info>div{min-width:0}
+strong{font-weight:680}
+code,output{font-family:ui-monospace,monospace;font-size:.95em;overflow-wrap:anywhere}
+#surface,#voxel{font-size:17px;font-weight:640}
+#profile{display:flex;gap:3px;margin:10px 0 2px}
+#profile button{flex:1;min-width:0;font-size:13px;text-align:center;padding:4px 0;border-color:#d0dcdc;border-radius:3px}
+#profile button[aria-pressed=true]{background:#114c4a;color:white}
+#profile b{display:block;font-size:12px}
+details{margin:12px 0;padding:10px 14px;background:white;border:1px solid #d2dcdc;border-radius:8px}
+summary{font-weight:650;cursor:pointer;padding:4px 0}
+details p{margin:10px 0}
+#result{display:block;white-space:normal}
+.actions{justify-content:flex-start;margin-top:12px}
+.save{text-decoration:none;font-weight:600;color:#114c4a}
+.save:first-child{background:#114c4a;color:white;border-color:#114c4a}
+footer{margin-top:20px;gap:6px}
+#brush{margin:0 0 12px;border-color:#81a9a2}
+#brush summary{display:flex;flex-wrap:wrap;gap:3px 12px;align-items:baseline;justify-content:space-between}
+#brush summary::before{content:"+";color:#11695b}
+#brush[open] summary::before{content:"−"}
+#brush summary span:first-child{flex:1 1 auto}
+#revision{color:#165d51;font-weight:620;font-size:14px;overflow-wrap:anywhere}
+#brush .controls{margin:7px 0}
+#brush .actions{gap:6px;margin:8px 0 0}
+#brush .actions>*{font-size:14px}
+#brush .actions [hidden]{display:none}
+#brush .controls label{min-width:112px}
+#ring{border:1.5px dashed #ffd178;box-shadow:none}
+#brush .sub{margin:6px 0 0}
+button:disabled{color:#657374;background:#eef1ee;cursor:default}
+@media(max-width:790px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.info{grid-template-columns:1fr}.controls label{flex-basis:118px}.controls button{flex:1 1 96px}figcaption{padding:7px;font-size:13px}figcaption span{font-size:12px}main{padding-top:16px}}
+@media(max-width:450px){.controls{gap:4px 10px}.grid{gap:6px}.info{padding:12px}#profile{gap:2px}#profile button{font-size:12px}.actions{gap:6px}.actions a{font-size:14px}}
+</style>
+<main>
+<header>
+<div><div class="kicker">PHerc0343P &nbsp; / &nbsp; 8.64 µm &nbsp; / &nbsp; 64³</div><h1>Follow a surface through CT</h1>
+<div class="sub">Volume 20250521134555 · 13 verified regions · Offline</div></div>
+<label>Native key &nbsp; Z / Y / X<select id="pick"></select></label>
+</header>
+<noscript>Open this saved file in a browser with JavaScript enabled.</noscript>
+<section><div><h2 id="segment"></h2><div class="sub" id="anchor"></div></div><div id="state"></div></section>
+<div class="controls">
+<label>Surface offset <output id="offset"></output><input id="depth" type="range" min="-4" max="4" step="1" value="0"></label>
+<label><span id="pageTitle">TIFF page</span> <output id="slice"></output><input id="z" type="range" min="1" max="64" value="1"></label>
+<label>Contrast <output id="gain"></output><input id="contrast" type="range" min="1" max="4" step=".25" value="2"></label>
+<button id="reset">Reset view</button></div>
+<details id="brush"><summary><span>Move a patch of the surface</span><span id="revision">Original grid</span></summary>
+<div class="sub">Tap a point on the surface and set the center. Adjust the height along the original normals. The shift tapers to zero at the circle. Each edit starts from the original. Save before switching keys. Reset view keeps the edit.</div>
+<div class="controls">
+<label>Height <output id="heightRead"></output><input id="height" type="range" min="-4" max="4" step=".5" value="0"></label>
+<label>Radius <output id="radiusRead"></output><input id="radius" type="range" min="4" max="28" step="1" value="12"></label>
+<button id="center">Set center here</button>
+<button id="example">Try +1 voxel</button></div>
+<div class="actions"><button id="undo">Clear edit</button><button id="toggle" disabled>Show original</button>
+<a class="save" id="xyz" download="edited.npy" hidden>Save XYZ</a><a class="save" id="recipe" download="edit.json" hidden>Save edit</a></div>
+<p class="sub" id="difference" role="status"></p><code id="replay"></code>
+</details>
+<div class="grid" id="plots"></div>
+<div class="info">
+<div><h2>Surface interpolation</h2><div id="surface"></div><div id="coords" class="sub"></div>
+<div id="profile" aria-label="CT along the normal, rounded to integer"></div>
+<small id="support"></small></div>
+<div><h2 id="match">Nearest voxel</h2><div id="voxel"></div><div id="local" class="sub"></div><p class="sub" id="hint"></p><button id="follow">Center on surface</button></div>
+</div>
+<p>Tap the surface to follow it in all three sections. Tap a section to explore nearby voxels. Use arrow keys on a focused image for single steps.</p>
+<p class="sub">Gold marks the surface sample. Green marks the selected CT voxel. Purple means insufficient support. Contrast affects the display only. The nine buttons show rounded CT values along the normal, in voxel steps.</p>
+<details id="check"><summary>Compare your local CT bytes</summary>
+<p>Choose an unsigned 8-bit raw file in C order, ZYX with X fastest. Use this exact 64³ crop or the uncompressed 128³ native block at the selected key. No headers, compression or oversized objects. Files stay on your device.</p>
+<p id="expected"></p><input type="file" id="file" aria-label="Compare raw CT file"><p><output id="result" role="status"></output></p>
+</details>
+<section id="exports"><div><h2>Open this region in another reader</h2><div class="sub">Save both files together in a new folder for each key. The TIFF contains the original bytes.</div></div>
+<div class="actions"><a class="save" id="tiff" download="cube.tif">Save TIFF</a><a class="save" id="sidecar" download="offset.json">Save offsets</a></div></section>
+<details><summary>Coordinates, scope and provenance</summary>
+<p id="bounds"></p><p><span id="description">The surface starts as a 65 × 65 interpolation of a 5 × 5 TIFXYZ window. Its center is a stored vertex.</span> Positive offsets follow column tangent × row tangent. The sign does not identify the ink side. Each CT sample needs all eight neighbors. Sections use integer voxels with their first named axis increasing rightward and their second downward.</p>
+<p id="digest"></p><p id="scope">These are previously examined training locations. Only the 64³ regions passed for all 13 keys. Never put a crop in a native Zarr key. Neither the visibility of fibers nor agreement of intensities establishes ink or alignment with another scan.</p>
+</details>
+<footer><span>Vesuvius Challenge and contributors · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> · CT crops and interpolated surfaces · MIT code · OpenAI Codex</span>
+<span><a href="https://github.com/sailawaycomesail/papyrus-surface-transfer/blob/v2.39.0/BOUNDED.md">Guide and sources</a> · <a href="https://github.com/sailawaycomesail/papyrus-surface-transfer/issues/new?template=field-report.md">Report a result</a></span></footer>
+</main>
+<script type="application/json" id="data">@DATA@</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), cases=JSON.parse($("data").textContent);
+const clamp=(v,n)=>Math.min(n,Math.max(0,v)), sign=d=>d>0?"+"+d:String(d);
+const planes={S:["Surface",0,1],XY:["XY",2,1,0],XZ:["XZ",2,0,1],YZ:["YZ",1,0,2]};
+let key,info,volume,grid,unit,images,depth,row,col,pos,linked,serial=0;
+const personal=Object.hasOwn(cases,"local");
+let original,changed,brushR=32,brushC=32,showing=true;
+const index=(r,c)=>65*r+c, raw=(z,y,x)=>volume[(z*64+y)*64+x];
+function locationAt(r,c){
+  if(personal){
+    const p=info.dense[index(r,c)];
+    return p.some(t=>t<0)?[NaN,NaN,NaN]:p;
+  }
+  const i=Math.floor((r+8)/20),j=Math.floor((c+8)/20),v=(r+8)%20/20,u=(c+8)%20/20;
+  const [a,b,d,e]=[info.grid[i][j],info.grid[i][j+1],info.grid[i+1][j],info.grid[i+1][j+1]];
+  if([a,b,d,e].some(p=>p.some(t=>t<0)))return [NaN,NaN,NaN];
+  return a.map((_,k)=>(1-v)*((1-u)*a[k]+u*b[k])+v*((1-u)*d[k]+u*e[k]));
+}
+function normal(r,c){
+  const left=grid[index(r,Math.max(c-1,0))],right=grid[index(r,Math.min(c+1,64))];
+  const top=grid[index(Math.max(r-1,0),c)],bottom=grid[index(Math.min(r+1,64),c)];
+  if(!grid[index(r,c)].every(Number.isFinite))return [NaN,NaN,NaN];
+  const [a,b,f]=right.map((x,k)=>(x-left[k])/(c===0||c===64?1:2));
+  const [d,e,g]=bottom.map((x,k)=>(x-top[k])/(r===0||r===64?1:2));
+  const vector=[b*g-f*e,f*d-a*g,a*e-b*d],n=Math.hypot(...vector);
+  return vector.map(v=>n>1e-10?v/n:NaN);
+}
+function point(i,t){
+  return grid[i].map((x,k)=>x-info.origin[2-k]+t*unit[i][k]).reverse();
+}
+function trilinear(p){
+  if(!p.every(v=>v>=0&&v<63))return NaN;
+  const [z,y,x]=p.map(Math.floor),[dz,dy,dx]=p.map(v=>v-Math.floor(v));
+  function plane(k){
+    const a=(1-dx)*raw(k,y,x)+dx*raw(k,y,x+1);
+    const b=(1-dx)*raw(k,y+1,x)+dx*raw(k,y+1,x+1);
+    return (1-dy)*a+dy*b;
+  }
+  return (1-dz)*plane(z)+dz*plane(z+1);
+}
+function prepare(){
+  grid=Array.from({length:4225},(_,i)=>locationAt(Math.floor(i/65),i%65));
+  resample();
+  original={grid,unit,images};
+}
+function resample(){
+  unit=grid.map((_,i)=>normal(Math.floor(i/65),i%65));
+  images=Array.from({length:9},(_,k)=>Float32Array.from(grid,(_,i)=>trilinear(point(i,k-4))));
+}
+function objectLink(id,bytes,mime){
+  const link=$(id);
+  if(link.hasAttribute("href"))URL.revokeObjectURL(link.href);
+  link.removeAttribute("href");
+  link.hidden=!bytes;
+  if(bytes)link.href=URL.createObjectURL(new Blob([bytes],{type:mime}));
+}
+function npy(points){
+  const header="{'descr': '<f8', 'fortran_order': False, 'shape': (65, 65, 3), }";
+  const out=new Uint8Array(128+points.length*24),view=new DataView(out.buffer);
+  out.set([147,78,85,77,80,89,1,0,118,0]);
+  out.set(new TextEncoder().encode(header.padEnd(117)+"\n"),10);
+  points.forEach((p,i)=>p.forEach((x,k)=>view.setFloat64(128+i*24+k*8,x,true)));
+  return out;
+}
+function activate(){
+  ({grid,unit,images}=showing&&changed?changed:original);
+  $("toggle").disabled=!changed;
+  $("undo").disabled=!changed;
+  $("toggle").textContent=showing?"Show original":"Show edit";
+  $("revision").textContent=!changed?"Original grid":(showing?"Edited":"Viewing original")+" · "+sign(Number($("height").value))+" vox at "+brushR+", "+brushC;
+  $("ring").hidden=!($("brush").open&&showing);
+  $("ring").style.left=(brushC+.5)*100/65+"%";
+  $("ring").style.top=(brushR+.5)*100/65+"%";
+  $("ring").style.width=$("ring").style.height=Number($("radius").value)*200/65+"%";
+  if(!showing||!changed){objectLink("xyz",null);objectLink("recipe",null)}
+  else{
+    objectLink("xyz",npy(changed.grid),"application/octet-stream");
+    const recipe={format:"papyrus-surface-edit-1",key,center_rc:[brushR,brushC],height_voxels:Number($("height").value),radius_pixels:Number($("radius").value)};
+    if(!personal)objectLink("recipe",JSON.stringify(recipe,null,2)+"\n","application/json");
+  }
+  refresh();
+}
+function edit(){
+  const radius=Number($("radius").value),height=Number($("height").value);
+  const usable=original.unit[index(brushR,brushC)].every(Number.isFinite);
+  $("height").disabled=!usable;
+  $("example").disabled=!original.unit[index(32,32)].every(Number.isFinite);
+  $("heightRead").value=sign(height)+" vox";
+  $("radiusRead").value=radius+" px";
+  showing=true;changed=null;
+  if(height&&usable){
+    grid=original.grid.map((p,i)=>{
+      const d2=(Math.floor(i/65)-brushR)**2+(i%65-brushC)**2;
+      const t=height*Math.max(0,1-d2/(radius*radius))**2;
+      const n=original.unit[i];
+      return !t||!n.every(Number.isFinite)?p:p.map((x,k)=>x+t*n[k]);
+    });
+    resample();changed={grid,unit,images};
+  }
+  activate();
+}
+function describe(){
+  $("replay").textContent="";
+  if(!changed){
+    $("difference").textContent=$("height").disabled?"Select a point with a valid normal and set the center before editing.":personal?"Save XYZ exports the edited grid for your own CT.":"Try +1 voxel replays the example. Save edit records the key with the brush settings.";
+    return;
+  }
+  if(showing)$("replay").textContent=personal?"Render edited.npy with your original CT file and --origin-zyx "+info.origin.join(" "):"python bounded_render.py --key "+key+" --xyz edited.npy --out moved.npz";
+  const a=original.images[depth+4],b=changed.images[depth+4],i=index(brushR,brushC);
+  const label=v=>Number.isFinite(v)?v.toFixed(4):"unsupported";
+  let gained=0,lost=0;
+  for(let j=0;j<a.length;j++){
+    if(Number.isFinite(a[j])&&!Number.isFinite(b[j]))lost++;
+    if(!Number.isFinite(a[j])&&Number.isFinite(b[j]))gained++;
+  }
+  $("difference").textContent="Center at offset "+sign(depth)+" · CT "+label(a[i])+" → "+label(b[i])+" · This layer gained "+gained+", lost "+lost+".";
+}
+function paint(id){
+  const [,a,b,fixed]=planes[id],surface=id==="S",n=surface?65:64,ctx=$(id).getContext("2d");
+  const pixels=ctx.createImageData(n,n),gain=Number($("contrast").value),p=pos.slice();
+  for(let y=0;y<n;y++)for(let x=0;x<n;x++){
+    p[a]=x;p[b]=y;
+    const i=n*y+x,k=i*4,t=surface?images[depth+4][i]:raw(...p);
+    const v=Math.round(gain*t);
+    if(Number.isFinite(t)){pixels.data[k]=v;pixels.data[k+1]=v;pixels.data[k+2]=v}
+    else{pixels.data[k]=82;pixels.data[k+1]=54;pixels.data[k+2]=106}
+    pixels.data[k+3]=255;
+  }
+  ctx.putImageData(pixels,0,0);
+  const marker=$("mark"+id);
+  marker.style.left=((surface?col:pos[a])+.5)*100/n+"%";
+  marker.style.top=((surface?row:pos[b])+.5)*100/n+"%";
+  $("label"+id).textContent=surface?sign(depth):"ZYX"[fixed]+" "+(pos[fixed]+info.origin[fixed]);
+}
+function refresh(){
+  const i=index(row,col),p=point(i,depth),img=images[depth+4],ok=Number.isFinite(img[i]);
+  if(linked&&ok)pos=p.map(Math.round);
+  $("offset").value=sign(depth)+" vox";
+  $("depth").value=depth;
+  $("z").value=pos[0]+1;
+  $("slice").value=pos[0]+1+" / 64";
+  $("gain").value=Number($("contrast").value)+"×";
+  $("surface").textContent=ok?"CT "+img[i].toFixed(4):"Outside support";
+  $("coords").textContent="Row "+row+", col "+col+(ok?" · ZYX "+p.map((v,k)=>(v+info.origin[k]).toFixed(2)).join(" "):" · No interpolation");
+  for(let k=0;k<9;k++){
+    const value=images[k][i],btn=$("d"+k);
+    btn.lastChild.textContent=Number.isFinite(value)?Math.round(value):"–";
+    btn.setAttribute("aria-pressed",k===depth+4);
+  }
+  $("support").textContent=img.reduce((n,x)=>n+Number.isFinite(x),0).toLocaleString("en-US")+" / 4,225 supported at this offset";
+  $("match").textContent=linked&&ok?"Nearest voxel":"Selected voxel";
+  $("voxel").textContent="CT "+raw(...pos)+" · ZYX "+globalZYX(pos);
+  $("local").textContent=(personal?"Slice ":"TIFF page ")+(pos[0]+1)+" · x "+pos[2]+" · y "+pos[1];
+  $("hint").textContent=!ok?"Surface sample unavailable. The sections keep your last voxel.":linked?"Sections follow the surface. The nearest integer voxel can differ from the interpolated value.":"Sections are independent. Choose a surface point to link them again.";
+  $("center").disabled=!original.unit[i].every(Number.isFinite)||!original.grid[i].every(Number.isFinite);
+  describe();
+  for(const id of Object.keys(planes))paint(id);
+}
+function globalZYX(p){return p.map((v,k)=>v+info.origin[k]).join(" ")}
+function reset(){row=col=32;depth=0;linked=true;pos=[32,32,32];$("contrast").value=2;refresh()}
+function setDepth(d){depth=d;linked=true;refresh()}
+function move(id,x,y){
+  if(id==="S"){row=clamp(y,64);col=clamp(x,64);linked=true}
+  else{const [,a,b]=planes[id];pos[a]=clamp(x,63);pos[b]=clamp(y,63);linked=false}
+  refresh();
+}
+function select(){
+  serial++;key=$("pick").value;info=cases[key];$("file").value="";$("result").textContent="";
+  const bytes=Uint8Array.from(atob((personal?info.raw:info.tiff)),c=>c.charCodeAt(0));
+  volume=bytes.subarray(bytes.length-262144);
+  if(personal){
+    document.title="Local CT · Edit a surface";
+    const mast=document.querySelector("header");
+    mast.querySelector(".kicker").textContent="LOCAL CT / 64³";
+    mast.querySelector(".sub").textContent="Private local copy · No reference check";
+    $("pick").parentElement.hidden=true;
+    $("check").hidden=true;$("exports").hidden=true;
+    $("segment").textContent="Your surface · 65 × 65";
+    $("anchor").textContent="Origin ZYX "+info.origin.join(" ");
+    $("state").textContent="This file contains your CT and grid. Keep it private. Check the origin, axes, scale and missing data before use.";
+    $("pageTitle").textContent="Slice";
+    $("bounds").textContent="Global ZYX bounds, inclusive: "+info.origin.join(" ")+" to "+globalZYX([63,63,63])+". Slices start at 1. Coordinates and grid indices start at 0.";
+    $("scope").textContent="No reference hash, registration or source license is inferred for your data. Zero intensities are sampled as supplied.";
+    $("description").textContent="The original grid comes from the supplied XYZ array.";
+    document.querySelector("footer span").textContent="Local data · MIT viewer code · OpenAI Codex";
+  }else{
+  for(const [id,data,type] of [["tiff",bytes,"image/tiff"],["sidecar",info.sidecar,"application/json"]]){
+    objectLink(id,data,type);
+  }
+  $("segment").textContent="Mesh "+info.segment;
+  $("anchor").textContent="Stored row "+info.rc[0]+" · column "+info.rc[1];
+  $("state").textContent=info.whole?"The full block also matched. This file contains only the verified 64³ region.":"Only this 64³ region matched. The alternate full block failed verification.";
+  $("expected").textContent="Key "+key+" · Crop origin ZYX "+info.origin.join(" ");
+  $("bounds").textContent="Global ZYX bounds, inclusive: "+info.origin.join(" ")+" to "+globalZYX([63,63,63])+". TIFF pages start at 1. Coordinates and surface indices start at 0.";
+  $("digest").textContent="Raw 64³ SHA-256: "+JSON.parse(info.sidecar).sha256_zyx_c_uint8;
+  }
+  prepare();$("height").value=0;$("radius").value=12;brushR=brushC=32;
+  row=col=32;depth=0;pos=[32,32,32];linked=true;$("contrast").value=2;edit();
+}
+async function compare(){
+  const file=$("file").files[0],request=++serial;
+  if(!file)return;
+  const n=file.size===262144?64:file.size===2097152?128:0;
+  if(!n){$("result").textContent="Expected 262,144 or 2,097,152 bytes. Check dtype, headers and compression.";return}
+  try{
+    const data=new Uint8Array(await file.arrayBuffer());
+    if(request!==serial)return;
+    const [a,b,c]=n===64?[0,0,0]:info.origin.map((v,k)=>v-Number(key.split("/")[k])*128);
+    let first,count=0;
+    for(let z=0;z<64;z++)for(let y=0;y<64;y++)for(let x=0;x<64;x++){
+      const v=data[((a+z)*n+b+y)*n+c+x];
+      if(v!==raw(z,y,x)){if(!count)first=[z,y,x];count++}
+    }
+    if(count){pos=first;linked=false;refresh()}
+    $("result").textContent=(count?count.toLocaleString("en-US")+(count===1?" difference":" differences")+". First at ZYX "+globalZYX(first)+". Sections moved to the reference voxel.":"All 262,144 bytes match.")+" Comparison covers this crop only.";
+  }catch(e){if(request===serial)$("result").textContent="Could not read that local file."}
+}
+for(const [id,[name,a,b]] of Object.entries(planes)){
+  const n=id==="S"?65:64,fig=document.createElement("figure");
+  fig.innerHTML='<figcaption>'+name+'<span id="label'+id+'"></span></figcaption><div class="plot"><canvas id="'+id+'" tabindex="0" width="'+n+'" height="'+n+'" aria-label="'+name+' view, use arrows to move"></canvas><div class="dot" id="mark'+id+'"></div></div>';
+  $("plots").append(fig);
+  $(id).onclick=e=>{const r=$(id).getBoundingClientRect();move(id,Math.floor(n*(e.clientX-r.left)/r.width),Math.floor(n*(e.clientY-r.top)/r.height))};
+  $(id).onkeydown=e=>{
+    const delta={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];
+    if(delta){e.preventDefault();move(id,(id==="S"?col:pos[a])+delta[0],(id==="S"?row:pos[b])+delta[1])}
+  };
+}
+for(let i=0;i<9;i++){
+  const btn=document.createElement("button");btn.id="d"+i;btn.innerHTML="<b>"+sign(i-4)+"</b><span></span>";
+  btn.onclick=()=>setDepth(i-4);$("profile").append(btn);
+}
+for(const [k,item] of Object.entries(cases).sort((a,b)=>a[1].whole-b[1].whole)){
+  $("pick").add(new Option(k+(item.whole?" · full match":" · crop only"),k));
+}
+$("S").parentElement.insertAdjacentHTML("beforeend",'<div id="ring" class="dot" hidden></div>');
+$("brush").ontoggle=()=>{$("ring").hidden=!($("brush").open&&showing)};
+$("height").oninput=$("radius").oninput=edit;
+$("center").onclick=()=>{brushR=row;brushC=col;edit()};
+$("example").onclick=()=>{reset();brushR=brushC=32;$("height").value=1;$("radius").value=12;edit()};
+$("undo").onclick=()=>{$("height").value=0;edit()};
+$("toggle").onclick=()=>{showing=!showing;activate()};
+$("pick").value=personal?"local":"26/16/26";$("pick").onchange=select;$("reset").onclick=reset;$("follow").onclick=()=>{linked=true;refresh()};
+$("contrast").oninput=refresh;$("depth").oninput=e=>setDepth(Number(e.target.value));
+$("z").oninput=e=>{pos[0]=Number(e.target.value)-1;linked=false;refresh()};$("file").onchange=compare;
+select();
+</script>
+</html>
