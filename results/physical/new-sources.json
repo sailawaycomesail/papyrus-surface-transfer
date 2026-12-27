@@ -1,0 +1,262 @@
+{
+  "credit": "Vesuvius Challenge and contributors, CC BY-NC 4.0. Derived CT crops, signed surface coordinates and checks by OpenAI Codex.",
+  "payload_bytes": 4246289,
+  "plan_sha256": "3b30b9b3ced1eda1e109e44e130ad152f48e4f622cf71fa2b92f2e0aa3c8ec64",
+  "sample": "PHerc0814",
+  "sites": {
+    "20250928235954-fresh": {
+      "failed": "No eligible origin within geometry restrictions"
+    },
+    "20260225160055-fresh": {
+      "arrays": {
+        "ct": "e5acddc72f0485ea1a35f3a4c31a33e1ddaf93948c467186a353f17fbcf79755",
+        "normals": "bcd72a485b809356e304d20c9c3e6c184bd1bae624c0d2f1414ca4df59aa5651",
+        "origin_zyx": "2935ed224245443525edc2e7a1a282061d8b3b47218129e9dd67096afb75ccbe",
+        "xyz": "d7fc2b9a2c5c3152e654c1bc723b0c1da8933c42f414da12246f117a389208d9"
+      },
+      "decoded_chunks_zyx": {
+        "75,57,53": "92361ecfe5c8c2bec1e7639ce57936e89c52c71ad64f316bd9ed19ab2d3129c4",
+        "75,57,54": "23e1e84517a226f74b21853707d342fd0fce7d78f28ba74f3414918a42007853",
+        "75,58,53": "abcc7cfd8f44a25cbbd21c6fa214654aec7cca784bf23aacf4b04f2c6cda9ba8",
+        "75,58,54": "e8cd3f62cf9ec853e55c6de80a6acaeeb26e561f2ac6c6ada637b9c8a897dd90",
+        "76,57,53": "69ed73dfe58202d88317374f3e1d51d610156c3aaae5846b01b153522a210b99",
+        "76,57,54": "d86ee0f8dab2613ce36d3ae7b2c81e0012209bbd2b7d5b4a4e8dc3daaf5cd09b",
+        "76,58,53": "e3d1de6d2eb3f91b3e870049a4b6ae933bbe721c494685523de5610e19f51829",
+        "76,58,54": "8250fa9a51a394b130923af80d7d5700885bd53f6dedc562ad2a814dd27535c7"
+      },
+      "file": "20260225160055-fresh.npz",
+      "ranges_zyx": {
+        "75,57,53": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.498451853-498621866",
+        "75,57,54": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.498621867-498790337",
+        "75,58,53": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.501133428-501300738",
+        "75,58,54": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.501300739-501469363",
+        "76,57,53": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.541231526-541399028",
+        "76,57,54": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.541399029-541565966",
+        "76,58,53": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.543889315-544053783",
+        "76,58,54": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.544053784-544218965"
+      },
+      "sha256": "ecf351c240a7e18a869a006558c41483649654758885ad60230bb6b5830dfb94",
+      "source_keys": [
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.-65540",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.498451853-498621866",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.498621867-498790337",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.501133428-501300738",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.501300739-501469363",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.541231526-541399028",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.541399029-541565966",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.543889315-544053783",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.544053784-544218965",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/zarr.json"
+      ]
+    },
+    "20260226000000-fresh": {
+      "failed": "No eligible origin within geometry restrictions"
+    },
+    "20260226110425-fresh": {
+      "failed": "No eligible origin within geometry restrictions"
+    },
+    "20260226113324-fresh": {
+      "failed": "No eligible origin within geometry restrictions"
+    },
+    "20260226121302-fresh": {
+      "arrays": {
+        "ct": "0c25d7bbb8e92cfed3271af816065541ccafca2fa5d2566feb51d8fb5e894e36",
+        "normals": "2027be036c82542259b31fec4fac69c1abdf6362c86b14ec98d61e12b713ad4f",
+        "origin_zyx": "3e025f247f6ec57615b78f83605679b338af535bd32dd92837d9f8795a27ce42",
+        "xyz": "43d8f53b208700970b33256659efd9e1ae4784b7f43e0deb6146fae2077414fe"
+      },
+      "decoded_chunks_zyx": {
+        "57,33,36": "74c8026dcc7d3ec63a545fdd45d2d36541c105e73682f89742f1941829ef1d97",
+        "57,33,37": "55944def02318a766ca715b5ac068eab181079a53a95d54fdfa77b410d2a7894",
+        "57,34,36": "20c17c94c2a4336714ecbe91d9dde7b2b9076309e14e4cdc9237522674d547c4",
+        "57,34,37": "fb30125580bad68af19841b10bc3407a40be9645ec7a1359f0fe9f087bb7ab90",
+        "58,33,36": "6ef9c8db5fd5507619e14b6c0beea9f156d4153f9693b148667daf541f7cb9bc",
+        "58,33,37": "34d8588432fa6be6e6ea2633d46ce5d94ac9ae37161b3f39856d2597fe99805d",
+        "58,34,36": "c96a53195422c0617b7ccb4ce3b7e6511e44c5c249601e65b45074801c267c05",
+        "58,34,37": "048496145acb9a7c4f64d9f5be8285094b09098e97ec492dc6613de342fc7e91"
+      },
+      "file": "20260226121302-fresh.npz",
+      "ranges_zyx": {
+        "57,33,36": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.403904754-404070781",
+        "57,33,37": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.404070782-404241670",
+        "57,34,36": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.406644543-406815559",
+        "57,34,37": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.406815560-406987484",
+        "58,33,36": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.448421330-448591680",
+        "58,33,37": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.448591681-448765964",
+        "58,34,36": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.451184932-451357816",
+        "58,34,37": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.451357817-451525779"
+      },
+      "sha256": "bf82ed2bceb8d2434d1bb2e88ad73517591aa25abdc6e1bc833f363d2af55971",
+      "source_keys": [
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.-65540",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.403904754-404070781",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.404070782-404241670",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.406644543-406815559",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.406815560-406987484",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.448421330-448591680",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.448591681-448765964",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.451184932-451357816",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.451357817-451525779",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/zarr.json"
+      ]
+    },
+    "20260226123353-fresh": {
+      "arrays": {
+        "ct": "fc70dcf9cc99047bfd4036d29f272b6f30763f8ad87d30071d298b39df7fbbc2",
+        "normals": "d7de44eb5112ef94d86f8bff9ce352f5d5f88978b7e0610788392f4d3d7047d2",
+        "origin_zyx": "0e86829ee00cdec3fba102d9adb38b4508e06f86164516c53b98cb6263b5d49a",
+        "xyz": "d321da4b8a65e51bd9e43afec8f0d993c4cf0cae0ba397de1a4452643236e830"
+      },
+      "decoded_chunks_zyx": {
+        "44,36,28": "19e2eb8bb2b00db8a290ee98fc5d4a5b20fd27ef2c56e3fa8786f70af5edf41b",
+        "44,36,29": "ea46b4ea6e7948b3a217af6f67a7d56e5cf4822b4ccced4f4ee58a7c8bc76ebc",
+        "44,37,28": "8ad516e5b79a0f0c20fb11763add550e9bae508116aafeae2226fc51049d8eb7",
+        "44,37,29": "75b608527e35bdcad33b164772cef327ed47029a59487b4ca09b1e9aea10939c",
+        "45,36,28": "04db03b4027ca7161a77d1ec19ebc7732adc5c4da06373d82f3d21fb22e887e4",
+        "45,36,29": "4fec0d5e217ec3de1120b1f7ec08106425ddccb79ef985c36550e05d1f55fd2b",
+        "45,37,28": "aa2c807f0c1179e0fea4a3b38a2ee35afebfb48312585b825505839a2fe1a0b9",
+        "45,37,29": "ee80a8b4fa6195c65e12ff44750ed59132dcd93f3ad8c1da17d113745fd98442"
+      },
+      "file": "20260226123353-fresh.npz",
+      "ranges_zyx": {
+        "44,36,28": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.524018530-524187133",
+        "44,36,29": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.524187134-524354173",
+        "44,37,28": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.526808586-526977975",
+        "44,37,29": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.526977976-527146006",
+        "45,36,28": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.567564270-567731607",
+        "45,36,29": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.567731608-567900679",
+        "45,37,28": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.570348775-570515489",
+        "45,37,29": "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.570515490-570683947"
+      },
+      "sha256": "3d833f4f71b888fe0a5273c03d17238bdb5606c6b9abd41f159b97302e7059c0",
+      "source_keys": [
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.-65540",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.524018530-524187133",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.524187134-524354173",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.526808586-526977975",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.526977976-527146006",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.567564270-567731607",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.567731608-567900679",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.570348775-570515489",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.570515490-570683947",
+        "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/zarr.json"
+      ]
+    }
+  },
+  "source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/",
+  "sources": {
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.-65540": {
+      "bytes": 65540,
+      "sha256": "a14158a42c6586e1b3aa83e048c50991bf69776e0442e646bd5193d3d2b6aa20"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.524018530-524187133": {
+      "bytes": 168604,
+      "sha256": "060cd879d97f9e4254f7c72e387d8d9f4fff4abf346c3d08b39d4affe8f03804"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.524187134-524354173": {
+      "bytes": 167040,
+      "sha256": "e6ade785ca9bd5ef6b0ba3e24911261895db5e8496980628dfd9633177eba472"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.526808586-526977975": {
+      "bytes": 169390,
+      "sha256": "37e3faa561874e08f689bcbe43d3835e33edaec0c6955579d8bddf13f7c221b3"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.526977976-527146006": {
+      "bytes": 168031,
+      "sha256": "82a4959b0bfe2d5b7ca3f75a6c699d0b43468377c1525c841faf8b0bf9599e68"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.567564270-567731607": {
+      "bytes": 167338,
+      "sha256": "7a560ced0764e5903f780d321c90256afb9c91c3beeeeaaf3cb551d9ab5947ce"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.567731608-567900679": {
+      "bytes": 169072,
+      "sha256": "38f48583278bfeac818e06622963969b3d10ec391bbb3608c699b97efd9b47c2"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.570348775-570515489": {
+      "bytes": 166715,
+      "sha256": "ef679cb80f8bf1c391a4440a755583b652d14298ca18a73657e71f0c269d5f92"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/2/2/1.570515490-570683947": {
+      "bytes": 168458,
+      "sha256": "930c1d89a2401cb5e10b39e32f96115719b6fbcad01218c3ae8bc659ca6bada4"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.-65540": {
+      "bytes": 65540,
+      "sha256": "455b6dd508a8b2a5fb87eebc3d04a06328cf10eadf359fd2391aa428447b9c5f"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.403904754-404070781": {
+      "bytes": 166028,
+      "sha256": "350b89e035edf2eb2c0dcb29bc5b9cbe4578cd1aa89d966961cc47bd7e89d620"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.404070782-404241670": {
+      "bytes": 170889,
+      "sha256": "6a0179b7e186a334c691bf688c74c79e3b7ce44766456e2c9864ddd09de5d5fa"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.406644543-406815559": {
+      "bytes": 171017,
+      "sha256": "053ad6b8db5c5290a3d627dce652d54705808daa0efeb04c4d029fec9e3a60e1"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.406815560-406987484": {
+      "bytes": 171925,
+      "sha256": "ad6f43fa906bb51fe43106ce7bc463c451e73825d870b994a91f5fe2b412c107"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.448421330-448591680": {
+      "bytes": 170351,
+      "sha256": "967faa12b8be26ca68782a80c7276a760eb890d2987510694d569ceabe18dea9"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.448591681-448765964": {
+      "bytes": 174284,
+      "sha256": "1791d8f57994b0c3a17845b51d800339dfa13183b55b18be9ef3002c6c66aed1"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.451184932-451357816": {
+      "bytes": 172885,
+      "sha256": "d00841392b13b24a74f68825742068782782a252c3198f7fc6795ac30a309306"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/3/2/2.451357817-451525779": {
+      "bytes": 167963,
+      "sha256": "50a87d824ae45e54bfc1fbc7bfa483d5ee392fe14531420a378d43a26d0fb8c1"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.-65540": {
+      "bytes": 65540,
+      "sha256": "48a535c9212cdd045ef0f451ded67ff53738380e0846feb8937413e0e302f3ca"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.498451853-498621866": {
+      "bytes": 170014,
+      "sha256": "38bdf6dee4155d9df48d129f54892b8f33e473034e16482d68bf1300252ebd37"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.498621867-498790337": {
+      "bytes": 168471,
+      "sha256": "2a55f420fe1758fb9636ae050d6a89cf1de3b8138179a9109c5e6f79e90ef706"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.501133428-501300738": {
+      "bytes": 167311,
+      "sha256": "e4bab20655936537e84908cd8884d1628e4fae2fda6ae0f0149511101c8c564f"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.501300739-501469363": {
+      "bytes": 168625,
+      "sha256": "1f2dd8eaeb8dfb3c6787e0e0b1fc5a609f6ce27b4f1e0b82a66d90d11dd3aa1c"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.541231526-541399028": {
+      "bytes": 167503,
+      "sha256": "4a9ea67ad87d3dfd6a9725aa41e2ef950a45ba342a40322e04512ded6424b693"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.541399029-541565966": {
+      "bytes": 166938,
+      "sha256": "3723dcfa36557e2508c0a849f2266172016a74278b84a6bce6a7ed4908fdd7bb"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.543889315-544053783": {
+      "bytes": 164469,
+      "sha256": "ba6f2eb55363bfe9fdd836caf846ab3de215d6b5ba6c7841415696cfa8d81878"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/c/4/3/3.544053784-544218965": {
+      "bytes": 165182,
+      "sha256": "9d84acc756c11302cbc87c4ffc8e0bdcfe639df889270333acf59548125ec0e1"
+    },
+    "PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/zarr.json": {
+      "bytes": 1166,
+      "sha256": "38da812588ea70372ee63bc6991227ed9fa8fa75e429442599555c9e29296c45"
+    }
+  },
+  "volume": "20261223201937"
+}

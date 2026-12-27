@@ -1,5 +1,11 @@
 # Release history
 
+## [2.40.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.40.0) · 26 December 2026
+
+- [Check depth order](PHYSICAL.md) with a standalone CT viewer and a portable Python kit. Reproduce 21 PHerc0814 patches, compare a local TIFF or matched export and resample other surfaces at signed physical depths.
+- Distinguish reversed layers from reversed normals on a known grid. Report incomplete support and mismatches separately. Preserve the source files.
+- [Test missing depth metadata](PHYSICAL_REPLAY.md) with stock Villa on three additional regions. All 36 imposed settings were identified, with 72 one-unit differences. Twelve negative controls were refused and four grids had no eligible location.
+
 ## [2.39.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.39.0) · 26 December 2026
 
 - [Move a patch through CT](BOUNDED.md) in an offline viewer. Inspect three linked sections, compare a local block, export a TIFF for Villa and replay an edit as a native XYZ grid or a small recipe.

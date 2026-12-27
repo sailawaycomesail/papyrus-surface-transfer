@@ -1,0 +1,1125 @@
+{
+  "credit": "Vesuvius Challenge and contributors, CC BY-NC 4.0. Cropped scan data, surface windows and measurements prepared with OpenAI Codex. See DATA.md.",
+  "crop": "Choose per axis between the containing chunk start and floor(center) - 31. Stay in the original ray footprint. Minimize squared distance to the cube center, breaking ties by ascending ZYX.",
+  "depth_um": [
+    -94.76050000000001,
+    -85.16449999999999,
+    -75.5685,
+    -65.9725,
+    -56.37649999999999,
+    -46.7805,
+    -37.1845,
+    -27.588499999999996,
+    -17.9925,
+    -8.3965,
+    1.1995,
+    10.795499999999999,
+    20.391499999999997,
+    29.9875,
+    39.5835,
+    49.1795,
+    58.7755,
+    68.3715,
+    77.9675,
+    87.56349999999999,
+    97.1595
+  ],
+  "depth_voxels": [
+    -10.121822260200812,
+    -9.09682760093997,
+    -8.071832941679128,
+    -7.046838282418286,
+    -6.021843623157444,
+    -4.996848963896603,
+    -3.9718543046357615,
+    -2.9468596453749196,
+    -1.9218649861140782,
+    -0.8968703268532364,
+    0.1281243324076052,
+    1.1531189916684468,
+    2.1781136509292884,
+    3.2031083101901303,
+    4.228102969450972,
+    5.253097628711814,
+    6.2780922879726555,
+    7.3030869472334965,
+    8.328081606494338,
+    9.35307626575518,
+    10.378070925016022
+  ],
+  "hashes": "SHA-256 of each NPZ file and of raw C-order array bytes. Numeric arrays use little endian.",
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "normal_convention": "Unit row tangent cross column tangent, evaluated on the full 128 by 128 XYZ grid.",
+  "plan_sha256": "36049fc9959186908b41d367c5dbf4d5e9dbec49587a94d253164f00f00a8701",
+  "point_xyz": "xyz + normals * depth_voxels[k], in level-zero voxels. Plane 10 is 1.1995 um off the surface.",
+  "sample": "PHerc0814",
+  "sites": {
+    "20250928235954-1": {
+      "aligned_sha256": "0ce1e20209a3bb6a63671b56c99d4abf5f46826f7ee132af2de9fdf4457fd3c5",
+      "aligned_step": 0.05,
+      "arrays": {
+        "ct": "5e5aabd21407653278f489c8e188d5e86363c79599000e8cf7d3f670807da81b",
+        "layers": "2268013055d4c73bf78107dc2d6daafe1f2c06f55c0c158b0cd5c12679a110d9",
+        "normals": "ec95792dba8c743bc02e17205c991ed9f46a6d9edec065c41656731c08611e2d",
+        "origin_zyx": "a3f0ced3fe9b7a98d1261e27d14ac34dde7eff091badfc70c2eb006b85459d09",
+        "xyz": "b91d5bc06e79a1cfe167087f2583ae5b589b54e766789283f099a0a38fef306d"
+      },
+      "canvas_center_rc": [
+        320,
+        1856
+      ],
+      "decoded_chunks_zyx": {
+        "40,41,27": "f99a8652f0d532b748b640d696f4904602ce56aab8a20e45e522bc538cc87820",
+        "40,41,28": "61bc3fe858ee1edcb65220d5c74bf3617e46ae5b81936a54d612b01129b772ba",
+        "41,41,27": "078365809692c9e4fb145991ea7ede0afcd76dc4a88e57387182989b2eb8bede",
+        "41,41,28": "30e628f87a100edda7416489080f7ab8b4bc040e4fc448551f069cf7e2e668f4"
+      },
+      "file": "20250928235954-1.npz",
+      "fine_layer_canvas": "PHerc0814/segments/20250928235954-auto_grown_20250928235953722_copy/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "fine_layer_level": 0,
+      "grid": {
+        "archive": "PHerc0814-on-20261223201937.zip",
+        "directory": "20250928235954-smooth-on-20261223201937.tifxyz",
+        "method": "smooth",
+        "shape_rc": [
+          117,
+          174
+        ]
+      },
+      "grid_xyz_sha256": "ee3b8e1fa8a71d12c9b6ba506f3484e1a653592a780d3339dd606d8a2347660f",
+      "median_pitch_rc_um": [
+        9.428962495777412,
+        9.4331552192174
+      ],
+      "origin_rc": [
+        256,
+        1792
+      ],
+      "origin_zyx": [
+        2591,
+        2624,
+        1757
+      ],
+      "segment": "20250928235954",
+      "sha256": "3fb66edd6578f05b20c6677504351d46cdd55c2492e0ac46f86180cf97fdbb64"
+    },
+    "20250928235954-2": {
+      "aligned_sha256": "92f598503ad5adc60366e7d731f01120303b2d98d4fce150af7873cfdb37a0fb",
+      "aligned_step": 0.05,
+      "arrays": {
+        "ct": "f8b1bdc265e69dcca66f9d74d90c85c70304a63d9788fb094dabe6913127bc3c",
+        "layers": "ac28f9091096936caac8c8c2bc9dab3515f51351b49994af8ee6707295fcb7d2",
+        "normals": "dec404dd1021dab3b9bd68a2587df4160d3a07731525d66ddd29bf4ee23e1d3a",
+        "origin_zyx": "443af4086d10f2a5b818d1660bd2eed941539b5522f91387beb9b748158ebe01",
+        "xyz": "0ed5118eebc0b6c0e4bae34f5984b081074c7abef6d8118e66c75a30fdf82537"
+      },
+      "canvas_center_rc": [
+        192,
+        2624
+      ],
+      "decoded_chunks_zyx": {
+        "37,35,37": "7feab38fabf2adf0fee43555b4df41482ffae422841bf979cb940e0ed2441ba5",
+        "37,35,38": "0b722f83a558767eceeb9754e899f36e99e72ec3521b1c173c2ed9c4a3f4d936",
+        "38,35,37": "391293120b65689f585829d8669042c59e38a38f508835dd7df5b470c5e3ab64",
+        "38,35,38": "aafe30d6cac5d0d8219df165004e98d4147ead95890ddab770b93cccc365b7ab"
+      },
+      "file": "20250928235954-2.npz",
+      "fine_layer_canvas": "PHerc0814/segments/20250928235954-auto_grown_20250928235953722_copy/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "fine_layer_level": 0,
+      "grid": {
+        "archive": "PHerc0814-on-20261223201937.zip",
+        "directory": "20250928235954-smooth-on-20261223201937.tifxyz",
+        "method": "smooth",
+        "shape_rc": [
+          117,
+          174
+        ]
+      },
+      "grid_xyz_sha256": "ee3b8e1fa8a71d12c9b6ba506f3484e1a653592a780d3339dd606d8a2347660f",
+      "median_pitch_rc_um": [
+        9.428962495777412,
+        9.4331552192174
+      ],
+      "origin_rc": [
+        128,
+        2560
+      ],
+      "origin_zyx": [
+        2424,
+        2240,
+        2405
+      ],
+      "segment": "20250928235954",
+      "sha256": "edee299c70482e30e40c05244336843e1ea77842e74f1bb542fa741c16c53a75"
+    },
+    "20250928235954-3": {
+      "aligned_sha256": "5efde3eaa5b128c4ab1698f8afb32999489509f1f1dddce6945f492c3f0ef4f2",
+      "aligned_step": 0.05,
+      "arrays": {
+        "ct": "9a47404ce4b92755944cbd14f2563132171fdf6d94d351fafcabb96175649561",
+        "layers": "32b118d12db995ef05a0ef8ecf0bdd7d2682a50cfbb354444ddd0d1c37adb04f",
+        "normals": "b7fffee37aacda0b4200ef58e066ad1edd74b0386f126900d73856a5f6e733cc",
+        "origin_zyx": "95f618586a736aa7cfd43210e96bd607c02ebb4b402a9bb16096a336c2a5ea90",
+        "xyz": "1fd69c84252122cf62c89b680e180311035c1550ab94fae0c9932f10fdb72eb7"
+      },
+      "canvas_center_rc": [
+        448,
+        2112
+      ],
+      "decoded_chunks_zyx": {
+        "42,39,31": "f2ce4cbbcccdaf22ec7edd97f25bda94ed1c45997d9213059164d541c26e1370",
+        "42,39,32": "1beeb5b14414bcc725450545b0da08fdff3fb739e2d6990967923c93e052099a",
+        "42,40,31": "66816fcbe4ffe39baaea513f8899cb9ff77cf5414c8b36eb2178279cbfc7949e",
+        "42,40,32": "96abe185e455980a01adfccfb10f6211b00a72a1e51438ac5b5647dbe585bc85",
+        "43,39,31": "6749ce726f35e76f78857a123ecbe7856c25a46755e751f43df5fcad91c9a7b8",
+        "43,39,32": "2b707800f1be0beafd8f2e72c98d977e6b28158c2196cf92b836a440439ac1df",
+        "43,40,31": "68fd0a20c0728758a70178187a29635db8cafa99c89d8e719db4ce8511651248",
+        "43,40,32": "82bf70b812b26355cc8d50ba48b9be817777b2392ff795319a809638d532637f"
+      },
+      "file": "20250928235954-3.npz",
+      "fine_layer_canvas": "PHerc0814/segments/20250928235954-auto_grown_20250928235953722_copy/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "fine_layer_level": 0,
+      "grid": {
+        "archive": "PHerc0814-on-20261223201937.zip",
+        "directory": "20250928235954-smooth-on-20261223201937.tifxyz",
+        "method": "smooth",
+        "shape_rc": [
+          117,
+          174
+        ]
+      },
+      "grid_xyz_sha256": "ee3b8e1fa8a71d12c9b6ba506f3484e1a653592a780d3339dd606d8a2347660f",
+      "median_pitch_rc_um": [
+        9.428962495777412,
+        9.4331552192174
+      ],
+      "origin_rc": [
+        384,
+        2048
+      ],
+      "origin_zyx": [
+        2702,
+        2519,
+        1999
+      ],
+      "segment": "20250928235954",
+      "sha256": "aeaf67d0f6c3a79fc9528a68b4796fe97a38e28ad2c79d34124cb2de99fae291"
+    },
+    "20260225160055-1": {
+      "aligned_sha256": "f887a7a0a7010af3ef5d6bf5654a4da1727e1089093cb71ac4d98983e3c182fc",
+      "aligned_step": 0.05,
+      "arrays": {
+        "ct": "d5e68181f4e5ca1ab287c05641aef967ab8a9793e6e849b7179f1875df6787b5",
+        "layers": "36757f630f4119a38d93a0847d78c31a5ca45cdc33650e0c11de00ec27a1342e",
+        "normals": "382521bf9a3604499ce18d160308a60037abd53f0f9c75fdb82965f38baca8e3",
+        "origin_zyx": "f9ae9d9e0e1d2a30d1aca50ae8856b9db201cfcd381335ad45773f99149a9ddf",
+        "xyz": "46a89ac36e732dba4715e02938c5fbcf73501c4a91b0b240b9285e25aecb9a0a"
+      },
+      "canvas_center_rc": [
+        192,
+        960
+      ],
+      "decoded_chunks_zyx": {
+        "62,51,62": "b26054ea64f8cdb719e21c1fd08f6b43e9584eb58616aa71273e1165eb6a60a1",
+        "62,52,62": "4f40f02f7823f586309b5573ff7cbca15d826bf9449ed8dff360f87e603f9320",
+        "63,51,62": "a4d7d1f8f52443cc71f92f4488f3b81fd553a494facba6b14505412ca2e46be7",
+        "63,52,62": "74bf9ebb576ddce384afbc9e95ceb78e6ff314892cfa0d85b8b2898f394ae8d0"
+      },
+      "file": "20260225160055-1.npz",
+      "fine_layer_canvas": "PHerc0814/segments/20260225160055-auto_grown_20260225160055913/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "fine_layer_level": 0,
+      "grid": {
+        "archive": "PHerc0814-on-20261223201937.zip",
+        "directory": "20260225160055-smooth-on-20261223201937.tifxyz",
+        "method": "smooth",
+        "shape_rc": [
+          128,
+          127
+        ]
+      },
+      "grid_xyz_sha256": "4dc08dd6d522cd6b53483328048debfc7c535bde793ebdc7744339861060930f",
+      "median_pitch_rc_um": [
+        9.47391627326808,
+        9.460150929731084
+      ],
+      "origin_rc": [
+        128,
+        896
+      ],
+      "origin_zyx": [
+        4016,
+        3318,
+        3968
+      ],
+      "segment": "20260225160055",
+      "sha256": "ea9876aff3eabb7c46a51385b1da18eaf049d458256f626e6ea6b85c37f743a1"
+    },
+    "20260225160055-2": {
+      "aligned_sha256": "d89e1a338f63e5b22fd3460dd3dd679050415536dacf9870af3c6eb9e7aed908",
+      "aligned_step": 0.05,
+      "arrays": {
+        "ct": "8457e6d62b900bba9ef8899b97076f22049c8403b0689e96cf825d1aa4932cef",
+        "layers": "b5723c0f41d3705acca2b752b58e3e626d21d8014ff13e49bf905b9cf94c6b53",
+        "normals": "343bcf98f32e135514d437af9999ef61877cdad6ea63476c9513fefbd5ff5b10",
+        "origin_zyx": "7419590189b865e4c360d822f33db8fda44fec284009cdf2d08d68edb5c69f2a",
+        "xyz": "21f6bc4611044b15272b646aba03cb49e811c9af313322ed90940c0066c2d556"
+      },
+      "canvas_center_rc": [
+        1600,
+        448
+      ],
+      "decoded_chunks_zyx": {
+        "83,43,60": "3bb221c9fcf4ebd973289ee258ba0565fbafffbab31ba54e043459c9795672f3",
+        "83,43,61": "9fe9c3bf44780eb9e4a2fd0dd386d51f484e0b37d00b4225c7c0bbe79c5effe6",
+        "83,44,60": "f179ca7ec20b8d9b42558f29398d6e4009e93205e44bcbfc62f22786d3cbdcf1",
+        "83,44,61": "746c147cab29b6db31da5eecf06f63aded2a5e55693d3286aa4fa3651dfaf470",
+        "84,43,60": "68b259c2870e809b8470765f62df7523fac9bcfea5d17bab4ff5a4c0c08f9694",
+        "84,43,61": "5acf27fef999c47e9313fa1306112c5b651e29d7602f3e652774b029ddf97d3d",
+        "84,44,60": "7f63684004e27bba57baafb1f6f950a130f7f947b26fe416913d4f3b36d19ae5",
+        "84,44,61": "5205b37fd702f94bef260f83c06e981d73da3ad921ab0cfbc26fde169719ee4a"
+      },
+      "file": "20260225160055-2.npz",
+      "fine_layer_canvas": "PHerc0814/segments/20260225160055-auto_grown_20260225160055913/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "fine_layer_level": 0,
+      "grid": {
+        "archive": "PHerc0814-on-20261223201937.zip",
+        "directory": "20260225160055-smooth-on-20261223201937.tifxyz",
+        "method": "smooth",
+        "shape_rc": [
+          128,
+          127
+        ]
+      },
+      "grid_xyz_sha256": "4dc08dd6d522cd6b53483328048debfc7c535bde793ebdc7744339861060930f",
+      "median_pitch_rc_um": [
+        9.47391627326808,
+        9.460150929731084
+      ],
+      "origin_rc": [
+        1536,
+        384
+      ],
+      "origin_zyx": [
+        5338,
+        2792,
+        3866
+      ],
+      "segment": "20260225160055",
+      "sha256": "35b31b5461fc0020dc0100d02bd5b8824d9d4a2edfc3ed8a6cea056603eeedcf"
+    },
+    "20260225160055-3": {
+      "aligned_sha256": "125b2055b76db3284b0796bcdf635e8c7c624656380923c536e3f94a2e873f49",
+      "aligned_step": 0.05,
+      "arrays": {
+        "ct": "8e61fbbd8b3d79856298be5d5a3bf4a02d1fc9fd102dad33b8d1f465c43d9051",
+        "layers": "81eaf929f735f78313eeaff49177ae38931194dbe4fbd4dd832219802e9b8ade",
+        "normals": "ea527cc3e7948f2a83b816f3f550c2f6d557bf7913e9dadc2b455e0c54772155",
+        "origin_zyx": "376015937ec0613c80f59177397af340930583ea7d5ba494c0295f4612d7937c",
+        "xyz": "f4b1300c75c8b209ee198de3609c0670c690c96f566bb346f63434d7771ab14f"
+      },
+      "canvas_center_rc": [
+        1216,
+        832
+      ],
+      "decoded_chunks_zyx": {
+        "77,47,56": "3dedce1563ea735196d0003f335455e513712a1581bcdd9c2418beec4d40d667",
+        "77,47,57": "2be5e41ffde93db88bdfa1cca5907bfa808a470cf9161527d3d779439cce1a2b",
+        "77,48,56": "9db749a358b8a518ba47286f3ef475212e505b78ba28daf3ffc20a8781a71827",
+        "77,48,57": "af6710cf87d00b4dd426803522c85344ba680a53694f3fd73b1e7a25facfbe96",
+        "78,47,56": "cce607a5ba02be296188fc08afde5e0cd3464203f50c72aac00df3c9241e18bc",
+        "78,47,57": "d3c08b4dc2f63f9afda3d6929bec584d68fdc649a93fe796053331d28f2ce261",
+        "78,48,56": "42e3ed7ac43af584076657a9c821b848ced30c7979c09f82f2db529b3ae4989a",
+        "78,48,57": "e975880c6141740d4412b0e2c6f9fe1e76aa1a7c1470aaca88a19c27cbca2ccd"
+      },
+      "file": "20260225160055-3.npz",
+      "fine_layer_canvas": "PHerc0814/segments/20260225160055-auto_grown_20260225160055913/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "fine_layer_level": 0,
+      "grid": {
+        "archive": "PHerc0814-on-20261223201937.zip",
+        "directory": "20260225160055-smooth-on-20261223201937.tifxyz",
+        "method": "smooth",
+        "shape_rc": [
+          128,
+          127
+        ]
+      },
+      "grid_xyz_sha256": "4dc08dd6d522cd6b53483328048debfc7c535bde793ebdc7744339861060930f",
+      "median_pitch_rc_um": [
+        9.47391627326808,
+        9.460150929731084
+      ],
+      "origin_rc": [
+        1152,
+        768
+      ],
+      "origin_zyx": [
+        4937,
+        3061,
+        3620
+      ],
+      "segment": "20260225160055",
+      "sha256": "5a1b3402d92eb34a73ba3cbaeebfacb5a57b92ef6350ec09238821d07739a2bf"
+    },
+    "20260226000000-1": {
+      "aligned_sha256": "e7f1da6ddc8abe91d6306a8533211695b41507746ba339a48e88ff827ea68ba3",
+      "aligned_step": 0.2,
+      "arrays": {
+        "ct": "824721fa6ecc46ce18c336281140617767a0e34ef9f78a66def7acaa1537aef0",
+        "layers": "d5b32307afe5d2a935d61197e43f6895499ffb9062ff7d069e8b133ad4d8fda4",
+        "normals": "8b7c0ada3e59c33297140378d0d02fabf96a6b2f27bb4d77dbec031ac4953fce",
+        "origin_zyx": "942932b79fe05d0c2cd64d99689aa0e0792b6ad2675173c3a091407d8584ab0c",
+        "xyz": "9a4d8dd0af36c245de4e23426c0154cbfd9f74b335a0f081d423229bf4f1788e"
+      },
+      "canvas_center_rc": [
+        448,
+        3008
+      ],
+      "decoded_chunks_zyx": {
+        "42,34,45": "48bac8ed3c388433f660fa677aea57e4bee21a6cbd45dc6084b69a87540b93af",
+        "42,35,45": "030febe31ee3d8b6870ec76a27d22a03ff2b6ca4d2a1eb05c9f8cf05fc23a028",
+        "43,34,45": "291f9d2d915711e9c6bd44bdb57d96cea02adb56829da7c45b2d48905acf43b8",
+        "43,35,45": "1e8826702c78a0f178c44bdcc6aff3f4ed8df50ca22fc7f937d16dfaf78105b3"
+      },
+      "file": "20260226000000-1.npz",
+      "fine_layer_canvas": "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "fine_layer_level": 2,
+      "grid": {
+        "archive": "PHerc0814-on-20261223201937.zip",
+        "directory": "20260226000000-smooth-on-20261223201937.tifxyz",
+        "method": "smooth",
+        "shape_rc": [
+          426,
+          691
+        ]
+      },
+      "grid_xyz_sha256": "b15ba74d4346668c3bf96b85398a17cfb44707f58134ff48ccd92c0aec0dd9db",
+      "median_pitch_rc_um": [
+        9.642425750267158,
+        9.616546050125208
+      ],
+      "origin_rc": [
+        384,
+        2944
+      ],
+      "origin_zyx": [
+        2706,
+        2189,
+        2880
+      ],
+      "segment": "20260226000000",
+      "sha256": "94ed1aa89036c875ac44230722042aa443505131b412ee3e9979f3f879c0c151"
+    },
+    "20260226000000-2": {
+      "aligned_sha256": "48cf15ef5675def8b23ac4674228f2c07244ad13e676339bf6500cb5f3c95342",
+      "aligned_step": 0.2,
+      "arrays": {
+        "ct": "49cc668ae0d4e9b5191af49ea6897c5606a9e7fc5f44ba00de76ac667725d078",
+        "layers": "af284bee32b3a5be6053e520a52fe4652f1cf983314e649fb56acb3c99af8319",
+        "normals": "a180410b3c62cf17da5dbee9b47a2204d195531ae885b9124c05bd1e8489c57c",
+        "origin_zyx": "13078ce80314b23fa8dd1e72d3fe065cdc62ee15114b46fc4daf4fe80c09a485",
+        "xyz": "f2078d86850fcd7cb5eb7c04896beb1ba02081664b6eaee96ffe78b5dbf853c8"
+      },
+      "canvas_center_rc": [
+        448,
+        2240
+      ],
+      "decoded_chunks_zyx": {
+        "42,39,35": "7be8952a4fa46545693c053084bd3115f493ac6612bd474ec0e479c9915799da",
+        "42,39,36": "c917f7a106f818535482809a01d33d070dd7656ff4a877bbbd672c597b609c1a",
+        "43,39,35": "e6fca5c571cf428822b24e635a3a50d7bfd51104333daacf6dad56caca7b5563",
+        "43,39,36": "9b30b1b6ac539a7c1be80f54649c6a7dbc0c6f6ca7ab6abcc9301e8944c307bd"
+      },
+      "file": "20260226000000-2.npz",
+      "fine_layer_canvas": "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "fine_layer_level": 2,
+      "grid": {
+        "archive": "PHerc0814-on-20261223201937.zip",
+        "directory": "20260226000000-smooth-on-20261223201937.tifxyz",
+        "method": "smooth",
+        "shape_rc": [
+          426,
+          691
+        ]
+      },
+      "grid_xyz_sha256": "b15ba74d4346668c3bf96b85398a17cfb44707f58134ff48ccd92c0aec0dd9db",
+      "median_pitch_rc_um": [
+        9.642425750267158,
+        9.616546050125208
+      ],
+      "origin_rc": [
+        384,
+        2176
+      ],
+      "origin_zyx": [
+        2710,
+        2496,
+        2268
+      ],
+      "segment": "20260226000000",
+      "sha256": "c009920dd57b8dfacbe59b39c0a4cf0a07da88238613b7bd8993da7717cba1fe"
+    },
+    "20260226000000-3": {
+      "aligned_sha256": "a8e18c7b43681530bb3497518d384fe7bfb40220db3253375e073de17e119716",
+      "aligned_step": 0.2,
+      "arrays": {
+        "ct": "66f0a134e399863f2751e85f0312f30400d3f34f8bb6be2221ba4a3bae5fc533",
+        "layers": "6cbe3a21fa305ad2aa2e6ddc06d2e6b6add3dd6d96b616b1e82edb1919a6683d",
+        "normals": "0b40a31a4a9037a58217a864347e3d1557b6709a04801d3baa6762c91968c3ae",
+        "origin_zyx": "631e22bb46995497c95957660355cd84338f899386f6f9578bd5b771ceeaaa81",
+        "xyz": "42cd312f5cbb2ecaa1cb2da7c67ccb745a211915ccfce9358896c2f1878f6dc5"
+      },
+      "canvas_center_rc": [
+        832,
+        2624
+      ],
+      "decoded_chunks_zyx": {
+        "47,34,40": "23eb3a0110d8f2b76fe29ad5f4e377375aedbbef6c409c74e7fac95ab326e335",
+        "47,35,40": "acdad2c5d7e3006b92a2fe2df6a69a31db0c9bcbe2487f87ad945a23a0ac5253",
+        "48,34,40": "a30762c7d36f42a1abf5b794ad860ac3b8fae2b1fe2d410b2b12042e588ef4b5",
+        "48,35,40": "5a22a9c5749463261ce05a09f29967edf202280310cab83363d38f581988a9c4"
+      },
+      "file": "20260226000000-3.npz",
+      "fine_layer_canvas": "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "fine_layer_level": 2,
+      "grid": {
+        "archive": "PHerc0814-on-20261223201937.zip",
+        "directory": "20260226000000-smooth-on-20261223201937.tifxyz",
+        "method": "smooth",
+        "shape_rc": [
+          426,
+          691
+        ]
+      },
+      "grid_xyz_sha256": "b15ba74d4346668c3bf96b85398a17cfb44707f58134ff48ccd92c0aec0dd9db",
+      "median_pitch_rc_um": [
+        9.642425750267158,
+        9.616546050125208
+      ],
+      "origin_rc": [
+        768,
+        2560
+      ],
+      "origin_zyx": [
+        3069,
+        2206,
+        2560
+      ],
+      "segment": "20260226000000",
+      "sha256": "aaf681c59bfac0c35e8fd2cfa3648947db07080d094d7c9f5ab4ca6f6ec76db3"
+    },
+    "20260226110425-1": {
+      "aligned_sha256": "2e4d17501167bcb9fcbf98977ecebe63bf62545b44090565c8178f8e1f63c733",
+      "aligned_step": 0.05,
+      "arrays": {
+        "ct": "fe9c38262951272a12e43ecc494841b6b7b2fb24e1eec47dc636fe7c8b42d299",
+        "layers": "90c22f819d450976069099cf318bf24fd23e7610233fe58c8a445592fcd980b4",
+        "normals": "0aca12b017ff8de0ffd54eba0f5a23e6afe55b5b4e78e7d0abe9062bfbb2771d",
+        "origin_zyx": "30014cbea58d2df2a98fd9b08bf73d835a3addaaf69daaae6f68dcd0d96e236c",
+        "xyz": "57aa0f92a285237196aa0ccc94b688772e16c76a98d5d361227aa3642ec30cdd"
+      },
+      "canvas_center_rc": [
+        832,
+        3264
+      ],
+      "decoded_chunks_zyx": {
+        "47,32,45": "433b486a8810c34276a7353c520919f2fe2b8c2be61caa9c657a2903dc57c068",
+        "47,32,46": "2c2fb9c4966a5f16e7fe840d205239a485d70956d3e943006fb81a5f46b1486b",
+        "48,32,45": "7a30e396d75be83db8e8504222019966a1d32a330fc2d88aee81a4d8048b19da",
+        "48,32,46": "2afa12b01434dba2d82d25ed558bb0f0096be13876c2b888c715d16f3da410f5"
+      },
+      "file": "20260226110425-1.npz",
+      "fine_layer_canvas": "PHerc0814/segments/20260226110425-auto_grown_20260226110425097_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "fine_layer_level": 0,
+      "grid": {
+        "archive": "PHerc0814-on-20261223201937.zip",
+        "directory": "20260226110425-smooth-on-20261223201937.tifxyz",
+        "method": "smooth",
+        "shape_rc": [
+          115,
+          186
+        ]
+      },
+      "grid_xyz_sha256": "b7333e58ad99f8f9621be4e822fdf017202deb92998fd389d5f41fcc222468b3",
+      "median_pitch_rc_um": [
+        9.461463026961315,
+        9.381905904871742
+      ],
+      "origin_rc": [
+        768,
+        3200
+      ],
+      "origin_zyx": [
+        3036,
+        2048,
+        2920
+      ],
+      "segment": "20260226110425",
+      "sha256": "c7fce2f58bf87458bf6eb9eac2e3991065d2dec4a2a48c4ca8be215fc49ea877"
+    },
+    "20260226110425-2": {
+      "aligned_sha256": "17331b31781e58113f1ef3cf51b9dec906db996d9fd307924605975280947d58",
+      "aligned_step": 0.05,
+      "arrays": {
+        "ct": "573d540bb0869f6409e4e597ca29b6be13c39334c387a777124d4b30975cd07a",
+        "layers": "58191a849dc0594f2f5354a99e1824b50600c1d02fa4c69219032d0947e1ed31",
+        "normals": "06a51a527a607d34189dac94f98c9c075fd47a9bc99e9613fa4e587ce55b0d71",
+        "origin_zyx": "772cb5ca5a19b2ef32642c4712f965b52226a8d6edaa83c811e62a2713f48b2f",
+        "xyz": "b9a613dbaa9dc4a31915f16b4e0def26821dcc80305036d23e16fca7fc2e78e0"
+      },
+      "canvas_center_rc": [
+        320,
+        1344
+      ],
+      "decoded_chunks_zyx": {
+        "40,48,25": "e27669b66d8a18c11783e76a3386baea1b0a110746671e3e662031f43f479302",
+        "40,48,26": "067166b2bed6f2c4d836b5643c1221b72849253adc20e62a0f39c43f8fc17c27",
+        "40,49,25": "077632faa39b8456aed94f5ac6b19e96c0309f8c672a45da9dd740d6a86a87a0",
+        "40,49,26": "f7f03c9d0d8dd999b10405c814cdf6f74507f1e0cdf94755fd326fee9b95da06",
+        "41,48,25": "7e8e44459d045a6138efa1d9278a6a7241a6952ca8a55f75954c311576e2c4cc",
+        "41,48,26": "8198acb3ed226d9adaa158e007383a953ef5a270c2bf20ee464b6dd99d1dd4dc",
+        "41,49,25": "487543f213724d7b9c31f011e161af73093edc9cbbbcd0db4deeab6466a8ea4d",
+        "41,49,26": "aeb5d8f70e8e74647b31d5a276bd554638cca7daaabd438933300ebcf22955c3"
+      },
+      "file": "20260226110425-2.npz",
+      "fine_layer_canvas": "PHerc0814/segments/20260226110425-auto_grown_20260226110425097_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "fine_layer_level": 0,
+      "grid": {
+        "archive": "PHerc0814-on-20261223201937.zip",
+        "directory": "20260226110425-smooth-on-20261223201937.tifxyz",
+        "method": "smooth",
+        "shape_rc": [
+          115,
+          186
+        ]
+      },
+      "grid_xyz_sha256": "b7333e58ad99f8f9621be4e822fdf017202deb92998fd389d5f41fcc222468b3",
+      "median_pitch_rc_um": [
+        9.461463026961315,
+        9.381905904871742
+      ],
+      "origin_rc": [
+        256,
+        1280
+      ],
+      "origin_zyx": [
+        2609,
+        3098,
+        1613
+      ],
+      "segment": "20260226110425",
+      "sha256": "b5384b7f1bdeecd2caed4caec504ca9574928e61c96af5a7563aef6fa1729e78"
+    },
+    "20260226110425-3": {
+      "aligned_sha256": "53dad78ce07ee1280ae54e6fff483e14d8d6a4e7318e95079ed7f2ce93601e12",
+      "aligned_step": 0.05,
+      "arrays": {
+        "ct": "07d5c1e2734c0c01d14ad8a9bc0ccc378f958a3ae26d4321b61c08f457d746de",
+        "layers": "6d63d270219cc119ccf83b2e972932e796181a811be6947c0e47e87a2368e0b1",
+        "normals": "a3c219be4b1642358ece8adca6362dddb3ee8be84e85df3d759d0160f93ee9f3",
+        "origin_zyx": "4ad0e651845eeb1d66e31737160f2e1745d74460e0e75fdf344afe2bde7353f3",
+        "xyz": "e04e50c3a6a1a6db6ebbaa865230e8c2bfb0fe2bb6ba087506e115b023517dd9"
+      },
+      "canvas_center_rc": [
+        704,
+        1856
+      ],
+      "decoded_chunks_zyx": {
+        "46,42,27": "1251b23b5e0255990416558d8037fc020a052826899fc663a2b3f99157c0701b",
+        "46,42,28": "023ee01138bd1e437ee5c777fba1ce93f2ab2776bfb7911e516346db04311b70",
+        "46,43,27": "a4e44c0362507e8d600e275ce3e87c342ac74233eed4815178e3d04ef19d4926",
+        "46,43,28": "4951d5f6e7e3d90c07f0f27c23577e749d4844e7f052a2e58aaf86dc39ecd6c0",
+        "47,42,27": "d0a514e163e643ed8b66d526cacb02d5cbd733ba397a6326cb2a85b01471f524",
+        "47,42,28": "2ea3be3020d36fc0048b7fc6497962ae231f0eda7f41008b1f739dec11875e3d",
+        "47,43,27": "15bfa702540dfab4e934c67fd9889e072b4b235d235b5aa453e6796aa06094ca",
+        "47,43,28": "445b225360e2df6bee07193900281fe0e71e32019d266ad3dff8d23c6554c237"
+      },
+      "file": "20260226110425-3.npz",
+      "fine_layer_canvas": "PHerc0814/segments/20260226110425-auto_grown_20260226110425097_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "fine_layer_level": 0,
+      "grid": {
+        "archive": "PHerc0814-on-20261223201937.zip",
+        "directory": "20260226110425-smooth-on-20261223201937.tifxyz",
+        "method": "smooth",
+        "shape_rc": [
+          115,
+          186
+        ]
+      },
+      "grid_xyz_sha256": "b7333e58ad99f8f9621be4e822fdf017202deb92998fd389d5f41fcc222468b3",
+      "median_pitch_rc_um": [
+        9.461463026961315,
+        9.381905904871742
+      ],
+      "origin_rc": [
+        640,
+        1792
+      ],
+      "origin_zyx": [
+        2950,
+        2718,
+        1791
+      ],
+      "segment": "20260226110425",
+      "sha256": "23a9aa743536da73b0f542d24f03167fdf044d8c723c13ccadd18250c1acb8df"
+    },
+    "20260226113324-1": {
+      "aligned_sha256": "febf9edf0e38cf25660a4a8b0d1695b737ee1e03c03c5701754986edb7092284",
+      "aligned_step": 0.05,
+      "arrays": {
+        "ct": "aa8d2232b8f0722da6d265bd72dc2a1da84be77a11e48d870ec4ad1959ecb50f",
+        "layers": "2a19c222f79ec383337345985e671fba20db6dae4f0740c980067b2f62d85519",
+        "normals": "82c7832d4c7be0826b4d0b57deac17e47de27d4cab06147aef0dd487759ef271",
+        "origin_zyx": "dac71dff7b569fa1126347fd66cf8dcb4698028ab9d21473a9c2f56d997b53b9",
+        "xyz": "91ead7398f0e9f1d2e394b116dcf9e44c8e2419a10d8d95940db2a801fa7afe5"
+      },
+      "canvas_center_rc": [
+        448,
+        1600
+      ],
+      "decoded_chunks_zyx": {
+        "42,44,25": "c6916d3a992ec197e3d49c27ed0c95edc294e04f251cfcfb63429a63eed8852c",
+        "42,45,25": "0186f8903195b8c53381b54e081e671d1de83e531f7fd9cf66ad18c1e69fb718",
+        "43,44,25": "a9be6b0882c3544a39d032170b4750053dd737e86b91c354f64e2cbe0ce9f5cb",
+        "43,45,25": "0c12b1c8d2024efa2551dd8ef6980cda131e20d2282258cea9d43098db27de83"
+      },
+      "file": "20260226113324-1.npz",
+      "fine_layer_canvas": "PHerc0814/segments/20260226113324-auto_grown_20260226113324624_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "fine_layer_level": 0,
+      "grid": {
+        "archive": "PHerc0814-on-20261223201937.zip",
+        "directory": "20260226113324-smooth-on-20261223201937.tifxyz",
+        "method": "smooth",
+        "shape_rc": [
+          116,
+          192
+        ]
+      },
+      "grid_xyz_sha256": "c938f1f9a7ac5975f5a4e8de4916ad5678f23e99138f75cd06cb83a76b955924",
+      "median_pitch_rc_um": [
+        9.4182378348043,
+        9.385039725533339
+      ],
+      "origin_rc": [
+        384,
+        1536
+      ],
+      "origin_zyx": [
+        2722,
+        2843,
+        1600
+      ],
+      "segment": "20260226113324",
+      "sha256": "0a2dfe44e583b45e438395d382ee7c33bc3d38c2e1bd6d20e7a550185cb65c3f"
+    },
+    "20260226113324-2": {
+      "aligned_sha256": "2f32e59061d8aa537316446d6d08b131f2101411e8ceb9c1432cd7887ccc81ee",
+      "aligned_step": 0.05,
+      "arrays": {
+        "ct": "ca982b5547eab8e7e42a5ad1bdd8ecaf57d88df3e983aeeca8ad7f9ca11ec642",
+        "layers": "5ebb6e80f0ced895e8df1142416add5c21b23a484a3e2fe5ff54aff122281368",
+        "normals": "254483e62085d408ea25a1d4b894ecbb560c9d248773738338d76892003655de",
+        "origin_zyx": "63186e47acfec681d95d0696b7605af326578ccf6faf8e246255b9f79008b6a4",
+        "xyz": "346752c7efa56cf7dab0b6745b5093badf0d1625eec23d69a50fb207f9309271"
+      },
+      "canvas_center_rc": [
+        960,
+        1728
+      ],
+      "decoded_chunks_zyx": {
+        "50,43,25": "fe24d916e8c9e0647f5d6ab49ee789e1a187b6b3f7e5a9b40ffdc78da5c5ff5c",
+        "50,43,26": "83f7438b635ebba581eaad026c1e9a19fe0dee92a65931fe95bdf8e6dc647e1e",
+        "50,44,25": "90b4d6e8b538425f3a4301ac961f2b7ebdf5fc1571fe0651690843b51b1080c8",
+        "50,44,26": "e911de519004bce929432e3601c6bda432b1a3fbe2e8272de8595679dcfa090b",
+        "51,43,25": "ab00b056ab1882299efbb12f1d29f4ddf68804f9b903e252a3a42e18e7554f14",
+        "51,43,26": "6fba82d38edcda86015972d526c65338e9e1a3f05de037f9f69c055c52ad644c",
+        "51,44,25": "5c9d55199ffd0f271d6058d0d747edd5c86665d5bf5f71642259cadb613636e6",
+        "51,44,26": "ab07eeaf1cece16e8e773d43be21411c7a86c837b249555550a01c7bc1ea997a"
+      },
+      "file": "20260226113324-2.npz",
+      "fine_layer_canvas": "PHerc0814/segments/20260226113324-auto_grown_20260226113324624_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "fine_layer_level": 0,
+      "grid": {
+        "archive": "PHerc0814-on-20261223201937.zip",
+        "directory": "20260226113324-smooth-on-20261223201937.tifxyz",
+        "method": "smooth",
+        "shape_rc": [
+          116,
+          192
+        ]
+      },
+      "grid_xyz_sha256": "c938f1f9a7ac5975f5a4e8de4916ad5678f23e99138f75cd06cb83a76b955924",
+      "median_pitch_rc_um": [
+        9.4182378348043,
+        9.385039725533339
+      ],
+      "origin_rc": [
+        896,
+        1664
+      ],
+      "origin_zyx": [
+        3224,
+        2762,
+        1655
+      ],
+      "segment": "20260226113324",
+      "sha256": "5c0125328710fccc07a60ee44e956a8e42bf50c8e0b623bdc7ae6f7858a892c5"
+    },
+    "20260226113324-3": {
+      "aligned_sha256": "991605f7369fc5a214c324a999827c6d87c9fbdc4e74c7ed1e8bea878a75cbee",
+      "aligned_step": 0.05,
+      "arrays": {
+        "ct": "5f750b4a85e71bcf0ab0eafebb01c0251ff3aba6251e514c35f38a400eda4dca",
+        "layers": "e13b50782cdb6b39a4a1477f851191b65138ab9f8c2bf8fbaae5d1b26cbc08fc",
+        "normals": "25d84ad297ff44838432b73568d7de06b3e553799187deba5637b899bfd33129",
+        "origin_zyx": "f776c2ea932e112e1103370ce17bb0f5fbe1e9a227d219dcf96f5d17fba17294",
+        "xyz": "08c403c6a524bd971ef984af6ea6841689c2cefe3653869cf6ee26d72bd7471a"
+      },
+      "canvas_center_rc": [
+        320,
+        3008
+      ],
+      "decoded_chunks_zyx": {
+        "39,32,41": "94a1aa417be595515a042513cedaa2f0389d4990422531d97da36dc6d7051b3a",
+        "39,32,42": "7016c8fced391ca0c3689a0ddc303c7663a5306850c6c81a7f7e2f0f6c0fdb27",
+        "40,32,41": "9fd15017e01de8a2957e5e3306dfe40fbad6a1277971b0124bda257541b9ff5d",
+        "40,32,42": "cb0fe33b0be452b8f087f2735629947f3c37ce3ee82cd7a58e157bb5c6939976"
+      },
+      "file": "20260226113324-3.npz",
+      "fine_layer_canvas": "PHerc0814/segments/20260226113324-auto_grown_20260226113324624_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "fine_layer_level": 0,
+      "grid": {
+        "archive": "PHerc0814-on-20261223201937.zip",
+        "directory": "20260226113324-smooth-on-20261223201937.tifxyz",
+        "method": "smooth",
+        "shape_rc": [
+          116,
+          192
+        ]
+      },
+      "grid_xyz_sha256": "c938f1f9a7ac5975f5a4e8de4916ad5678f23e99138f75cd06cb83a76b955924",
+      "median_pitch_rc_um": [
+        9.4182378348043,
+        9.385039725533339
+      ],
+      "origin_rc": [
+        256,
+        2944
+      ],
+      "origin_zyx": [
+        2539,
+        2048,
+        2658
+      ],
+      "segment": "20260226113324",
+      "sha256": "87e0f3f48644164bfca0243876c051ed2d983dbb8d17c8d9ed836fd30ff8dbad"
+    },
+    "20260226121302-1": {
+      "aligned_sha256": "756738c9a843d4c5bdad193915aed05aa33b4d790f9c2685b53663b366cb30b0",
+      "aligned_step": 0.05,
+      "arrays": {
+        "ct": "4178302324ad7c73e0b5fbce5c4f4d8a5c6b8558b350597253b6fb68dcebb9e0",
+        "layers": "d2d0043da66176cdbeb5c6993151730d283db4afb5670e5a9a01bc42c4b91542",
+        "normals": "b63a3404a5392000dcfe39f91f8f0fee81fb6778255cdc51e080eb0fe0ea7fde",
+        "origin_zyx": "4c2aa43102064e9ae5b3a1255c07692efe009508d3d08a2c7f22e4af35a0b04b",
+        "xyz": "57cafcf54af9858f8ed3ef0ec2f1d29904c725a21ea0aa2a7a8901a73c4831ff"
+      },
+      "canvas_center_rc": [
+        1600,
+        2112
+      ],
+      "decoded_chunks_zyx": {
+        "59,39,30": "832ddfd3aa24f3fbbd8aa3f165cdf0f2960fc692a07fe7a6a472f532af8e200f",
+        "59,40,30": "369a5c28110d5dfe98a791e566801087dbca75a457599c60c4d1855aaddc92a2",
+        "60,39,30": "c6c56341f24ca66a12e329abccf675d66a48b5e03a2ffe0c860a080435a138e9",
+        "60,40,30": "1fd4c38d1f53e83fa5154e1b95c2ad1d189b642a0b1413911dcde90a1982f903"
+      },
+      "file": "20260226121302-1.npz",
+      "fine_layer_canvas": "PHerc0814/segments/20260226121302-auto_grown_20260226121302716_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "fine_layer_level": 0,
+      "grid": {
+        "archive": "PHerc0814-on-20261223201937.zip",
+        "directory": "20260226121302-smooth-on-20261223201937.tifxyz",
+        "method": "smooth",
+        "shape_rc": [
+          118,
+          192
+        ]
+      },
+      "grid_xyz_sha256": "a606f871c5c10b284272e44188dd89fcb81c4c99a672b9637ae20f97ae4abd04",
+      "median_pitch_rc_um": [
+        9.423458853432727,
+        9.376333380644011
+      ],
+      "origin_rc": [
+        1536,
+        2048
+      ],
+      "origin_zyx": [
+        3782,
+        2520,
+        1920
+      ],
+      "segment": "20260226121302",
+      "sha256": "c70a1051cfcc6b2e17084f2fdd3061b44e26bf4492cd94d28f75e28777743751"
+    },
+    "20260226121302-2": {
+      "aligned_sha256": "53da653be94f3c8ce6fae2070d5842fc6c85baf184db7daf7c899a95f70be553",
+      "aligned_step": 0.05,
+      "arrays": {
+        "ct": "56923a2f5505b1fd5717ff1198fe18fa6277a4df15ecd1ba3ef2e53415bb8f24",
+        "layers": "3d7638ff0d43e106040f470d20ceb5c0ad1b3de077ef96d86e9a06eff776084b",
+        "normals": "c2b7d4180123f7d44560c4f232d9a9cb56b73fb46b42e9a586a3c2d3605925bd",
+        "origin_zyx": "363186f4bbbe08ef6ebec8ce7720d84551573a81f25a5d86d268781a5d472b73",
+        "xyz": "2b18e933098208b8c6bf7b6e62baf5ed161000fc0163cf04ea45a92cf990ee5c"
+      },
+      "canvas_center_rc": [
+        1600,
+        1600
+      ],
+      "decoded_chunks_zyx": {
+        "59,45,24": "3a29acffbc6aa76fe315ddad97e5c6fde565dcc74b15c573e56731da761292ed",
+        "59,45,25": "8a52724741e659b68519c4e76653a58bc2dc935d8196daba037796f8b864a462",
+        "59,46,24": "058cc2fad485437f660d95b0ce9648c9a3eb6837e2353031a2d79ab7637a363f",
+        "59,46,25": "5627a9318cf630f3182c5b40d6474b592fefa62f6a7cc06a6f14ee5f688b7659",
+        "60,45,24": "052d2889d84952247104cee549e1a63c1992a8f1f2931162896fda59d32ac305",
+        "60,45,25": "e1aeb4262509e5c06ec8eb8b6d1b3b39d867060da43dc79d6f3e6e8aca7e0acd",
+        "60,46,24": "d67aece7398ab7ad9b5697df3013d0be8021a0a06525475c8659d956b843618c",
+        "60,46,25": "704ad5cf41b854203b8275afbf6ee2bbab153ffe805dce7addbc917f425c28f0"
+      },
+      "file": "20260226121302-2.npz",
+      "fine_layer_canvas": "PHerc0814/segments/20260226121302-auto_grown_20260226121302716_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "fine_layer_level": 0,
+      "grid": {
+        "archive": "PHerc0814-on-20261223201937.zip",
+        "directory": "20260226121302-smooth-on-20261223201937.tifxyz",
+        "method": "smooth",
+        "shape_rc": [
+          118,
+          192
+        ]
+      },
+      "grid_xyz_sha256": "a606f871c5c10b284272e44188dd89fcb81c4c99a672b9637ae20f97ae4abd04",
+      "median_pitch_rc_um": [
+        9.423458853432727,
+        9.376333380644011
+      ],
+      "origin_rc": [
+        1536,
+        1536
+      ],
+      "origin_zyx": [
+        3818,
+        2883,
+        1587
+      ],
+      "segment": "20260226121302",
+      "sha256": "75bdb6f0c3522462b500ffbbeee41749bfa6ba9c41f54fb17f7ec8dfb0744a28"
+    },
+    "20260226121302-3": {
+      "aligned_sha256": "922b1e76b5be738066acb715a08704cf118b9d1dbadb82cac38967e0bbf547ad",
+      "aligned_step": 0.05,
+      "arrays": {
+        "ct": "5c9d390275ca6510c400dab797d1d42929df4fb387df19f440a69fd715e2b403",
+        "layers": "40a898c2d4c1bf9b2c734c042779bc81a2bc21be58dd6ca9b56fdd1a93aa6aae",
+        "normals": "2ea2f7acfc4635cb440dd5e12cff4a7353f7781ddd665008b4c7807218365196",
+        "origin_zyx": "ee38fdd76b0a6216533f4c937cefb3e4f45fec587050754d9c023aa187da9eaa",
+        "xyz": "048ab2011dff9c8e5bf15d4a7cf037dd72e08cf90fc407f5fc07f164fe0098af"
+      },
+      "canvas_center_rc": [
+        960,
+        704
+      ],
+      "decoded_chunks_zyx": {
+        "49,58,26": "183df6c5f9757fec4602cd8c491854bc7cb534fc3c9ede9d2166ccb4b15337f1",
+        "49,58,27": "9580ce38a7c439dab8450827cf5c10251eb3d4599e63170de56f19483c71ae97",
+        "50,58,26": "81bd3df25c3cbd462af12e46a920ed79692b55c02df2e1e9a0912ae9f48faa8a",
+        "50,58,27": "bd001342fbf92eef263a4f892a2a6d31ec1422548f3d05f20158a70e32e2fef2"
+      },
+      "file": "20260226121302-3.npz",
+      "fine_layer_canvas": "PHerc0814/segments/20260226121302-auto_grown_20260226121302716_abf/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "fine_layer_level": 0,
+      "grid": {
+        "archive": "PHerc0814-on-20261223201937.zip",
+        "directory": "20260226121302-smooth-on-20261223201937.tifxyz",
+        "method": "smooth",
+        "shape_rc": [
+          118,
+          192
+        ]
+      },
+      "grid_xyz_sha256": "a606f871c5c10b284272e44188dd89fcb81c4c99a672b9637ae20f97ae4abd04",
+      "median_pitch_rc_um": [
+        9.423458853432727,
+        9.376333380644011
+      ],
+      "origin_rc": [
+        896,
+        640
+      ],
+      "origin_zyx": [
+        3183,
+        3712,
+        1683
+      ],
+      "segment": "20260226121302",
+      "sha256": "fd7a406f50c463b668a4172c2b9bf7cb3e7336c2eed1cbf16a9c4b97d4a279b0"
+    },
+    "20260226123353-1": {
+      "aligned_sha256": "d088faa5713ab30b49c7f05da9e05529643d47daafbf77adabbf8852dbfb1ade",
+      "aligned_step": 0.05,
+      "arrays": {
+        "ct": "b00f5f00cbae94c817a86134a34b07b09279127872dc4ea77794de7acf0e3dfc",
+        "layers": "c6f9e05cc807afdabdcb1ecca7909bcf18793f75f087ffa7c174a1720967c0a8",
+        "normals": "ff5d92212685fd10397018bdc4d7f7faf543b7a9027041e0255c818071e19d6b",
+        "origin_zyx": "5c0e5266bfe231a3a63fd90502cadc243f42415a0960a55de2f0fad5bba85d46",
+        "xyz": "9e48942c2554e77292e13816044c77cf988919c53b5f92ee446577fad469d1ec"
+      },
+      "canvas_center_rc": [
+        192,
+        576
+      ],
+      "decoded_chunks_zyx": {
+        "33,44,17": "3661cb66cd20eb4a3e29bd6af009d90657760ef5d7e4bb5c159dae2e12c8efd8",
+        "33,45,17": "8e231e0de94fcdffd325b10a94258413be6d01c44a2f0913dd5c424aed37f381",
+        "34,44,17": "399c75faeeb3d66241fa343cb974b5c06ebb9cf58de56013b3f780f7ea49376f",
+        "34,45,17": "b20b0e3a98da9aafebb3c897901fd20ab9362b2f44b66e0bd945d08a78003399"
+      },
+      "file": "20260226123353-1.npz",
+      "fine_layer_canvas": "PHerc0814/segments/20260226123353-auto_grown_20260226123353106/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "fine_layer_level": 0,
+      "grid": {
+        "archive": "PHerc0814-on-20261223201937.zip",
+        "directory": "20260226123353-smooth-on-20261223201937.tifxyz",
+        "method": "smooth",
+        "shape_rc": [
+          91,
+          217
+        ]
+      },
+      "grid_xyz_sha256": "072eb852ba9d4e267fa13a0b7850870c7b8649d20899305cd48ce5424cde9453",
+      "median_pitch_rc_um": [
+        9.422100209225265,
+        9.404267766241126
+      ],
+      "origin_rc": [
+        128,
+        512
+      ],
+      "origin_zyx": [
+        2128,
+        2839,
+        1088
+      ],
+      "segment": "20260226123353",
+      "sha256": "c3841fe944a777257ef9650af25b6a7ea2b80f5a98cb37ae8632c13cc4c5b16c"
+    },
+    "20260226123353-2": {
+      "aligned_sha256": "0f5167970935ead8b04c7268a2cd270ba214f0ede9c4517e7fcdae911aaf57b5",
+      "aligned_step": 0.05,
+      "arrays": {
+        "ct": "e5634616054022ccb603b437e1430668b0250fbefa0043bae526f6e2437ec178",
+        "layers": "bcb72f893a232254d9980eda505068982d0abae23d67aeb8a69512a1cfb37c98",
+        "normals": "ba6fd796c96a3f4a60cae9f55a5b8a1365ccc79bd5fcfb4f46af6a12c41d5282",
+        "origin_zyx": "d9ee7f63f968b36a52d750b7f0e5d97ce81fdc35b097ab7819d7439cc032b2bf",
+        "xyz": "37fe83faa1f5f544ff57d34bcecb2d8624521b4b42aa9e32a19fa509698db2d3"
+      },
+      "canvas_center_rc": [
+        1216,
+        3776
+      ],
+      "decoded_chunks_zyx": {
+        "46,30,53": "b7aa90f41b7fd8257f834dcaa7195350cc47fdd462ce44e2c43069133a7f5992",
+        "46,30,54": "a81de780aca3d9d59f42a6b2241d048d30301ee07f01fe9f2989d31e9a8dd708",
+        "47,30,53": "34ab785bf6c1b01c52fe1ca4f4a1d56761702a0fdb6666f28314d7fdfef27ab2",
+        "47,30,54": "ac1092b0714f9e56d7143abff51ec79868938754d8ee49dda11455a77f017655"
+      },
+      "file": "20260226123353-2.npz",
+      "fine_layer_canvas": "PHerc0814/segments/20260226123353-auto_grown_20260226123353106/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "fine_layer_level": 0,
+      "grid": {
+        "archive": "PHerc0814-on-20261223201937.zip",
+        "directory": "20260226123353-smooth-on-20261223201937.tifxyz",
+        "method": "smooth",
+        "shape_rc": [
+          91,
+          217
+        ]
+      },
+      "grid_xyz_sha256": "072eb852ba9d4e267fa13a0b7850870c7b8649d20899305cd48ce5424cde9453",
+      "median_pitch_rc_um": [
+        9.422100209225265,
+        9.404267766241126
+      ],
+      "origin_rc": [
+        1152,
+        3712
+      ],
+      "origin_zyx": [
+        2965,
+        1920,
+        3408
+      ],
+      "segment": "20260226123353",
+      "sha256": "987bf4b686d8aaf8b662cc0f3745c4a5b8780d62a743d07f91c6106852c3f79a"
+    },
+    "20260226123353-3": {
+      "aligned_sha256": "dc9ed2c12bf87141d55535aad2d6d6653fbd6ff243f5d2244aaf1a616af41cc0",
+      "aligned_step": 0.05,
+      "arrays": {
+        "ct": "474e5424ba1aa269a1c0db78626b9c071f6704e6f6f0585762aafeadda45d02c",
+        "layers": "32c568dc6210a1603ba122d5d68bde0f6f80062ac069f520c41f5154463a8f49",
+        "normals": "92a1249d4e7f000b4fe14c81f3aa8e80f1a08af4e2a7d9106e51f288838ceb96",
+        "origin_zyx": "036edf96054c18b4d2e292123a42fd59ada5cb10492d65a50c0986af622da834",
+        "xyz": "669f3f2d4d0938ea3fa3c634a261023919ca75cb8cb9792457e4a4a4e399614d"
+      },
+      "canvas_center_rc": [
+        1472,
+        1984
+      ],
+      "decoded_chunks_zyx": {
+        "48,32,34": "c9d5d7e028f3456cfc970702c0705330333704ae86c0e461da86a1af9c28288f",
+        "48,32,35": "221055335ffeadc5cd9e908c280a85846213510ae2c8d9003b04833d8cd87200",
+        "48,33,34": "3fb2a4a61a4f60b036207db6e9a9c3cbc8b34610647c110b29fd87425a85c95f",
+        "48,33,35": "80ce0d518d86b7a906a605e85462a5e135bb807fc269f84a68adb3253e53ff63",
+        "49,32,34": "62a548e18f944afd9f742a99220cd0f6976723284d10d33128916ff83f81d295",
+        "49,32,35": "a6c06f05d974932be792f7006c3acfa22319a500123f997d92b25b2ec2283324",
+        "49,33,34": "6aa313188fd238c35d57416bf85a924bd19ddbc7e60e2bfafee2fc491a228673",
+        "49,33,35": "35615696503f150a76ffa6104923bcc5e7b537294d3601590eba22ecd298b3b0"
+      },
+      "file": "20260226123353-3.npz",
+      "fine_layer_canvas": "PHerc0814/segments/20260226123353-auto_grown_20260226123353106/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "fine_layer_level": 0,
+      "grid": {
+        "archive": "PHerc0814-on-20261223201937.zip",
+        "directory": "20260226123353-smooth-on-20261223201937.tifxyz",
+        "method": "smooth",
+        "shape_rc": [
+          91,
+          217
+        ]
+      },
+      "grid_xyz_sha256": "072eb852ba9d4e267fa13a0b7850870c7b8649d20899305cd48ce5424cde9453",
+      "median_pitch_rc_um": [
+        9.422100209225265,
+        9.404267766241126
+      ],
+      "origin_rc": [
+        1408,
+        1920
+      ],
+      "origin_zyx": [
+        3122,
+        2053,
+        2224
+      ],
+      "segment": "20260226123353",
+      "sha256": "6adf7f10d6a3823b9637797764d1beb25aa113516715d092e0d44c6d8aa051da"
+    }
+  },
+  "sources_sha256": "22b966a844bf6137afdce095eb00b5fdda01c97489a927730662577336baac4d",
+  "study_sha256": "57eb56d94f390459030632f856fe23c9a9d44be1efb264db67bf4a1510af24c7",
+  "volume": "20261223201937",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/",
+  "voxel_um": 9.362,
+  "window": "Rows and columns 32 through 96 inclusive of results/pitch/<site>.npz aligned at origin_rc."
+}

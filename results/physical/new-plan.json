@@ -1,0 +1,860 @@
+{
+  "counts": {
+    "20250928235954": {
+      "32": {
+        "blocked": 2831,
+        "eligible": 3757,
+        "prior_grid": 588
+      },
+      "64": {
+        "blocked": 737,
+        "eligible": 931,
+        "prior_grid": 152
+      },
+      "search32": {
+        "checked": 3757,
+        "coarse_collision": 13,
+        "cube_previously_used": 3744
+      },
+      "search64": {
+        "checked": 931,
+        "coarse_collision": 3,
+        "cube_previously_used": 928
+      },
+      "searchsoft32": {
+        "checked": 3757,
+        "coarse_collision": 13,
+        "cube_previously_used": 3744
+      }
+    },
+    "20260225160055": {
+      "64": {
+        "blocked": 748,
+        "eligible": 537,
+        "empty_box": 1,
+        "prior_grid": 159
+      },
+      "search64": {
+        "checked": 1
+      }
+    },
+    "20260226000000": {
+      "32": {
+        "blocked": 3004,
+        "eligible": 3100,
+        "layer_tile": 1463,
+        "prior_grid": 448
+      },
+      "64": {
+        "blocked": 775,
+        "eligible": 784,
+        "layer_tile": 376,
+        "prior_grid": 105
+      },
+      "search32": {
+        "checked": 1637,
+        "coarse_collision": 3,
+        "cube_previously_used": 1634
+      },
+      "search64": {
+        "checked": 408,
+        "coarse_collision": 1,
+        "cube_previously_used": 407
+      },
+      "searchsoft32": {
+        "checked": 3100,
+        "coarse_collision": 9,
+        "cube_previously_used": 3091
+      }
+    },
+    "20260226110425": {
+      "32": {
+        "blocked": 3332,
+        "eligible": 3738,
+        "prior_grid": 546
+      },
+      "64": {
+        "blocked": 827,
+        "eligible": 935,
+        "prior_grid": 142
+      },
+      "search32": {
+        "checked": 3738,
+        "coarse_collision": 19,
+        "cube_previously_used": 3719
+      },
+      "search64": {
+        "checked": 935,
+        "coarse_collision": 6,
+        "cube_previously_used": 929
+      },
+      "searchsoft32": {
+        "checked": 3738,
+        "coarse_collision": 19,
+        "cube_previously_used": 3719
+      }
+    },
+    "20260226113324": {
+      "32": {
+        "blocked": 3467,
+        "eligible": 3773,
+        "prior_grid": 648
+      },
+      "64": {
+        "blocked": 871,
+        "eligible": 927,
+        "prior_grid": 174
+      },
+      "search32": {
+        "checked": 3773,
+        "coarse_collision": 43,
+        "cube_previously_used": 3730
+      },
+      "search64": {
+        "checked": 927,
+        "coarse_collision": 15,
+        "cube_previously_used": 912
+      },
+      "searchsoft32": {
+        "checked": 3773,
+        "coarse_collision": 43,
+        "cube_previously_used": 3730
+      }
+    },
+    "20260226121302": {
+      "64": {
+        "blocked": 909,
+        "eligible": 926,
+        "prior_grid": 195
+      },
+      "search64": {
+        "checked": 505,
+        "coarse_collision": 18,
+        "cube_previously_used": 486
+      }
+    },
+    "20260226123353": {
+      "64": {
+        "blocked": 814,
+        "eligible": 806,
+        "empty_box": 8,
+        "prior_grid": 162
+      },
+      "search64": {
+        "checked": 1
+      }
+    }
+  },
+  "inventory_sha256": "745cd3276ad42d795a9234812627b20084e133eeabcc23c6dab5060d0afa272f",
+  "normal_convention": "Row tangent cross column tangent on the 128 by 128 parent, XYZ, unit length, then [32:97,32:97].",
+  "plan_sha256": "36049fc9959186908b41d367c5dbf4d5e9dbec49587a94d253164f00f00a8701",
+  "protocol_sha256": "4cdb944b5c7f940ebb7ed056198256ace415ae5961a1384ed6ea6a3d735aee44",
+  "sample": "PHerc0814",
+  "site_order": [
+    "20260225160055",
+    "20260226000000",
+    "20260226123353",
+    "20260226121302",
+    "20260226113324",
+    "20250928235954",
+    "20260226110425"
+  ],
+  "sites": {
+    "20250928235954-fresh": {
+      "failed": "No eligible origin within geometry restrictions",
+      "segment": "20250928235954"
+    },
+    "20260225160055-fresh": {
+      "aligned_chunks_zyx": [
+        [
+          74,
+          58,
+          53
+        ],
+        [
+          74,
+          58,
+          54
+        ],
+        [
+          74,
+          59,
+          53
+        ],
+        [
+          74,
+          59,
+          54
+        ],
+        [
+          75,
+          57,
+          53
+        ],
+        [
+          75,
+          57,
+          54
+        ],
+        [
+          75,
+          58,
+          53
+        ],
+        [
+          75,
+          58,
+          54
+        ],
+        [
+          75,
+          58,
+          55
+        ],
+        [
+          75,
+          59,
+          53
+        ],
+        [
+          75,
+          59,
+          54
+        ],
+        [
+          75,
+          59,
+          55
+        ],
+        [
+          76,
+          57,
+          53
+        ],
+        [
+          76,
+          57,
+          54
+        ],
+        [
+          76,
+          57,
+          55
+        ],
+        [
+          76,
+          58,
+          54
+        ],
+        [
+          76,
+          58,
+          55
+        ],
+        [
+          76,
+          59,
+          55
+        ]
+      ],
+      "aligned_step": 0.05,
+      "anchor_xyz": [
+        3486.321685943603,
+        3734.7962654113767,
+        4849.293767089844
+      ],
+      "canvas_center_rc": [
+        1105,
+        1693
+      ],
+      "choice_mode": "64",
+      "choice_sha256": "33772dc1ffa42c86960932826a6bcea99722a90003113ba938a741c501c7f0ee",
+      "cube_chunks_zyx": [
+        [
+          75,
+          57,
+          53
+        ],
+        [
+          75,
+          57,
+          54
+        ],
+        [
+          75,
+          58,
+          53
+        ],
+        [
+          75,
+          58,
+          54
+        ],
+        [
+          76,
+          57,
+          53
+        ],
+        [
+          76,
+          57,
+          54
+        ],
+        [
+          76,
+          58,
+          53
+        ],
+        [
+          76,
+          58,
+          54
+        ]
+      ],
+      "exposure": {
+        "cube": {
+          "december_payload": 0,
+          "december_possible_fill": 0,
+          "earlier_detector_and_examples": 0,
+          "historical_ink": 0,
+          "old_payload": 0,
+          "old_possible_fill": 0,
+          "prior_and_prospective": 0,
+          "prior_flags": 0,
+          "reserved": 0,
+          "total": 8,
+          "validation_and_survey": 0
+        },
+        "full": {
+          "december_payload": 0,
+          "december_possible_fill": 0,
+          "earlier_detector_and_examples": 0,
+          "historical_ink": 0,
+          "old_payload": 0,
+          "old_possible_fill": 0,
+          "prior_and_prospective": 0,
+          "prior_flags": 0,
+          "reserved": 0,
+          "total": 18,
+          "validation_and_survey": 0
+        },
+        "union": {
+          "december_payload": 0,
+          "december_possible_fill": 0,
+          "earlier_detector_and_examples": 0,
+          "historical_ink": 0,
+          "old_payload": 0,
+          "old_possible_fill": 0,
+          "prior_and_prospective": 0,
+          "prior_flags": 0,
+          "reserved": 0,
+          "total": 19,
+          "validation_and_survey": 0
+        }
+      },
+      "fine_layer_level": 0,
+      "grid_xyz_sha256": "4dc08dd6d522cd6b53483328048debfc7c535bde793ebdc7744339861060930f",
+      "normals_sha256": "bcd72a485b809356e304d20c9c3e6c184bd1bae624c0d2f1414ca4df59aa5651",
+      "origin_rc": [
+        1041,
+        1629
+      ],
+      "origin_zyx": [
+        4818,
+        3703,
+        3455
+      ],
+      "prior_layer_intersection": false,
+      "segment": "20260225160055",
+      "simple_empty_envelope": true,
+      "xyz_sha256": "d7fc2b9a2c5c3152e654c1bc723b0c1da8933c42f414da12246f117a389208d9"
+    },
+    "20260226000000-fresh": {
+      "failed": "No eligible origin within geometry restrictions",
+      "segment": "20260226000000"
+    },
+    "20260226110425-fresh": {
+      "failed": "No eligible origin within geometry restrictions",
+      "segment": "20260226110425"
+    },
+    "20260226113324-fresh": {
+      "failed": "No eligible origin within geometry restrictions",
+      "segment": "20260226113324"
+    },
+    "20260226121302-fresh": {
+      "aligned_chunks_zyx": [
+        [
+          57,
+          33,
+          37
+        ],
+        [
+          57,
+          34,
+          36
+        ],
+        [
+          57,
+          34,
+          37
+        ],
+        [
+          57,
+          35,
+          36
+        ],
+        [
+          58,
+          33,
+          37
+        ],
+        [
+          58,
+          34,
+          36
+        ],
+        [
+          58,
+          34,
+          37
+        ],
+        [
+          58,
+          35,
+          36
+        ],
+        [
+          59,
+          33,
+          37
+        ],
+        [
+          59,
+          34,
+          36
+        ],
+        [
+          59,
+          34,
+          37
+        ],
+        [
+          59,
+          35,
+          36
+        ]
+      ],
+      "aligned_step": 0.05,
+      "anchor_xyz": [
+        2372.028447875977,
+        2201.975323486328,
+        3734.7732232666017
+      ],
+      "canvas_center_rc": [
+        1553,
+        2653
+      ],
+      "choice_mode": "64",
+      "choice_sha256": "8cecbe2e09d0b3174f7021e7712c7954f3fe94206d01d8e75213bcd1d244c1ef",
+      "cube_chunks_zyx": [
+        [
+          57,
+          33,
+          36
+        ],
+        [
+          57,
+          33,
+          37
+        ],
+        [
+          57,
+          34,
+          36
+        ],
+        [
+          57,
+          34,
+          37
+        ],
+        [
+          58,
+          33,
+          36
+        ],
+        [
+          58,
+          33,
+          37
+        ],
+        [
+          58,
+          34,
+          36
+        ],
+        [
+          58,
+          34,
+          37
+        ]
+      ],
+      "exposure": {
+        "cube": {
+          "december_payload": 0,
+          "december_possible_fill": 0,
+          "earlier_detector_and_examples": 0,
+          "historical_ink": 0,
+          "old_payload": 0,
+          "old_possible_fill": 0,
+          "prior_and_prospective": 0,
+          "prior_flags": 0,
+          "reserved": 0,
+          "total": 8,
+          "validation_and_survey": 0
+        },
+        "full": {
+          "december_payload": 0,
+          "december_possible_fill": 0,
+          "earlier_detector_and_examples": 0,
+          "historical_ink": 0,
+          "old_payload": 0,
+          "old_possible_fill": 0,
+          "prior_and_prospective": 0,
+          "prior_flags": 0,
+          "reserved": 0,
+          "total": 12,
+          "validation_and_survey": 0
+        },
+        "union": {
+          "december_payload": 0,
+          "december_possible_fill": 0,
+          "earlier_detector_and_examples": 0,
+          "historical_ink": 0,
+          "old_payload": 0,
+          "old_possible_fill": 0,
+          "prior_and_prospective": 0,
+          "prior_flags": 0,
+          "reserved": 0,
+          "total": 14,
+          "validation_and_survey": 0
+        }
+      },
+      "fine_layer_level": 0,
+      "grid_xyz_sha256": "a606f871c5c10b284272e44188dd89fcb81c4c99a672b9637ae20f97ae4abd04",
+      "normals_sha256": "2027be036c82542259b31fec4fac69c1abdf6362c86b14ec98d61e12b713ad4f",
+      "origin_rc": [
+        1489,
+        2589
+      ],
+      "origin_zyx": [
+        3703,
+        2170,
+        2341
+      ],
+      "prior_layer_intersection": false,
+      "segment": "20260226121302",
+      "simple_empty_envelope": false,
+      "xyz_sha256": "43d8f53b208700970b33256659efd9e1ae4784b7f43e0deb6146fae2077414fe"
+    },
+    "20260226123353-fresh": {
+      "aligned_chunks_zyx": [
+        [
+          44,
+          35,
+          29
+        ],
+        [
+          44,
+          35,
+          30
+        ],
+        [
+          44,
+          36,
+          28
+        ],
+        [
+          44,
+          36,
+          29
+        ],
+        [
+          44,
+          36,
+          30
+        ],
+        [
+          45,
+          35,
+          29
+        ],
+        [
+          45,
+          35,
+          30
+        ],
+        [
+          45,
+          36,
+          28
+        ],
+        [
+          45,
+          36,
+          29
+        ],
+        [
+          45,
+          36,
+          30
+        ],
+        [
+          45,
+          37,
+          28
+        ],
+        [
+          46,
+          36,
+          28
+        ],
+        [
+          46,
+          36,
+          29
+        ],
+        [
+          46,
+          36,
+          30
+        ],
+        [
+          46,
+          37,
+          28
+        ],
+        [
+          46,
+          37,
+          29
+        ]
+      ],
+      "aligned_step": 0.05,
+      "anchor_xyz": [
+        1879.3381466674805,
+        2336.5149713134765,
+        2910.9701376342773
+      ],
+      "canvas_center_rc": [
+        1169,
+        1565
+      ],
+      "choice_mode": "64",
+      "choice_sha256": "2521044c0bc2e8508c32db4b0be1454556c87614bbaacae79a705057e20592dd",
+      "cube_chunks_zyx": [
+        [
+          44,
+          36,
+          28
+        ],
+        [
+          44,
+          36,
+          29
+        ],
+        [
+          44,
+          37,
+          28
+        ],
+        [
+          44,
+          37,
+          29
+        ],
+        [
+          45,
+          36,
+          28
+        ],
+        [
+          45,
+          36,
+          29
+        ],
+        [
+          45,
+          37,
+          28
+        ],
+        [
+          45,
+          37,
+          29
+        ]
+      ],
+      "exposure": {
+        "cube": {
+          "december_payload": 0,
+          "december_possible_fill": 0,
+          "earlier_detector_and_examples": 0,
+          "historical_ink": 0,
+          "old_payload": 0,
+          "old_possible_fill": 0,
+          "prior_and_prospective": 0,
+          "prior_flags": 0,
+          "reserved": 0,
+          "total": 8,
+          "validation_and_survey": 0
+        },
+        "full": {
+          "december_payload": 0,
+          "december_possible_fill": 0,
+          "earlier_detector_and_examples": 0,
+          "historical_ink": 0,
+          "old_payload": 0,
+          "old_possible_fill": 0,
+          "prior_and_prospective": 0,
+          "prior_flags": 0,
+          "reserved": 0,
+          "total": 16,
+          "validation_and_survey": 0
+        },
+        "union": {
+          "december_payload": 0,
+          "december_possible_fill": 0,
+          "earlier_detector_and_examples": 0,
+          "historical_ink": 0,
+          "old_payload": 0,
+          "old_possible_fill": 0,
+          "prior_and_prospective": 0,
+          "prior_flags": 0,
+          "reserved": 0,
+          "total": 19,
+          "validation_and_survey": 0
+        }
+      },
+      "fine_layer_level": 0,
+      "grid_xyz_sha256": "072eb852ba9d4e267fa13a0b7850870c7b8649d20899305cd48ce5424cde9453",
+      "normals_sha256": "d7de44eb5112ef94d86f8bff9ce352f5d5f88978b7e0610788392f4d3d7047d2",
+      "origin_rc": [
+        1105,
+        1501
+      ],
+      "origin_zyx": [
+        2879,
+        2305,
+        1848
+      ],
+      "prior_layer_intersection": false,
+      "segment": "20260226123353",
+      "simple_empty_envelope": true,
+      "xyz_sha256": "d321da4b8a65e51bd9e43afec8f0d993c4cf0cae0ba397de1a4452643236e830"
+    }
+  },
+  "source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0814/volumes/20261223201937-9.362um-1.2m-113keV-vctomo-pag1000-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/0/",
+  "vc3d_keys": [
+    [
+      43,
+      36,
+      47
+    ],
+    [
+      43,
+      36,
+      48
+    ],
+    [
+      43,
+      36,
+      49
+    ],
+    [
+      43,
+      37,
+      49
+    ],
+    [
+      43,
+      37,
+      50
+    ],
+    [
+      44,
+      35,
+      47
+    ],
+    [
+      44,
+      36,
+      47
+    ],
+    [
+      44,
+      36,
+      48
+    ],
+    [
+      44,
+      36,
+      49
+    ],
+    [
+      44,
+      37,
+      49
+    ],
+    [
+      44,
+      37,
+      50
+    ],
+    [
+      44,
+      37,
+      51
+    ],
+    [
+      44,
+      37,
+      52
+    ],
+    [
+      44,
+      38,
+      51
+    ],
+    [
+      44,
+      38,
+      52
+    ],
+    [
+      44,
+      38,
+      53
+    ],
+    [
+      44,
+      38,
+      54
+    ],
+    [
+      44,
+      39,
+      54
+    ],
+    [
+      44,
+      39,
+      55
+    ],
+    [
+      50,
+      37,
+      51
+    ]
+  ],
+  "volume": "20261223201937",
+  "voxel_um": 9.362
+}

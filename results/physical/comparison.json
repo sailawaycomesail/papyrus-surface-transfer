@@ -1,0 +1,1701 @@
+{
+  "credit": "Vesuvius Challenge and contributors, CC BY-NC 4.0. Crops, sampling and comparisons by OpenAI Codex.",
+  "scope": "Reproduction against previously rendered PHerc0814 samples. No fresh region, ink, quality or anatomical inference.",
+  "index": "ace616a262b42eb48af6cd1b832c2ee1836c614259c25b3cec738a5e74904e73",
+  "summary": {
+    "requested": 1863225,
+    "supported": 1693267,
+    "exact": 1693267,
+    "signed": {
+      "common": 1619627,
+      "requested": 1863225,
+      "physical": {
+        "supported": 1693267,
+        "different": 0,
+        "absolute_error_sum": 0,
+        "at_least_10": 0
+      },
+      "integer": {
+        "supported": 1694786,
+        "different": 1325204,
+        "absolute_error_sum": 7557664,
+        "at_least_10": 245242
+      },
+      "opposite": {
+        "supported": 1694786,
+        "different": 1597657,
+        "absolute_error_sum": 76163398,
+        "at_least_10": 1312836
+      }
+    },
+    "phase": {
+      "common": 1618662,
+      "requested": 1863225,
+      "physical": {
+        "supported": 1693267,
+        "different": 0,
+        "absolute_error_sum": 0,
+        "at_least_10": 0
+      },
+      "integer": {
+        "supported": 1694786,
+        "different": 1324497,
+        "absolute_error_sum": 7555303,
+        "at_least_10": 245221
+      },
+      "opposite": {
+        "supported": 1694786,
+        "different": 1596700,
+        "absolute_error_sum": 76113620,
+        "at_least_10": 1312015
+      },
+      "zero_center": {
+        "supported": 1692761,
+        "different": 1424407,
+        "absolute_error_sum": 6282264,
+        "at_least_10": 140165
+      }
+    },
+    "local": {
+      "common": 726414,
+      "requested": 798525,
+      "physical": {
+        "supported": 738819,
+        "different": 0,
+        "absolute_error_sum": 0,
+        "at_least_10": 0
+      },
+      "reversed": {
+        "supported": 738783,
+        "different": 615081,
+        "absolute_error_sum": 2831527,
+        "at_least_10": 80130
+      },
+      "as_saved": {
+        "supported": 738783,
+        "different": 711389,
+        "absolute_error_sum": 31828855,
+        "at_least_10": 548654
+      }
+    }
+  },
+  "sites": {
+    "20250928235954-1": {
+      "requested": 88725,
+      "supported": 80227,
+      "exact": 80227,
+      "signed": {
+        "common": 75011,
+        "requested": 88725,
+        "physical": {
+          "supported": 80227,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 80193,
+          "different": 56435,
+          "absolute_error_sum": 239447,
+          "at_least_10": 6224
+        },
+        "opposite": {
+          "supported": 80193,
+          "different": 73692,
+          "absolute_error_sum": 3711290,
+          "at_least_10": 58825
+        }
+      },
+      "phase": {
+        "common": 74940,
+        "requested": 88725,
+        "physical": {
+          "supported": 80227,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 80193,
+          "different": 56394,
+          "absolute_error_sum": 239367,
+          "at_least_10": 6224
+        },
+        "opposite": {
+          "supported": 80193,
+          "different": 73622,
+          "absolute_error_sum": 3708397,
+          "at_least_10": 58770
+        },
+        "zero_center": {
+          "supported": 80110,
+          "different": 60922,
+          "absolute_error_sum": 201572,
+          "at_least_10": 2963
+        }
+      },
+      "local": {
+        "common": 33711,
+        "requested": 38025,
+        "physical": {
+          "supported": 34863,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "reversed": {
+          "supported": 34809,
+          "different": 26703,
+          "absolute_error_sum": 90466,
+          "at_least_10": 1776
+        },
+        "as_saved": {
+          "supported": 34809,
+          "different": 32805,
+          "absolute_error_sum": 1629760,
+          "at_least_10": 25388
+        }
+      }
+    },
+    "20250928235954-2": {
+      "requested": 88725,
+      "supported": 83362,
+      "exact": 83362,
+      "signed": {
+        "common": 81446,
+        "requested": 88725,
+        "physical": {
+          "supported": 83362,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 83450,
+          "different": 68595,
+          "absolute_error_sum": 473869,
+          "at_least_10": 17131
+        },
+        "opposite": {
+          "supported": 83450,
+          "different": 80642,
+          "absolute_error_sum": 3653643,
+          "at_least_10": 67151
+        }
+      },
+      "phase": {
+        "common": 81363,
+        "requested": 88725,
+        "physical": {
+          "supported": 83362,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 83450,
+          "different": 68523,
+          "absolute_error_sum": 473641,
+          "at_least_10": 17129
+        },
+        "opposite": {
+          "supported": 83450,
+          "different": 80560,
+          "absolute_error_sum": 3648524,
+          "at_least_10": 67074
+        },
+        "zero_center": {
+          "supported": 83286,
+          "different": 74805,
+          "absolute_error_sum": 359316,
+          "at_least_10": 8603
+        }
+      },
+      "local": {
+        "common": 36452,
+        "requested": 38025,
+        "physical": {
+          "supported": 36586,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "reversed": {
+          "supported": 36579,
+          "different": 31635,
+          "absolute_error_sum": 165744,
+          "at_least_10": 5481
+        },
+        "as_saved": {
+          "supported": 36579,
+          "different": 35949,
+          "absolute_error_sum": 1488008,
+          "at_least_10": 28233
+        }
+      }
+    },
+    "20250928235954-3": {
+      "requested": 88725,
+      "supported": 82899,
+      "exact": 82899,
+      "signed": {
+        "common": 79582,
+        "requested": 88725,
+        "physical": {
+          "supported": 82899,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 82967,
+          "different": 67495,
+          "absolute_error_sum": 382755,
+          "at_least_10": 12982
+        },
+        "opposite": {
+          "supported": 82967,
+          "different": 78737,
+          "absolute_error_sum": 3551425,
+          "at_least_10": 66222
+        }
+      },
+      "phase": {
+        "common": 79544,
+        "requested": 88725,
+        "physical": {
+          "supported": 82899,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 82967,
+          "different": 67471,
+          "absolute_error_sum": 382699,
+          "at_least_10": 12982
+        },
+        "opposite": {
+          "supported": 82967,
+          "different": 78699,
+          "absolute_error_sum": 3549745,
+          "at_least_10": 66189
+        },
+        "zero_center": {
+          "supported": 82887,
+          "different": 72878,
+          "absolute_error_sum": 312279,
+          "at_least_10": 4630
+        }
+      },
+      "local": {
+        "common": 35570,
+        "requested": 38025,
+        "physical": {
+          "supported": 36102,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "reversed": {
+          "supported": 36108,
+          "different": 31465,
+          "absolute_error_sum": 147247,
+          "at_least_10": 4142
+        },
+        "as_saved": {
+          "supported": 36108,
+          "different": 35037,
+          "absolute_error_sum": 1503058,
+          "at_least_10": 27903
+        }
+      }
+    },
+    "20260225160055-1": {
+      "requested": 88725,
+      "supported": 84147,
+      "exact": 84147,
+      "signed": {
+        "common": 81258,
+        "requested": 88725,
+        "physical": {
+          "supported": 84147,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 84285,
+          "different": 67704,
+          "absolute_error_sum": 375886,
+          "at_least_10": 11952
+        },
+        "opposite": {
+          "supported": 84285,
+          "different": 80151,
+          "absolute_error_sum": 3740533,
+          "at_least_10": 66773
+        }
+      },
+      "phase": {
+        "common": 81219,
+        "requested": 88725,
+        "physical": {
+          "supported": 84147,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 84285,
+          "different": 67678,
+          "absolute_error_sum": 375812,
+          "at_least_10": 11952
+        },
+        "opposite": {
+          "supported": 84285,
+          "different": 80112,
+          "absolute_error_sum": 3738348,
+          "at_least_10": 66741
+        },
+        "zero_center": {
+          "supported": 84156,
+          "different": 73257,
+          "absolute_error_sum": 301459,
+          "at_least_10": 4426
+        }
+      },
+      "local": {
+        "common": 36394,
+        "requested": 38025,
+        "physical": {
+          "supported": 36794,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "reversed": {
+          "supported": 36806,
+          "different": 31001,
+          "absolute_error_sum": 125886,
+          "at_least_10": 2847
+        },
+        "as_saved": {
+          "supported": 36806,
+          "different": 35568,
+          "absolute_error_sum": 1413460,
+          "at_least_10": 27544
+        }
+      }
+    },
+    "20260225160055-2": {
+      "requested": 88725,
+      "supported": 82898,
+      "exact": 82898,
+      "signed": {
+        "common": 79625,
+        "requested": 88725,
+        "physical": {
+          "supported": 82898,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 82932,
+          "different": 66338,
+          "absolute_error_sum": 283848,
+          "at_least_10": 6010
+        },
+        "opposite": {
+          "supported": 82932,
+          "different": 78603,
+          "absolute_error_sum": 2915290,
+          "at_least_10": 63543
+        }
+      },
+      "phase": {
+        "common": 79608,
+        "requested": 88725,
+        "physical": {
+          "supported": 82898,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 82932,
+          "different": 66326,
+          "absolute_error_sum": 283798,
+          "at_least_10": 6010
+        },
+        "opposite": {
+          "supported": 82932,
+          "different": 78586,
+          "absolute_error_sum": 2914397,
+          "at_least_10": 63526
+        },
+        "zero_center": {
+          "supported": 82886,
+          "different": 70826,
+          "absolute_error_sum": 261519,
+          "at_least_10": 3228
+        }
+      },
+      "local": {
+        "common": 35389,
+        "requested": 38025,
+        "physical": {
+          "supported": 36028,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "reversed": {
+          "supported": 36026,
+          "different": 30568,
+          "absolute_error_sum": 104000,
+          "at_least_10": 1095
+        },
+        "as_saved": {
+          "supported": 36026,
+          "different": 34743,
+          "absolute_error_sum": 1212599,
+          "at_least_10": 26389
+        }
+      }
+    },
+    "20260225160055-3": {
+      "requested": 88725,
+      "supported": 83116,
+      "exact": 83116,
+      "signed": {
+        "common": 80203,
+        "requested": 88725,
+        "physical": {
+          "supported": 83116,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 83185,
+          "different": 68417,
+          "absolute_error_sum": 404973,
+          "at_least_10": 13538
+        },
+        "opposite": {
+          "supported": 83185,
+          "different": 79379,
+          "absolute_error_sum": 4049545,
+          "at_least_10": 67625
+        }
+      },
+      "phase": {
+        "common": 80190,
+        "requested": 88725,
+        "physical": {
+          "supported": 83116,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 83185,
+          "different": 68407,
+          "absolute_error_sum": 404945,
+          "at_least_10": 13538
+        },
+        "opposite": {
+          "supported": 83185,
+          "different": 79366,
+          "absolute_error_sum": 4048901,
+          "at_least_10": 67614
+        },
+        "zero_center": {
+          "supported": 83134,
+          "different": 72887,
+          "absolute_error_sum": 342901,
+          "at_least_10": 7256
+        }
+      },
+      "local": {
+        "common": 35599,
+        "requested": 38025,
+        "physical": {
+          "supported": 36073,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "reversed": {
+          "supported": 36091,
+          "different": 32049,
+          "absolute_error_sum": 157252,
+          "at_least_10": 4327
+        },
+        "as_saved": {
+          "supported": 36091,
+          "different": 35030,
+          "absolute_error_sum": 1629693,
+          "at_least_10": 28068
+        }
+      }
+    },
+    "20260226000000-1": {
+      "requested": 88725,
+      "supported": 78533,
+      "exact": 78533,
+      "signed": {
+        "common": 75161,
+        "requested": 88725,
+        "physical": {
+          "supported": 78533,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 78591,
+          "different": 62035,
+          "absolute_error_sum": 396195,
+          "at_least_10": 13649
+        },
+        "opposite": {
+          "supported": 78591,
+          "different": 74528,
+          "absolute_error_sum": 3697358,
+          "at_least_10": 64626
+        }
+      },
+      "phase": {
+        "common": 75137,
+        "requested": 88725,
+        "physical": {
+          "supported": 78533,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 78591,
+          "different": 62018,
+          "absolute_error_sum": 396158,
+          "at_least_10": 13649
+        },
+        "opposite": {
+          "supported": 78591,
+          "different": 74504,
+          "absolute_error_sum": 3696394,
+          "at_least_10": 64605
+        },
+        "zero_center": {
+          "supported": 78534,
+          "different": 67730,
+          "absolute_error_sum": 300198,
+          "at_least_10": 7111
+        }
+      },
+      "local": {
+        "common": 33466,
+        "requested": 38025,
+        "physical": {
+          "supported": 34089,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "reversed": {
+          "supported": 34090,
+          "different": 29441,
+          "absolute_error_sum": 151788,
+          "at_least_10": 4651
+        },
+        "as_saved": {
+          "supported": 34090,
+          "different": 33049,
+          "absolute_error_sum": 1558270,
+          "at_least_10": 26911
+        }
+      }
+    },
+    "20260226000000-2": {
+      "requested": 88725,
+      "supported": 60674,
+      "exact": 60674,
+      "signed": {
+        "common": 53128,
+        "requested": 88725,
+        "physical": {
+          "supported": 60674,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 60549,
+          "different": 40773,
+          "absolute_error_sum": 225539,
+          "at_least_10": 7853
+        },
+        "opposite": {
+          "supported": 60549,
+          "different": 52269,
+          "absolute_error_sum": 2082317,
+          "at_least_10": 39357
+        }
+      },
+      "phase": {
+        "common": 53062,
+        "requested": 88725,
+        "physical": {
+          "supported": 60674,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 60549,
+          "different": 40742,
+          "absolute_error_sum": 225480,
+          "at_least_10": 7852
+        },
+        "opposite": {
+          "supported": 60549,
+          "different": 52204,
+          "absolute_error_sum": 2079624,
+          "at_least_10": 39304
+        },
+        "zero_center": {
+          "supported": 60524,
+          "different": 44991,
+          "absolute_error_sum": 172077,
+          "at_least_10": 2762
+        }
+      },
+      "local": {
+        "common": 24720,
+        "requested": 38025,
+        "physical": {
+          "supported": 26166,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "reversed": {
+          "supported": 26096,
+          "different": 21141,
+          "absolute_error_sum": 98234,
+          "at_least_10": 2800
+        },
+        "as_saved": {
+          "supported": 26096,
+          "different": 24298,
+          "absolute_error_sum": 975133,
+          "at_least_10": 18055
+        }
+      }
+    },
+    "20260226000000-3": {
+      "requested": 88725,
+      "supported": 82180,
+      "exact": 82180,
+      "signed": {
+        "common": 80671,
+        "requested": 88725,
+        "physical": {
+          "supported": 82180,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 82395,
+          "different": 67917,
+          "absolute_error_sum": 480434,
+          "at_least_10": 16166
+        },
+        "opposite": {
+          "supported": 82395,
+          "different": 79958,
+          "absolute_error_sum": 5164558,
+          "at_least_10": 69428
+        }
+      },
+      "phase": {
+        "common": 80653,
+        "requested": 88725,
+        "physical": {
+          "supported": 82180,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 82395,
+          "different": 67901,
+          "absolute_error_sum": 480359,
+          "at_least_10": 16165
+        },
+        "opposite": {
+          "supported": 82395,
+          "different": 79940,
+          "absolute_error_sum": 5163493,
+          "at_least_10": 69412
+        },
+        "zero_center": {
+          "supported": 82236,
+          "different": 72872,
+          "absolute_error_sum": 390650,
+          "at_least_10": 13497
+        }
+      },
+      "local": {
+        "common": 35969,
+        "requested": 38025,
+        "physical": {
+          "supported": 36086,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "reversed": {
+          "supported": 36085,
+          "different": 31803,
+          "absolute_error_sum": 172394,
+          "at_least_10": 5696
+        },
+        "as_saved": {
+          "supported": 36085,
+          "different": 35531,
+          "absolute_error_sum": 2148027,
+          "at_least_10": 29843
+        }
+      }
+    },
+    "20260226110425-1": {
+      "requested": 88725,
+      "supported": 78911,
+      "exact": 78911,
+      "signed": {
+        "common": 73256,
+        "requested": 88725,
+        "physical": {
+          "supported": 78911,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 78980,
+          "different": 62977,
+          "absolute_error_sum": 434751,
+          "at_least_10": 15337
+        },
+        "opposite": {
+          "supported": 78980,
+          "different": 72469,
+          "absolute_error_sum": 3744409,
+          "at_least_10": 61246
+        }
+      },
+      "phase": {
+        "common": 73147,
+        "requested": 88725,
+        "physical": {
+          "supported": 78911,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 78980,
+          "different": 62900,
+          "absolute_error_sum": 434480,
+          "at_least_10": 15334
+        },
+        "opposite": {
+          "supported": 78980,
+          "different": 72361,
+          "absolute_error_sum": 3738804,
+          "at_least_10": 61157
+        },
+        "zero_center": {
+          "supported": 78806,
+          "different": 67471,
+          "absolute_error_sum": 358771,
+          "at_least_10": 10820
+        }
+      },
+      "local": {
+        "common": 33995,
+        "requested": 38025,
+        "physical": {
+          "supported": 35035,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "reversed": {
+          "supported": 35012,
+          "different": 30179,
+          "absolute_error_sum": 160945,
+          "at_least_10": 5025
+        },
+        "as_saved": {
+          "supported": 35012,
+          "different": 33480,
+          "absolute_error_sum": 1645965,
+          "at_least_10": 27027
+        }
+      }
+    },
+    "20260226110425-2": {
+      "requested": 88725,
+      "supported": 85298,
+      "exact": 85298,
+      "signed": {
+        "common": 84233,
+        "requested": 88725,
+        "physical": {
+          "supported": 85298,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 85351,
+          "different": 70779,
+          "absolute_error_sum": 522185,
+          "at_least_10": 19157
+        },
+        "opposite": {
+          "supported": 85351,
+          "different": 83433,
+          "absolute_error_sum": 4753994,
+          "at_least_10": 72185
+        }
+      },
+      "phase": {
+        "common": 84217,
+        "requested": 88725,
+        "physical": {
+          "supported": 85298,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 85351,
+          "different": 70765,
+          "absolute_error_sum": 522115,
+          "at_least_10": 19155
+        },
+        "opposite": {
+          "supported": 85351,
+          "different": 83417,
+          "absolute_error_sum": 4753327,
+          "at_least_10": 72172
+        },
+        "zero_center": {
+          "supported": 85309,
+          "different": 76820,
+          "absolute_error_sum": 387566,
+          "at_least_10": 11066
+        }
+      },
+      "local": {
+        "common": 36461,
+        "requested": 38025,
+        "physical": {
+          "supported": 36643,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "reversed": {
+          "supported": 36648,
+          "different": 31443,
+          "absolute_error_sum": 149966,
+          "at_least_10": 4632
+        },
+        "as_saved": {
+          "supported": 36648,
+          "different": 35935,
+          "absolute_error_sum": 1926818,
+          "at_least_10": 29457
+        }
+      }
+    },
+    "20260226110425-3": {
+      "requested": 88725,
+      "supported": 79216,
+      "exact": 79216,
+      "signed": {
+        "common": 76375,
+        "requested": 88725,
+        "physical": {
+          "supported": 79216,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 79275,
+          "different": 64312,
+          "absolute_error_sum": 367100,
+          "at_least_10": 11597
+        },
+        "opposite": {
+          "supported": 79275,
+          "different": 75718,
+          "absolute_error_sum": 3716205,
+          "at_least_10": 64520
+        }
+      },
+      "phase": {
+        "common": 76361,
+        "requested": 88725,
+        "physical": {
+          "supported": 79216,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 79275,
+          "different": 64303,
+          "absolute_error_sum": 367071,
+          "at_least_10": 11597
+        },
+        "opposite": {
+          "supported": 79275,
+          "different": 75704,
+          "absolute_error_sum": 3715548,
+          "at_least_10": 64507
+        },
+        "zero_center": {
+          "supported": 79244,
+          "different": 68844,
+          "absolute_error_sum": 307648,
+          "at_least_10": 5919
+        }
+      },
+      "local": {
+        "common": 33764,
+        "requested": 38025,
+        "physical": {
+          "supported": 34270,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "reversed": {
+          "supported": 34284,
+          "different": 29684,
+          "absolute_error_sum": 161513,
+          "at_least_10": 5499
+        },
+        "as_saved": {
+          "supported": 34284,
+          "different": 33394,
+          "absolute_error_sum": 1710986,
+          "at_least_10": 27423
+        }
+      }
+    },
+    "20260226113324-1": {
+      "requested": 88725,
+      "supported": 78761,
+      "exact": 78761,
+      "signed": {
+        "common": 71747,
+        "requested": 88725,
+        "physical": {
+          "supported": 78761,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 78866,
+          "different": 57791,
+          "absolute_error_sum": 214917,
+          "at_least_10": 4834
+        },
+        "opposite": {
+          "supported": 78866,
+          "different": 71053,
+          "absolute_error_sum": 3811236,
+          "at_least_10": 61159
+        }
+      },
+      "phase": {
+        "common": 71597,
+        "requested": 88725,
+        "physical": {
+          "supported": 78761,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 78866,
+          "different": 57680,
+          "absolute_error_sum": 214509,
+          "at_least_10": 4827
+        },
+        "opposite": {
+          "supported": 78866,
+          "different": 70906,
+          "absolute_error_sum": 3802926,
+          "at_least_10": 61034
+        },
+        "zero_center": {
+          "supported": 78596,
+          "different": 59837,
+          "absolute_error_sum": 238586,
+          "at_least_10": 5830
+        }
+      },
+      "local": {
+        "common": 34697,
+        "requested": 38025,
+        "physical": {
+          "supported": 35975,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "reversed": {
+          "supported": 35955,
+          "different": 29823,
+          "absolute_error_sum": 125772,
+          "at_least_10": 3512
+        },
+        "as_saved": {
+          "supported": 35955,
+          "different": 34261,
+          "absolute_error_sum": 1957815,
+          "at_least_10": 29045
+        }
+      }
+    },
+    "20260226113324-2": {
+      "requested": 88725,
+      "supported": 81408,
+      "exact": 81408,
+      "signed": {
+        "common": 78174,
+        "requested": 88725,
+        "physical": {
+          "supported": 81408,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 81448,
+          "different": 62693,
+          "absolute_error_sum": 321878,
+          "at_least_10": 10384
+        },
+        "opposite": {
+          "supported": 81448,
+          "different": 76815,
+          "absolute_error_sum": 3633962,
+          "at_least_10": 63087
+        }
+      },
+      "phase": {
+        "common": 78141,
+        "requested": 88725,
+        "physical": {
+          "supported": 81408,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 81448,
+          "different": 62673,
+          "absolute_error_sum": 321816,
+          "at_least_10": 10384
+        },
+        "opposite": {
+          "supported": 81448,
+          "different": 76782,
+          "absolute_error_sum": 3632092,
+          "at_least_10": 63057
+        },
+        "zero_center": {
+          "supported": 81387,
+          "different": 67974,
+          "absolute_error_sum": 272170,
+          "at_least_10": 4343
+        }
+      },
+      "local": {
+        "common": 34761,
+        "requested": 38025,
+        "physical": {
+          "supported": 35321,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "reversed": {
+          "supported": 35313,
+          "different": 27613,
+          "absolute_error_sum": 111537,
+          "at_least_10": 2850
+        },
+        "as_saved": {
+          "supported": 35313,
+          "different": 33641,
+          "absolute_error_sum": 1394519,
+          "at_least_10": 24430
+        }
+      }
+    },
+    "20260226113324-3": {
+      "requested": 88725,
+      "supported": 79293,
+      "exact": 79293,
+      "signed": {
+        "common": 74708,
+        "requested": 88725,
+        "physical": {
+          "supported": 79293,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 79411,
+          "different": 63798,
+          "absolute_error_sum": 420925,
+          "at_least_10": 15515
+        },
+        "opposite": {
+          "supported": 79411,
+          "different": 74017,
+          "absolute_error_sum": 4016065,
+          "at_least_10": 63967
+        }
+      },
+      "phase": {
+        "common": 74531,
+        "requested": 88725,
+        "physical": {
+          "supported": 79293,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 79411,
+          "different": 63645,
+          "absolute_error_sum": 420305,
+          "at_least_10": 15510
+        },
+        "opposite": {
+          "supported": 79411,
+          "different": 73840,
+          "absolute_error_sum": 4005886,
+          "at_least_10": 63809
+        },
+        "zero_center": {
+          "supported": 79107,
+          "different": 68871,
+          "absolute_error_sum": 349054,
+          "at_least_10": 8451
+        }
+      },
+      "local": {
+        "common": 34732,
+        "requested": 38025,
+        "physical": {
+          "supported": 35278,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "reversed": {
+          "supported": 35270,
+          "different": 30695,
+          "absolute_error_sum": 159099,
+          "at_least_10": 5077
+        },
+        "as_saved": {
+          "supported": 35270,
+          "different": 34238,
+          "absolute_error_sum": 1734103,
+          "at_least_10": 27816
+        }
+      }
+    },
+    "20260226121302-1": {
+      "requested": 88725,
+      "supported": 70210,
+      "exact": 70210,
+      "signed": {
+        "common": 62869,
+        "requested": 88725,
+        "physical": {
+          "supported": 70210,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 70398,
+          "different": 51005,
+          "absolute_error_sum": 225818,
+          "at_least_10": 5158
+        },
+        "opposite": {
+          "supported": 70398,
+          "different": 62331,
+          "absolute_error_sum": 3284623,
+          "at_least_10": 54093
+        }
+      },
+      "phase": {
+        "common": 62866,
+        "requested": 88725,
+        "physical": {
+          "supported": 70210,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 70398,
+          "different": 51004,
+          "absolute_error_sum": 225817,
+          "at_least_10": 5158
+        },
+        "opposite": {
+          "supported": 70398,
+          "different": 62328,
+          "absolute_error_sum": 3284546,
+          "at_least_10": 54092
+        },
+        "zero_center": {
+          "supported": 70374,
+          "different": 54010,
+          "absolute_error_sum": 202330,
+          "at_least_10": 2685
+        }
+      },
+      "local": {
+        "common": 28864,
+        "requested": 38025,
+        "physical": {
+          "supported": 30211,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "reversed": {
+          "supported": 30292,
+          "different": 24411,
+          "absolute_error_sum": 87781,
+          "at_least_10": 1392
+        },
+        "as_saved": {
+          "supported": 30292,
+          "different": 28498,
+          "absolute_error_sum": 1402592,
+          "at_least_10": 23238
+        }
+      }
+    },
+    "20260226121302-2": {
+      "requested": 88725,
+      "supported": 86023,
+      "exact": 86023,
+      "signed": {
+        "common": 84133,
+        "requested": 88725,
+        "physical": {
+          "supported": 86023,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 86035,
+          "different": 54236,
+          "absolute_error_sum": 168343,
+          "at_least_10": 3810
+        },
+        "opposite": {
+          "supported": 86035,
+          "different": 80149,
+          "absolute_error_sum": 1968945,
+          "at_least_10": 44665
+        }
+      },
+      "phase": {
+        "common": 84102,
+        "requested": 88725,
+        "physical": {
+          "supported": 86023,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 86035,
+          "different": 54213,
+          "absolute_error_sum": 168262,
+          "at_least_10": 3810
+        },
+        "opposite": {
+          "supported": 86035,
+          "different": 80119,
+          "absolute_error_sum": 1968024,
+          "at_least_10": 44641
+        },
+        "zero_center": {
+          "supported": 86000,
+          "different": 57804,
+          "absolute_error_sum": 156346,
+          "at_least_10": 3019
+        }
+      },
+      "local": {
+        "common": 37093,
+        "requested": 38025,
+        "physical": {
+          "supported": 37333,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "reversed": {
+          "supported": 37324,
+          "different": 20974,
+          "absolute_error_sum": 47603,
+          "at_least_10": 1152
+        },
+        "as_saved": {
+          "supported": 37324,
+          "different": 33896,
+          "absolute_error_sum": 462890,
+          "at_least_10": 11476
+        }
+      }
+    },
+    "20260226121302-3": {
+      "requested": 88725,
+      "supported": 84699,
+      "exact": 84699,
+      "signed": {
+        "common": 83474,
+        "requested": 88725,
+        "physical": {
+          "supported": 84699,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 84776,
+          "different": 63602,
+          "absolute_error_sum": 303131,
+          "at_least_10": 9100
+        },
+        "opposite": {
+          "supported": 84776,
+          "different": 81838,
+          "absolute_error_sum": 3491921,
+          "at_least_10": 60732
+        }
+      },
+      "phase": {
+        "common": 83461,
+        "requested": 88725,
+        "physical": {
+          "supported": 84699,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 84776,
+          "different": 63593,
+          "absolute_error_sum": 303116,
+          "at_least_10": 9100
+        },
+        "opposite": {
+          "supported": 84776,
+          "different": 81825,
+          "absolute_error_sum": 3491010,
+          "at_least_10": 60720
+        },
+        "zero_center": {
+          "supported": 84714,
+          "different": 67449,
+          "absolute_error_sum": 268890,
+          "at_least_10": 6414
+        }
+      },
+      "local": {
+        "common": 36518,
+        "requested": 38025,
+        "physical": {
+          "supported": 36669,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "reversed": {
+          "supported": 36668,
+          "different": 29776,
+          "absolute_error_sum": 133867,
+          "at_least_10": 3876
+        },
+        "as_saved": {
+          "supported": 36668,
+          "different": 35647,
+          "absolute_error_sum": 1661672,
+          "at_least_10": 26631
+        }
+      }
+    },
+    "20260226123353-1": {
+      "requested": 88725,
+      "supported": 81717,
+      "exact": 81717,
+      "signed": {
+        "common": 79516,
+        "requested": 88725,
+        "physical": {
+          "supported": 81717,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 81792,
+          "different": 70463,
+          "absolute_error_sum": 541780,
+          "at_least_10": 20159
+        },
+        "opposite": {
+          "supported": 81792,
+          "different": 78861,
+          "absolute_error_sum": 4174644,
+          "at_least_10": 68357
+        }
+      },
+      "phase": {
+        "common": 79516,
+        "requested": 88725,
+        "physical": {
+          "supported": 81717,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 81792,
+          "different": 70463,
+          "absolute_error_sum": 541780,
+          "at_least_10": 20159
+        },
+        "opposite": {
+          "supported": 81792,
+          "different": 78861,
+          "absolute_error_sum": 4174644,
+          "at_least_10": 68357
+        },
+        "zero_center": {
+          "supported": 81757,
+          "different": 74400,
+          "absolute_error_sum": 483155,
+          "at_least_10": 18101
+        }
+      },
+      "local": {
+        "common": 34895,
+        "requested": 38025,
+        "physical": {
+          "supported": 35307,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "reversed": {
+          "supported": 35327,
+          "different": 31709,
+          "absolute_error_sum": 218724,
+          "at_least_10": 8433
+        },
+        "as_saved": {
+          "supported": 35327,
+          "different": 34489,
+          "absolute_error_sum": 1664075,
+          "at_least_10": 28470
+        }
+      }
+    },
+    "20260226123353-2": {
+      "requested": 88725,
+      "supported": 85574,
+      "exact": 85574,
+      "signed": {
+        "common": 83038,
+        "requested": 88725,
+        "physical": {
+          "supported": 85574,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 85729,
+          "different": 68045,
+          "absolute_error_sum": 324733,
+          "at_least_10": 8917
+        },
+        "opposite": {
+          "supported": 85729,
+          "different": 81902,
+          "absolute_error_sum": 3036105,
+          "at_least_10": 66347
+        }
+      },
+      "phase": {
+        "common": 83010,
+        "requested": 88725,
+        "physical": {
+          "supported": 85574,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 85729,
+          "different": 68024,
+          "absolute_error_sum": 324672,
+          "at_least_10": 8917
+        },
+        "opposite": {
+          "supported": 85729,
+          "different": 81874,
+          "absolute_error_sum": 3034934,
+          "at_least_10": 66323
+        },
+        "zero_center": {
+          "supported": 85595,
+          "different": 74349,
+          "absolute_error_sum": 261440,
+          "at_least_10": 1491
+        }
+      },
+      "local": {
+        "common": 37248,
+        "requested": 38025,
+        "physical": {
+          "supported": 37582,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "reversed": {
+          "supported": 37590,
+          "different": 31294,
+          "absolute_error_sum": 106037,
+          "at_least_10": 1248
+        },
+        "as_saved": {
+          "supported": 37590,
+          "different": 36416,
+          "absolute_error_sum": 1087037,
+          "at_least_10": 26940
+        }
+      }
+    },
+    "20260226123353-3": {
+      "requested": 88725,
+      "supported": 84121,
+      "exact": 84121,
+      "signed": {
+        "common": 82019,
+        "requested": 88725,
+        "physical": {
+          "supported": 84121,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 84178,
+          "different": 69794,
+          "absolute_error_sum": 449157,
+          "at_least_10": 15769
+        },
+        "opposite": {
+          "supported": 84178,
+          "different": 81112,
+          "absolute_error_sum": 3965330,
+          "at_least_10": 68928
+        }
+      },
+      "phase": {
+        "common": 81997,
+        "requested": 88725,
+        "physical": {
+          "supported": 84121,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "integer": {
+          "supported": 84178,
+          "different": 69774,
+          "absolute_error_sum": 449101,
+          "at_least_10": 15769
+        },
+        "opposite": {
+          "supported": 84178,
+          "different": 81090,
+          "absolute_error_sum": 3964056,
+          "at_least_10": 68911
+        },
+        "zero_center": {
+          "supported": 84119,
+          "different": 75410,
+          "absolute_error_sum": 354337,
+          "at_least_10": 7550
+        }
+      },
+      "local": {
+        "common": 36116,
+        "requested": 38025,
+        "physical": {
+          "supported": 36408,
+          "different": 0,
+          "absolute_error_sum": 0,
+          "at_least_10": 0
+        },
+        "reversed": {
+          "supported": 36410,
+          "different": 31674,
+          "absolute_error_sum": 155672,
+          "at_least_10": 4619
+        },
+        "as_saved": {
+          "supported": 36410,
+          "different": 35484,
+          "absolute_error_sum": 1622375,
+          "at_least_10": 28367
+        }
+      }
+    }
+  }
+}

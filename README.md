@@ -2,6 +2,10 @@
 
 A point on a flattened image can fall on another sheet if you copy it to a different grid. Here you can find a documented patch, compare it with the original CT, edit it in VC3D and take the change back to the other grids.
 
+**[Recover the depth of a layer](PHYSICAL.md)** · [Save the 0.76 MB viewer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.40.0/results/physical/depth.html) · [Get the 10.3 MB kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.40.0/results/physical/layer-kit.zip)
+
+When a papyrus stack looks reversed, check where its middle plane falls. In this CT example, reversing the array keeps the center at +1.1995 µm. Flipping the normals moves it to −1.1995 µm. Select **Match depths** to see why the same pixel reads 76 instead of 63. [Check your own arrays](PHYSICAL.md#use-your-own-ct-and-surface) or [inspect the three additional regions and four unfilled grids](PHYSICAL_REPLAY.md#additional-regions-and-native-villa-controls).
+
 **[Move a patch of papyrus through the CT](BOUNDED.md)** · [Save the offline viewer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.39.0/results/bounded/inspect.html) · [Download the 3.74 MB Python kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.39.0/results/bounded/cube-kit.zip)
 
 Open the saved HTML and press **Move a patch of the surface → Try +1 voxel**. Watch the reading change from 66.8495 to 21.0543 while the same point moves in three CT sections. [Replay the edit or open your own data](BOUNDED.md#use-your-own-ct-and-surface). No account, clone or scan download is needed for the examples.

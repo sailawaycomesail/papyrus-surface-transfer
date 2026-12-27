@@ -1,0 +1,26 @@
+# Prospective geometry controls for depth-coordinate recovery
+
+We fixed the protocol before retrieving fresh CT. This published copy omits local storage details and clarifies the wording. The selection is unchanged. The original protocol has SHA-256 `4cdb944b5c7f940ebb7ed056198256ace415ae5961a1384ed6ea6a3d735aee44`, also recorded in [the frozen selection](new-plan.json). The hashes are local records. No external registration is claimed.
+
+Vesuvius Challenge and contributors, CC BY-NC 4.0. Planned with OpenAI Codex.
+
+Use the seven previously transferred PHerc0814 grids, volume 20261223201937, xyz in native level-0 voxels, pitch 9.362 micrometers. Pick one new 128 × 128 aligned square per grid. Retain the signed full-patch row-cross-column normals and xyz on the central [32:97,32:97] surface. Keep all 7 planned outcomes including refusals. No replacement once the roster is fixed. Do not inspect image content, score ink or run any depth recovery on these examples in this preparation step.
+
+## Allowed source information
+
+Use only the public registered lattice, spacing and masks, footprints of earlier experiments, metadata, shard tables and filenames of existing local caches. Read no new CT payload until both this protocol and exact chosen coordinates and hashes have been frozen separately. Carry forward every bit in the frozen pitch history, recheck old and December cache inventories, keep the earlier pitch plan bounding boxes and the seven-grid exposure records, earlier validation and prospective plans, the 46527 continuous reserve and historical layer tile addresses. Disallow overlaps with explicit reservations. Mark old possible zero fills as exposure. Do not infer absence of prior observation solely from a missing cache item.
+
+## Selection
+
+Use available atlas cells only, requiring every interpolated control cell to have the previously released OPEN status. This depends in part on historical spatial support checks. No new signal test enters selection. Origins are nonmultiples of 128 in both axes. Propose a staggered grid at 64-pixel intervals starting at row 17 and column 29. Prefer sites with zero known CT exposure for the whole 128-square signed 21-plane ray stencil plus the centered CT cube. Locate the 64³ CT box at floor(center XYZ in ZYX order) minus 31 along all axes. This maximizes local anchor context without inspecting any intensities. Exclude all earlier registered pitch boxes, validation/holdout reservations, previously seen December payload keys and all previously selected controls, both for full aligned stencils and new CT cubes. Exclude overlapping earlier fine-layer tiles, and registered ray windows in shared control coordinates. Exclude candidates with any known prior source on their new 64³ cube whenever possible. Break geometry ties by a stable SHA-256 of the candidate address with a fixed domain. Search with the most constrained grids first, then segment ID. If there is no clean candidate, try the denser 32-pixel step with the same starting residues. If still necessary relax only recorded soft flags such as possible fills, earlier-scan payload and layer overlaps, retaining their counts. Do not relax December payload or explicit reservation exclusions without a separate pre-CT amendment. Record any infeasible segment as a failure. Reserve one chosen field per mesh only. Never use these same locations to tune or retry a method following a blind test.
+
+## Acquisition and checks
+
+After hashing the final roster, extract the 64³ centered boxes only through anonymous official Vesuvius Challenge byte-range reads into an empty cache. Verify shard index CRC, bounded range responses, native chunk dimensions, exact assembly coverage, committed coordinates and source identities. Retain decoded pins, source range pins, metadata, status and failures. Each successful output contains only uint8 CT in ZYX, int64 origin_zyx, and float64 XYZ and signed normal grids. No image layers, guessed annotations or model results. Historical indexed studies can underestimate access from deleted, disjoint or differently encoded caches or other acquisitions. Sites share a scroll and previously used surfaces. These are prospective controls for a software behavior test only.
+
+
+## Recorded outcome
+
+The three selected sites passed the first 64-pixel search at zero recorded flags in all 52 distinct source or ray chunk addresses combined. The 24 requested source chunks are a subset of those addresses. Four grids had no qualifying site even in the exploratory wider search. No alternate field was substituted. [Observed cache coverage](new-inventory.json) summarizes both acquisitions. [Source digests](new-sources.json) bind the exact requested ranges and decoded arrays. Positions on earlier transferred grids are correlated and inherit the original atlas support filtering. Unknown earlier access cannot be excluded.
+
+The [rebuild tool](../../physical_new.py) checks the chosen coordinates and the earlier exposure mask, including the supplemental reader addresses in the registration record. The rejected candidate counts are historical search records. The tool does not repeat candidate selection or infer anything about the image content.

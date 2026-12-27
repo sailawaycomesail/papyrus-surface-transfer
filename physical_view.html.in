@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="format-detection" content="telephone=no">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'; connect-src 'none'">
+<title>Signed depth · PHerc0814</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#143437;--muted:#49625f;--sea:#006356;--rust:#a34417;--edge:#c2cec4}
+body{margin:0;color:var(--ink);background:#f6f5ef;font:16px/1.47 system-ui,sans-serif}
+main{max-width:1020px;margin:auto;padding:20px clamp(12px,3vw,28px)}
+header,.line,.bar,nav{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header{border-top:4px solid var(--ink);padding-top:12px;font-size:13px;letter-spacing:.07em;font-weight:700}
+h1{font:normal clamp(31px,5vw,50px)/1.1 Georgia,serif;letter-spacing:-.035em;margin:19px 0 10px}
+h2{font-size:19px;margin:8px 0}
+p{margin:.5em 0;max-width:80ch}
+small,.hint,footer{font-size:14px;color:var(--muted)}
+label,summary{font-weight:660}
+button,input{font:inherit;min-width:0;max-width:100%;accent-color:var(--sea)}
+button,summary{cursor:pointer;touch-action:manipulation}
+button{min-height:44px;padding:8px 14px;border:1px solid var(--sea);border-radius:6px;color:var(--sea);background:#fffcf5;font-size:15px;font-weight:630}
+button[aria-pressed=true],button.save{background:var(--sea);color:white}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:3px solid #c17522;outline-offset:3px}
+nav{margin:18px 0 10px;justify-content:flex-start;gap:7px}
+nav button{flex-grow:1}
+.bar{margin:8px 0;gap:8px}
+.bar input{flex:1;min-width:70px;min-height:40px}
+#k{font-weight:bold;min-width:6em;font-variant-numeric:tabular-nums}
+#info{padding:10px 12px;background:#e1ebe1;border-left:4px solid var(--sea);font-size:15px}
+#photos{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+figure{margin:0;min-width:0}figcaption{font-size:15px;font-weight:660;margin:4px 0;display:flex;justify-content:space-between;gap:5px;flex-wrap:wrap}
+canvas{display:block;width:100%}
+figure canvas{background:#182729;cursor:crosshair;touch-action:manipulation;aspect-ratio:1}
+#cells{padding:11px 0;border-bottom:1px solid var(--edge);font-size:15px}
+#chart{height:155px;cursor:crosshair}
+.detail{margin-top:16px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:23px}
+#pos,#step{font-variant-numeric:tabular-nums}
+.key{display:inline-block;background:#b64a14;width:19px;height:3px;vertical-align:middle;margin:0 5px 2px 0}
+details{margin:14px 0;padding:12px 0;border-top:1px solid var(--edge)}
+footer{margin-top:17px;border-top:1px solid var(--edge);padding-top:16px;overflow-wrap:anywhere}
+#result{font-weight:630;overflow-wrap:anywhere}
+#alert{color:#902e1c;font-weight:bold}
+@media(max-width:640px){
+main{padding-top:12px}#photos{gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+figure:last-child{display:grid;grid-column:1/3;grid-template-columns:1fr 1fr;align-items:center;gap:8px}
+figure:last-child canvas{width:100%;max-width:126px;grid-column:1;grid-row:1;justify-self:end}
+figure:last-child figcaption{grid-column:2;grid-row:1;display:block}
+figure:last-child b{display:block}
+#photos figcaption{font-size:14px}
+.detail{grid-template-columns:minmax(0,1fr);gap:0}
+header{font-size:11px}#info{font-size:14px}
+nav button{padding:7px 9px;font-size:14px}
+.bar button{padding:7px 12px}
+#k{min-width:5em;font-size:14px}
+}
+</style>
+<main>
+<header><span>PHerc0814 &nbsp; / &nbsp; CT</span><span>21 layers &nbsp; · &nbsp; Offline</span></header>
+<h1>Where does each layer fall?</h1>
+<p id="intro">Compare the published patch with a new sample from its CT volume. Try <strong>Match depths</strong> to move each layer to the original distance from the surface.</p>
+<p id="identity" class="hint"></p>
+<noscript>Open this file in a browser with JavaScript enabled.</noscript>
+<p id="alert" role="alert"></p>
+<nav aria-label="Sampling method">
+<button data-mode="opposite">Wrong direction</button>
+<button data-mode="integer">One voxel apart</button>
+<button data-mode="physical">Match depths</button>
+</nav>
+<p id="info"></p>
+<div class="bar">
+<span id="k"></span>
+<button id="prev" aria-label="Previous layer">−</button>
+<input id="depth" aria-label="Layer number" type="range" min="0" max="20" step="1" value="13">
+<button id="next" aria-label="Next layer">+</button>
+</div>
+<div id="photos">
+<figure><figcaption>Published <b id="v0"></b></figcaption><canvas id="ref" tabindex="0" aria-label="Published layer. Move with arrow keys."></canvas></figure>
+<figure><figcaption>CT replay <b id="v1"></b></figcaption><canvas id="rec" tabindex="0" aria-label="CT replay. Move with arrow keys."></canvas></figure>
+<figure><figcaption>Absolute error <b id="v2"></b></figcaption><canvas id="diff" tabindex="0" aria-label="Absolute error. Move with arrow keys."></canvas></figure>
+</div>
+<div id="cells" aria-live="polite"></div>
+<div class="detail">
+<section>
+<h2>Intensity through depth</h2>
+<div class="line"><small><span class="key" style="background:#143437"></span>Published &nbsp; <span class="key"></span>Replay</small><small id="pos"></small></div>
+<canvas id="chart" aria-label="Intensity versus layer index. Tap a position to choose a layer."></canvas>
+<p class="hint">Tap an image or use its arrow keys to move the cursor. The graph follows that pixel through all 21 layers.</p>
+</section>
+<section>
+<h2>Across the whole patch</h2>
+<p id="total"></p>
+<p class="hint" id="scope"></p>
+<p class="hint">Both CT images use 0–255. Orange shows absolute error from 0 to 32, saturating above 32. Violet marks missing CT support.</p>
+<button id="reset">Reset view</button>
+</section>
+</div>
+<section id="lost">
+<h2>Recover the layer order</h2>
+<p class="hint">Here the voxel size and surface are known, but the depth labels are missing. Try two versions of this stack.</p>
+<div class="line"><button id="rev">Reverse the stack</button><button id="flip">Flip the normals</button></div>
+<p id="guess" role="status">Both operations reverse the step. Only one changes the center depth.</p>
+</section>
+<details id="files">
+<summary>Save the replay or check a local stack</summary>
+<p>The buttons above test depth order on a separate copy. The replay uses the selected method for all 21 layers. A signed depth table and support mask accompany the 65 × 65 samples in the Python kit. Here, unavailable float32 samples are NaN.</p>
+<div class="line"><button class="save" id="save">Save replay .npy</button><button id="original">Save published .npy</button></div>
+<h2>Check a copy of this patch</h2>
+<p>Choose a C-order uint8 NumPy stack with a standard NumPy header of shape 21 × 65 × 65 or 21 × 128 × 128. A full patch is cropped to rows and columns 32 through 96. Files stay in this browser. Use the Python kit for TIFFs, metadata and geometry checks.</p>
+<input type="file" id="mine" accept=".npy" aria-label="Choose a local stack">
+<p id="result" role="status"></p>
+</details>
+<details>
+<summary>Coordinates, orientation and limitations</summary>
+<p id="mapping"></p>
+<p>All three methods use the same unit normal from the original row tangent crossed with the column tangent. The reference uses a 9.596 µm step and places layer 10 at +1.1995 µm. For the recovery check, the browser compares 12 possible signed steps and centers on 25 fixed grid locations, then checks the rest of the supported region. Results depend on this grid and its normals. The two spacing controls above start at zero on layer 10 and step by ±9.362 µm. These are through-plane distances. Lateral spacing depends on the grid.</p>
+<p>Each available sample has all eight neighbors inside the 64³ block. The browser interpolates in voxel space, casts to float32 and rounds to the nearest byte, with ties to even. Agreement tests the sampling recipe. It cannot show that the surface follows the right sheet or reveals ink.</p>
+</details>
+<footer>Vesuvius Challenge and contributors · CC BY-NC 4.0 · PHerc0814, December volume 20261223201937. Derived CT, surface and measurements prepared with OpenAI Codex. Keep these credits with exports. See DATA.md for sources and terms.</footer>
+</main>
+<script>
+"use strict";
+const data=##DATA##;
+const el=id=>document.getElementById(id), fmt=n=>n.toLocaleString("en-US");
+const size=65,N=size*size,K=21*N,step=9.362;
+const read=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const real=s=>{const v=new DataView(read(s).buffer);return Float64Array.from({length:3*N},(_,k)=>v.getFloat64(8*k,true))};
+const volume=read(data.ct),xyz=real(data.xyz),normal=real(data.normals),ref=read(data.layers);
+let m="integer",k=13,r=32,c=32;
+const distance=(mode,j)=>mode==="physical"?(4*(j-10)+0.5)*2.399:(mode==="integer"?1:-1)*(j-10)*step;
+function sample(i,d) {
+ const t=d/step;
+ const x=xyz[3*i]+t*normal[3*i]-data.corner[2];
+ const y=xyz[3*i+1]+t*normal[3*i+1]-data.corner[1];
+ const z=xyz[3*i+2]+t*normal[3*i+2]-data.corner[0];
+ if(!(x>=0&&y>=0&&z>=0&&x<63&&y<63&&z<63)) return NaN;
+ const a=Math.floor(x),b=Math.floor(y),h=Math.floor(z);
+ const dx=x-a,dy=y-b,dz=z-h;
+ function plane(j){
+   const id=4096*j+b*64+a;
+   const lo=(1-dx)*volume[id]+dx*volume[id+1];
+   const hi=(1-dx)*volume[id+64]+dx*volume[id+65];
+   return (1-dy)*lo+dy*hi;
+ }
+ return Math.fround((1-dz)*plane(h)+dz*plane(h+1));
+}
+const even=x=>x%1===0.5?Math.floor(x)+Math.floor(x)%2:Math.round(x);
+const stacks={},modes=["opposite","integer","physical"];
+for(const mode of modes){
+ const a=new Float32Array(K);
+ for(let j=0;j<21;j++){
+   const d=distance(mode,j);
+   for(let i=0;i<N;i++)a[j*N+i]=sample(i,d);
+ }
+ stacks[mode]=a;
+}
+const mutual=new Uint8Array(K),counts={physical:0,opposite:0,integer:0};
+let common=0,support=0;
+for(let i=0;i<K;i++){
+ if(Number.isFinite(stacks.physical[i])){
+   support++;
+   if(even(stacks.physical[i])!==ref[i])throw Error("Replay mismatch");
+ }
+ if(modes.every(mode=>Number.isFinite(stacks[mode][i]))){
+   common++;mutual[i]=1;
+   for(const mode of modes)counts[mode]+=Number(even(stacks[mode][i])!==ref[i]);
+ }
+}
+if(support!==data.support)throw Error("Support mismatch");
+const f4=x=>(x>0?"+":"")+x.toFixed(4);
+function paint(id,a,b){
+ const canvas=el(id),ctx=canvas.getContext("2d"),photo=ctx.createImageData(size,size);
+ for(let i=0;i<N;i++){
+  const idx=k*N+i,v=even(a[idx]);
+  const error=Math.min(1,Math.abs(v-ref[idx])/32);
+  const rgb=!Number.isFinite(v)?[95,65,126]:b?
+  [22+233*error,37+117*error,39+13*error]:[v,v,v];
+  photo.data.set([...rgb,255],i*4);
+ }
+ const tmp=document.createElement("canvas");tmp.width=tmp.height=size;
+ tmp.getContext("2d").putImageData(photo,0,0);
+ canvas.width=canvas.height=520;ctx.imageSmoothingEnabled=false;ctx.drawImage(tmp,0,0,520,520);
+ const x=c*8+4,y=r*8+4;
+ for(const [width,color] of [[5,"#123538"],[2,"#67ffdc"]]){
+   ctx.strokeStyle=color;ctx.lineWidth=width;ctx.beginPath();
+   for(let [u,v] of [[1,0],[-1,0],[0,1],[0,-1]]){
+     ctx.moveTo(x+u*9,y+v*9);ctx.lineTo(x+u*32,y+v*32);
+   }
+   ctx.moveTo(x+10,y);ctx.arc(x,y,10,0,Math.PI*2);ctx.stroke();
+ }
+}
+function curve(){
+ const canvas=el("chart"),ctx=canvas.getContext("2d"),w=canvas.clientWidth;
+ canvas.width=w*2;canvas.height=310;ctx.scale(2,2);
+ ctx.font="12px system-ui";ctx.textAlign="right";ctx.textBaseline="middle";
+ const x=j=>32+(w-46)*j/20,y=v=>126-v*112/255;
+ for(const t of [0,128,255]){
+  ctx.fillStyle="#49625f";ctx.fillText(String(t),26,y(t));
+  ctx.strokeStyle="#c6d1c9";ctx.beginPath();ctx.moveTo(x(0),y(t));ctx.lineTo(x(20),y(t));ctx.stroke();
+ }
+ ctx.textAlign="center";
+ for(let j=0;j<=20;j+=5)ctx.fillText(String(j),x(j),143);
+ ctx.fillStyle="#e8d89980";ctx.fillRect(x(k)-5,6,10,122);
+ for(const [a,color,width] of [[ref,"#143437",4],[stacks[m],"#b64a14",2]]){
+  ctx.strokeStyle=ctx.fillStyle=color;ctx.lineWidth=width;ctx.beginPath();
+  let connected=false;
+  for(let j=0;j<21;j++){
+   const v=even(a[j*N+r*size+c]);
+   if(!Number.isFinite(v)){connected=false;continue}
+   if(connected)ctx.lineTo(x(j),y(v));else ctx.moveTo(x(j),y(v));
+   connected=true;
+  }
+  ctx.stroke();const v=even(a[k*N+r*size+c]);
+  if(Number.isFinite(v)){ctx.beginPath();ctx.arc(x(k),y(v),width+1,0,2*Math.PI);ctx.fill()}
+ }
+}
+function render(){
+ const a=stacks[m],i=k*N+r*size+c,v=even(a[i]),ok=Number.isFinite(v);
+ for(const btn of document.querySelectorAll("[data-mode]"))btn.setAttribute("aria-pressed",String(m===btn.dataset.mode));
+ el("k").textContent="Layer "+k+" / 20";el("depth").value=k;
+ el("prev").disabled=k===0;el("next").disabled=k===20;
+ const d=distance(m,k),expected=distance("physical",k);
+ el("info").textContent="Published "+f4(expected)+" µm   ·   Replay "+f4(d)+" µm   ·   "+(m==="physical"?"Matched throughout":Math.abs(expected-d).toFixed(4)+" µm apart");
+ el("v0").textContent=ref[i];el("v1").textContent=ok?v:"—";el("v2").textContent=ok?Math.abs(ref[i]-v):"—";
+ el("pos").textContent="Row "+r+" · Column "+c;
+ paint("ref",ref,false);paint("rec",a,false);paint("diff",a,true);
+ let used=0,err=0;
+ for(let j=k*N;j<(k+1)*N;j++)if(mutual[j]){used++;err+=Number(even(a[j])!==ref[j])}
+ el("cells").textContent="Layer "+k+"   ·   "+fmt(err)+" of "+fmt(used)+" comparable readings differ. "+(ok?"":"Cursor outside replay support.");
+ el("total").textContent=fmt(counts[m])+" of "+fmt(common)+" readings differ ("+(100*counts[m]/common).toFixed(1)+"%).";
+ el("scope").textContent="Counts use positions available to all three methods. The matched replay alone covers "+fmt(support)+" of "+fmt(K)+" positions.";
+ el("mapping").textContent="Canvas row "+(data.origin[0]+32+r)+", column "+(data.origin[1]+32+c)+". CT sample XYZ in global voxels: "+[0,1,2].map(t=>(xyz[3*(r*size+c)+t]+normal[3*(r*size+c)+t]*d/step).toFixed(4)).join(", ")+".";
+ curve();
+}
+const clamp=(v,max=64)=>Math.max(0,Math.min(v,max));
+for(const btn of document.querySelectorAll("[data-mode]"))btn.onclick=()=>{m=btn.dataset.mode;render()};
+el("prev").onclick=()=>{k=clamp(k-1,20);render()};
+el("next").onclick=()=>{k=clamp(k+1,20);render()};
+el("depth").oninput=e=>{k=Number(e.target.value);render()};
+el("reset").onclick=()=>{k=13;r=c=32;m="integer";render()};
+el("chart").onclick=e=>{const b=e.currentTarget.getBoundingClientRect();k=clamp(Math.round(20*(e.clientX-b.left-32)/(b.width-46)),20);render()};
+for(const canvas of document.querySelectorAll("figure canvas")){
+ canvas.onclick=e=>{
+  const b=canvas.getBoundingClientRect();
+  c=clamp(Math.floor(size*(e.clientX-b.left)/b.width));
+  r=clamp(Math.floor(size*(e.clientY-b.top)/b.height));render();
+ };
+ canvas.onkeydown=e=>{
+  const delta={ArrowUp:[-1,0],ArrowDown:[1,0],ArrowLeft:[0,-1],ArrowRight:[0,1]}[e.key];
+  if(delta){e.preventDefault();r=clamp(r+delta[0]);c=clamp(c+delta[1]);render()}
+ };
+}
+function download(isRef){
+ const kind=isRef?"|u1":"<f4",npy=new Uint8Array(128+K*(isRef?1:4));
+ npy.set([147,78,85,77,80,89,1,0,118,0]);
+ const header="{'descr': '"+kind+"', 'fortran_order': False, 'shape': (21, 65, 65), }";
+ npy.set(new TextEncoder().encode(header.padEnd(117)+"\n"),10);
+ if(isRef)npy.set(ref,128);else{
+  const v=new DataView(npy.buffer);
+  stacks[m].forEach((value,i)=>v.setFloat32(128+4*i,value,true));
+ }
+ const url=URL.createObjectURL(new Blob([npy],{type:"application/octet-stream"}));
+ const a=document.createElement("a");a.href=url;
+ a.download=data.site+"-"+(isRef?"published":m)+".npy";
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),5000);
+}
+el("save").onclick=()=>download(false);el("original").onclick=()=>download(true);
+function identify(at){
+ const cells=[8,20,32,44,56].flatMap(y=>[8,20,32,44,56].map(x=>y*65+x));
+ const probes=new Set(cells), choices=[];
+ for(const center of [-1.1995,0,1.1995])for(const step of [-9.596,-9.362,9.362,9.596]){
+  choices.push({center,step,error:0});
+ }
+ let used=0,planes=0;
+ for(let j=0;j<21;j++){
+  let inPlane=0;
+  for(const cell of cells){
+   const pred=choices.map(h=>even(sample(cell,h.center+(j-10)*h.step)));
+   if(!pred.every(Number.isFinite))continue;
+   const v=at(j,cell);
+   choices.forEach((h,a)=>h.error+=Math.abs(v-pred[a]));
+   inPlane++;used++;
+  }
+  if(inPlane)planes++;
+ }
+ choices.sort((a,b)=>a.error-b.error);
+ const best=choices[0],reject="No reliable match among the 12 depth sequences for this patch.";
+ if(used<100||planes<12||10*best.error>used||2*(choices[1].error-best.error)<used)return reject;
+ let available=0,other=0,residual=0,changed=0,full=0;
+ for(let j=0;j<21;j++)for(let i=0;i<N;i++){
+  const v=even(sample(i,best.center+(j-10)*best.step));
+  if(!Number.isFinite(v))continue;
+  const e=Math.abs(v-at(j,i));available++;full+=e;
+  if(e)changed++;
+  if(!probes.has(i)){other++;residual+=e}
+ }
+ if(other<100||residual*10>other||full*10>available)return reject;
+ return "Layer 10 at "+f4(best.center)+" µm, step "+(best.step>0?"+":"")+best.step.toFixed(3)+" µm. "+fmt(changed)+" differences in "+fmt(available)+" covered readings. "+fmt(K-available)+" unchecked.";
+}
+el("rev").onclick=()=>{
+ el("guess").textContent="Reversed array. "+identify((j,i)=>ref[(20-j)*N+i]);
+};
+el("flip").onclick=()=>{
+ const negative=(j,i)=>{const v=even(sample(i,-distance("physical",j)));return Number.isFinite(v)?v:0};
+ el("guess").textContent="Opposite normals used to make the test stack. "+identify(negative);
+};
+function compareFile(raw){
+ const fail=()=>{throw Error("Choose a C-order uint8 .npy with 21 layers of 65 × 65 or 128 × 128 pixels.")};
+ if(raw.length<16||raw.slice(0,6).join()!=="147,78,85,77,80,89"||raw[7]!==0||![1,2,3].includes(raw[6]))fail();
+ const view=new DataView(raw.buffer),start=raw[6]===1?10:12;
+ const n=start===10?view.getUint16(8,true):view.getUint32(8,true);
+ if(n<40||n>4096||start+n>=raw.length)fail();
+ const text=new TextDecoder().decode(raw.slice(start,start+n));
+ const fields=/^\{\s*'descr':\s*'\|u1',\s*'fortran_order':\s*False,\s*'shape':\s*\(21,\s*(65|128),\s*\1\),?\s*\}\s*$/.exec(text);
+ if(!fields)fail();
+ const s=Number(fields[1]),off=s===65?0:32;
+ if(raw.length!==start+n+s*s*21)fail();
+ const at=(j,i)=>raw[start+n+s*s*j+(Math.floor(i/65)+off)*s+i%65+off];
+ const trials=[[1,0,"Published order"],[-1,20,"Reversed order"],[1,1,"Input 0–19 matches published 1–20"],[1,-1,"Input 1–20 matches published 0–19"]];
+ const matches=trials.filter(([dir,shift])=>{
+  for(let j=0;j<21;j++){
+   const target=dir*j+shift;
+   if(target<0||target>20)continue;
+   for(let i=0;i<N;i++)if(at(j,i)!==ref[target*N+i])return false;
+  }return true;
+ });
+ const verdict=matches.length===1?matches[0][2]+".":matches.length?"Ambiguous order.":"No exact order or one-layer shift matched.";
+ return verdict+" "+identify(at)+" Only the central 65 × 65 region was compared. Location and metadata are unverified.";
+}
+let serial=0;
+el("mine").onchange=async e=>{
+ const id=++serial,file=e.target.files[0];el("result").textContent="";
+ if(!file)return;
+ try{
+  if(file.size>350000)throw Error("File is too large for a single uint8 patch.");
+  const bytes=new Uint8Array(await file.arrayBuffer());
+  if(id===serial)el("result").textContent=compareFile(bytes);
+ }catch(error){if(id===serial)el("result").textContent=error.message}
+};
+el("identity").textContent="Site "+data.site+"   ·   Canvas origin "+data.origin.join(", ")+"   ·   65 × 65 crop";
+window.addEventListener("resize",curve);render();
+</script>
+</html>
