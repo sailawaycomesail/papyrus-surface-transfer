@@ -1,5 +1,9 @@
 # Replaying the two local December registrations
 
+**[Recover a known PHerc0343P block](RANGE_RECOVERY.md)**
+
+A follow-up found seven exact copies of previously verified native blocks inside oversized objects at other addresses. It leaves the original registrations, failures and scores below unchanged. An oversized object still cannot establish the values at its own address.
+
 Use the [original protocol](results/local/protocol.md), [sampling roster](results/local/roster.json) and [scoring rules](results/local/measurement.md) to inspect how the sites were chosen and which failures counted. Each old and December reconstruction comes from the **same acquisition within a row**. The fragment and scroll have different coordinate frames. The models apply near the sampled historical surfaces, especially the narrow axial span of the single scroll mesh.
 
 | Sample | Acquisition | Historical volume | December volume | Meshes |

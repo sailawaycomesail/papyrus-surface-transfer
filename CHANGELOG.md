@@ -1,5 +1,10 @@
 # Release history
 
+## [2.38.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.38.0) · 26 December 2026
+
+- [Plan, verify and repair a historical crop](PATCH.md) on 16 segment layouts. The offline picker counts listed bytes. The example reuses 31 of 33 files, restores a missing tile and a damaged annotation shard, then checks the arrays with Villa and a second decoder.
+- [Recover seven known native PHerc0343P blocks](RANGE_RECOVERY.md) from ranges of oversized objects. Nine candidate extractions matched the native checksums and 20 failed. Villa recovered the original surface readings on five meshes. A single point also matched in 12 failed blocks, so the check requires all bytes.
+
 ## [2.37.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.37.0) · 26 December 2026
 
 - [Open historical renders in Villa](OPEN_PAIR.md#use-your-catalog) for 16 label sets, including two fragment cases. [Build the CPU reader](READER_INSTALL.md) and test one pair with 20,247 bytes of headers.

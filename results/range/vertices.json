@@ -1,0 +1,411 @@
+{
+  "credit": "Vesuvius Challenge and contributors, CC BY-NC 4.0. Prepared and tested with OpenAI Codex.",
+  "description": "PHerc0343P 20250521134555. One previously sampled vertex per candidate key. Zero-based training row and mesh row/column. Original CT values at native XYZ. The neighborhood hashes cover float32 little-endian trilinear samples at offsets -8 to 8 in Z, Y and X, X fastest. One thread, vc_reader 0.1.0, Villa 54e1f07ad8097953035351f4b1db834ee1d59c99.",
+  "vertices": [
+    {
+      "key": "7/17/22",
+      "train_index": 2,
+      "segment": "20250902170441",
+      "rc": [
+        9,
+        69
+      ],
+      "xyz": [
+        2917.751220703125,
+        2205.534423828125,
+        934.0100708007812
+      ],
+      "source_sha256": "6b8ce5f00864ef3193d798c2e6c28c22ecb3eef7d5a206cb84e7e5cbd99ec968",
+      "verified_replacement": false,
+      "exact_value": 98.96920200888417
+    },
+    {
+      "key": "27/17/27",
+      "train_index": 5,
+      "segment": "20250902171204",
+      "rc": [
+        141,
+        106
+      ],
+      "xyz": [
+        3476.2265625,
+        2280.95166015625,
+        3557.532470703125
+      ],
+      "source_sha256": "1dbfa49e545164d9002650ce3c5481d3b8968f6017f303f6745d02350509f3cf",
+      "verified_replacement": false,
+      "exact_value": 147.78384124767035
+    },
+    {
+      "key": "13/16/14",
+      "train_index": 22,
+      "segment": "20250904233748",
+      "rc": [
+        60,
+        5
+      ],
+      "xyz": [
+        1883.5838623046875,
+        2081.54345703125,
+        1761.140380859375
+      ],
+      "source_sha256": "3286fd787c739b61e21d32305f08832cd53589756be440451efad627d648bba3",
+      "verified_replacement": false,
+      "exact_value": 101.03230847552186
+    },
+    {
+      "key": "18/16/14",
+      "train_index": 26,
+      "segment": "20250902170441",
+      "rc": [
+        82,
+        19
+      ],
+      "xyz": [
+        1875.51123046875,
+        2139.646728515625,
+        2330.947265625
+      ],
+      "source_sha256": "4e2f477c7834a34a54d94929e10bc018de78b77b0dc05b78d6cd3cf7bf5bd8f2",
+      "verified_replacement": true,
+      "exact_value": 104.09243344631977,
+      "render": 104.0924301147461,
+      "neighborhood_sha256": "41eb1d88af8f2d5cedae15aaf9a67352580e25faddbadcc7001adfebd298a271"
+    },
+    {
+      "key": "13/16/15",
+      "train_index": 33,
+      "segment": "20250902170435",
+      "rc": [
+        45,
+        12
+      ],
+      "xyz": [
+        1959.892822265625,
+        2070.537109375,
+        1767.3271484375
+      ],
+      "source_sha256": "a383990bf3b0ad80dda33ccdc619c8e991b511d5ccc0b0084d0391e1589960e4",
+      "verified_replacement": true,
+      "exact_value": 98.24083301611245,
+      "render": 98.24083709716797,
+      "neighborhood_sha256": "3d907c77d28ad5456f07fcaddc40d920b9ccb84bf7cf6cbfa9ebc090f27470d0"
+    },
+    {
+      "key": "7/18/22",
+      "train_index": 39,
+      "segment": "20250905172054",
+      "rc": [
+        6,
+        59
+      ],
+      "xyz": [
+        2923.559326171875,
+        2341.8828125,
+        923.623291015625
+      ],
+      "source_sha256": "d7dddd9be9cc763482668244aa9bf9f06b94c4aaa7397bceb35aef67105a3c48",
+      "verified_replacement": false,
+      "exact_value": 106.82097804546356
+    },
+    {
+      "key": "28/17/24",
+      "train_index": 46,
+      "segment": "20250904233748",
+      "rc": [
+        156,
+        90
+      ],
+      "xyz": [
+        3093.8349609375,
+        2220.86328125,
+        3691.8662109375
+      ],
+      "source_sha256": "ec7a3eda1258ac199457dfe4e98969ad6d5dfa3fe09eaa6b29c125f7032bf374",
+      "verified_replacement": true,
+      "exact_value": 77.70773644372821,
+      "render": 77.7077407836914,
+      "neighborhood_sha256": "b9923305ddd373ff9fff5b0c8b85e70bbf3990c6fc526caa9a1881c5fd446116"
+    },
+    {
+      "key": "28/16/24",
+      "train_index": 57,
+      "segment": "20250902170435",
+      "rc": [
+        142,
+        86
+      ],
+      "xyz": [
+        3089.780517578125,
+        2142.07080078125,
+        3675.541015625
+      ],
+      "source_sha256": "d8167770e4b3d54b4946043a0cb39e341adf99bdfc44c5a8f232365ccbee8614",
+      "verified_replacement": false,
+      "exact_value": 132.12479125359096
+    },
+    {
+      "key": "7/16/23",
+      "train_index": 58,
+      "segment": "20250902170441",
+      "rc": [
+        10,
+        73
+      ],
+      "xyz": [
+        2969.32470703125,
+        2141.15673828125,
+        935.9009399414062
+      ],
+      "source_sha256": "83e9218b8953c502490b3eef92c62cc7c2aa90b54c08ff916d1af131986c1a77",
+      "verified_replacement": false,
+      "exact_value": 120.9403749499761
+    },
+    {
+      "key": "13/17/15",
+      "train_index": 59,
+      "segment": "20250902170447",
+      "rc": [
+        62,
+        24
+      ],
+      "xyz": [
+        2010.9119873046875,
+        2212.30224609375,
+        1760.0758056640625
+      ],
+      "source_sha256": "7bfa2939dedfd54ac60e9ad8bb83f510626c0a3213f627a5f1a1111e43eb9963",
+      "verified_replacement": true,
+      "exact_value": 139.558051092994,
+      "render": 139.55804443359375,
+      "neighborhood_sha256": "9f6472855c4925ff49e8a6c83855225cea2eb09bd7225ab377fdb85c2f4156f4"
+    },
+    {
+      "key": "7/19/20",
+      "train_index": 62,
+      "segment": "20250904233748",
+      "rc": [
+        15,
+        48
+      ],
+      "xyz": [
+        2654.037841796875,
+        2473.932373046875,
+        933.4804077148438
+      ],
+      "source_sha256": "8289ca3b3c61424fee407edf289f52c79a37039b4889b746d97efd57822e82f0",
+      "verified_replacement": false,
+      "exact_value": 46.0987935197918
+    },
+    {
+      "key": "26/16/26",
+      "train_index": 66,
+      "segment": "20250902170441",
+      "rc": [
+        132,
+        105
+      ],
+      "xyz": [
+        3423.122314453125,
+        2138.915771484375,
+        3357.485107421875
+      ],
+      "source_sha256": "60bd77dc9e8ccb5243e94a87dcee5d177fd940fea66e4d4793565232965a3105",
+      "verified_replacement": false,
+      "exact_value": 66.84953262988711
+    },
+    {
+      "key": "26/16/25",
+      "train_index": 67,
+      "segment": "20250902170447",
+      "rc": [
+        145,
+        101
+      ],
+      "xyz": [
+        3231.916748046875,
+        2147.30615234375,
+        3414.896484375
+      ],
+      "source_sha256": "88fb506f06c98eaf276f6016fb68415ab9736dab7c9697c36db66c0b70229cfa",
+      "verified_replacement": false,
+      "exact_value": 109.07419076794758
+    },
+    {
+      "key": "28/18/24",
+      "train_index": 80,
+      "segment": "20250511003658",
+      "rc": [
+        155,
+        89
+      ],
+      "xyz": [
+        3089.580810546875,
+        2387.481201171875,
+        3627.306396484375
+      ],
+      "source_sha256": "f09aac0823dba055ceb6bcf3b96e1c6f66e8724e1cd5a23d0a6bf74d7857e34b",
+      "verified_replacement": false,
+      "exact_value": 41.114279479312245
+    },
+    {
+      "key": "18/17/15",
+      "train_index": 86,
+      "segment": "20250904233748",
+      "rc": [
+        91,
+        23
+      ],
+      "xyz": [
+        1960.1708984375,
+        2201.6845703125,
+        2330.911865234375
+      ],
+      "source_sha256": "f79bbceff5ad98acd2f0aefeedfeb12c932c04fd6f1ddd2b113792f43f7a7f1f",
+      "verified_replacement": true,
+      "exact_value": 138.11989172757603,
+      "render": 138.11988830566406,
+      "neighborhood_sha256": "236e882b39b3baac963b8d30dcc8f9003a7e3c731a943224103714dc22985c33"
+    },
+    {
+      "key": "7/16/25",
+      "train_index": 92,
+      "segment": "20250902171202",
+      "rc": [
+        15,
+        78
+      ],
+      "xyz": [
+        3295.221923828125,
+        2069.6083984375,
+        927.5319213867188
+      ],
+      "source_sha256": "69d62c92767e298fa2f4c658c20255511700cc44e1cb8d0caee93e1d3d160e67",
+      "verified_replacement": false,
+      "exact_value": 114.99787391352584
+    },
+    {
+      "key": "11/16/27",
+      "train_index": 93,
+      "segment": "20250902171204",
+      "rc": [
+        33,
+        101
+      ],
+      "xyz": [
+        3546.076904296875,
+        2072.51123046875,
+        1438.2230224609375
+      ],
+      "source_sha256": "19b0d040e2843cc005b14352cc928a0c812d2303b0221769e8f1c3329bde00eb",
+      "verified_replacement": false,
+      "exact_value": 61.68139648003853
+    },
+    {
+      "key": "11/16/26",
+      "train_index": 94,
+      "segment": "20250904233748",
+      "rc": [
+        42,
+        93
+      ],
+      "xyz": [
+        3352.2099609375,
+        2082.86376953125,
+        1453.4278564453125
+      ],
+      "source_sha256": "4195cbe10579ae84fd3b3dfacb68794586d4ef7eab062a5dcf3bd028199c0a40",
+      "verified_replacement": true,
+      "exact_value": 124.71794907731237,
+      "render": 124.71794891357422,
+      "neighborhood_sha256": "8124c18b711704d642737c1a3c6d945d7101f23e02174f42a286d90a36d0d75e"
+    },
+    {
+      "key": "31/17/24",
+      "train_index": 97,
+      "segment": "20250902170435",
+      "rc": [
+        158,
+        91
+      ],
+      "xyz": [
+        3173.527099609375,
+        2217.9130859375,
+        3989.8662109375
+      ],
+      "source_sha256": "2c54d26fb289ebfe9639727bca48729671c4db23057dd18e29020d66becf0625",
+      "verified_replacement": false,
+      "exact_value": 45.99817552464083
+    },
+    {
+      "key": "27/16/26",
+      "train_index": 106,
+      "segment": "20250902170441",
+      "rc": [
+        138,
+        102
+      ],
+      "xyz": [
+        3361.626708984375,
+        2143.445556640625,
+        3474.779052734375
+      ],
+      "source_sha256": "f7fa4557a4de5a59815a6e2f6bf841f22c5eab0b3b413b9a6d0bf6a035979fad",
+      "verified_replacement": false,
+      "exact_value": 22.719097283639712
+    },
+    {
+      "key": "7/16/24",
+      "train_index": 116,
+      "segment": "20250902171202",
+      "rc": [
+        16,
+        72
+      ],
+      "xyz": [
+        3173.807373046875,
+        2075.791259765625,
+        933.5400390625
+      ],
+      "source_sha256": "7883e2c1a62eaf3fad58231caa0233767fca8b5ee32291d9c8f8a2d8180795d2",
+      "verified_replacement": false,
+      "exact_value": 134.77090799808502
+    },
+    {
+      "key": "26/17/26",
+      "train_index": 119,
+      "segment": "20250905172054",
+      "rc": [
+        132,
+        99
+      ],
+      "xyz": [
+        3357.225341796875,
+        2207.35595703125,
+        3418.305908203125
+      ],
+      "source_sha256": "521265fafcaf3498010487934614bd88903cbbf038923b1a05e1024a42e9fdcc",
+      "verified_replacement": true,
+      "exact_value": 94.16559147834778,
+      "render": 94.16559600830078,
+      "neighborhood_sha256": "79edaa9be7c137e1e99deced013e519021e91f02d45213c6a42a5e4c95d0b2a5"
+    },
+    {
+      "key": "31/17/25",
+      "train_index": 125,
+      "segment": "20250902171204",
+      "rc": [
+        164,
+        93
+      ],
+      "xyz": [
+        3234.90087890625,
+        2279.195068359375,
+        4002.6982421875
+      ],
+      "source_sha256": "9907c1d1d2bcd2ebb3c8955b45c183b9f67301a00f5405a4d129d5ed35762218",
+      "verified_replacement": false,
+      "exact_value": 116.12562971399166
+    }
+  ]
+}

@@ -1,5 +1,9 @@
 # Transfer and inspect a surface
 
+## Repair a local copy
+
+[Choose a crop](PATCH.md) to check one rectangle before reading. You can copy verified files from two mirrors or fetch only the missing and damaged objects. For historical volume `20250521134555`, [recover one of seven known PHerc0343P blocks](RANGE_RECOVERY.md) from a different byte range.
+
 ## Open a pair and check the pixels
 
 [Start with a single crop](OPEN_PAIR.md). The small example checks the public objects before reading. To investigate a `NotFoundError` for a September 2026 label set, [resolve the original render](OPEN_PAIR.md#use-your-catalog) using Villa and your catalog. See the [CPU build](READER_INSTALL.md) for a tested reader installation.
@@ -193,10 +197,10 @@ Each ZIP contains TIFXYZ directories, a manifest of source paths and checksums, 
 
 **[Inspect the two saved edits](TRY.md)** without installing anything. To run either example, [get the small starter](TRY.md#try-the-repair-on-your-computer) and follow its one-command instructions. It already contains the needed CT and scripts.
 
-For other fields and research workflows, use the [full v2.37.0 checkout](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.37.0). The full source and results occupy several gigabytes. Use an empty destination. The following commands assume Linux x86-64, Git and [uv](https://docs.astral.sh/uv/). The reference interpreter is CPython 3.14.4. The checks below require no GPU or scan credentials.
+For other fields and research workflows, use the [full v2.38.0 checkout](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.38.0). The full source and results occupy several gigabytes. Use an empty destination. The following commands assume Linux x86-64, Git and [uv](https://docs.astral.sh/uv/). The reference interpreter is CPython 3.14.4. The checks below require no GPU or scan credentials.
 
 ```sh
-git clone --depth 1 --branch v2.37.0 https://github.com/sailawaycomesail/papyrus-surface-transfer.git
+git clone --depth 1 --branch v2.38.0 https://github.com/sailawaycomesail/papyrus-surface-transfer.git
 cd papyrus-surface-transfer
 ```
 

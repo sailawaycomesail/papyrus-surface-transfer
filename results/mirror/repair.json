@@ -1,0 +1,115 @@
+{
+  "after": {
+    "image": {
+      "nonzero": 1363917,
+      "sha256": "dfff55f154321d1cfb03cf21ef37bcd8b61ee97cd3c5e8550478daec37bcf217",
+      "shape": [
+        109,
+        97,
+        129
+      ]
+    },
+    "label": {
+      "nonzero": 11937,
+      "sha256": "0b04127c86f74140adde2fc60e8e277043d49f7f3a9a5393347819942b443234",
+      "shape": [
+        97,
+        129
+      ]
+    },
+    "supervision": {
+      "nonzero": 12513,
+      "sha256": "39f05e0390f40a593cc3a3f75693782b975196e3cd64828f5e9a89170193d3d7",
+      "shape": [
+        97,
+        129
+      ]
+    },
+    "validation": {
+      "nonzero": 12513,
+      "sha256": "39f05e0390f40a593cc3a3f75693782b975196e3cd64828f5e9a89170193d3d7",
+      "shape": [
+        97,
+        129
+      ]
+    }
+  },
+  "before": {
+    "image": {
+      "nonzero": 639939,
+      "sha256": "e7adef585372e28fadc7784a09c6d13dbbb3167bb015dd3a5fe420ddfe1d4f85",
+      "shape": [
+        109,
+        97,
+        129
+      ]
+    },
+    "label": {
+      "nonzero": 11937,
+      "sha256": "0b04127c86f74140adde2fc60e8e277043d49f7f3a9a5393347819942b443234",
+      "shape": [
+        97,
+        129
+      ]
+    },
+    "supervision": {
+      "nonzero": 12513,
+      "sha256": "39f05e0390f40a593cc3a3f75693782b975196e3cd64828f5e9a89170193d3d7",
+      "shape": [
+        97,
+        129
+      ]
+    },
+    "validation": {
+      "nonzero": 12513,
+      "sha256": "39f05e0390f40a593cc3a3f75693782b975196e3cd64828f5e9a89170193d3d7",
+      "shape": [
+        97,
+        129
+      ]
+    }
+  },
+  "conditions": "Local deliberate omission of one image tile. Separate same-size corruption of a label shard before repair.",
+  "credit": "Vesuvius Challenge and contributors, CC BY-NC 4.0. Public object metadata and derived measurements. Prepared with OpenAI Codex.",
+  "damaged": {
+    "complete": false,
+    "donated": 0,
+    "downloaded": 0,
+    "downloaded_bytes": 0,
+    "listed_bytes": 7406426,
+    "objects": 33,
+    "reused": 31,
+    "unlisted": 0,
+    "verified": 31
+  },
+  "differences": {
+    "image": 723978,
+    "label": 0,
+    "supervision": 0,
+    "validation": 0
+  },
+  "local_repair": {
+    "complete": true,
+    "donated": 2,
+    "downloaded": 0,
+    "downloaded_bytes": 0,
+    "listed_bytes": 7406426,
+    "objects": 33,
+    "reused": 31,
+    "unlisted": 0,
+    "verified": 33
+  },
+  "refusals": {
+    "PHerc0009B/segments/20250919125754-auto_grown_20250919055754487_inp_hr/ink-labels/2.401um-volume-20250820154339/20260918/inklabels.zarr/0/c/0/0": "checksum mismatch",
+    "PHerc0009B/segments/20250919125754-auto_grown_20250919055754487_inp_hr/surface-volumes/2.401um-0.35m-77keV-volume-20250820154339.zarr/2/0/42/25": "missing"
+  },
+  "required_replacement_bytes": 1890402,
+  "segment": "20250919125754",
+  "valid_positions": 12513,
+  "window": [
+    5423,
+    3153,
+    97,
+    129
+  ]
+}

@@ -1,5 +1,9 @@
 # Did the labels load?
 
+**[Check a rectangle at your own coordinates](PATCH.md#use-your-own-coordinates)** · [Repair a partial mirror](PATCH.md)
+
+For the 78 fixed examples, continue below. For a different crop, the picker shows the required tiles and download size for 16 historical renders.
+
 A missing label file can look like an ordinary blank patch. In the example below, both masks cover every pixel. The reader reports every position as valid. **Only the top patch changes** when the file returns.
 
 **[Get the offline viewer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.37.0/results/readerstart/open.html)** · **[Get the 2.61 MB Python example](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.37.0/results/readerstart/open-pair.zip)** · [Alternate download](#alternate-download) · [Use your catalog](#use-your-catalog)

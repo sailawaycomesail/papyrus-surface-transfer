@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Choose a historical crop · Papyrus surface transfer</title>
+<style>
+:root{--bg:#f7f6ef;--ink:#133334;--green:#006658;--warning:#903619;--muted:#475d5e;--rule:#b6c7c0}
+*{box-sizing:border-box}body{margin:0 auto;max-width:1070px;padding:18px clamp(14px,3.5vw,42px);background:var(--bg);color:var(--ink);font:17px/1.47 system-ui,sans-serif}
+h1{font:400 clamp(2.1rem,5.5vw,3.9rem)/1.05 Georgia,serif;letter-spacing:-.045em;margin:22px 0 12px}
+h2{font-size:1.14rem;line-height:1.28;margin:10px 0}p{margin:8px 0 14px;max-width:81ch}button,input,select,textarea{font:inherit;max-width:100%;min-width:0;padding:9px 10px;border:1px solid #809996;color:inherit;border-radius:6px;background:white}
+button,select{min-height:44px;cursor:pointer}button:hover{background:#e1f3ed}
+button:disabled{opacity:.55;cursor:default}button.primary{background:var(--green);color:white;border-color:var(--green);font-weight:650}
+label{display:block;font-size:.9rem;font-weight:650;min-width:0}input,select{display:block;width:100%;margin-top:5px;font-size:1rem;font-weight:400;font-variant-numeric:tabular-nums}
+header,footer,.line{display:flex;align-items:center;gap:8px 15px;flex-wrap:wrap}header{justify-content:space-between;color:var(--green);border-bottom:1px solid var(--rule);padding-bottom:13px;font-weight:650}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.04fr);gap:34px;align-items:start;margin:17px 0 24px}
+.left,.right{min-width:0}.small,footer,details{font-size:.89rem;color:var(--muted)}
+#grid{display:block;width:100%;cursor:crosshair;max-height:430px;aspect-ratio:1.2;touch-action:manipulation}
+.box{padding:10px 0}.dot{width:12px;height:12px;display:inline-block;vertical-align:0;border-radius:2px;border:1px solid #6b8986;margin-right:5px}
+.coords{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px;margin:13px 0 12px}
+#status{border-left:4px solid var(--green);background:#e0f0ea;padding:12px 14px;margin:14px 0;font-variant-numeric:tabular-nums}#status.bad{border-color:var(--warning);color:var(--warning);background:#ffe8db}#status b{display:block;font-size:1.14rem}
+textarea{font:15px/1.45 ui-monospace,monospace;resize:vertical;width:100%;margin:5px 0 8px;border:1px solid #a0b2ab;overflow-wrap:anywhere}
+details,footer{border-top:1px solid var(--rule);padding-top:10px;margin-top:18px}
+summary{font-weight:650;cursor:pointer;min-height:40px}code{font-size:.95em;overflow-wrap:anywhere}
+:focus-visible{outline:3px solid #af4b0e;outline-offset:3px}
+@media(max-width:715px){body{font-size:16px}main{grid-template-columns:1fr;gap:15px}.box{padding:4px 0}#grid{max-height:290px}textarea{font-size:16px}.line{gap:8px}}
+</style>
+</head>
+<body>
+<header><span>Papyrus surface transfer</span><span>Offline · Level 2</span></header>
+<h1>Choose a historical crop</h1>
+<p>Pick a segment and a rectangle. See which files are available and how many bytes the crop needs before downloading anything.</p>
+<noscript>This picker needs JavaScript. Use the Python example in the ZIP instead.</noscript>
+<main>
+<section class="left">
+<label>Sample and segment<select id="segment"></select></label>
+<p id="bounds" class="small"></p>
+<div class="box"><canvas id="grid" width="1000" height="820" aria-label="Image tile listing. Tap a tile to start a crop or use the row and column fields."></canvas></div>
+<div class="line small"><span><i class="dot" style="background:#277e73"></i>Listed</span><span><i class="dot" style="background:#d9ded9"></i>Unlisted</span><span><i class="dot" style="background:#ffbd46"></i>Selected</span></div>
+<p id="coverage" class="small"></p>
+<p class="small">Each cell covers up to 128 × 128 pixels. Tap to start at a tile’s top left. The map shows file availability, not annotated ink or papyrus boundaries.</p>
+</section>
+<section class="right">
+<h2>Set the crop in pixels</h2>
+<div class="coords">
+<label>Row<input id="row" inputmode="numeric" autocomplete="off"></label>
+<label>Column<input id="col" inputmode="numeric" autocomplete="off"></label>
+<label>Height<input id="height" inputmode="numeric" autocomplete="off"></label>
+<label>Width<input id="width" inputmode="numeric" autocomplete="off"></label>
+</div>
+<div class="line"><button id="reset">Reset crop</button><button id="blank">Blank example</button><button id="gap">Show a gap</button></div>
+<div id="status" aria-live="polite"><b id="result"></b><span id="detail"></span></div>
+<label>Action<select id="task"><option value="plan">Preview required files offline</option><option value="local">Check a local mirror</option><option value="new">Build a new partial copy</option><option value="repair">Repair into a new directory</option><option value="donor">Use a second local copy</option></select></label>
+<label style="margin-top:11px">Run in the extracted kit<textarea readonly id="command" rows="4" spellcheck="false"></textarea></label>
+<div class="line"><button class="primary" id="copy">Copy command</button><span class="small" role="status" id="feedback"></span></div>
+<p class="small" id="action"></p>
+</section>
+</main>
+<details><summary>What do I need to run this?</summary>
+<p>Download and unzip the patch kit from the accompanying guide. Python 3.10 or newer can check and copy the data. The command does not run in this page. Replace <code>mirror</code> and <code>second-copy</code> with directories above the sample folders. Keep <code>trial</code> new and outside both inputs.</p>
+<p>Use <code>--decode direct</code> with the kit dependencies to save <code>patch.npz</code> along with a new partial copy. Villa users can choose <code>--decode villa</code> or <code>--decode compare</code>. Read only the requested region. Keep the receipt to verify it offline later.</p>
+</details>
+<details><summary>What can this map establish?</summary>
+<p>Zero-based positions refer to the published historical render for the September 18, 2026 label release. A listed tile may contain only zeros. An unlisted tile has no verified bytes in this snapshot. The checker refuses it even if sparse fill might be legitimate.</p>
+<p>Totals include image tiles, whole annotation shards and the metadata needed by the example. No protocol overhead or Python package sizes are included. Other releases can differ. A valid copy does not establish physical registration or ink accuracy.</p>
+</details>
+<footer>Vesuvius Challenge and contributors · CC BY-NC 4.0 · Public listing of 27 December 2026 UTC · Offline viewer made with OpenAI Codex</footer>
+<script>
+"use strict";
+const profiles=%%ROSTER%%;
+const $=id=>document.getElementById(id), ids=["row","col","height","width"], fmt=n=>n.toLocaleString("en-US");
+const cv=$("grid"), ctx=cv.getContext("2d");
+let active, boundary;
+for (const [i,p] of profiles.entries()) $("segment").add(new Option(p.sample+" · "+p.id,String(i)));
+function selectField(a){ids.forEach((id,i)=>$(id).value=String(a[i]));render()}
+function choose(){
+ active=profiles[Number($("segment").value)];
+ let [d,h,w]=active.dims;
+ $("bounds").textContent=fmt(h)+" rows × "+fmt(w)+" columns · "+d+" layers · "+(active.validation?"Both masks":"Supervision only");
+ $("coverage").textContent=fmt(active.listed)+" of "+fmt(active.sizes.length)+" image tiles listed.";
+ $("gap").disabled=!active.sizes.includes(0);
+ $("blank").hidden=active.id!=="20250919125754";
+ selectField(active.start)
+}
+function tile(i){
+ let [ny,nx]=active.grid,[d,h,w]=active.dims,r=Math.floor(i/nx)*128,c=(i%nx)*128;
+ selectField([r,c,Math.min(128,h-r),Math.min(128,w-c)])
+}
+function draw(sel){
+ const [ny,nx]=active.grid,ratio=window.devicePixelRatio||1;
+ const W=Math.max(1,Math.round(cv.clientWidth*ratio)),H=Math.max(1,Math.round(cv.clientHeight*ratio));
+ cv.width=W;cv.height=H;
+ const step=Math.min(W/nx,H/ny),x0=(W-nx*step)/2,y0=(H-ny*step)/2;
+ boundary=[x0,y0,step];
+ ctx.fillStyle="#d9ded9";ctx.fillRect(x0,y0,nx*step,ny*step);
+ const box=(i)=>[Math.round(x0+i%nx*step),Math.round(y0+Math.floor(i/nx)*step)];
+ for(let i=0;i<active.sizes.length;i++){
+  if(!active.sizes[i]&&!sel.includes(i))continue;
+  const [x,y]=box(i),gap=step>8?1:0;
+  ctx.fillStyle=sel.includes(i)?"#ffbd46":"#277e73";
+  ctx.fillRect(x,y,Math.round(x0+(i%nx+1)*step)-x-gap,Math.round(y0+(Math.floor(i/nx)+1)*step)-y-gap)
+ }
+ if(sel.length){
+  const [x,y]=box(sel[0]),[u,v]=box(sel.at(-1));
+  ctx.strokeStyle="#532802";ctx.lineWidth=Math.max(1,ratio*1.5);
+  ctx.strokeRect(x-1,y-1,u+step-x+2,v+step-y+2)
+ }
+}
+function render(){
+ const p=active,[d,h,w]=p.dims,[ny,nx]=p.grid;
+ const [r,c,a,b]=ids.map(id=>/^\d{1,6}$/.test($(id).value)?Number($(id).value):NaN);
+ const valid=a>=1&&a<=512&&b>=1&&b<=512&&r>=0&&c>=0&&r+a<=h&&c+b<=w;
+ let sel=[];
+ if(valid)for(let i=Math.floor(r/128);i<=Math.floor((r+a-1)/128);i++)
+  for(let j=Math.floor(c/128);j<=Math.floor((c+b-1)/128);j++)sel.push(i*nx+j);
+ const absent=sel.filter(k=>!p.sizes[k]).length,ready=valid&&!absent,online=sel.some(k=>!p.local.includes(k));
+ draw(sel);
+ $("feedback").textContent="";
+ $("status").classList.toggle("bad",!ready);
+ $("command").value="";$("copy").disabled=!ready;$("action").textContent="";
+ if(!valid){$("result").textContent="Check the rectangle";$("detail").textContent="Use whole numbers from row and column zero. Keep each side within 1–512 pixels and inside the image.";return}
+ if(absent){$("result").textContent="No verified crop";$("detail").textContent=absent+" of "+sel.length+" image tiles unlisted. Choose a different rectangle. No command generated.";return}
+ const bytes=p.bytes+sel.reduce((n,k)=>n+p.sizes[k],0);
+ $("result").textContent=fmt(bytes)+" bytes · "+(p.shared+sel.length)+" objects";
+ $("detail").textContent=sel.length+" image "+(sel.length===1?"tile":"tiles")+", including all "+d+" layers. One listed tile may still be blank.";
+ let cmd="python3 paired_patch.py --segment "+p.id+" --window "+[r,c,a,b].join(" ");
+ let msg="", extra=online?" --online":"";
+ switch($("task").value){
+ case "plan": msg="No network access. Add --json to list the exact keys.";break;
+ case "new": cmd+=" --fetch --out trial";msg="Downloads the listed data. Use a new directory.";break;
+ case "local":cmd+=" --mirror mirror"+extra;msg="Checks local files without changing them.";break;
+ case "repair":cmd+=" --mirror mirror --fetch --out trial";msg="Reuses verified files and downloads the missing or changed objects. The source stays intact.";break;
+ case "donor":cmd+=" --mirror mirror --donor second-copy --out trial"+extra;msg="Looks for replacements in a second local copy. No image or label download.";break;
+ }
+ if(cmd.includes("--online"))msg+=" This crop requires public checksum requests unless you supply your own trusted receipt instead.";
+ $("command").value=cmd;$("action").textContent=msg
+}
+$("reset").onclick=()=>selectField(active.start);
+$("blank").onclick=()=>selectField([5248,3200,128,128]);
+$("gap").onclick=()=>tile(active.sizes.indexOf(0));
+$("segment").onchange=choose;$("task").onchange=render;ids.forEach(id=>$(id).oninput=render);
+cv.onclick=e=>{
+ const [x,y,step]=boundary,rect=cv.getBoundingClientRect(),[ny,nx]=active.grid;
+ const c=Math.floor(((e.clientX-rect.left)*cv.width/rect.width-x)/step),r=Math.floor(((e.clientY-rect.top)*cv.height/rect.height-y)/step);
+ if(r>=0&&r<ny&&c>=0&&c<nx)tile(r*nx+c)
+};
+$("copy").onclick=async()=>{
+ const cmd=$("command"),value=cmd.value;if(!value)return;
+ try{await navigator.clipboard.writeText(value);if(value===cmd.value)$("feedback").textContent="Copied"}
+ catch{if(value===cmd.value){cmd.focus();cmd.select();cmd.setSelectionRange(0,value.length);$("feedback").textContent="Selected for manual copy"}}
+};
+choose();window.addEventListener("resize",render);
+</script>
+</body>
+</html>

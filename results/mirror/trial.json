@@ -1,0 +1,679 @@
+{
+  "credit": "Vesuvius Challenge and contributors, CC BY-NC 4.0. Public object metadata and derived measurements. Prepared with OpenAI Codex.",
+  "real": {
+    "cache": {
+      "bytes": 139591922,
+      "objects": 110
+    },
+    "comparisons": "The first 48 windows overlap. All use previously examined pixels. Each direct read matched Villa and the separate level-2 reference.",
+    "crossing_count": 48,
+    "fields": 78,
+    "missing": [
+      {
+        "bytes": 7406426,
+        "changed_values_by_missing_payload": {
+          "image 42,24": 414963,
+          "image 42,25": 723978,
+          "image 43,24": 81968,
+          "image 43,25": 143008,
+          "inklabels": 11937,
+          "supervision": 12513,
+          "validation": 12513
+        },
+        "complete": {
+          "image": {
+            "nonzero": 1363917,
+            "sha256": "dfff55f154321d1cfb03cf21ef37bcd8b61ee97cd3c5e8550478daec37bcf217",
+            "shape": [
+              109,
+              97,
+              129
+            ]
+          },
+          "label": {
+            "nonzero": 11937,
+            "sha256": "0b04127c86f74140adde2fc60e8e277043d49f7f3a9a5393347819942b443234",
+            "shape": [
+              97,
+              129
+            ]
+          },
+          "supervision": {
+            "nonzero": 12513,
+            "sha256": "39f05e0390f40a593cc3a3f75693782b975196e3cd64828f5e9a89170193d3d7",
+            "shape": [
+              97,
+              129
+            ]
+          },
+          "validation": {
+            "nonzero": 12513,
+            "sha256": "39f05e0390f40a593cc3a3f75693782b975196e3cd64828f5e9a89170193d3d7",
+            "shape": [
+              97,
+              129
+            ]
+          }
+        },
+        "objects": 33,
+        "restored_matches": 33,
+        "single_omissions_refused": 33,
+        "valid_label_positions_per_unchecked_read": 12513,
+        "window": [
+          5423,
+          3153,
+          97,
+          129
+        ]
+      },
+      {
+        "bytes": 2048858,
+        "changed_values_by_missing_payload": {
+          "image 41,25": 1785856,
+          "inklabels": 0,
+          "supervision": 16384,
+          "validation": 16384
+        },
+        "complete": {
+          "image": {
+            "nonzero": 1785856,
+            "sha256": "d5b59af83ef3dbc04d62acf5321911eb7f08882f5e58d4b0cb830ef8b3a0565d",
+            "shape": [
+              109,
+              128,
+              128
+            ]
+          },
+          "label": {
+            "nonzero": 0,
+            "sha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+            "shape": [
+              128,
+              128
+            ]
+          },
+          "supervision": {
+            "nonzero": 16384,
+            "sha256": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee",
+            "shape": [
+              128,
+              128
+            ]
+          },
+          "validation": {
+            "nonzero": 16384,
+            "sha256": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee",
+            "shape": [
+              128,
+              128
+            ]
+          }
+        },
+        "objects": 30,
+        "restored_matches": 30,
+        "single_omissions_refused": 30,
+        "valid_label_positions_per_unchecked_read": 16384,
+        "window": [
+          5248,
+          3200,
+          128,
+          128
+        ]
+      }
+    ],
+    "other_count": 7,
+    "segment": "20250919125754",
+    "sparse_inner_fields": {
+      "label": 32,
+      "supervision": 0,
+      "validation": 0
+    },
+    "windows_row_column_height_width_marked": [
+      [
+        4527,
+        3921,
+        97,
+        129,
+        0
+      ],
+      [
+        4655,
+        3665,
+        97,
+        129,
+        0
+      ],
+      [
+        4655,
+        3793,
+        97,
+        129,
+        0
+      ],
+      [
+        4655,
+        3921,
+        97,
+        129,
+        0
+      ],
+      [
+        4783,
+        3665,
+        97,
+        129,
+        1795
+      ],
+      [
+        4783,
+        3793,
+        97,
+        129,
+        6925
+      ],
+      [
+        4783,
+        3921,
+        97,
+        129,
+        9042
+      ],
+      [
+        4911,
+        3665,
+        97,
+        129,
+        5742
+      ],
+      [
+        4911,
+        3793,
+        97,
+        129,
+        5770
+      ],
+      [
+        4911,
+        3921,
+        97,
+        129,
+        5450
+      ],
+      [
+        4911,
+        4049,
+        97,
+        129,
+        1129
+      ],
+      [
+        5039,
+        2257,
+        97,
+        129,
+        232
+      ],
+      [
+        5039,
+        2385,
+        97,
+        129,
+        1655
+      ],
+      [
+        5039,
+        2513,
+        97,
+        129,
+        64
+      ],
+      [
+        5039,
+        3665,
+        97,
+        129,
+        2686
+      ],
+      [
+        5039,
+        3793,
+        97,
+        129,
+        6516
+      ],
+      [
+        5039,
+        3921,
+        97,
+        129,
+        5779
+      ],
+      [
+        5167,
+        2257,
+        97,
+        129,
+        0
+      ],
+      [
+        5167,
+        2385,
+        97,
+        129,
+        0
+      ],
+      [
+        5167,
+        2513,
+        97,
+        129,
+        0
+      ],
+      [
+        5167,
+        3025,
+        97,
+        129,
+        0
+      ],
+      [
+        5167,
+        3153,
+        97,
+        129,
+        0
+      ],
+      [
+        5167,
+        3281,
+        97,
+        129,
+        0
+      ],
+      [
+        5295,
+        2257,
+        97,
+        129,
+        1510
+      ],
+      [
+        5295,
+        2385,
+        97,
+        129,
+        6773
+      ],
+      [
+        5295,
+        2513,
+        97,
+        129,
+        311
+      ],
+      [
+        5295,
+        3025,
+        97,
+        129,
+        0
+      ],
+      [
+        5295,
+        3153,
+        97,
+        129,
+        0
+      ],
+      [
+        5295,
+        3281,
+        97,
+        129,
+        0
+      ],
+      [
+        5423,
+        2257,
+        97,
+        129,
+        5745
+      ],
+      [
+        5423,
+        2385,
+        97,
+        129,
+        3861
+      ],
+      [
+        5423,
+        2513,
+        97,
+        129,
+        2971
+      ],
+      [
+        5423,
+        3025,
+        97,
+        129,
+        1369
+      ],
+      [
+        5423,
+        3153,
+        97,
+        129,
+        11937
+      ],
+      [
+        5423,
+        3281,
+        97,
+        129,
+        4426
+      ],
+      [
+        5551,
+        2257,
+        97,
+        129,
+        7288
+      ],
+      [
+        5551,
+        2385,
+        97,
+        129,
+        3162
+      ],
+      [
+        5551,
+        2513,
+        97,
+        129,
+        2237
+      ],
+      [
+        5551,
+        3025,
+        97,
+        129,
+        5261
+      ],
+      [
+        5551,
+        3153,
+        97,
+        129,
+        2201
+      ],
+      [
+        5551,
+        3281,
+        97,
+        129,
+        6017
+      ],
+      [
+        5679,
+        2129,
+        97,
+        129,
+        0
+      ],
+      [
+        5679,
+        2257,
+        97,
+        129,
+        290
+      ],
+      [
+        5679,
+        2385,
+        97,
+        129,
+        1506
+      ],
+      [
+        5679,
+        2513,
+        97,
+        129,
+        0
+      ],
+      [
+        5679,
+        3025,
+        97,
+        129,
+        541
+      ],
+      [
+        5679,
+        3153,
+        97,
+        129,
+        5542
+      ],
+      [
+        5679,
+        3281,
+        97,
+        129,
+        1295
+      ],
+      [
+        5632,
+        2304,
+        128,
+        128,
+        6842
+      ],
+      [
+        5248,
+        3200,
+        128,
+        128,
+        0
+      ],
+      [
+        4736,
+        3968,
+        128,
+        128,
+        4450
+      ],
+      [
+        5503,
+        3199,
+        2,
+        2,
+        4
+      ],
+      [
+        5504,
+        3200,
+        1,
+        1,
+        1
+      ],
+      [
+        5423,
+        3153,
+        81,
+        47,
+        3231
+      ],
+      [
+        5376,
+        3072,
+        256,
+        256,
+        29881
+      ]
+    ]
+  },
+  "synthetic": {
+    "descriptors": 374,
+    "inputs": "Public descriptors, generated pixels only. No measured image or label payloads.",
+    "verified": [
+      {
+        "descriptors": 26,
+        "layers": [
+          "image",
+          "label",
+          "supervision",
+          "validation"
+        ],
+        "segment": "20250919125754"
+      },
+      {
+        "descriptors": 19,
+        "layers": [
+          "image",
+          "label",
+          "supervision"
+        ],
+        "segment": "20250831000000"
+      },
+      {
+        "descriptors": 19,
+        "layers": [
+          "image",
+          "label",
+          "supervision"
+        ],
+        "segment": "20260108000000"
+      },
+      {
+        "descriptors": 19,
+        "layers": [
+          "image",
+          "label",
+          "supervision"
+        ],
+        "segment": "20260115000000"
+      },
+      {
+        "descriptors": 19,
+        "layers": [
+          "image",
+          "label",
+          "supervision"
+        ],
+        "segment": "20260302000000"
+      },
+      {
+        "descriptors": 19,
+        "layers": [
+          "image",
+          "label",
+          "supervision"
+        ],
+        "segment": "20260317000000"
+      },
+      {
+        "descriptors": 26,
+        "layers": [
+          "image",
+          "label",
+          "supervision",
+          "validation"
+        ],
+        "segment": "20250825181859"
+      },
+      {
+        "descriptors": 26,
+        "layers": [
+          "image",
+          "label",
+          "supervision",
+          "validation"
+        ],
+        "segment": "20260220213127"
+      },
+      {
+        "descriptors": 26,
+        "layers": [
+          "image",
+          "label",
+          "supervision",
+          "validation"
+        ],
+        "segment": "20260220214732"
+      },
+      {
+        "descriptors": 26,
+        "layers": [
+          "image",
+          "label",
+          "supervision",
+          "validation"
+        ],
+        "segment": "20260221022814"
+      },
+      {
+        "descriptors": 19,
+        "layers": [
+          "image",
+          "label",
+          "supervision"
+        ],
+        "segment": "20240304141531"
+      },
+      {
+        "descriptors": 26,
+        "layers": [
+          "image",
+          "label",
+          "supervision",
+          "validation"
+        ],
+        "segment": "20240304144031"
+      },
+      {
+        "descriptors": 26,
+        "layers": [
+          "image",
+          "label",
+          "supervision",
+          "validation"
+        ],
+        "segment": "20240304161941"
+      },
+      {
+        "descriptors": 26,
+        "layers": [
+          "image",
+          "label",
+          "supervision",
+          "validation"
+        ],
+        "segment": "20251208130119"
+      },
+      {
+        "descriptors": 26,
+        "layers": [
+          "image",
+          "label",
+          "supervision",
+          "validation"
+        ],
+        "segment": "20251212185248"
+      },
+      {
+        "descriptors": 26,
+        "layers": [
+          "image",
+          "label",
+          "supervision",
+          "validation"
+        ],
+        "segment": "20251223230000"
+      }
+    ]
+  }
+}

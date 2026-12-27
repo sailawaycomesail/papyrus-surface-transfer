@@ -6,6 +6,10 @@ A point on a flattened image can fall on another sheet if you copy it to a diffe
 
 A gray edge pixel read **102** where two checks found **133**. [Run the 16 MB example](TRY.md#try-the-repair-on-your-computer), [check your own edit](TRY.md#use-your-own-edit) or [report a result or a problem](https://github.com/sailawaycomesail/papyrus-surface-transfer/issues/new?template=field-report.md).
 
+**[Repair one image and label crop](PATCH.md)** · [Save the offline picker](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.38.0/results/mirror/choose.html) · [Download the 2.92 MB kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.38.0/results/mirror/patch-kit.zip)
+
+Pick a rectangle on one of 16 historical renders. In the example, one missing image tile turned 723,978 values into zeros. Restoring the tile and a damaged label file took 1.89 MB. [See seven real mesh points restored](RANGE_RECOVERY.md#read-a-point-on-the-original-surface) from oversized PHerc0343P files.
+
 **[Did the ink labels load?](OPEN_PAIR.md)** · [Try 78 patches offline](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.37.0/results/readerstart/open.html) · [Get the 2.61 MB example](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.37.0/results/readerstart/open-pair.zip)
 
 In a deliberately incomplete PHerc0009B copy, 212,212 marks looked like background even though Villa reported every position as valid. [Check one field before reading](OPEN_PAIR.md#check-one-field-before-reading) or [open the original render for 16 label sets](OPEN_PAIR.md#use-your-catalog).
