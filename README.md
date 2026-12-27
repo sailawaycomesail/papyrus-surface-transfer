@@ -2,7 +2,9 @@
 
 A point on a flattened image can fall on another sheet if you copy it to a different grid. Here you can find a documented patch, compare it with the original CT, edit it in VC3D and take the change back to the other grids.
 
-**[Restore layer order before ink detection](DEPTHINK.md)** · [Save the offline viewer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.41.0/results/depthink/order.html) · [Get the 5.31 MB repair kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.41.0/results/depthink/order-kit.zip)
+**[Download the offline demo · 4.23 MB ZIP](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.42.0/results/depthink/Restore-pages-v2.41.0.zip)** · [31-second video · 2.45 MB MP4](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.42.0/results/depthink/restore-pages.mp4) · [Repair your own TIFF or NumPy stack](DEPTHINK.md)
+
+**Can you put 21 CT pages back in order?** Extract the ZIP and open `order.html` on a computer. In field **C**, choose **Sorted by filename → Restore order**. All 344,064 bytes should match. Try **One changed byte** to see the tool refuse damaged input.
 
 Reversing the same CT pages lowered average precision from **0.4803 to 0.2504** on 2,811,313 labeled positions in PHerc0500P2. One region improved. [See the region results](DEPTHINK_METHODS.md) and compare four patches, then use a trusted reference to put a NumPy or TIFF stack back in order. Try **Show marks** on field C and check **D** for a strong detector response without any positive labels.
 

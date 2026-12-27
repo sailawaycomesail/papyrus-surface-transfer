@@ -1,5 +1,10 @@
 # Release history
 
+## [2.42.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.42.0) · 26 December 2026
+
+- [Try the offline demo](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.42.0/results/depthink/Restore-pages-v2.41.0.zip) without saving a page of HTML source. Extract the folder and open `order.html`. The ZIP includes the v2.41.0 viewer, a short exercise, credits, checksums and a [31-second captioned recording](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.42.0/results/depthink/restore-pages.mp4).
+- [Check your own transfer](DEPTHINK.md) with the original order card. All detector outputs, examples, source code and the TIFF kit remain identical to v2.41.0.
+
 ## [2.41.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.41.0) · 26 December 2026
 
 - [Restore shuffled layers](DEPTHINK.md) by matching complete pages to an original or a registered CT reconstruction. The viewer works offline, and the Python kit exports TIFFs for the existing detector.

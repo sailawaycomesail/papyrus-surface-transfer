@@ -1,6 +1,6 @@
 # Restore the layer order before ink detection
 
-**[Save the offline viewer · 2.75 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.41.0/results/depthink/order.html)** · **[Download the repair kit · 5.31 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.41.0/results/depthink/order-kit.zip)** · [Alternate download](DEPTHINK_METHODS.md#alternate-download)
+**[Download the offline demo · 4.23 MB ZIP](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.42.0/results/depthink/Restore-pages-v2.41.0.zip)** · [31-second video · 2.45 MB MP4](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.42.0/results/depthink/restore-pages.mp4) · **[Download the repair kit · 5.31 MB](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.41.0/results/depthink/order-kit.zip)** · [Alternate download](DEPTHINK_METHODS.md#alternate-download)
 
 The center CT slice is identical in the two runs below. Only the direction through the stack changes. On PHerc0500P2, average precision fell from **0.4803 to 0.2504** when we reversed depth across 842 overlapping windows. In one of the four regions it went **up**. A bright detector response won’t tell you which end of a new stack belongs first.
 
@@ -8,10 +8,12 @@ If you have a trusted reference, the viewer and Python kit can put the original 
 
 ## Try a real patch
 
-1. Save the viewer as `order.html` and open it locally with JavaScript enabled. Use **Save link as** if the link shows source. It works offline with no account or repository checkout.
+1. On a computer, extract the ZIP and open `order.html` in a browser with JavaScript enabled. The folder contains the original v2.41.0 viewer, checksums and a captioned example. No internet connection, account or checkout is needed. On a phone, start with the video.
 2. Start on **C**. Select **Show marks**. The broad response in the reference map follows many of the marks. Tap a point, then move through the CT at that same pixel. Try **D** to see a strong response where there are no positive labels.
 3. Under **Put the pages back**, choose **Sorted by filename** and **Restore order**. Sorting names like 1, 10, 11, …, 2 mixes the interior pages. All 344,064 bytes should match after restoration. Now try **One changed byte**. The tool refuses the file.
 4. Choose **Reversed**, then save the input and order card. Open **Check my file** and load both. Save the corrected stack and mask. The two score maps are precomputed for the example. Your file stays local and is never scored in the browser.
+
+For a single file, right-click [the original HTML viewer](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.41.0/results/depthink/order.html) and choose **Save link as**. A normal click can show source code. The captioned video shows an automated trial in an emulated mobile browser.
 
 ![Four PHerc0500P2 fields with one common CT section, transferred marks and isolated detector responses before and after changing the depth order](results/depthink/preview.png)
 
