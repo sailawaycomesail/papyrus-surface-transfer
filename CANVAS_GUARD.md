@@ -1,5 +1,7 @@
 # Check an ink label against a cached surface volume
 
+**[Do the labels still look blank?](OPEN_PAIR.md)** A matching header cannot tell you whether a file containing labels arrived. Check one actual crop, or [open the historical pair in Villa](OPEN_PAIR.md#use-your-catalog).
+
 [Canvas guide](CANVAS.md) · [16 catalog pairs](canvas_pairs.json) · [Command line](canvas_guard.py)
 
 Before training, check which render the label publisher used. For segment `20250919125754`, both render names point to the same volume and resolution. The catalog assigns the labels to the older one. Using the newer `-t2.zarr` store would change the canvas from **25,360 × 20,520** to **25,333 × 20,511** rows by columns.

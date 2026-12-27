@@ -1,5 +1,9 @@
 # Which render matches these ink labels?
 
+**[Open the historical render with Villa](OPEN_PAIR.md#use-your-catalog)** · [Check a blank label patch](OPEN_PAIR.md)
+
+Use the indexed filename below to check your choice. Villa hides superseded images by default. The reader example selects the label’s own published target and verifies the files needed for one paired crop.
+
 **[Find your segment on this page](#find-your-segment)** · [Direct download failed? Get just the checker](CANVAS_QUICK.md) · [Compare three more scrolls](PAIRED_RENDERS.md)
 
 **[Download the offline checker](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.35.0/results/canvas/check.html)** · **[Get the 8.64 MB starter kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.35.0/results/canvas/canvas-kit.zip)** · [Check an existing mirror](CANVAS_GUARD.md#check-your-copy)

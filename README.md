@@ -6,9 +6,13 @@ A point on a flattened image can fall on another sheet if you copy it to a diffe
 
 A gray edge pixel read **102** where two checks found **133**. [Run the 16 MB example](TRY.md#try-the-repair-on-your-computer), [check your own edit](TRY.md#use-your-own-edit) or [report a result or a problem](https://github.com/sailawaycomesail/papyrus-surface-transfer/issues/new?template=field-report.md).
 
+**[Did the ink labels load?](OPEN_PAIR.md)** · [Try 78 patches offline](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.37.0/results/readerstart/open.html) · [Get the 2.61 MB example](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.37.0/results/readerstart/open-pair.zip)
+
+In a deliberately incomplete PHerc0009B copy, 212,212 marks looked like background even though Villa reported every position as valid. [Check one field before reading](OPEN_PAIR.md#check-one-field-before-reading) or [open the original render for 16 label sets](OPEN_PAIR.md#use-your-catalog).
+
 **[Find the render for your segment · No download](CANVAS.md#find-your-segment)** · [Download the offline checker](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.35.0/results/canvas/check.html) · [Try the 8.64 MB kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.35.0/results/canvas/canvas-kit.zip)
 
-Search for your 14-digit segment ID. The table gives the original render filename and canvas size for 16 label sets across five scrolls. [Test a local copy](CANVAS_GUARD.md#check-your-copy) using only the headers. [If the download fails, get the small checker here](CANVAS_QUICK.md).
+Search for your 14-digit segment ID. The table gives the original render filename and canvas size for 16 label sets across five samples. [Test a local copy](CANVAS_GUARD.md#check-your-copy) using only the headers. [If the download fails, get the small checker here](CANVAS_QUICK.md).
 
 **[Can I use the replacement render?](PAIRED_RENDERS.md)** · [View all 52 cases offline](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.36.0/results/paired/compare.html) · [Get the 6.19 MB replay](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.36.0/results/paired/paired-kit.zip)
 

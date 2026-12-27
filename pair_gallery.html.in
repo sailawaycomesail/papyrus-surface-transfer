@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Did the labels load? · PHerc0009B</title>
+<style>
+:root{color-scheme:light;--paper:#f6f5ee;--ink:#123136;--muted:#415c5e;--green:#006050;--rust:#983816;--rule:#b1c5bd;--pale:#e0eee6}
+*{box-sizing:border-box}
+body{font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums;margin:auto;color:var(--ink);background:var(--paper);max-width:1024px;padding:clamp(12px,3vw,34px)}
+a{color:var(--green);text-underline-offset:3px}header,nav,.row,footer{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+header,footer{justify-content:space-between;font-size:.92rem;border-bottom:1px solid var(--rule);padding-bottom:12px}
+header span,.eyebrow{font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green);font-size:.76rem}
+h1,h2{font-family:Georgia,serif;letter-spacing:-.035em;font-weight:400;line-height:1.08;text-wrap:balance;margin:.45em 0 .3em}
+h1{font-size:clamp(2.15rem,5.9vw,3.8rem)}h2{font-size:clamp(1.8rem,4vw,2.65rem)}
+p{max-width:81ch;margin:.5em 0 .85em}
+button,select{background:#fff;color:var(--ink);font:inherit;border:1px solid #849b95;border-radius:6px;min-height:44px;padding:8px 11px;max-width:100%;min-width:0;cursor:pointer}
+button:hover,select:hover{background:#e6f2ea}button[aria-pressed=true],button.primary{background:var(--green);color:white;border-color:var(--green)}
+:focus-visible{outline:3px solid #b14d16;outline-offset:3px}
+.row{margin:10px 0}#field{flex:1;min-width:120px}#back,#next{min-width:44px}
+label{font-weight:650}label span{display:block;margin-bottom:4px;font-size:.89rem}
+div.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,2vw,24px)}
+figure{margin:0;min-width:0}figcaption{font-weight:700;font-size:clamp(.96rem,2vw,1.25rem)}
+canvas{display:block;width:100%;aspect-ratio:1;margin:5px 0;image-rendering:pixelated;border-radius:4px}
+#msg,#fix{padding:12px 14px;border-left:4px solid var(--green);background:var(--pale);margin:15px 0;font-weight:550}
+#hint,.small,footer{font-size:.9rem;color:var(--muted)}
+#left,#old{color:var(--rust)}#right,#new{color:var(--green)}
+#left,#right{font-weight:650}
+table{border-collapse:collapse;margin:10px 0;width:100%;max-width:635px;font-size:.95rem}
+td,th{border-bottom:1px solid var(--rule);text-align:right;padding:7px 4px}th:first-child{text-align:left}
+tbody th{font-weight:500}tr.focus{background:#e5eee7}
+code,textarea{font: .9rem/1.45 ui-monospace,monospace;overflow-wrap:anywhere}
+textarea{display:block;width:100%;resize:vertical;background:white;color:var(--ink);padding:12px;border-radius:6px;border:1px solid var(--rule)}
+#target{font-weight:700}section,details{border-top:1px solid var(--rule);margin-top:22px;padding-top:16px}summary{font-weight:650;cursor:pointer;min-height:36px}
+footer{border-top:1px solid var(--rule);border-bottom:0;padding:18px 0;margin-top:22px}
+#probe{min-height:1.5em;margin:4px 0}#recipe .row{align-items:center}
+#head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:20px}
+#head select{width:100%;font-weight:400}
+#empty{background:#ffecdb;color:var(--rust);padding:12px}
+[hidden]{display:none!important}
+@media(max-width:610px){body{font-size:15px}.row{gap:6px}button,select{padding:7px 9px}#head{grid-template-columns:1fr;gap:8px}#field{flex-basis:130px;font-size:.88rem}#shortcuts button{font-size:.87rem}#left,#right{font-size:.91rem}table{font-size:.87rem}nav{gap:14px}#pos{font-size:.94rem}#probe{font-size:.88rem}header{gap:6px}}
+</style>
+</head>
+<body>
+<header><span>Papyrus surface transfer</span><nav><a href="#recipe">Find my render</a><a href="#method">Method</a></nav></header>
+<noscript>Enable JavaScript for the comparison or use the illustrated OPEN_PAIR.md guide.</noscript>
+<h1>Did the labels load?</h1>
+<p>One missing file made <strong>212,212 marked pixels</strong> look like background across 78 patches. Both masks still loaded. Compare the same PHerc0009B patch with and without that file.</p>
+<div class="row" id="shortcuts"><button id="marked">Marked example</button><button id="blank">Blank control</button><button id="edge">Partial coverage</button></div>
+<div class="row"><button id="back" aria-label="Previous field">←</button><select id="field" aria-label="Choose one of 78 fields"></select><button id="next" aria-label="Next field">→</button></div>
+<div id="head">
+<label><span>Withhold from the local copy</span><select id="missing">
+<option value="inklabels">Label file only</option>
+<option value="supervision">Supervision mask only</option>
+<option value="validation">Validation mask only</option>
+<option value="annotations">Label file and both masks</option>
+<option value="image">Render tile only</option>
+</select></label>
+<label><span>Overlay on the render</span><select id="show">
+<option value="label">Published labels</option>
+<option value="supervision">Supervision mask</option>
+<option value="validation">Validation mask</option>
+<option value="gray">No overlay</option>
+</select></label>
+</div>
+<p id="pos"></p>
+<div class="pair">
+<figure><figcaption id="old">Incomplete copy</figcaption><canvas width="128" height="128" id="before" aria-label="Incomplete mirror result"></canvas><div id="left"></div></figure>
+<figure><figcaption id="new">Restored copy</figcaption><canvas width="128" height="128" id="after" aria-label="Complete mirror result"></canvas><div id="right"></div></figure>
+</div>
+<p id="hint"></p>
+<p id="probe" class="small">Tap either image to inspect a 2 × 2 cell.</p>
+<div id="msg" aria-live="polite"></div>
+<table><thead><tr><th>Pixels in this patch</th><th>Incomplete</th><th>Restored</th></tr></thead><tbody id="metrics"></tbody></table>
+<p class="small">The reader reported all 16,384 label positions as valid in both copies. Here, validity alone cannot establish that a file was present. An empty field can also be genuine. Try <strong>Blank control</strong>.</p>
+<details id="method"><summary>What was measured?</summary>
+<p>We used a local copy of 78 previously studied 128 × 128 fields, with at least one validation pixel per field. In separate temporary copies we left out a known label shard, a mask shard, all three, or the image chunks. These are deliberate omissions. No missing data in the public archive is implied.</p>
+<p>The image request uses level 2. In this specific pair, Villa reads the annotation from level 0. Having the stored level-2 label shard is insufficient. The complete read agrees with a separate decode. All 46 fields with marks lost them when the level-0 label file was absent. The other 32 fields have no marks in these data.</p>
+<p>Gray shows the mean of image planes 46–62, with a fixed display range from 50 to 180. Color shows the fraction of each 2 × 2 cell covered by the chosen annotation. Counts use all original pixels. Coordinates are zero-based at level 2. These are published annotations, not new readings. This test checks data loading and cannot establish precise label alignment.</p>
+<p>PHerc0009B · segment <code>20250919125754</code> · label set <code>20260918</code> · Villa <code>54e1f07ad</code>. Values are precomputed from the local tests. Controls do not access files on your device.</p></details>
+<section id="recipe">
+<span class="eyebrow">For Villa users</span>
+<h2>Find the published render</h2>
+<p>Choose a segment to generate a lookup for <code>vc_reader</code>. This choice affects only the code below. The image experiment above covers one segment.</p>
+<label><span>Sample and segment ID</span><select id="set"></select></label>
+<p id="target"></p><p class="small" id="dimensions"></p><p id="alignment"></p>
+<div class="row"><button id="copy" class="primary">Copy Python</button><span id="status" role="status"></span></div>
+<textarea id="source" aria-label="Python for the selected segment" rows="8" readonly spellcheck="false"></textarea>
+<p class="small">Run beside an uncompressed copy of the public <code>metadata.json</code> with the tested reader installed. The code looks up catalog entries only. It stops if the recorded image or label path differs. If the catalog has changed, review the new reference before continuing.</p>
+<div id="fix">For the PHerc0009B example, check that all required files are present before reading. The starter includes a verified read and an optional demonstration of each omission.</div>
+<p><a href="https://github.com/sailawaycomesail/papyrus-surface-transfer/blob/v2.37.0/OPEN_PAIR.md">Open the instructions and starter kit</a> · <a href="https://github.com/sailawaycomesail/papyrus-surface-transfer/issues/new?template=field-report.md">Report a result or failed step</a></p>
+</section>
+<footer>Vesuvius Challenge and contributors · CC BY-NC 4.0 · Derived images and annotation summaries. Code under MIT. Prepared with OpenAI Codex. This page works offline. Links open online.</footer>
+<script>
+"use strict";
+const data=%%DATA%%;
+const $=id=>document.getElementById(id),num=n=>n.toLocaleString("en-US"),put=(id,t)=>$(id).textContent=t;
+const rows=data.fields,origin=i=>rows.findIndex(r=>r.y===data.examples[i][0]&&r.x===data.examples[i][1]);
+const rgb={label:[20,226,176],supervision:[255,183,54],validation:[123,186,255]};
+const words={label:"marked",supervision:"supervised",validation:"validation",gray:"image"};
+const colors={label:"Green shows published marks.",supervision:"Gold shows the supervision mask.",validation:"Blue shows the validation mask.",gray:"Gray shows the rendered texture alone."};
+const idx={label:0,supervision:1,validation:2};
+rows.forEach((r,i)=>$("field").add(new Option((i+1)+" / 78 · "+r.y+", "+r.x,i)));
+data.sets.forEach((s,i)=>$("set").add(new Option(s.sample+" · "+s.segment,i)));
+const decode=b=>Uint8Array.from(atob(b),c=>c.charCodeAt(0));
+let texture,cover;
+function omit(mode){const m=$("missing").value;return (m==="annotations"&&mode!=="gray")||m===(mode==="label"?"inklabels":mode)}
+function count(p,mode){return mode==="gray"?0:Math.floor(cover[p]/(5**idx[mode]))%5}
+function paint(id,loss){
+ const ctx=$(id).getContext("2d"),im=ctx.createImageData(128,128),a=im.data,m=$("show").value,use=!(loss&&omit(m)),lost=loss&&$("missing").value==="image";
+ for(let i=0;i<16384;i++){
+  const v=lost?0:texture[i],n=use?count((i>>8)*64+((i&127)>>1),m):0;
+  for(let c=0;c<3;c++)a[i*4+c]=n?Math.floor((v*(5-n)+rgb[m][c]*n+2)/5):v;
+  a[i*4+3]=255;
+ }
+ ctx.putImageData(im,0,0);
+}
+function draw(){
+ const i=$("field").selectedIndex,r=rows[i],m=$("missing").value,k=$("show").value,a=r.totals;
+ texture=decode(r.image);cover=decode(r.coverage);
+ const b=[omit("label")?0:a[0],omit("supervision")?0:a[1],omit("validation")?0:a[2],omit("label")||omit("validation")?0:a[3]];
+ const names=["Marked","Supervised","Validation","Marked in validation","Supervised background"];
+ const all=d=>[...d,d[1]-(d[1]?d[0]:0)];
+ const old=all(b),next=all(a);
+ put("pos","Field "+(i+1)+" of 78 · Row "+num(r.y)+" · Column "+num(r.x));
+ ["marked","blank","edge"].forEach((id,j)=>$(id).setAttribute("aria-pressed",String(i===origin(j))));
+ paint("before",true);paint("after",false);
+ put("left",k==="gray"?(m==="image"?"Zero fill":"Render present"):num(b[idx[k]])+" "+words[k]);
+ put("right",k==="gray"?"Render present":num(a[idx[k]])+" "+words[k]);
+ put("hint",colors[k]+(k==="gray"?"":" More color means more covered pixels per cell."));
+ put("probe","Tap either image to inspect a 2 × 2 cell.");
+ $("metrics").replaceChildren();
+ names.forEach((name,j)=>{const t=document.createElement("tr");if(old[j]!==next[j])t.className="focus";
+ [name,num(old[j]),num(next[j])].forEach((s,x)=>{const el=document.createElement(x?"td":"th");el.textContent=s;t.append(el)});$("metrics").append(t)});
+ const messages={inklabels:a[0]?num(a[0])+" marked pixels became supervised background. Both masks stayed unchanged.":"This field has no published marks even in the complete copy. Zero marks alone cannot diagnose a missing file.",
+ supervision:"The supervision mask lost "+num(a[1])+" pixels. The labels and validation mask stayed unchanged.",
+ validation:"The validation mask lost "+num(a[2])+" pixels. The labels and supervision mask stayed unchanged.",
+ annotations:"Both masks and the label array returned zeros. The image data stayed unchanged.",
+ image:"The image read returned zeros. The annotations stayed unchanged. Switch overlays to see what remains."};
+ put("msg",messages[m]);
+}
+for(const id of ["before","after"])$(id).onclick=e=>{
+ const b=e.currentTarget.getBoundingClientRect(),c=Math.min(63,Math.max(0,Math.floor((e.clientX-b.left)*64/b.width))),y=Math.min(63,Math.max(0,Math.floor((e.clientY-b.top)*64/b.height))),r=rows[$("field").selectedIndex],k=$("show").value;
+ const p=y*64+c,a=count(p,k);
+ put("probe","Cell at row "+(r.y+y*2)+", column "+(r.x+c*2)+" · "+(k==="gray"?"Display only. Select an overlay to see coverage.":words[k]+" pixels out of 4 · "+(omit(k)?0:a)+" → "+a));
+};
+function choose(i){$("field").selectedIndex=(rows.length+i)%rows.length;draw()}
+["marked","blank","edge"].forEach((id,i)=>$(id).onclick=()=>{$("missing").value="inklabels";$("show").value="label";choose(origin(i))});
+$("back").onclick=()=>choose($("field").selectedIndex-1);
+$("next").onclick=()=>choose($("field").selectedIndex+1);
+$("field").onchange=$("show").onchange=draw;
+$("missing").onchange=()=>{const m=$("missing").value;$("show").value=m==="image"?"gray":m==="supervision"||m==="validation"?m:"label";draw()};
+function code(){
+ const r=data.sets[$("set").selectedIndex];$("source").value=r.code;
+ put("target",r.target);put("dimensions",r.shape[0]+" planes · "+num(r.shape[1])+" rows × "+num(r.shape[2])+" columns at level 0");
+ const flag=r.flag?"The source flags suspected mesh disagreement. ":"";
+ const offset=r.offset?"Published label-to-canvas offset in full-resolution rows and columns ("+r.offset.map(x=>Number(x.toFixed(5))).join(", ")+"). ":"No transferred offset is listed. ";
+ put("alignment",flag+offset+"The lookup does not apply a correction or check registration.");
+ put("status","");
+}
+$("set").onchange=code;
+$("copy").onclick=async()=>{
+ const src=$("source"),value=src.value;
+ try{await navigator.clipboard.writeText(value);if(src.value===value)put("status","Copied. No files opened.")}
+ catch{if(src.value!==value)return;src.focus();src.select();src.setSelectionRange(0,value.length);put("status","Text selected. Use Copy on your device.")}
+};
+choose(origin(0));code();
+</script>
+</body>
+</html>

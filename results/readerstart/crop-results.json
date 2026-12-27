@@ -1,0 +1,137 @@
+{
+  "segment": "20250919125754",
+  "mode": "paired",
+  "level": 2,
+  "windows": 78,
+  "origin": null,
+  "positions": 1277952,
+  "inputs": {
+    "objects": 110,
+    "bytes": 139591922
+  },
+  "direct": {
+    "marked": 212212,
+    "supervised": 1101570,
+    "marked_supervised": 212212,
+    "apparent_supervised_background": 889358,
+    "validation": 786840,
+    "marked_validation": 177666,
+    "nonzero_image_values": 139295998
+  },
+  "paired": {
+    "counts": {
+      "marked": 212212,
+      "supervised": 1101570,
+      "marked_supervised": 212212,
+      "apparent_supervised_background": 889358,
+      "validation": 786840,
+      "marked_validation": 177666,
+      "nonzero_image_values": 139295998
+    },
+    "different_from_direct": {
+      "image": 0,
+      "label": 0,
+      "supervision": 0,
+      "validation": 0
+    },
+    "valid_image_values": 139296768,
+    "valid_label_positions": 1277952
+  },
+  "controls": {
+    "without_label": {
+      "counts": {
+        "marked": 0,
+        "supervised": 1101570,
+        "marked_supervised": 0,
+        "apparent_supervised_background": 1101570,
+        "validation": 786840,
+        "marked_validation": 0,
+        "nonzero_image_values": 139295998
+      },
+      "different_from_direct": {
+        "image": 0,
+        "label": 212212,
+        "supervision": 0,
+        "validation": 0
+      },
+      "valid_image_values": 139296768,
+      "valid_label_positions": 1277952
+    },
+    "without_supervision": {
+      "counts": {
+        "marked": 212212,
+        "supervised": 0,
+        "marked_supervised": 0,
+        "apparent_supervised_background": 0,
+        "validation": 786840,
+        "marked_validation": 177666,
+        "nonzero_image_values": 139295998
+      },
+      "different_from_direct": {
+        "image": 0,
+        "label": 0,
+        "supervision": 1101570,
+        "validation": 0
+      },
+      "valid_image_values": 139296768,
+      "valid_label_positions": 1277952
+    },
+    "without_validation": {
+      "counts": {
+        "marked": 212212,
+        "supervised": 1101570,
+        "marked_supervised": 212212,
+        "apparent_supervised_background": 889358,
+        "validation": 0,
+        "marked_validation": 0,
+        "nonzero_image_values": 139295998
+      },
+      "different_from_direct": {
+        "image": 0,
+        "label": 0,
+        "supervision": 0,
+        "validation": 786840
+      },
+      "valid_image_values": 139296768,
+      "valid_label_positions": 1277952
+    },
+    "without_annotations": {
+      "counts": {
+        "marked": 0,
+        "supervised": 0,
+        "marked_supervised": 0,
+        "apparent_supervised_background": 0,
+        "validation": 0,
+        "marked_validation": 0,
+        "nonzero_image_values": 139295998
+      },
+      "different_from_direct": {
+        "image": 0,
+        "label": 212212,
+        "supervision": 1101570,
+        "validation": 786840
+      },
+      "valid_image_values": 139296768,
+      "valid_label_positions": 1277952
+    },
+    "without_image": {
+      "counts": {
+        "marked": 212212,
+        "supervised": 1101570,
+        "marked_supervised": 212212,
+        "apparent_supervised_background": 889358,
+        "validation": 786840,
+        "marked_validation": 177666,
+        "nonzero_image_values": 0
+      },
+      "different_from_direct": {
+        "image": 139295998,
+        "label": 0,
+        "supervision": 0,
+        "validation": 0
+      },
+      "valid_image_values": 139296768,
+      "valid_label_positions": 1277952
+    }
+  }
+}

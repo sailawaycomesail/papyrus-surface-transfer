@@ -1,5 +1,10 @@
 # Release history
 
+## [2.37.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.37.0) · 26 December 2026
+
+- [Open historical renders in Villa](OPEN_PAIR.md#use-your-catalog) for 16 label sets, including two fragment cases. [Build the CPU reader](READER_INSTALL.md) and test one pair with 20,247 bytes of headers.
+- [Check for silently missing labels](OPEN_PAIR.md) on 78 PHerc0009B fields. Deliberately omitting one known file made 212,212 marks look like supervised background. Compare five omissions, a complete read and a blank control. The example verifies bytes and stored values. Physical alignment remains a separate question.
+
 ## [2.36.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.36.0) · 26 December 2026
 
 - [Find the original render](CANVAS.md#find-your-segment) for any of the 16 indexed label sets in the browser. [A small verified download](CANVAS_QUICK.md) also works when GitHub's raw links are unavailable.

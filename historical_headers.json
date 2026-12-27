@@ -1,0 +1,408 @@
+{
+  "credits": "Vesuvius Challenge and contributors, CC BY-NC 4.0. Public descriptor digests and catalog metadata. Prepared with OpenAI Codex.",
+  "catalog_uncompressed_sha256": "0a354596fb522753a1099151794b5b86b0090317c6813d78ebc1846549238876",
+  "cases": {
+    "20250919125754": {
+      "arrays": [
+        "inklabels",
+        "supervision",
+        "validation"
+      ],
+      "sizes": [
+        3092,
+        3486,
+        208,
+        3390,
+        208,
+        1218,
+        3107,
+        1218,
+        3102,
+        1218
+      ],
+      "extras": {
+        "inklabels.zarr/0/zarr.json": "88cb33598a9dee89b2a0642e7b871ccaec2e399c02a4347d79b6b49b9137ffbb",
+        "supervision.zarr/zarr.json": "79b69d3a38e0982c4e8708935b1cea1ffaa867f630c81758e482d5f93562f30c",
+        "supervision.zarr/0/zarr.json": "88cb33598a9dee89b2a0642e7b871ccaec2e399c02a4347d79b6b49b9137ffbb",
+        "validation.zarr/zarr.json": "ac2e21c69b195dd5dd26db54eddbe651006cfd1954e76586397fe0a06bdc5da3",
+        "validation.zarr/0/zarr.json": "88cb33598a9dee89b2a0642e7b871ccaec2e399c02a4347d79b6b49b9137ffbb"
+      },
+      "sample_type": "fragment"
+    },
+    "20250831000000": {
+      "arrays": [
+        "inklabels",
+        "supervision"
+      ],
+      "sizes": [
+        2618,
+        3481,
+        204,
+        3394,
+        204,
+        1214,
+        2632,
+        1214
+      ],
+      "extras": {
+        "inklabels.zarr/0/zarr.json": "724aa32644816de2ca221f371fade896ec44ec6796797887e0d9e35f84b35818",
+        "supervision.zarr/zarr.json": "664f09446443924aa35c360a1518869011e5a78d0b9c112bbe53d54afed33257",
+        "supervision.zarr/0/zarr.json": "724aa32644816de2ca221f371fade896ec44ec6796797887e0d9e35f84b35818"
+      },
+      "sample_type": "scroll"
+    },
+    "20260108000000": {
+      "arrays": [
+        "inklabels",
+        "supervision"
+      ],
+      "sizes": [
+        2618,
+        3481,
+        204,
+        3394,
+        204,
+        1214,
+        2632,
+        1214
+      ],
+      "extras": {
+        "inklabels.zarr/0/zarr.json": "a968c1d2c01f45da242f4869c9f32250c9214723d850a734ae74733c0ae2d4ed",
+        "supervision.zarr/zarr.json": "e0cd4a15ffe5c6e1c355d62e89e8903e69d70ee73e2c27e940c91c2c4e220293",
+        "supervision.zarr/0/zarr.json": "a968c1d2c01f45da242f4869c9f32250c9214723d850a734ae74733c0ae2d4ed"
+      },
+      "sample_type": "scroll"
+    },
+    "20260115000000": {
+      "arrays": [
+        "inklabels",
+        "supervision"
+      ],
+      "sizes": [
+        2618,
+        3481,
+        204,
+        3394,
+        204,
+        1214,
+        2632,
+        1214
+      ],
+      "extras": {
+        "inklabels.zarr/0/zarr.json": "87ac9a46cad229d47330cbd18ae91c70866db044f2edf0e4d2e82314b3d79d4d",
+        "supervision.zarr/zarr.json": "697c6fd75be5ef11d00384b57a9055c9c30a561530616d6fb567854110d1df9c",
+        "supervision.zarr/0/zarr.json": "87ac9a46cad229d47330cbd18ae91c70866db044f2edf0e4d2e82314b3d79d4d"
+      },
+      "sample_type": "scroll"
+    },
+    "20260302000000": {
+      "arrays": [
+        "inklabels",
+        "supervision"
+      ],
+      "sizes": [
+        2618,
+        3481,
+        204,
+        3394,
+        204,
+        1214,
+        2632,
+        1214
+      ],
+      "extras": {
+        "inklabels.zarr/0/zarr.json": "85ee35d518ac4404e926a6868c24013a88adc2d80349b45594142236c5203bff",
+        "supervision.zarr/zarr.json": "1117a35444d4129e1f607fd688b5a8817d5674a05f751d716b00dd0562d06cf9",
+        "supervision.zarr/0/zarr.json": "85ee35d518ac4404e926a6868c24013a88adc2d80349b45594142236c5203bff"
+      },
+      "sample_type": "scroll"
+    },
+    "20260317000000": {
+      "arrays": [
+        "inklabels",
+        "supervision"
+      ],
+      "sizes": [
+        2618,
+        3481,
+        204,
+        3394,
+        204,
+        1214,
+        2632,
+        1214
+      ],
+      "extras": {
+        "inklabels.zarr/0/zarr.json": "8fd210540303a70023b4513aedef242df8d453644abd5c1812deddebc6761b0c",
+        "supervision.zarr/zarr.json": "e9607db0c8c952f12f64d90f4a7a2b46a8ab677459d60f7ca0abbd01f4ef8d74",
+        "supervision.zarr/0/zarr.json": "8fd210540303a70023b4513aedef242df8d453644abd5c1812deddebc6761b0c"
+      },
+      "sample_type": "scroll"
+    },
+    "20250825181859": {
+      "arrays": [
+        "inklabels",
+        "supervision",
+        "validation"
+      ],
+      "sizes": [
+        2903,
+        3464,
+        208,
+        3380,
+        208,
+        1218,
+        2918,
+        1218,
+        2913,
+        1218
+      ],
+      "extras": {
+        "inklabels.zarr/0/zarr.json": "99c56460dbb4792b17adde31eb6566aa144b2de10465390e3ab631e47aaa29d2",
+        "supervision.zarr/zarr.json": "a3946fbef5ab8ef8e29f1302e3e8ced326b5a4aa2df19c019b6a7ccf4466f462",
+        "supervision.zarr/0/zarr.json": "99c56460dbb4792b17adde31eb6566aa144b2de10465390e3ab631e47aaa29d2",
+        "validation.zarr/zarr.json": "c160ae826ff0be1c0a347a87ee02412a5b4a6b02e2242dc62c4a0460bc7ae8f8",
+        "validation.zarr/0/zarr.json": "99c56460dbb4792b17adde31eb6566aa144b2de10465390e3ab631e47aaa29d2"
+      },
+      "sample_type": "fragment"
+    },
+    "20260220213127": {
+      "arrays": [
+        "inklabels",
+        "supervision",
+        "validation"
+      ],
+      "sizes": [
+        2909,
+        3486,
+        208,
+        3390,
+        208,
+        1218,
+        2924,
+        1218,
+        2919,
+        1218
+      ],
+      "extras": {
+        "inklabels.zarr/0/zarr.json": "6c02f94b2296bfbd2825890892e42db656550dff3f57763b3f475304f8432479",
+        "supervision.zarr/zarr.json": "e9542a6e9c8143e1da3308b41844024bdc92ac40cdf4a2e5d8ca4fcb06ee2beb",
+        "supervision.zarr/0/zarr.json": "6c02f94b2296bfbd2825890892e42db656550dff3f57763b3f475304f8432479",
+        "validation.zarr/zarr.json": "e34f4bad6c1baae442a32fbcd3d02cfb21b455c1a0ccc0e9a80ca4d5eded9f37",
+        "validation.zarr/0/zarr.json": "6c02f94b2296bfbd2825890892e42db656550dff3f57763b3f475304f8432479"
+      },
+      "sample_type": "scroll"
+    },
+    "20260220214732": {
+      "arrays": [
+        "inklabels",
+        "supervision",
+        "validation"
+      ],
+      "sizes": [
+        3032,
+        3486,
+        208,
+        3390,
+        208,
+        1218,
+        3047,
+        1218,
+        3042,
+        1218
+      ],
+      "extras": {
+        "inklabels.zarr/0/zarr.json": "8b0e8768bbbde6cc6083a025d20902c16fd712e6ede864d80c190fac8acd93b1",
+        "supervision.zarr/zarr.json": "614b83ebacca1aa682b59f7ef468ded89112f7493c1569dca1b623e0bd0ab63a",
+        "supervision.zarr/0/zarr.json": "8b0e8768bbbde6cc6083a025d20902c16fd712e6ede864d80c190fac8acd93b1",
+        "validation.zarr/zarr.json": "91c858d6132625da9af98cbcc298c7e7f69c5d8cb316beeddb23538c4d42b279",
+        "validation.zarr/0/zarr.json": "8b0e8768bbbde6cc6083a025d20902c16fd712e6ede864d80c190fac8acd93b1"
+      },
+      "sample_type": "scroll"
+    },
+    "20260221022814": {
+      "arrays": [
+        "inklabels",
+        "supervision",
+        "validation"
+      ],
+      "sizes": [
+        3034,
+        3486,
+        208,
+        3390,
+        208,
+        1218,
+        3049,
+        1218,
+        3044,
+        1218
+      ],
+      "extras": {
+        "inklabels.zarr/0/zarr.json": "8fa09ab665742820410ef57e9c646b2b35ab0e92c11fee9e872f548d7792de95",
+        "supervision.zarr/zarr.json": "16c618de91a0bdf347a51debda0e38ffc99d0bc6e938a1620b55361c92ba0cdd",
+        "supervision.zarr/0/zarr.json": "8fa09ab665742820410ef57e9c646b2b35ab0e92c11fee9e872f548d7792de95",
+        "validation.zarr/zarr.json": "a8a20be386bbb22e9c311c7b88f8862f09a64f6eae81ab79f9e95de0df5ff76a",
+        "validation.zarr/0/zarr.json": "8fa09ab665742820410ef57e9c646b2b35ab0e92c11fee9e872f548d7792de95"
+      },
+      "sample_type": "scroll"
+    },
+    "20240304141531": {
+      "arrays": [
+        "inklabels",
+        "supervision"
+      ],
+      "sizes": [
+        3035,
+        3467,
+        232,
+        3466,
+        208,
+        1218,
+        3050,
+        1218
+      ],
+      "extras": {
+        "inklabels.zarr/0/zarr.json": "986c85df88edbdc363ca17c7daafdd424166d1d6a85a478c2852f4c8b5963b35",
+        "supervision.zarr/zarr.json": "d3db021aebd8ecb2742733c1c7912f549d2a0be6d5270dfc42df2a9f5474c304",
+        "supervision.zarr/0/zarr.json": "986c85df88edbdc363ca17c7daafdd424166d1d6a85a478c2852f4c8b5963b35"
+      },
+      "sample_type": "scroll"
+    },
+    "20240304144031": {
+      "arrays": [
+        "inklabels",
+        "supervision",
+        "validation"
+      ],
+      "sizes": [
+        3039,
+        3467,
+        208,
+        3466,
+        208,
+        1218,
+        3054,
+        1218,
+        3049,
+        1218
+      ],
+      "extras": {
+        "inklabels.zarr/0/zarr.json": "37f113e20001e633e04d2decc65441abfcfabaefc649a2fc3e669285060fac53",
+        "supervision.zarr/zarr.json": "9a1266b97c001db20c42ea56b508f2043629e72721e4361ba8a5656cb0749901",
+        "supervision.zarr/0/zarr.json": "37f113e20001e633e04d2decc65441abfcfabaefc649a2fc3e669285060fac53",
+        "validation.zarr/zarr.json": "b2c2e8a7f9257026b4d0006dea5559cc771273f70ba10c3f54cf6529c1aa57d2",
+        "validation.zarr/0/zarr.json": "37f113e20001e633e04d2decc65441abfcfabaefc649a2fc3e669285060fac53"
+      },
+      "sample_type": "scroll"
+    },
+    "20240304161941": {
+      "arrays": [
+        "inklabels",
+        "supervision",
+        "validation"
+      ],
+      "sizes": [
+        3041,
+        3468,
+        209,
+        3467,
+        209,
+        1220,
+        3056,
+        1220,
+        3051,
+        1220
+      ],
+      "extras": {
+        "inklabels.zarr/0/zarr.json": "5a6b9889c3a915965640e7150fded2a630e64e06435457f27f2f9cbc6b280955",
+        "supervision.zarr/zarr.json": "8ea373a19431e6ee771769cee975bee16e70ebf8a619a101bb8a546ecf71ab98",
+        "supervision.zarr/0/zarr.json": "5a6b9889c3a915965640e7150fded2a630e64e06435457f27f2f9cbc6b280955",
+        "validation.zarr/zarr.json": "3a772571a7bfc2c1f05c2539c36ce64231e964bd884aaf52a58eb6f7175e54fd",
+        "validation.zarr/0/zarr.json": "5a6b9889c3a915965640e7150fded2a630e64e06435457f27f2f9cbc6b280955"
+      },
+      "sample_type": "scroll"
+    },
+    "20251208130119": {
+      "arrays": [
+        "inklabels",
+        "supervision",
+        "validation"
+      ],
+      "sizes": [
+        3054,
+        3467,
+        208,
+        3466,
+        208,
+        1218,
+        3069,
+        1218,
+        3064,
+        1218
+      ],
+      "extras": {
+        "inklabels.zarr/0/zarr.json": "2ad133430326f0a2c768aa5cbfa9469e7940947891222177d0905ff5255a5aa4",
+        "supervision.zarr/zarr.json": "010f2211be79157218ac7fa58e31bbb04dc4e17b9d42c9a5eea23cd1c5fce9b4",
+        "supervision.zarr/0/zarr.json": "2ad133430326f0a2c768aa5cbfa9469e7940947891222177d0905ff5255a5aa4",
+        "validation.zarr/zarr.json": "b7fa064d3b1085ebca209af8a8a31456878ba28ae5cc403fc9b517bca10591c8",
+        "validation.zarr/0/zarr.json": "2ad133430326f0a2c768aa5cbfa9469e7940947891222177d0905ff5255a5aa4"
+      },
+      "sample_type": "scroll"
+    },
+    "20251212185248": {
+      "arrays": [
+        "inklabels",
+        "supervision",
+        "validation"
+      ],
+      "sizes": [
+        3053,
+        3467,
+        208,
+        3466,
+        208,
+        1218,
+        3068,
+        1218,
+        3063,
+        1218
+      ],
+      "extras": {
+        "inklabels.zarr/0/zarr.json": "af0ac50e8a327589a932b319ade549e6a4ec4cc86367c0101dd2106e8be4c251",
+        "supervision.zarr/zarr.json": "419cfee017e8536b37b1d930062143c245766f0f011cb60b2efbf5e6256a78b3",
+        "supervision.zarr/0/zarr.json": "af0ac50e8a327589a932b319ade549e6a4ec4cc86367c0101dd2106e8be4c251",
+        "validation.zarr/zarr.json": "197c311f59660de3db5d81c6561109ff24e769b1bb4ad6a6fce3f620000c7255",
+        "validation.zarr/0/zarr.json": "af0ac50e8a327589a932b319ade549e6a4ec4cc86367c0101dd2106e8be4c251"
+      },
+      "sample_type": "scroll"
+    },
+    "20251223230000": {
+      "arrays": [
+        "inklabels",
+        "supervision",
+        "validation"
+      ],
+      "sizes": [
+        3018,
+        3467,
+        208,
+        3466,
+        208,
+        1218,
+        3033,
+        1218,
+        3028,
+        1218
+      ],
+      "extras": {
+        "inklabels.zarr/0/zarr.json": "41310a375741994bae2794c57c265f7f83357d961d31e577872d823979969467",
+        "supervision.zarr/zarr.json": "722477faa7b6a756a136a1f5080f4fc559a1eb720f076826b7e874a993459af3",
+        "supervision.zarr/0/zarr.json": "41310a375741994bae2794c57c265f7f83357d961d31e577872d823979969467",
+        "validation.zarr/zarr.json": "9f9bd54552f525e95d34b26ade0f8cb6ef13a56862a11a0d50ddccc0ec655048",
+        "validation.zarr/0/zarr.json": "41310a375741994bae2794c57c265f7f83357d961d31e577872d823979969467"
+      },
+      "sample_type": "scroll"
+    }
+  }
+}

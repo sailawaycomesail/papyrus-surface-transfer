@@ -1,0 +1,531 @@
+{
+  "credits": "Vesuvius Challenge and contributors, CC BY-NC 4.0. Computed with OpenAI Codex.",
+  "mode": "local example with Villa",
+  "cases": [
+    {
+      "sample": "PHerc0009B",
+      "type": "fragment",
+      "segment": "20250919125754",
+      "volume": "20250820154339",
+      "offset_yx": [
+        -38.351,
+        -44.944
+      ],
+      "headers": 10,
+      "bytes": 20247,
+      "implicit": "NotFoundError",
+      "replacement": "ValueError",
+      "historical": "opened",
+      "evidence": "published image reference",
+      "image_shape": [
+        1,
+        109,
+        25360,
+        20520
+      ],
+      "label_shape": [
+        1,
+        25360,
+        20520
+      ],
+      "masks": [
+        "supervision",
+        "validation"
+      ],
+      "tile_reads": 0,
+      "payload_bytes": 0,
+      "remote_fetches": 0
+    },
+    {
+      "sample": "PHerc0139",
+      "type": "scroll",
+      "segment": "20250831000000",
+      "volume": "20250728140407",
+      "offset_yx": null,
+      "headers": 8,
+      "bytes": 14961,
+      "implicit": "NotFoundError",
+      "replacement": "ValueError",
+      "historical": "opened",
+      "evidence": "published image reference",
+      "image_shape": [
+        1,
+        28,
+        6400,
+        7980
+      ],
+      "label_shape": [
+        1,
+        6400,
+        7980
+      ],
+      "masks": [
+        "supervision"
+      ],
+      "tile_reads": 0,
+      "payload_bytes": 0,
+      "remote_fetches": 0
+    },
+    {
+      "sample": "PHerc0139",
+      "type": "scroll",
+      "segment": "20260108000000",
+      "volume": "20250728140407",
+      "offset_yx": null,
+      "headers": 8,
+      "bytes": 14961,
+      "implicit": "NotFoundError",
+      "replacement": "ValueError",
+      "historical": "opened",
+      "evidence": "published image reference",
+      "image_shape": [
+        1,
+        28,
+        6200,
+        8020
+      ],
+      "label_shape": [
+        1,
+        6200,
+        8020
+      ],
+      "masks": [
+        "supervision"
+      ],
+      "tile_reads": 0,
+      "payload_bytes": 0,
+      "remote_fetches": 0
+    },
+    {
+      "sample": "PHerc0139",
+      "type": "scroll",
+      "segment": "20260115000000",
+      "volume": "20250728140407",
+      "offset_yx": null,
+      "headers": 8,
+      "bytes": 14961,
+      "implicit": "NotFoundError",
+      "replacement": "ValueError",
+      "historical": "opened",
+      "evidence": "published image reference",
+      "image_shape": [
+        1,
+        28,
+        6040,
+        8160
+      ],
+      "label_shape": [
+        1,
+        6040,
+        8160
+      ],
+      "masks": [
+        "supervision"
+      ],
+      "tile_reads": 0,
+      "payload_bytes": 0,
+      "remote_fetches": 0
+    },
+    {
+      "sample": "PHerc0139",
+      "type": "scroll",
+      "segment": "20260302000000",
+      "volume": "20250728140407",
+      "offset_yx": null,
+      "headers": 8,
+      "bytes": 14961,
+      "implicit": "NotFoundError",
+      "replacement": "ValueError",
+      "historical": "opened",
+      "evidence": "published image reference",
+      "image_shape": [
+        1,
+        28,
+        8560,
+        7720
+      ],
+      "label_shape": [
+        1,
+        8560,
+        7720
+      ],
+      "masks": [
+        "supervision"
+      ],
+      "tile_reads": 0,
+      "payload_bytes": 0,
+      "remote_fetches": 0
+    },
+    {
+      "sample": "PHerc0139",
+      "type": "scroll",
+      "segment": "20260317000000",
+      "volume": "20250728140407",
+      "offset_yx": null,
+      "headers": 8,
+      "bytes": 14961,
+      "implicit": "NotFoundError",
+      "replacement": "ValueError",
+      "historical": "opened",
+      "evidence": "published image reference",
+      "image_shape": [
+        1,
+        28,
+        5820,
+        5240
+      ],
+      "label_shape": [
+        1,
+        5820,
+        5240
+      ],
+      "masks": [
+        "supervision"
+      ],
+      "tile_reads": 0,
+      "payload_bytes": 0,
+      "remote_fetches": 0
+    },
+    {
+      "sample": "PHerc0500P2",
+      "type": "fragment",
+      "segment": "20250825181859",
+      "volume": "20250526151718",
+      "offset_yx": [
+        32.4,
+        34.0
+      ],
+      "headers": 10,
+      "bytes": 19648,
+      "implicit": "NotFoundError",
+      "replacement": "ValueError",
+      "historical": "opened",
+      "evidence": "published image reference",
+      "image_shape": [
+        1,
+        118,
+        24760,
+        13880
+      ],
+      "label_shape": [
+        1,
+        24760,
+        13880
+      ],
+      "masks": [
+        "supervision",
+        "validation"
+      ],
+      "tile_reads": 0,
+      "payload_bytes": 0,
+      "remote_fetches": 0
+    },
+    {
+      "sample": "PHerc0841",
+      "type": "scroll",
+      "segment": "20260220213127",
+      "volume": "20260319124803",
+      "offset_yx": [
+        32.1,
+        79.4
+      ],
+      "headers": 10,
+      "bytes": 19698,
+      "implicit": "NotFoundError",
+      "replacement": "ValueError",
+      "historical": "opened",
+      "evidence": "published image reference",
+      "image_shape": [
+        1,
+        109,
+        16460,
+        18560
+      ],
+      "label_shape": [
+        1,
+        16460,
+        18560
+      ],
+      "masks": [
+        "supervision",
+        "validation"
+      ],
+      "tile_reads": 0,
+      "payload_bytes": 0,
+      "remote_fetches": 0
+    },
+    {
+      "sample": "PHerc0841",
+      "type": "scroll",
+      "segment": "20260220214732",
+      "volume": "20260319124803",
+      "offset_yx": [
+        0.0,
+        0.0
+      ],
+      "headers": 10,
+      "bytes": 20067,
+      "implicit": "NotFoundError",
+      "replacement": "ValueError",
+      "historical": "opened",
+      "evidence": "published image reference",
+      "image_shape": [
+        1,
+        109,
+        18080,
+        18400
+      ],
+      "label_shape": [
+        1,
+        18080,
+        18400
+      ],
+      "masks": [
+        "supervision",
+        "validation"
+      ],
+      "tile_reads": 0,
+      "payload_bytes": 0,
+      "remote_fetches": 0
+    },
+    {
+      "sample": "PHerc0841",
+      "type": "scroll",
+      "segment": "20260221022814",
+      "volume": "20260319124803",
+      "offset_yx": [
+        29.5,
+        49.9
+      ],
+      "headers": 10,
+      "bytes": 20073,
+      "implicit": "NotFoundError",
+      "replacement": "ValueError",
+      "historical": "opened",
+      "evidence": "published image reference",
+      "image_shape": [
+        1,
+        109,
+        14660,
+        19100
+      ],
+      "label_shape": [
+        1,
+        14660,
+        19100
+      ],
+      "masks": [
+        "supervision",
+        "validation"
+      ],
+      "tile_reads": 0,
+      "payload_bytes": 0,
+      "remote_fetches": 0
+    },
+    {
+      "sample": "PHerc1667",
+      "type": "scroll",
+      "segment": "20240304141531",
+      "volume": "20251217075048",
+      "offset_yx": [
+        -19.95268582097769,
+        -20.27300356574776
+      ],
+      "headers": 8,
+      "bytes": 15894,
+      "implicit": "NotFoundError",
+      "replacement": "ValueError",
+      "historical": "opened",
+      "evidence": "published image reference",
+      "image_shape": [
+        1,
+        109,
+        41600,
+        79600
+      ],
+      "label_shape": [
+        1,
+        41600,
+        79600
+      ],
+      "masks": [
+        "supervision"
+      ],
+      "tile_reads": 0,
+      "payload_bytes": 0,
+      "remote_fetches": 0
+    },
+    {
+      "sample": "PHerc1667",
+      "type": "scroll",
+      "segment": "20240304144031",
+      "volume": "20251217075048",
+      "offset_yx": [
+        -19.97399893015998,
+        -19.890936627305386
+      ],
+      "headers": 10,
+      "bytes": 20145,
+      "implicit": "NotFoundError",
+      "replacement": "ValueError",
+      "historical": "opened",
+      "evidence": "published image reference",
+      "image_shape": [
+        1,
+        109,
+        42380,
+        98100
+      ],
+      "label_shape": [
+        1,
+        42380,
+        98100
+      ],
+      "masks": [
+        "supervision",
+        "validation"
+      ],
+      "tile_reads": 0,
+      "payload_bytes": 0,
+      "remote_fetches": 0
+    },
+    {
+      "sample": "PHerc1667",
+      "type": "scroll",
+      "segment": "20240304161941",
+      "volume": "20251217075048",
+      "offset_yx": [
+        -20.056096353591453,
+        -20.008212769946844
+      ],
+      "headers": 10,
+      "bytes": 20161,
+      "implicit": "NotFoundError",
+      "replacement": "ValueError",
+      "historical": "opened",
+      "evidence": "published image reference",
+      "image_shape": [
+        1,
+        109,
+        41860,
+        102360
+      ],
+      "label_shape": [
+        1,
+        41860,
+        102360
+      ],
+      "masks": [
+        "supervision",
+        "validation"
+      ],
+      "tile_reads": 0,
+      "payload_bytes": 0,
+      "remote_fetches": 0
+    },
+    {
+      "sample": "PHerc1667",
+      "type": "scroll",
+      "segment": "20251208130119",
+      "volume": "20251217075048",
+      "offset_yx": [
+        -20.228776335365783,
+        -19.79784027347531
+      ],
+      "headers": 10,
+      "bytes": 20190,
+      "implicit": "NotFoundError",
+      "replacement": "ValueError",
+      "historical": "opened",
+      "evidence": "published image reference",
+      "image_shape": [
+        1,
+        109,
+        37420,
+        30340
+      ],
+      "label_shape": [
+        1,
+        37420,
+        30340
+      ],
+      "masks": [
+        "supervision",
+        "validation"
+      ],
+      "tile_reads": 0,
+      "payload_bytes": 0,
+      "remote_fetches": 0
+    },
+    {
+      "sample": "PHerc1667",
+      "type": "scroll",
+      "segment": "20251212185248",
+      "volume": "20251217075048",
+      "offset_yx": [
+        -20.36729567083339,
+        -19.89890869563165
+      ],
+      "headers": 10,
+      "bytes": 20187,
+      "implicit": "NotFoundError",
+      "replacement": "ValueError",
+      "historical": "opened",
+      "evidence": "published image reference",
+      "image_shape": [
+        1,
+        109,
+        38000,
+        31320
+      ],
+      "label_shape": [
+        1,
+        38000,
+        31320
+      ],
+      "masks": [
+        "supervision",
+        "validation"
+      ],
+      "tile_reads": 0,
+      "payload_bytes": 0,
+      "remote_fetches": 0
+    },
+    {
+      "sample": "PHerc1667",
+      "type": "scroll",
+      "segment": "20251223230000",
+      "volume": "20251217075048",
+      "offset_yx": [
+        -20.18248462250718,
+        -19.81022624426113
+      ],
+      "headers": 10,
+      "bytes": 20082,
+      "implicit": "NotFoundError",
+      "replacement": "ValueError",
+      "historical": "opened",
+      "evidence": "published image reference",
+      "image_shape": [
+        1,
+        109,
+        37480,
+        32180
+      ],
+      "label_shape": [
+        1,
+        37480,
+        32180
+      ],
+      "masks": [
+        "supervision",
+        "validation"
+      ],
+      "tile_reads": 0,
+      "payload_bytes": 0,
+      "remote_fetches": 0
+    }
+  ],
+  "headers": 148,
+  "bytes": 291197
+}
