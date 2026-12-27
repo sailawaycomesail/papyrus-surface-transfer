@@ -1,5 +1,11 @@
 # Release history
 
+## [2.43.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.43.0) · 26 December 2026
+
+- [Inspect the registered PHerc0343P comparison](CAMERA.md) on two lines of photographed writing. Compare all 12 detector maps and the block and placement checks in the [results](results/camerapair/study.json).
+- [Score your own predictions locally](CAMERA.md#compare-your-own-maps) in a browser or use the small Python kit for TIFFs and separate support masks. Both methods report how much labeled support remains in common.
+- [Rebuild the original and overlapping runs](CAMERA.md#rebuild-the-detector-maps) from pinned public CT, verify the checkpoint and resume completed windows. The full-size stacked and predicted data stay local.
+
 ## [2.42.0](https://github.com/sailawaycomesail/papyrus-surface-transfer/tree/v2.42.0) · 26 December 2026
 
 - [Try the offline demo](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.42.0/results/depthink/Restore-pages-v2.41.0.zip) without saving a page of HTML source. Extract the folder and open `order.html`. The ZIP includes the v2.41.0 viewer, a short exercise, credits, checksums and a [31-second captioned recording](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.42.0/results/depthink/restore-pages.mp4).

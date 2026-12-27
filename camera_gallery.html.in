@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Depth and direction on PHerc0343P</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f1;color:#122d31;font-family:system-ui,sans-serif;font-size:16px;line-height:1.46}
+main{max-width:1072px;margin:auto;padding:21px 28px 30px}header{border-top:4px solid #11665f}.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 0 4px;color:#355457;font-size:13px;font-weight:700;letter-spacing:.045em}a{color:#00635c;text-underline-offset:.16em}h1{font-family:Georgia,serif;line-height:1.08;font-size:clamp(32px,4vw,48px);font-weight:500;letter-spacing:-.026em;margin:9px 0}
+p{margin:6px 0}.lede{max-width:940px;font-size:17px;color:#314d51}
+nav{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0 15px}button{font:600 15px/1.28 system-ui;padding:9px 15px;min-height:44px;border-radius:6px;border:1px solid #9eaeaa;background:#fff;color:#1c4849;cursor:pointer}
+button[aria-pressed=true]{background:#105c55;color:#fff;border-color:#105c55}button:hover{box-shadow:0 0 0 2px #74b4aa}button:focus-visible,canvas:focus-visible,a:focus-visible{outline:3px solid #b35317;outline-offset:3px}
+.outcome{display:grid;grid-template-columns:1fr auto;gap:12px;border-top:1px solid #9bb0ae;align-items:center;padding:13px 0}.outcome h2{font-family:Georgia,serif;font-size:clamp(23px,3vw,30px);font-weight:500;line-height:1.16;margin:0 0 5px}
+#change{min-width:142px;text-align:right;font-variant-numeric:tabular-nums}#delta{display:block;font-size:29px;line-height:1.25}.note{color:#405d60;font-size:14px}
+.plots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}figure{margin:0;min-width:0}figcaption{display:flex;flex-direction:column;padding:9px 11px;background:#13373b;color:#fff;gap:3px}figcaption b{font-size:17px}figcaption span{color:#e3edea;font-size:14px;font-variant-numeric:tabular-nums}
+canvas{display:block;width:100%;height:auto;aspect-ratio:206/344;background:#dee3e0;image-rendering:pixelated;cursor:crosshair;touch-action:manipulation}
+.scaleRow{display:grid;grid-template-columns:1fr 2fr;gap:14px;margin:11px 0;align-items:center;font-size:14px}.swatch{display:inline-block;width:.78em;height:.78em;margin-right:4px;background:#c46a17}.teal{background:#217e7a}.keys{display:flex;gap:9px;flex-wrap:wrap}.scale{display:flex;align-items:center;gap:6px}.bar{height:10px;flex-grow:1;background:linear-gradient(90deg,#11243d,#124865,#1b817f,#77b885,#edd466,#fff4d0)}
+#values{background:#e5eeea;padding:12px 15px;margin:13px 0 10px;font-variant-numeric:tabular-nums}.readout{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:6px}.readout span{display:block;font-size:14px}.readout strong{font-size:19px}.hint{font-size:14px}
+details{padding:12px 0;border-top:1px solid #a6b5af;margin-top:16px}summary{cursor:pointer;font-weight:650}details p{max-width:920px;margin:12px 0}footer{border-top:1px solid #a6b5af;margin-top:5px;padding-top:12px;font-size:13px;color:#3e5656}
+@media(max-width:765px){main{padding:12px 14px 24px}.top{font-size:11px;letter-spacing:.01em;flex-wrap:wrap}.lede{font-size:15px}nav{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:14px 0 11px}button{font-size:14px;padding:7px 6px}.plots{gap:5px}.outcome{grid-template-columns:1fr;gap:4px;padding:11px 0}.outcome h2{font-size:23px}#change{text-align:left;min-width:0;font-size:14px;display:flex;align-items:center;gap:8px}#delta{font-size:20px}.note{font-size:13px}figcaption{padding:7px 5px;min-height:83px}figcaption b{font-size:14px;min-height:36px;line-height:1.24}figcaption span{font-size:12px;white-space:pre-line;line-height:1.38}.scaleRow{display:flex;flex-direction:column;gap:6px;align-items:stretch;font-size:13px}.scale{flex-wrap:wrap}.bar{min-width:65px}.readout{gap:6px}.readout strong{font-size:15px}.readout span{font-size:12px;overflow-wrap:anywhere}#values{padding:10px}.hint{font-size:13px}}
+@media(max-width:360px){main{padding:10px}figcaption{padding:6px 3px}figcaption span{font-size:11px}figcaption b{font-size:13px}.scale{font-size:12px}.readout{gap:4px}}
+</style></head><body>
+<main>
+<header><div class="top"><span>PHerc0343P &nbsp; / &nbsp; 8.64 µm</span><span>CT &amp; INFRARED &nbsp;·&nbsp; ONE FRAGMENT</span></div>
+<h1>What changes the ink map?</h1>
+<p class="lede">Compare the same 227,278 marked and 1,827,547 clean-paper positions. The labels come from an infrared photograph. The two detector maps come from CT.</p></header>
+<noscript>Enable JavaScript locally to draw the comparison.</noscript>
+<nav aria-label="Comparison">
+<button aria-pressed="true" data-key="depth">Reverse depth</button>
+<button aria-pressed="false" data-key="mean">Average two passes</button>
+<button aria-pressed="false" data-key="tile">Overlap windows</button>
+<button aria-pressed="false" data-key="turn">Turn the image</button>
+</nav>
+<section class="outcome" aria-live="polite"><div><h2 id="headline"></h2><div class="note" id="reason"></div></div><div id="change"><span>B − A · AUROC</span><b id="delta"></b></div></section>
+<div class="plots">
+<figure><figcaption><b>Photo labels</b><span id="truth">Marked · clean paper</span></figcaption><canvas width="206" height="344" tabindex="0" id="photo" aria-label="Registered photo labels. Arrow keys move the linked cursor."></canvas></figure>
+<figure><figcaption><b id="aTitle"></b><span id="aScore"></span></figcaption><canvas width="206" height="344" tabindex="0" id="a" aria-label="First detector map. Arrow keys move the linked cursor."></canvas></figure>
+<figure><figcaption><b id="bTitle"></b><span id="bScore"></span></figcaption><canvas width="206" height="344" tabindex="0" id="b" aria-label="Second detector map. Arrow keys move the linked cursor."></canvas></figure>
+</div>
+<div class="scaleRow"><div class="keys"><span><i class="swatch"></i>Marked</span><span><i class="swatch teal"></i>Clean paper</span><span>Gray · other</span></div><div class="scale"><b>Mean response</b><span>≤0.25</span><span class="bar"></span><span>≥0.75</span></div></div>
+<p class="hint">Select any map to inspect the same 10 × 10 block in all three. Use the arrow keys to move one block at a time.</p>
+<section id="values" aria-live="polite"><b id="position"></b><div class="readout"><div><span>Marked / clean</span><strong id="counts"></strong></div><div><span>Mean A / B</span><strong id="means"></strong></div><div><span>Supported</span><strong id="support"></strong></div></div></section>
+<details><summary>How to read these comparisons</summary>
+<p>AUROC measures how often a marked position scores above a clean one, with half credit for ties. AP is average precision, computed at distinct scores. The fraction of marked positions among the two classes is 0.1106. Scores use the original pixel values, before display reduction.</p>
+<p>Each display cell covers 100 pixels. Photo colors mix in proportion to the two labeled counts. The detector color is the mean over supported pixels in a cell. Light gray in a detector map is missing support. Both maps share one display scale. The numbers below them include values outside that color range. The cursor uses zero-based row and column addresses.</p>
+<p>The original test reverses depth on a 128-pixel grid. The other views examine the default 64-pixel grid and are exploratory. Both have 128-pixel windows and a final flush window at each edge. The turn rotates the image in its plane, then rotates the response back. A paired prediction averages the two registered responses. Neither operation reverses depth.</p>
+<p>This fragment has two lines of exposed writing. The registration is approximate, and neighboring pixels are related. No score identifies the written face, establishes a reading or guarantees results in other material.</p>
+</details>
+<footer>PHerc0343P · 20250511003658 · ScrollPrize hybrid 9 µm, seed 42, step 75,000. CT, infrared photo and traces by the Vesuvius Challenge team and contributors. <a href="https://github.com/DomRusso2/ir-truth-9um/tree/7e96b969d3a1407504db4826543136573bda78b8" target="_blank" rel="noopener noreferrer">Registration by Domenico Russo</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a>. This reduced view and code were prepared with OpenAI Codex. <a href="https://github.com/sailawaycomesail/papyrus-surface-transfer/blob/v2.43.0/CAMERA.md" target="_blank" rel="noopener noreferrer">Methods and downloads</a></footer>
+</main>
+<script type="application/json" id="dataset">@@DATA@@</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),d=JSON.parse($('dataset').textContent),W=206,H=344;
+const read=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)), ink=read(d.ink),paper=read(d.paper),cover=read(d.valid);
+for(const p of Object.values(d.panels)){
+ const raw=new DataView(read(p.data).buffer);
+ p.values=Uint16Array.from({length:W*H},(_,i)=>raw.getUint16(i*2,true));delete p.data;
+}
+const modes={
+ depth:['128-forward','128-reverse','A · Stored','B · Reversed','Reverse the stack. Keep the middle slice.','Original comparison · Same windows, 128-pixel step. Only depth order changes.'],
+ mean:['64-forward','64-forward_paired','A · One pass','B · Two passes','Average the original and the restored turn.','Exploratory · Stored depth order, 64-pixel step. Both outputs cover all registered labels.'],
+ tile:['128-forward','64-forward','A · Step 128','B · Step 64','Move each window half as far.','Exploratory · Stored depth order, one pass. The smaller step adds overlapping contexts.'],
+ turn:['64-forward','64-forward_turn','A · Original','B · Turned','Turn the image 180° and turn the output back.','Exploratory · Same 64-pixel step and depth order. Compare the individual passes.']
+};
+const palette=[[17,36,61],[18,72,101],[27,129,127],[119,184,133],[237,212,102],[255,244,208]];
+const grey=[222,227,224],panels=['photo','a','b'];let x=103,y=172,config,base=[];
+function shade(v){
+ const t=Math.max(0,Math.min(5,(v-2500)/1000)),lo=Math.min(4,Math.floor(t));
+ return palette[lo].map((n,i)=>n+(palette[lo+1][i]-n)*(t-lo));
+}
+function pixels(slot,p){
+ const ctx=$(slot).getContext('2d'),im=ctx.createImageData(W,H);
+ for(let i=0;i<W*H;i++){
+ const rgb=p?(cover[i]?shade(p.values[i]):grey):grey.map((g,k)=>(g*(100-ink[i]-paper[i])+[196,106,23][k]*ink[i]+[33,126,122][k]*paper[i])/100);
+ im.data.set([...rgb,255],i*4);
+ }
+ return im;
+}
+function point(c,r){
+ x=Math.min(W-1,Math.max(0,c));y=Math.min(H-1,Math.max(0,r));const i=y*W+x;
+ panels.forEach((id,k)=>{
+ const ctx=$(id).getContext('2d');ctx.putImageData(base[k],0,0);
+ ctx.strokeStyle='#092f36';ctx.lineWidth=3;ctx.strokeRect(x-3.5,y-3.5,8,8);
+ ctx.strokeStyle='#fff';ctx.lineWidth=1;ctx.strokeRect(x-3.5,y-3.5,8,8);
+ });
+ $('position').textContent='Rows '+y*10+'–'+(y*10+9)+' · Columns '+x*10+'–'+(x*10+9);
+ $('counts').textContent=ink[i]+' / '+paper[i];
+ $('support').textContent=cover[i]+' / 100';
+ $('means').textContent=cover[i]?config.slice(0,2).map(id=>(d.panels[id].values[i]/10000).toFixed(4)).join(' / '):'No support';
+}
+function select(key){
+ config=modes[key];
+ const a=d.panels[config[0]],b=d.panels[config[1]];
+ document.querySelectorAll('nav button').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.key===key)));
+ $('aTitle').textContent=config[2];$('bTitle').textContent=config[3];
+ $('headline').textContent=config[4];$('reason').textContent=config[5];
+ const diff=b.metrics.auc-a.metrics.auc;
+ $('delta').textContent=(diff<0?'−':'+')+Math.abs(diff).toFixed(4);
+ const sep=innerWidth<=765?'\n':'   ·   ';
+ const caption=p=>'AUROC '+p.metrics.auc.toFixed(4)+sep+'AP '+p.metrics.ap.toFixed(4);
+ $('aScore').textContent=caption(a);$('bScore').textContent=caption(b);
+ $('truth').textContent=innerWidth<=765?'Marked\nClean paper':'Marked  ·  Clean paper';
+ base=[pixels('photo'),pixels('a',a),pixels('b',b)];point(x,y);
+}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>select(b.dataset.key)));
+for(const id of panels){
+ const el=$(id);
+ el.addEventListener('click',e=>{const r=el.getBoundingClientRect();point(Math.floor((e.clientX-r.left)*W/r.width),Math.floor((e.clientY-r.top)*H/r.height));});
+ el.addEventListener('keydown',e=>{
+ const moves={ArrowRight:[1,0],ArrowLeft:[-1,0],ArrowUp:[0,-1],ArrowDown:[0,1]};
+ if(moves[e.key]){e.preventDefault();point(x+moves[e.key][0],y+moves[e.key][1]);}
+ });
+}
+select('depth');
+matchMedia('(max-width:765px)').addEventListener('change',()=>select(document.querySelector('[aria-pressed=true]').dataset.key));
+</script></body></html>

@@ -1,0 +1,644 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: MIT -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="format-detection" content="telephone=no">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob:; worker-src blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Compare ink maps · PHerc0343P</title>
+<style>
+*{box-sizing:border-box}
+:root{--dark:#16383a;--muted:#4b6666;--light:#eff4f1;--line:#d5ded9;--green:#00695e;--blue:#294f8c;--warm:#88421f;--ink:#87375e;--clean:#42a59b;--gap:#dedfd7;--paper:#f6f5ef}
+body{margin:0;color:var(--dark);background:var(--paper);font:16px/1.5 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums;-webkit-text-size-adjust:100%}
+main{max-width:1130px;margin:auto;padding:24px clamp(14px,3vw,34px) 36px}
+header,.brand,.line,.local,.total,.key,.option,.drop,.masklist li{display:flex;align-items:center;gap:10px}
+header,.line,.masklist li{justify-content:space-between}
+header{border-bottom:1px solid #bdcbc5;padding:0 0 19px}
+.brand{font-size:1rem;font-weight:740;letter-spacing:.01em}
+.division{color:#82958f;font-weight:450}.subbrand{font-weight:520}
+.local{font-size:.86rem;gap:7px;color:var(--green);font-weight:660}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.035em;line-height:1.06}
+h1{font-size:clamp(2.35rem,5vw,3.75rem);margin:26px 0 9px}
+h2{font-size:clamp(1.64rem,3vw,2rem);margin:14px 0 10px}
+h3{font-size:1.05rem;line-height:1.4;font-weight:680}
+.lead{color:var(--muted);max-width:750px;font-size:1.08rem}a{color:var(--green);text-underline-offset:3px}
+button,summary,.option,.choose,input{cursor:pointer;font:inherit}button,.choose{min-height:44px;font-weight:650;line-height:1.27;color:var(--dark);background:white;border:1px solid #b4c8c0;border-radius:9px;padding:10px 15px}
+button:hover:not(:disabled),.choose:hover{background:#e7f2ed}button:active:not(:disabled){transform:translateY(1px)}
+button:disabled{cursor:default;color:#617474;background:#e4eae7;border-color:#cfdad6}
+button:focus-visible,summary:focus-visible,input:focus-visible,a:focus-visible,.choose:focus-within{outline:3px solid #ba6133;outline-offset:4px}
+[hidden]{display:none!important}
+nav{display:flex;width:fit-content;max-width:100%;margin:22px 0 20px;gap:4px;border-radius:13px;background:#e3e9e4;padding:4px}
+nav button{border:0;background:transparent;min-width:155px;padding:10px 18px}
+nav button[aria-pressed=true],nav button[aria-pressed=true]:hover{color:white;background:var(--dark)}
+.columns{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1fr);align-items:start;gap:20px}
+.output{min-width:0}
+.card{background:white;border:1px solid #d1dcd5;border-radius:18px;padding:clamp(18px,2.35vw,28px);min-width:0}
+.card p{color:var(--muted);line-height:1.48}
+.tag{display:inline-block;background:#f9ebcf;color:#784018;padding:5px 10px;font-size:.75rem;font-weight:750;letter-spacing:.05em;line-height:1.25;border-radius:5px;text-transform:uppercase}
+.tag.real{color:#075f55;background:#deeee8}
+.fine,aside p,footer,.masklist{font-size:.89rem;color:var(--muted)}
+.a{color:var(--blue)}.b{color:var(--green)}
+table{width:100%;border-collapse:collapse;text-align:right;margin:14px 0}
+thead{font-size:.86rem;color:var(--muted)}th{font-weight:650}
+td,th{padding:8px 5px;border-bottom:1px solid #e1e7e3}th:first-child,td:first-child{text-align:left}td:last-child,th:last-child{padding-right:2px}
+.toy tbody th{font-weight:460;color:var(--muted)}
+.toy td:nth-child(2),.toy th:nth-child(2){text-align:left}
+.toy td:nth-child(n+3){font-weight:570}
+.positive::before,.negative::before,.key span::before{display:inline-block;content:"";width:10px;height:10px;margin-right:8px;border-radius:50%;vertical-align:1px}
+.positive::before,.inkKey::before,#pStrip{background:var(--ink)}
+.negative::before,.cleanKey::before,#nStrip{background:var(--clean)}
+.lostKey::before,#xStrip{background:var(--gap)}
+.toy tr.removed{background:#f3f2ed}.removed td,.removed th{color:#697674}.removed td:nth-child(3){text-decoration:line-through}
+.option{min-height:45px;font-weight:625;gap:10px}.option input{width:21px;height:21px;margin:0;accent-color:var(--green);flex:none}
+#exampleNote{margin-top:6px}
+#example>.tag{margin:9px 0}
+.line{min-height:44px;flex-wrap:wrap;gap:6px}
+.save,.link{font-size:.9rem;min-height:44px;padding:8px 11px;color:var(--green)}
+.link{border:none;text-decoration:underline;text-underline-offset:4px}
+.total{align-items:baseline;flex-wrap:wrap;color:var(--muted);gap:8px}
+.total strong{font-size:clamp(1.8rem,3.4vw,2.5rem);font-weight:600;color:var(--dark);letter-spacing:-.035em;line-height:1.24}
+.strip{display:flex;height:14px;border-radius:4px;overflow:hidden;margin:14px 0 11px;gap:0}.strip i{height:100%;display:block}
+.key{flex-wrap:wrap;font-size:.9rem;line-height:1.4;gap:5px 14px}.key span::before{margin-right:6px}
+#prevalence{margin:8px 0 23px;font-size:.92rem}.scores{margin:7px 0 13px;table-layout:fixed}
+.scores thead th:first-child{width:19%}.scores thead th:last-child{width:29%}
+.scores tbody td{font-size:1.16rem;font-weight:630;vertical-align:middle}
+.scores td,.scores th{padding:10px 0 10px 5px}
+.scores th:first-child{padding-left:0}.scores .mini{margin:6px 0 0 auto;width:85%;max-width:88px;background:#edf0ed;height:5px;border-radius:3px;overflow:hidden}
+.mini i{display:block;background:currentColor;height:100%}
+#interpretation{margin-bottom:17px}
+details{border-top:1px solid var(--line)}
+summary{color:var(--green);padding:12px 0;line-height:1.4;font-weight:645}
+details p{margin:0 0 12px;font-size:.935rem}.counts{font-size:.87rem;line-height:1.25;margin:0 0 10px}
+.counts th,.counts td{padding:9px 3px}.counts th:first-child{padding-left:0}
+aside{padding:20px 12px 4px}.output p+p,#files p+p{margin-top:10px}
+aside p{margin-top:5px}
+footer{border-top:1px solid #bdcbc5;margin-top:28px;padding-top:18px;line-height:1.55}
+footer p+p{margin-top:9px}
+.status-error{color:#982e21!important;background:#fff1eb;border-left:3px solid #b8462a;padding:10px;border-radius:3px}
+.drop{margin:14px 0 6px;padding:14px;flex-wrap:wrap;background:#f4f8f6;border:1px dashed #8fac9e;border-radius:12px}.drop.over{border-color:#0e7c6d;background:#ddf0e7}
+.choose{position:relative;display:flex;align-items:center;justify-content:center;color:var(--green);overflow:hidden}.choose input{position:absolute;inset:0;width:100%;opacity:0}
+.masklist{list-style:none;margin:0 0 8px;padding:0}.masklist li{padding:7px 0;border-bottom:1px solid #e1e7e3}
+.masklist code{color:var(--dark);font-size:.9rem}.ok{color:var(--green);font-weight:680}
+#files h2:not(:first-of-type){margin-top:26px}
+.filetitle{display:block;font-weight:680;margin:15px 0 4px}
+#files>input[type=file]{display:block;width:100%;max-width:100%;font-size:.925rem;border:1px solid #baccc4;border-radius:8px;padding:4px;background:#fff;color:var(--dark)}
+input::file-selector-button{cursor:pointer;font:inherit;font-weight:650;color:inherit;background:#e8f0eb;padding:9px 12px;border:0;border-radius:5px;margin-right:10px;min-height:40px}
+.primary{display:block;width:100%;min-height:49px;margin:22px 0 10px;background:var(--green);border-color:var(--green);color:white}
+button.primary:hover:not(:disabled){background:#084d48}
+#empty{margin:14px 0}#summary{scroll-margin-top:12px}#summary:focus{outline:2px solid #318477;outline-offset:3px}
+@media(max-width:900px){
+ .columns{gap:13px}.card{padding:17px}
+ .scores tbody td{font-size:1.04rem}.counts{font-size:.8rem}.tag{letter-spacing:.03em;font-size:.7rem}
+ .scores th{font-size:.88rem}
+}
+@media(max-width:800px){
+ main{max-width:640px;padding-top:16px}header{padding-bottom:12px}h1{margin-top:19px}.lead{font-size:1rem}
+ nav{width:100%;margin:18px 0 15px}nav button{flex:1;min-width:0;padding:9px 5px}
+ .columns{display:block}.output{margin-top:14px}
+ .card{padding:clamp(14px,4.5vw,24px)}.toy td,.toy th{padding-top:6px;padding-bottom:6px}
+ .key{gap:4px 10px}.scores tbody td{font-size:clamp(.93rem,4.3vw,1.16rem)}.counts{font-size:clamp(.75rem,3.3vw,.89rem)}
+ .line{gap:5px}.save{padding:7px 9px}
+}
+@media(max-width:460px){
+ .division,.subbrand{display:none}.brand{gap:7px}.brand svg{width:30px}
+ .scores{font-size:.9rem}.scores th{font-size:.82rem}.key{font-size:.83rem}
+ .line .tag{font-size:.65rem;padding:5px 6px;letter-spacing:0}.line .save{font-size:.84rem}
+}
+@media(max-width:370px){
+ .card{border-radius:13px;padding:12px}main{padding-left:10px;padding-right:10px}.tag{font-size:.69rem}
+ .toy,.option,nav button{font-size:.92rem}.scores td,.scores th{padding-left:2px}.scores tbody td{font-size:.89rem}
+ .counts td,.counts th{padding:6px 1px}.counts{font-size:.7rem}.key{font-size:.79rem}
+ .scores th{font-size:.78rem}.scores thead th:first-child{width:18%}
+}
+@media(forced-colors:active){nav button[aria-pressed=true]{outline:2px solid currentColor}.strip{border:1px solid currentColor}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="brand"><svg aria-hidden="true" width="35" height="35" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="9" fill="#163e40"/><path d="M7 11L18 6 29 11 18 16Z" fill="#f8da96"/><path d="M7 17L18 22 29 17M7 23L18 28 29 23" stroke="#a3e4d2" stroke-width="2.5" stroke-linejoin="round"/></svg>PHerc0343P <span class="division">/</span> <span class="subbrand">IR reference</span></div>
+  <div class="local"><svg aria-hidden="true" width="15" height="17" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="8" width="12" height="8" rx="2"/><path d="M4.5 8V5a3.5 3.5 0 0 1 7 0v3M8 11v2"/></svg>Local only</div>
+</header>
+<h1>Compare ink maps</h1>
+<p class="lead">How well does each map rank ink above clean paper? Compare both on exactly the same labeled pixels.</p>
+<noscript>JavaScript is needed to compare files. Open this saved page in a browser with JavaScript enabled.</noscript>
+<nav aria-label="Choose a comparison">
+  <button id="demo" aria-pressed="true">Try an example</button>
+  <button id="mine" aria-pressed="false">Use my maps</button>
+</nav>
+<div class="columns">
+<section id="example" class="card">
+  <span class="tag">Synthetic example</span>
+  <h2>Eight invented pixels</h2>
+  <p>No scan data here. Each row has a known label and two scores. A higher score predicts ink.</p>
+  <table class="toy"><thead><tr><th scope="col">Pixel</th><th scope="col">Label</th><th scope="col" class="a">Map A</th><th scope="col" class="b">Map B</th></tr></thead><tbody id="examples"></tbody></table>
+  <label class="option"><input id="missing" type="checkbox" checked>Remove pixel 5 from map B</label>
+  <p id="exampleNote" class="fine"></p>
+</section>
+<section id="files" class="card" hidden>
+  <div class="line"><span class="tag real">Local files</span><button class="link" id="reset">Clear files</button></div>
+  <h2>1. Choose three masks</h2>
+  <p>Use the original PNGs from <a id="ref" target="_blank" rel="noopener noreferrer" href="https://github.com/DomRusso2/ir-truth-9um/tree/7e96b969d3a1407504db4826543136573bda78b8/data">Russo’s registration ↗</a>. Select all three together or add them one at a time.</p>
+  <div class="drop" id="drop">
+    <label for="masks" class="choose">Add mask PNGs<input type="file" id="masks" multiple accept=".png,image/png"></label>
+    <span class="fine">or drop them here</span>
+  </div>
+  <ul class="masklist" id="maskList">
+    <li><code>truth_ink.png</code><span id="inkStatus">Needed</span></li>
+    <li><code>truth_noink.png</code><span id="cleanStatus">Needed</span></li>
+    <li><code>valid.png</code><span id="validStatus">Needed</span></li>
+  </ul>
+  <p class="fine" id="referenceStatus" role="status">Each file is checked against its SHA-256 hash.</p>
+  <h2>2. Choose two maps</h2>
+  <p>Use the original registered frame, <strong>3,440 rows × 2,060 columns</strong>. Each file must be a C-order float32 <code>.npy</code> array (NumPy v1 or v2) with scores from 0 to 1 or NaN for missing values.</p>
+  <p class="fine">For example, use the native prediction for A and the reversed or paired prediction for B.</p>
+  <label class="filetitle a" for="a">Map A</label><input type="file" id="a" accept=".npy">
+  <label class="filetitle b" for="b">Map B</label><input type="file" id="b" accept=".npy">
+  <button id="compare" class="primary" disabled>Compare maps</button>
+  <p class="fine" id="status" role="status">Select the reference masks and both maps.</p>
+  <p class="fine">Files stay in this tab. Use a computer for the full arrays. Each map is about 28.35 MB.</p>
+</section>
+<div class="output">
+  <section class="card results" id="summary" aria-labelledby="resultsTitle" tabindex="-1">
+    <div class="line"><span id="source" class="tag">Synthetic example</span><button id="export" class="save" hidden>Save JSON ↓</button></div>
+    <h2 id="resultsTitle">Shared pixels</h2>
+    <div id="empty" hidden><p>Scores will appear here after both maps pass the file checks.</p>
+      <p>Only registered ink and clean paper count. A missing value in either map removes the pixel from both scores.</p>
+      <p>Keep all files in the same frame. Matching dimensions alone cannot confirm registration.</p></div>
+    <div id="computed">
+      <div class="total"><strong id="n"></strong><span id="outOf"></span></div>
+      <div class="strip" aria-hidden="true"><i id="pStrip"></i><i id="nStrip"></i><i id="xStrip"></i></div>
+      <div class="key"><span class="inkKey" id="pLabel"></span><span class="cleanKey" id="nLabel"></span><span class="lostKey" id="xLabel"></span></div>
+      <p id="prevalence"></p>
+      <h3>Score comparison</h3>
+      <table class="scores"><thead><tr><th scope="col">Metric</th><th scope="col" class="a">Map A</th><th scope="col" class="b">Map B</th><th scope="col">B − A</th></tr></thead>
+        <tbody id="metrics"></tbody>
+      </table>
+      <p class="fine" id="interpretation" role="status"></p>
+      <details id="coverage"><summary>Which pixels were left out?</summary>
+        <table class="counts"><thead><tr><th scope="col">Pixels</th><th scope="col">Ink</th><th scope="col">Clean</th><th scope="col">Total</th></tr></thead><tbody id="counts"></tbody></table>
+        <p class="fine">“Missing in A” and “Missing in B” both include pixels missing in both maps. Excluded pixels are counted just once.</p></details>
+      <details><summary>How the scores work</summary>
+        <p><strong>AUROC</strong> is the fraction of ink–clean pairs with a higher score for ink, counting ties as half. Equal constant scores give 0.5.</p>
+        <p><strong>Average precision (AP)</strong> sums precision weighted by each increase in recall, taking equal scores together. The share of labeled pixels marked as ink is a useful baseline.</p>
+        <p>Both metrics use the original float32 values. Shown here to four decimal places, they are saved at full precision. Differences are computed before rounding.</p>
+      </details>
+    </div>
+  </section>
+  <aside><h3>What this can tell you</h3>
+    <p>These scores measure agreement with supplied labels on one fragment. A higher score cannot identify the written face or establish a new reading.</p>
+    <p id="privacy">No uploads or tracking. Saved reports contain counts and scores. Reports for local files also include their hashes, without file names or pixels.</p>
+  </aside>
+</div>
+</div>
+<footer>
+  <p>PHerc0343P · 20250511003658-tifxyz · 8.64 µm CT<br>Vesuvius Challenge team · CT, infrared photograph and letter traces. Domenico Russo · IR registration and masks, <code>7e96b96</code>. Reference data · CC BY-NC 4.0. OpenAI Codex · software.</p>
+  <p>Supply your own authorized files. The reference masks are not bundled. External links open only when you follow them.</p>
+</footer>
+</main>
+<script id="engine">
+"use strict";
+const MISS = 0xffffffff;
+
+// Each finite float32 in [0,1] has a monotone nonnegative IEEE-754 word.
+// Normalize signed zero. Keep all score bits, using the low bit for the label.
+function probability(bits) {
+  if (bits <= 0x3f800000) return bits;
+  if (bits === 0x80000000) return 0;
+  if ((bits & 0x7fffffff) > 0x7f800000) return MISS;
+  throw Error("Use probabilities from 0 to 1 or NaN. Infinities and out-of-range values are invalid even outside labels.");
+}
+function rank(words, positives, negatives) {
+  if (!positives || !negatives) return {auc:null, ap:null};
+  words.sort();
+  let tp = 0, fp = 0, wins2 = 0, area = 0, error = 0;
+  // Descend by complete tie groups. Pair counts fit exactly below 2^53.
+  for (let i = words.length; i > 0;) {
+    const score = words[i-1] >>> 1;
+    let pos = 0, size = 0;
+    do {
+      pos += words[--i] & 1;
+      size++;
+    } while (i && (words[i-1] >>> 1) === score);
+    const neg = size-pos;
+    tp += pos;
+    fp += neg;
+    wins2 += pos * (2*(negatives-fp) + neg);
+    const add = pos * tp/(tp+fp) - error;
+    const next = area + add;
+    error = (next-area) - add;
+    area = next;
+  }
+  return {auc:wins2/(2*positives*negatives), ap:area/positives};
+}
+function compareWords(labels, a, b) {
+  const row = () => ({positive:0, negative:0, n:0});
+  const bump = (r, ink) => { r.n++; if (ink) r.positive++; else r.negative++; };
+  const coverage = {eligible:row(), missing_a:row(), missing_b:row(), missing_both:row(), excluded:row()};
+  const common = row();
+  let i = 0;
+  for (const label of labels) {
+    if (!label) continue;
+    const ink = label === 1;
+    const x = a[i], y = b[i];
+    i++;
+    bump(coverage.eligible, ink);
+    if (x === MISS || y === MISS) {
+      if (x === MISS) bump(coverage.missing_a, ink);
+      if (y === MISS) bump(coverage.missing_b, ink);
+      if (x === MISS && y === MISS) bump(coverage.missing_both, ink);
+      bump(coverage.excluded, ink);
+      continue;
+    }
+    a[common.n] = (x << 1) | ink;
+    b[common.n] = (y << 1) | ink;
+    bump(common, ink);
+  }
+  if (i !== a.length || i !== b.length) throw Error("Label count changed. Clear the files and reselect the masks.");
+  common.prevalence = common.n ? common.positive/common.n : null;
+  for (const [key, words] of [["a",a],["b",b]])
+    common[key] = rank(words.subarray(0,common.n), common.positive, common.negative);
+  for (const key of ["auc","ap"])
+    common["delta_"+key] = common.a[key] === null ? null : common.b[key] - common.a[key];
+  return {common, coverage};
+}
+function npyView(buffer, rows, cols) {
+  const bytes = new Uint8Array(buffer);
+  if (bytes.length < 12 || ![147,78,85,77,80,89].every((b,i)=>bytes[i]===b)
+      || ![1,2].includes(bytes[6]) || bytes[7]!==0)
+    throw Error("Expected one NumPy v1 or v2 file saved with np.save.");
+  const view = new DataView(buffer), base = bytes[6]===1 ? 10 : 12;
+  const size = base===10 ? view.getUint16(8,true) : view.getUint32(8,true);
+  const offset = base + size;
+  if (!size || size>10000 || offset>bytes.length || bytes[offset-1]!==10)
+    throw Error("The NumPy header is incomplete or not supported.");
+  const header = new TextDecoder().decode(bytes.subarray(base,offset));
+  const parts = header.match(/^\s*\{\s*'descr'\s*:\s*'([<>])f4'\s*,\s*'fortran_order'\s*:\s*False\s*,\s*'shape'\s*:\s*\(\s*(\d+)\s*,\s*(\d+)\s*,?\s*\)\s*,?\s*\}\s*$/);
+  if (!parts) throw Error("Use a 2D, C-order float32 array saved by NumPy. Do not use a stack, object array or Fortran layout.");
+  if (+parts[2]!==rows || +parts[3]!==cols)
+    throw Error("Expected "+rows+" rows and "+cols+" columns in the registered frame. Check the axis order.");
+  if (offset+rows*cols*4 !== bytes.length)
+    throw Error("Unexpected byte count. Save exactly one complete array per file.");
+  return {view:new DataView(buffer,offset), little:parts[1]==="<"};
+}
+function wordsFor(buffer, labels, count, rows, cols) {
+  const {view,little} = npyView(buffer,rows,cols);
+  const values = new Uint32Array(count);
+  let j = 0;
+  for (let i=0; i<labels.length; i++) {
+    const word = probability(view.getUint32(4*i,little));
+    if (labels[i]) values[j++] = word;
+  }
+  if (j!==count) throw Error("Unexpected number of labeled pixels.");
+  return values;
+}
+</script>
+<script type="text/plain" id="worker">
+"use strict";
+let source=null, first=null;
+self.onmessage = ({data}) => {
+  const {key,buffer} = data;
+  let stage = "Map "+key.toUpperCase();
+  try {
+    if(key==="a")source=data.source;
+    const {labels,count,rows,cols} = source;
+    const words = wordsFor(buffer,labels,count,rows,cols);
+    if(key==="a"){
+      first = words;
+      self.postMessage({next:true});
+    }else{
+      stage = "Scoring";
+      self.postMessage({step:"Ranking both maps on the same pixels…"});
+      self.postMessage({result:compareWords(labels,first,words)});
+    }
+  } catch (e) {
+    self.postMessage({error:stage+" · "+(e.name==="Error" ? e.message : "Could not score this map. Check the file and try again.")});
+  }
+};
+</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const H=3440, W=2060, COUNT=2054825;
+const pins = {
+  truth_ink:"e59ef573f32bb520b5f7ae167606ccac149cf20439e4135bbb596fd35fa9ae5e",
+  truth_noink:"52bb433693b609aa26e20edfd1c9e901b25d4230f3d35974e1125bb20807db1f",
+  valid:"2ad405459d0d2a5c2da22bd5c9ba15aef0a0851a0a38c715dee621b32b81e1fa"
+};
+const registration = {
+  sample:"PHerc0343P", segment:"20250511003658-tifxyz", shape:[H,W],
+  source:"DomRusso2/ir-truth-9um", commit:"7e96b969d3a1407504db4826543136573bda78b8",
+  png_sha256:pins
+};
+const fmt = n => n.toLocaleString("en-US");
+const metric = (x,delta=false) => x===null ? "—" :
+  (delta && x>0 && x.toFixed(4)!=="0.0000" ? "+" : "")+x.toFixed(4).replace(/^-0\.0000$/,"0.0000").replace("-","−");
+const statusOf = (id,text,bad=false) => {
+  $(id).textContent=text;
+  $(id).classList.toggle("status-error",bad);
+};
+const keys = Object.keys(pins);
+let picked={}, labels=null, scanning=false, maskVersion=0;
+let userMode=false, job=null, saved=null, displayed=null;
+
+function addCell(tr,value,header=false,style="") {
+  const cell=document.createElement(header?"th":"td");
+  cell.textContent=value;
+  if (header) cell.scope="row";
+  if (style) cell.className=style;
+  tr.append(cell);
+  return cell;
+}
+function addRow(id) {
+  const tr=document.createElement("tr");
+  $(id).append(tr);
+  return tr;
+}
+function show(data) {
+  $("empty").hidden=!!data;
+  $("computed").hidden=!data;
+  $("export").hidden=!data;
+  $("resultsTitle").textContent=data?"Shared pixels":"Compare the same pixels";
+  $("source").textContent=userMode?"Your maps":"Synthetic example";
+  $("source").classList.toggle("real",userMode);
+  displayed=null;
+  if (!data) {
+    for(const key of ["n","outOf","pLabel","nLabel","xLabel","metrics","prevalence","counts","interpretation"])
+      $(key).replaceChildren();
+    for(const strip of ["pStrip","nStrip","xStrip"])$(strip).style.width="0";
+    return;
+  }
+  displayed={
+    format:"papyrus-camera-pair-1", kind:userMode?"registered":"synthetic",
+    registration:userMode?registration:null, files:data.files||null,
+    file_hash:userMode?"SHA-256 of complete NumPy files":null,
+    method:"Finite in both maps on ink and clean labels only. Group equal float32 scores. AUROC gives ties half credit. AP sums precision times recall gain. Deltas are B minus A.",
+    common:data.common, coverage:data.coverage
+  };
+  const q=data.common, c=data.coverage;
+  $("n").textContent=fmt(q.n);
+  $("outOf").textContent="of "+fmt(c.eligible.n)+" labeled";
+  for(const [name,n,word] of [["p",q.positive,"ink"],["n",q.negative,"clean"],["x",c.excluded.n,"excluded"]]){
+    $(name+"Label").textContent=fmt(n)+" "+word;
+    $(name+"Strip").style.width=(100*n/c.eligible.n)+"%";
+  }
+  $("prevalence").textContent=q.n ? "Ink share on common pixels · "+(q.prevalence*100).toFixed(2)+"%" : "No labeled pixels have two scores.";
+  $("metrics").replaceChildren();
+  for(const [key,caption] of [["auc","AUROC"],["ap","AP"]]){
+    const tr=addRow("metrics");
+    addCell(tr,caption,true);
+    for(const name of ["a","b"]){
+      const value=q[name][key], cell=addCell(tr,metric(value),false,name);
+      if(value===null) continue;
+      const bar=document.createElement("div"), fill=document.createElement("i");
+      bar.setAttribute("aria-hidden","true");
+      bar.className="mini";
+      fill.style.width=(100*value)+"%";
+      bar.append(fill);
+      cell.append(bar);
+    }
+    addCell(tr,metric(q["delta_"+key],true));
+  }
+  const unknown=q.delta_auc===null;
+  if(unknown) {
+    $("export").hidden=true;
+    displayed=null;
+  }
+  statusOf("interpretation",unknown?
+    "Scores are undefined. At least one ink and one clean pixel must have finite scores in both maps." :
+    "B − A compares the two maps on shared pixels. Positive values favor B. Each bar runs from 0 to 1.",unknown);
+  $("counts").replaceChildren();
+  for(const [name,text] of [["eligible","Labeled"],["missing_a","Missing in A"],["missing_b","Missing in B"],["missing_both","Missing in both"],["excluded","Excluded"],["common","Scored"]]){
+    const item=name==="common"?q:c[name], tr=addRow("counts");
+    addCell(tr,text,true);
+    for(const k of ["positive","negative","n"]) addCell(tr,fmt(item[k]));
+  }
+}
+function practice() {
+  if(userMode)return;
+  const y=Uint8Array.of(1,2,1,2,1,2,2,2);
+  const a=Float32Array.of(.92,.83,.66,.59,.25,.36,.25,.08);
+  const b=Float32Array.of(.87,.44,.81,.67,.58,.30,.21,.06);
+  const drop=$("missing").checked;
+  if(drop) b[4]=NaN;
+  $("examples").replaceChildren();
+  for(let i=0;i<y.length;i++){
+    const tr=addRow("examples"), ink=y[i]===1;
+    addCell(tr,String(i+1),true);
+    addCell(tr,ink?"Ink":"Clean",false,ink?"positive":"negative");
+    addCell(tr,a[i].toFixed(2));
+    addCell(tr,Number.isNaN(b[i])?"Missing":b[i].toFixed(2));
+    if(Number.isNaN(b[i]))tr.className="removed";
+  }
+  $("exampleNote").textContent=drop?
+    "B has no score at pixel 5, so A also loses that pixel. Uncheck to bring it back.":
+    "All eight pixels count. In A, pixels 5 and 7 tie at 0.25. The ink–clean pair gets half credit.";
+  const words=x=>new Uint32Array(x.buffer).map(probability);
+  show(compareWords(y,words(a),words(b)));
+}
+function stop() {
+  if (job) {
+    job.worker.terminate();
+    URL.revokeObjectURL(job.url);
+    job=null;
+  }
+}
+function ready() {
+  const count=Number(!!$("a").files.length)+Number(!!$("b").files.length);
+  $("compare").disabled=!!job || scanning || !labels || count!==2;
+  if(!job) statusOf("status",scanning?"Verifying the masks…":!labels?
+    "Choose the three reference masks to continue.":count<2?"Choose "+(count?"the other map.":"both maps."):
+    saved?"Comparison complete.":"Ready to compare.");
+}
+function invalidate() {
+  stop();
+  saved=null;
+  if(userMode)show(null);
+  ready();
+}
+function mode(local) {
+  userMode=local;
+  $("demo").setAttribute("aria-pressed",String(!local));
+  $("mine").setAttribute("aria-pressed",String(local));
+  $("example").hidden=local;
+  $("files").hidden=!local;
+  if(local){ show(saved);ready(); }
+  else{ stop();practice(); }
+}
+function listMasks(){
+  for(const [index,id] of ["inkStatus","cleanStatus","validStatus"].entries()){
+    const here=!!picked[keys[index]];
+    $(id).textContent=here?"Verified":"Needed";
+    $(id).classList.toggle("ok",here);
+  }
+}
+async function maskPixels(chosen,version) {
+  const entries=new Uint8Array(H*W), totals=[0,0,0];
+  const canvas=document.createElement("canvas");
+  canvas.width=W;
+  canvas.height=128;
+  const ctx=canvas.getContext("2d",{willReadFrequently:true});
+  if(!ctx) throw Error("Mask decoding is unavailable in this browser.");
+  for(let i=0;i<keys.length;i++){
+    const image=new Image();
+    const url=URL.createObjectURL(new Blob([chosen[keys[i]]],{type:"image/png"}));
+    try {
+      image.src=url;
+      await image.decode();
+      if (version!==maskVersion) return null;
+      if(image.naturalHeight!==H || image.naturalWidth!==W) throw Error("Mask dimensions do not match this registration.");
+      for(let row=0;row<H;row+=canvas.height){
+        const h=Math.min(canvas.height,H-row);
+        ctx.drawImage(image,0,row,W,h,0,0,W,h);
+        const pixels=ctx.getImageData(0,0,W,h).data;
+        for(let n=0,pos=row*W;n<pixels.length;n+=4,pos++){
+          const v=pixels[n];
+          if((v!==0 && v!==255)||pixels[n+3]!==255)throw Error("Expected opaque binary masks.");
+          if(i===2 && entries[pos] && !v)throw Error("A labeled pixel falls outside the valid mask.");
+          if(v){
+            totals[i]++;
+            if(i<2){
+              if(entries[pos])throw Error("The two class masks overlap.");
+              entries[pos]=i+1;
+            }
+          }
+        }
+      }
+    } finally {
+      image.removeAttribute("src");
+      URL.revokeObjectURL(url);
+    }
+  }
+  canvas.width=canvas.height=0;
+  if(totals[0]!==227278 || totals[1]!==1827547 || totals[2]!==3850262)
+    throw Error("The decoded mask counts do not match. Try another recent browser.");
+  return entries;
+}
+async function addMasks(files) {
+  if(scanning || !files.length) return;
+  const version=++maskVersion;
+  scanning=true;
+  labels=null;
+  invalidate();
+  $("masks").disabled=true;
+  statusOf("referenceStatus","Verifying the PNG files…");
+  const proposed={...picked};
+  try {
+    if(!globalThis.crypto?.subtle)throw Error("SHA-256 is unavailable. Open the extracted page as a local file in a recent browser.");
+    if(files.length>3)throw Error("Choose only the three original PNG masks.");
+    for(const f of files){
+      if(f.size>100000)throw Error("This file is too large for any of the three original masks.");
+      const digest=await crypto.subtle.digest("SHA-256",await f.arrayBuffer());
+      const h=Array.from(new Uint8Array(digest),x=>x.toString(16).padStart(2,"0")).join("");
+      const key=keys.find(k=>pins[k]===h);
+      if(!key)throw Error("Unrecognized mask. Use the exact three original PNGs, without resizing or re-saving.");
+      proposed[key]=f;
+    }
+    if(version!==maskVersion)return;
+    const count=Object.keys(proposed).length;
+    const decoded=count===3 ? await maskPixels(proposed,version) : null;
+    if(version!==maskVersion)return;
+    picked=proposed; labels=decoded;
+    listMasks();
+    statusOf("referenceStatus",decoded?"Verified all three masks · 2,054,825 labeled pixels.":
+      count+" of 3 verified. Add the remaining masks.");
+  } catch(e) {
+    if(version!==maskVersion)return;
+    picked={};labels=null;listMasks();
+    statusOf("referenceStatus",(e.name==="Error"?e.message:"The browser could not decode these masks.")+" Reselect the masks.",true);
+  } finally {
+    if(version===maskVersion){
+      scanning=false;$("masks").disabled=false;ready();
+    }
+  }
+}
+function compare() {
+  if($("compare").disabled||!userMode)return;
+  invalidate();
+  const url=URL.createObjectURL(new Blob([$("engine").textContent,"\n",$("worker").textContent],{type:"text/javascript"}));
+  const failed=message=>{stop();ready();statusOf("status",message,true);};
+  try {
+    const worker=new Worker(url);
+    job={worker,url};
+    ready();
+    statusOf("status","Starting the comparison…");
+    const hashes={};
+    // WebKit can lose a file:// Blob reference in a worker. Read in the owning
+    // tab, then transfer one ArrayBuffer at a time without cloning its bytes.
+    async function send(key) {
+      const stage="Map "+key.toUpperCase();
+      const file=$(key).files[0];
+      if(!file || file.size>H*W*4+10012 || file.size<12){
+        failed(stage+" · Unexpected file size. Use a 3,440 × 2,060 float32 .npy map, about 28.35 MB.");
+        return;
+      }
+      statusOf("status","Checking "+stage+"…");
+      try {
+        const buffer=await file.arrayBuffer();
+        if(job?.worker!==worker)return;
+        const digest=await crypto.subtle.digest("SHA-256",buffer);
+        if(job?.worker!==worker)return;
+        hashes[key]=Array.from(new Uint8Array(digest),x=>x.toString(16).padStart(2,"0")).join("");
+        const source=key==="a"?{labels,count:COUNT,rows:H,cols:W}:null;
+        worker.postMessage({key,buffer,source},[buffer]);
+      }catch{
+        if(job?.worker===worker)failed(stage+" · Could not read the file. Reselect it from local storage.");
+      }
+    }
+    worker.onmessage=({data})=>{
+      if(job?.worker!==worker)return;
+      if(data.next){send("b");return}
+      if(data.step){statusOf("status",data.step);return}
+      if(data.error){failed(data.error);return}
+      saved={...data.result, files:hashes};
+      stop();ready();show(saved);
+      $("summary").focus({preventScroll:true});
+      $("summary").scrollIntoView({block:"start"});
+    };
+    worker.onerror=e=>{
+      e.preventDefault();
+      if(job?.worker===worker)failed("Scoring stopped. Use the extracted page in a recent desktop browser.");
+    };
+    send("a");
+  } catch {
+    URL.revokeObjectURL(url);
+    failed("This browser could not start offline scoring. Try a current desktop browser.");
+  }
+}
+$("demo").onclick=()=>mode(false);
+$("mine").onclick=()=>mode(true);
+$("missing").onchange=practice;
+$("masks").onchange=()=>{
+  const files=Array.from($("masks").files);
+  $("masks").value="";
+  addMasks(files);
+};
+for(const event of ["dragover","dragleave","drop"])$("drop").addEventListener(event,e=>{
+  e.preventDefault();
+  $("drop").classList.toggle("over",event==="dragover");
+  if(event==="drop")addMasks(Array.from(e.dataTransfer.files));
+});
+for(const k of ["a","b"])$(k).onchange=invalidate;
+$("compare").onclick=compare;
+$("reset").onclick=()=>{
+  maskVersion++;scanning=false;picked={};labels=null;
+  for(const k of ["masks","a","b"])$(k).value="";
+  $("masks").disabled=false;
+  listMasks();invalidate();
+  statusOf("referenceStatus","Files cleared. Add the three original PNG masks.");
+  $("masks").focus();
+};
+$("export").onclick=()=>{
+  if(!displayed)return;
+  const url=URL.createObjectURL(new Blob([JSON.stringify(displayed,null,2)+"\n"],{type:"application/json"}));
+  const link=document.createElement("a");
+  link.href=url;link.download=displayed.kind==="synthetic"?"synthetic-example.json":"camera-comparison.json";
+  document.body.append(link);link.click();link.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),30000);
+};
+mode(false);
+</script>
+</body>
+</html>

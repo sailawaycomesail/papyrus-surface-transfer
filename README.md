@@ -1,4 +1,12 @@
-# Carry a papyrus surface edit across CT reconstructions
+# Compare papyrus surfaces and ink predictions across CT scans
+
+**[Try the photo comparison · 538 kB ZIP](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.43.0/results/camerapair/camera-demo.zip)** · [Score your own maps](CAMERA.md#compare-your-own-maps) · [Reproduce the result · 111 kB Python kit](https://raw.githubusercontent.com/sailawaycomesail/papyrus-surface-transfer/v2.43.0/results/camerapair/camera-kit.zip)
+
+**Can you tell which CT stack is reversed?** Extract the ZIP and open `explore.html`. Compare two detector maps with letter traces from an infrared photograph of PHerc0343P. [See the maps here](CAMERA.md) or choose **Average two passes** to see how a second view improved average precision from 0.228 to 0.246 on this fragment.
+
+Already have predictions for `20250511003658` at 8.64 µm? Open `compare.html` to compare two raw NumPy files on the same marked and clean pixels. Everything stays on your computer. [Report a result or the step that failed](https://github.com/sailawaycomesail/papyrus-surface-transfer/issues/new?template=field-report.md).
+
+## Carry a papyrus surface edit across CT reconstructions
 
 A point on a flattened image can fall on another sheet if you copy it to a different grid. Here you can find a documented patch, compare it with the original CT, edit it in VC3D and take the change back to the other grids.
 
